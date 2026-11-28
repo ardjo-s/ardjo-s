@@ -63,7 +63,7 @@ GitHub profile must allow `<picture>` (supported on github.com).
 
 The workflow downloads both cards with 90-second request timeouts and retries, validates the SVGs, and commits only changed images. A failed download or validation fails the Action visibly without publishing either card, preserving the last good images. The README no longer depends on GitHub's image proxy fetching Tokscale within its short timeout. Upstream caches and the frequency of your local submissions still determine data freshness.
 
-Standard `ubuntu-latest` runners are free for this public repository, so this job does not require private-repository Actions minutes or Celesto credits. No extra token or service is required; publishing uses the built-in `GITHUB_TOKEN`.
+The job runs on `[self-hosted, celesto-micro]` (Celesto Micro) so scheduled and manual refreshes keep running even if GitHub-hosted runners are unavailable. No extra token is required; publishing uses the built-in `GITHUB_TOKEN`.
 
 Manual refresh: `gh workflow run tokscale-embed-refresh.yml --repo ardjo-s/ardjo-s --ref main`.
 Local verification: `python3 -m unittest discover -s scripts -p 'test_tokscale_embed.py'`.
