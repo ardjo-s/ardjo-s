@@ -29,7 +29,7 @@ jobs:
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event != 'pull_request' &&
        github.event.workflow_run.head_branch == 'main')
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, celesto-micro]
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -70,6 +70,23 @@ jobs:
           key: classify-jev-cache-v1
           restore-keys: |
             classify-jev-cache-
+
+      - name: Ensure GitHub CLI
+        if: steps.pending.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if command -v gh >/dev/null 2>&1; then
+            exit 0
+          fi
+          url="$(curl -fsSL -H "Authorization: Bearer ${GH_TOKEN}" https://api.github.com/repos/cli/cli/releases/latest \
+            | jq -r '.assets[] | select(.name | test("linux_amd64\\.tar\\.gz$")) | .browser_download_url')"
+          test -n "${url}" || { echo "Unable to resolve gh release tarball" >&2; exit 1; }
+          mkdir -p "${RUNNER_TEMP}/gh"
+          curl -fsSL "${url}" | tar -xz --strip-components=1 -C "${RUNNER_TEMP}/gh"
+          echo "${RUNNER_TEMP}/gh/bin" >> "$GITHUB_PATH"
+          "${RUNNER_TEMP}/gh/bin/gh" --version
 
       - name: Classify unsorted stars and refresh the rolling PR
         if: steps.pending.outputs.skip != 'true'
