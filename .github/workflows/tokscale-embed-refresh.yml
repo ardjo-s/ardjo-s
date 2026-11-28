@@ -15,16 +15,20 @@ concurrency:
 
 jobs:
   refresh-images:
-    # Standard hosted runners are free for this public repository.
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, celesto-micro]
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
       - name: Download and validate both cards
         run: python3 scripts/refresh-tokscale-embed.py
 
       - name: Publish changed images
+        if: github.ref == 'refs/heads/main'
         run: |
           git add assets/tokscale/light.svg assets/tokscale/dark.svg
           if git diff --cached --quiet; then
