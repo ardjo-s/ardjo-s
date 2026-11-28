@@ -5357,7 +5357,7 @@
       "id": "R_kgDONa1RRQ",
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open source Granola AI Alternative",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
       "archived": false,

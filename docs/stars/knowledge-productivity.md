@@ -51,7 +51,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) · review needed: An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
 - [farhansrambiyan/openhoy](https://github.com/farhansrambiyan/openhoy): A menu bar messenger for macOS, powered by your own iMessage.
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog): Open source Granola AI Alternative.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog): Open-source, local-first AI notepad for private meetings.
 - [fayazara/Lotion](https://github.com/fayazara/Lotion): A local notes app.
 - [frappe/wiki](https://github.com/frappe/wiki): Free and Open Source Wiki built on top of Frappe.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · review needed: freeCodeCamp.org's open-source codebase and curriculum.
