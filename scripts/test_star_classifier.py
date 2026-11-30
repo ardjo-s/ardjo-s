@@ -534,6 +534,8 @@ class StarClassifierTest(unittest.TestCase):
         validate_step = workflow.split('Validate classifier and catalog', 1)[1].split('Classify unsorted stars', 1)[0]
         self.assertIn('TYPESAFE_API_KEY', classify_step.split('run:', 1)[0])
         self.assertNotIn('TYPESAFE_API_KEY', validate_step)
+        self.assertIn("github.ref == 'refs/heads/main'", classify_step.split('run:', 1)[0])
+        self.assertIn("github.ref == 'refs/heads/main'", merge_step.split('run:', 1)[0])
         body = classify.render_pr_body([], source='test')
         self.assertNotIn('enable auto-merge', body.casefold())
         self.assertIn('squash-merges this rolling PR', body)

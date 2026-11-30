@@ -90,7 +90,7 @@ jobs:
           "${RUNNER_TEMP}/gh/bin/gh" --version
 
       - name: Classify unsorted stars and refresh the rolling PR
-        if: steps.pending.outputs.skip != 'true'
+        if: github.ref == 'refs/heads/main' && steps.pending.outputs.skip != 'true'
         id: classify
         env:
           GH_TOKEN: ${{ secrets.GH_STARS_TOKEN || github.token }}
@@ -134,7 +134,7 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Validate and squash-merge the rolling PR
-        if: steps.pending.outputs.skip != 'true' && steps.classify.outputs.ready == 'true'
+        if: github.ref == 'refs/heads/main' && steps.pending.outputs.skip != 'true' && steps.classify.outputs.ready == 'true'
         env:
           GH_TOKEN: ${{ secrets.GH_STARS_TOKEN || github.token }}
           GITHUB_TOKEN: ${{ secrets.GH_STARS_TOKEN || github.token }}
