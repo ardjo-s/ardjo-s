@@ -73,18 +73,19 @@ jobs:
 
       - name: Ensure GitHub CLI
         if: steps.pending.outputs.skip != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if command -v gh >/dev/null 2>&1; then
             exit 0
           fi
-          url="$(curl -fsSL -H "Authorization: Bearer ${GH_TOKEN}" https://api.github.com/repos/cli/cli/releases/latest \
-            | jq -r '.assets[] | select(.name | test("linux_amd64\\.tar\\.gz$")) | .browser_download_url')"
-          test -n "${url}" || { echo "Unable to resolve gh release tarball" >&2; exit 1; }
+          version="2.106.0"
+          sha256="a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033"
+          archive="${RUNNER_TEMP}/gh_${version}_linux_amd64.tar.gz"
+          curl -fsSL "https://github.com/cli/cli/releases/download/v${version}/gh_${version}_linux_amd64.tar.gz" -o "${archive}"
+          echo "${sha256}  ${archive}" | sha256sum -c -
           mkdir -p "${RUNNER_TEMP}/gh"
-          curl -fsSL "${url}" | tar -xz --strip-components=1 -C "${RUNNER_TEMP}/gh"
+          tar -xzf "${archive}" --strip-components=1 -C "${RUNNER_TEMP}/gh"
+          rm -f "${archive}"
           echo "${RUNNER_TEMP}/gh/bin" >> "$GITHUB_PATH"
           "${RUNNER_TEMP}/gh/bin/gh" --version
 
