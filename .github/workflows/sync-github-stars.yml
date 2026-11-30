@@ -35,7 +35,8 @@ concurrency:
 jobs:
   validate:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, celesto-micro]
+    timeout-minutes: 15
     permissions:
       contents: read
     steps:
@@ -48,9 +49,13 @@ jobs:
 
   sync:
     if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, celesto-micro]
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
       - name: Refresh public stars using the curated Sol categories
         env:
@@ -60,6 +65,7 @@ jobs:
           python3 scripts/sync-github-stars.py --output-dir docs/stars
 
       - name: Commit if the export changed
+        if: github.ref == 'refs/heads/main'
         run: |
           git add README.md docs/stars
           if git diff --cached --quiet; then
