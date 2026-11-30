@@ -11,7 +11,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 
 ## Stars
 
-- [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5): The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.
+- [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5): The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.
 - [anomalyco/hex](https://github.com/anomalyco/hex): Local voice dictation for mac, windows and linux.
 - [barronlroth/localwhisper](https://github.com/barronlroth/localwhisper): Private, self-hosted Wispr Flow-style iOS dictation keyboard backed by local NVIDIA Parakeet MLX on Apple Silicon over Tailscale — with zero app-switching.
 - [cathrynlavery/voice-memo-organizer](https://github.com/cathrynlavery/voice-memo-organizer): Claude Code skill that organizes hundreds of Apple Voice Memos into a searchable archive with transcriptions, summaries, and key quotes.

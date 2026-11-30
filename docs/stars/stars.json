@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1772,
+  "repository_count": 1791,
   "categories": [
     {
       "id": "category_01",
@@ -163,7 +163,7 @@
       "id": "unsorted",
       "name": "Unsorted / to classify",
       "slug": "unsorted",
-      "count": 50
+      "count": 69
     }
   ],
   "repositories": [
@@ -419,8 +419,8 @@
     },
     {
       "id": "R_kgDOPpe8ZA",
-      "name": "ace-step/ACE-Step-1.5",
-      "url": "https://github.com/ace-step/ACE-Step-1.5",
+      "name": "ACE-Music/ACE-Step-1.5",
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
       "description": "The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.",
       "category": "Voice, Audio & Music",
       "category_id": "category_09",
@@ -2021,7 +2021,7 @@
       "id": "R_kgDOSSIbRw",
       "name": "beenuar/AiSOC",
       "url": "https://github.com/beenuar/AiSOC",
-      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT licensed. Ships an MCP server for Claude, Cursor and Continue.",
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
       "archived": false,
@@ -2503,7 +2503,7 @@
       "id": "R_kgDONIn9tw",
       "name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "description": "Browser Use: open source browser agent infrastructure",
       "category": "Agent Tools & Environments",
       "category_id": "category_04",
       "archived": false,
@@ -3635,7 +3635,7 @@
       "id": "R_kgDOT5eeog",
       "name": "crabtalk/cydonia",
       "url": "https://github.com/crabtalk/cydonia",
-      "description": "Agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents",
+      "description": "Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
       "archived": false,
@@ -4476,6 +4476,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWBIH4w",
+      "name": "dqev/rustorizer",
+      "url": "https://github.com/dqev/rustorizer",
+      "description": "Rust based PNG to SVG Vectorizer ",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMTMwMzE5NA==",
       "name": "drawcall/Proton",
       "url": "https://github.com/drawcall/Proton",
@@ -4792,6 +4802,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOU3GlmA",
+      "name": "ellis-x/TraceVista",
+      "url": "https://github.com/ellis-x/TraceVista",
+      "description": "Understand Your Agents. Turn agent logs into interactive maps and stories. Explore decisions, replay the work, and get answers linked to the original evidence. For coding, research, and creative workflows.",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOSiAbUw",
       "name": "elvisun/newsjack",
       "url": "https://github.com/elvisun/newsjack",
@@ -5029,7 +5049,7 @@
       "id": "R_kgDOV3xjeA",
       "name": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
-      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
       "archived": false,
@@ -5502,6 +5522,26 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWA8qjw",
+      "name": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "description": "Truss is a programming language designed for agent-written software",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVvptgw",
+      "name": "finktheartist/sakuga-vfx",
+      "url": "https://github.com/finktheartist/sakuga-vfx",
+      "description": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOTgZ_tQ",
       "name": "finna/Finn-loop",
       "url": "https://github.com/finna/Finn-loop",
@@ -5548,6 +5588,16 @@
       "description": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.",
       "category": "Web & Document Automation",
       "category_id": "category_17",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOV-oOsg",
+      "name": "firecrawl/yoji",
+      "url": "https://github.com/firecrawl/yoji",
+      "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -5670,6 +5720,16 @@
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "category": "AI Coding Agents",
       "category_id": "category_01",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVxpGCg",
+      "name": "founderdata/founderdata",
+      "url": "https://github.com/founderdata/founderdata",
+      "description": "Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer. Runs on your own Cloudflare account (Workers + D1).",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -6258,6 +6318,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV97DXw",
+      "name": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOVnfLTQ",
       "name": "gokayfem/reference-to-game",
       "url": "https://github.com/gokayfem/reference-to-game",
@@ -6517,7 +6587,7 @@
       "id": "MDEwOlJlcG9zaXRvcnk1OTA1MzMw",
       "name": "greensock/GSAP",
       "url": "https://github.com/greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "category": "App, Web & Mobile Development",
       "category_id": "category_12",
       "archived": false,
@@ -6976,6 +7046,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVa0SuQ",
+      "name": "hollisorg/iv-studio",
+      "url": "https://github.com/hollisorg/iv-studio",
+      "description": "Free, open-source AI film studio that runs on your own PC. Recurring characters, MiniMax H3 shots, voices, music and a real editor, on your ComfyUI or your own cloud GPU. Windows, Mac and Linux. 247 MCP tools so Claude Code, Codex or Hermes can drive it.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOREnDwA",
       "name": "homeassistant-ai/skills",
       "url": "https://github.com/homeassistant-ai/skills",
@@ -7059,7 +7139,7 @@
       "id": "R_kgDOK6cnDQ",
       "name": "hunvreus/pagescms",
       "url": "https://github.com/hunvreus/pagescms",
-      "description": "The simplest CMS you'll ever need. Manage content and media right in your GitHub repository.",
+      "description": "Give your team an editor for the content and media you already have in Git. No API, no migration, no integration. Every save is a commit.",
       "category": "App, Web & Mobile Development",
       "category_id": "category_12",
       "archived": false,
@@ -7240,16 +7320,6 @@
       "fork": false
     },
     {
-      "id": "R_kgDOU3GlmA",
-      "name": "InfiniEvolve/TraceVista",
-      "url": "https://github.com/InfiniEvolve/TraceVista",
-      "description": "Understand Your Agents. Turn agent logs into interactive maps and stories. Explore decisions, replay the work, and get answers linked to the original evidence. For coding, research, and creative workflows.",
-      "category": "AI Evaluation & Observability",
-      "category_id": "category_08",
-      "archived": false,
-      "fork": false
-    },
-    {
       "id": "R_kgDOSxfJ3A",
       "name": "Infinite-Labs-AI/infinite-skills",
       "url": "https://github.com/Infinite-Labs-AI/infinite-skills",
@@ -7424,6 +7494,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV-zkEA",
+      "name": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOVfW9gA",
       "name": "itsthecsguy/shelf-serif",
       "url": "https://github.com/itsthecsguy/shelf-serif",
@@ -7509,7 +7589,7 @@
       "id": "R_kgDOV5iU9g",
       "name": "jakubkrehel/outtrue",
       "url": "https://github.com/jakubkrehel/outtrue",
-      "description": "Oxlint rules that keep code on the design system: tokens, props, imports and composition.",
+      "description": "A set of Oxlint rules that keep your design system clean and agent-ready.",
       "category": "Unsorted / to classify",
       "category_id": "unsorted",
       "archived": false,
@@ -7672,6 +7752,16 @@
       "description": "Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).",
       "category": "Games & 3D",
       "category_id": "category_23",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVpKjqg",
+      "name": "JDhruv14/line-art-animation",
+      "url": "https://github.com/JDhruv14/line-art-animation",
+      "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -8782,6 +8872,26 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV9kB_g",
+      "name": "leostera/cargo-gc",
+      "url": "https://github.com/leostera/cargo-gc",
+      "description": "Autocompactable ./target dir for cargo projects",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOPP3WLg",
+      "name": "leostera/lintbook",
+      "url": "https://github.com/leostera/lintbook",
+      "description": ":book: a fast, reproducible, flexible multi-language linter for the ai age",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOHvzHeQ",
       "name": "leptos-rs/leptos",
       "url": "https://github.com/leptos-rs/leptos",
@@ -9566,6 +9676,16 @@
       "classification_rounds": 2
     },
     {
+      "id": "R_kgDOVsb5qA",
+      "name": "mattzcarey/everystate",
+      "url": "https://github.com/mattzcarey/everystate",
+      "description": "lightning fast, formal verification engine",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMjIwNDE0Nw==",
       "name": "mautic/mautic",
       "url": "https://github.com/mautic/mautic",
@@ -10245,7 +10365,7 @@
       "id": "R_kgDOVjbpow",
       "name": "mitaku/andon",
       "url": "https://github.com/mitaku/andon",
-      "description": "A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.",
+      "description": "A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.",
       "category": "AI Coding Agents",
       "category_id": "category_01",
       "archived": false,
@@ -11529,7 +11649,7 @@
       "id": "R_kgDOJ0Z1Pg",
       "name": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "category": "AI Inference & Gateways",
       "category_id": "category_07",
       "archived": false,
@@ -11719,7 +11839,7 @@
       "id": "R_kgDOOBBW7w",
       "name": "open-saas-directory/awesome-native-macosx-apps",
       "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
-      "description": "Discover the best mac apps: fast, lightweight Mac apps for productivity, developer tools, and everyday utilities.",
+      "description": "Discover the best mac apps",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
       "archived": false,
@@ -12209,7 +12329,7 @@
       "id": "R_kgDORMI4oA",
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
-      "description": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.",
+      "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
       "archived": false,
@@ -13754,6 +13874,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOSDnhmQ",
+      "name": "Robbyant/lingbot-map",
+      "url": "https://github.com/Robbyant/lingbot-map",
+      "description": "[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDORC62gQ",
       "name": "Robbyant/lingbot-world",
       "url": "https://github.com/Robbyant/lingbot-world",
@@ -13812,6 +13942,16 @@
       "category_id": "category_23",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOV9g3_g",
+      "name": "rohit3a/t3code",
+      "url": "https://github.com/rohit3a/t3code",
+      "description": "R3 Code: an unofficial fork of T3 Code with Bots",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": true
     },
     {
       "id": "R_kgDORYX6aQ",
@@ -13900,6 +14040,16 @@
       "description": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
       "category": "App, Web & Mobile Development",
       "category_id": "category_12",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk3NjM0MjI0Mg==",
+      "name": "rough-stuff/rough",
+      "url": "https://github.com/rough-stuff/rough",
+      "description": "Create graphics with a hand-drawn, sketchy, appearance",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -14705,7 +14855,7 @@
       "id": "R_kgDOUzUwHQ",
       "name": "shader-effects-inc/shaders",
       "url": "https://github.com/shader-effects-inc/shaders",
-      "description": "WebGPU components for React, Vue, Svelte, Solid, JS & Framer",
+      "description": "The canvas where agents ship magic.",
       "category": "UI & Product Design",
       "category_id": "category_11",
       "archived": false,
@@ -15140,6 +15290,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV1cMvA",
+      "name": "sous-labs/songe",
+      "url": "https://github.com/sous-labs/songe",
+      "description": "A training engine for your local model, using your idle compute",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOP8tDzw",
       "name": "southleft/figma-console-mcp",
       "url": "https://github.com/southleft/figma-console-mcp",
@@ -15522,6 +15682,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDORZcqxQ",
+      "name": "SummerEngine/summer",
+      "url": "https://github.com/SummerEngine/summer",
+      "description": "The game engine built for AI. Includes MCP server, CLI and skills that let any agent build, test, publish, and grow full games with Summer Engine.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOTz3KPQ",
       "name": "SunkenInTime/t3-themes",
       "url": "https://github.com/SunkenInTime/t3-themes",
@@ -15864,6 +16034,16 @@
       "classification_rounds": 1
     },
     {
+      "id": "R_kgDOV_HWjQ",
+      "name": "tanvesh01/effect-swiftui",
+      "url": "https://github.com/tanvesh01/effect-swiftui",
+      "description": "Render Effect UI components in native SwiftUI apps on macOS and iOS. Successor to Effect AppKit.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOSIqPOQ",
       "name": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
@@ -15909,7 +16089,7 @@
       "id": "R_kgDOPYjmOw",
       "name": "TechyCSR/OpenCluely",
       "url": "https://github.com/TechyCSR/OpenCluely",
-      "description": "OpenCluely is a free, open source Cluely (alternative), built for technical interviews like DSA, OAs, and CP. It offers an invisible overlay, real-time AI help, Smart Image Processing for question capture, and multi-language support : 100% customizable and private. TC9N6Z",
+      "description": "OpenCluely is a free, open source Cluely (alternative), built for technical interviews like DSA, OAs, and CP. It offers an invisible overlay, real-time AI help, Smart Image Processing for question capture, and multi-language support : 100% customizable and private. ",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
       "archived": false,
@@ -17730,6 +17910,16 @@
       "description": "Anyone can make games",
       "category": "Games & 3D",
       "category_id": "category_23",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzODczMjY4OTA=",
+      "name": "xinntao/Real-ESRGAN",
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "description": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },

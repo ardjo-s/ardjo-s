@@ -20,6 +20,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [comet-ml/opik](https://github.com/comet-ml/opik): Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval): The LLM Evaluation Framework.
 - [datacurve-ai/deep-swe](https://github.com/datacurve-ai/deep-swe): Measuring frontier coding agents on original, long-horizon engineering tasks.
+- [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Understand Your Agents.
 - [Entelligence-AI/agentplay](https://github.com/Entelligence-AI/agentplay): Replay your coding agent sessions as a map and a timeline.
 - [evidentlyai/evidently](https://github.com/evidentlyai/evidently): Evidently is ​​an open-source ML and LLM observability framework.
 - [garrytan/g-harness-evals](https://github.com/garrytan/g-harness-evals): Open source harness evals: which agent harness does tasks the best, for the least cost?.
@@ -27,7 +28,6 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn): Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task.
 - [Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss): 🐢 Open-Source Evaluation &amp; Testing library for LLM Agents.
 - [Helicone/helicone](https://github.com/Helicone/helicone): 🧊 Open source LLM observability platform.
-- [InfiniEvolve/TraceVista](https://github.com/InfiniEvolve/TraceVista): Understand Your Agents.
 - [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale): 🛰️ Track token usage across AI coding agents from your terminal.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse): 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry.
 - [langwatch/langwatch](https://github.com/langwatch/langwatch): Open-Source Agent Observability &amp; Evals for AI Platform teams.

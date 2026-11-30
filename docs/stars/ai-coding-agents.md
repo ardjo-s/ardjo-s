@@ -69,7 +69,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle): Orchestrate sandboxed coding agents in TypeScript with sandcastle.run().
 - [migasrias2/geckobox](https://github.com/migasrias2/geckobox): Run Claude Code, Codex or any coding agent on any of your computers, and jobs across all of them at once.
 - [mishushakov/expo-vibe](https://github.com/mishushakov/expo-vibe): Expo app that builds Expo apps.
-- [mitaku/andon](https://github.com/mitaku/andon): A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make.
+- [mitaku/andon](https://github.com/mitaku/andon): A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.
 - [MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) · archived · review needed: [Archived] Legacy Python Kimi CLI, no longer maintained.
 - [multica-ai/multica](https://github.com/multica-ai/multica): Shared task board where people and AI coding agents work as teammates.
 - [nuphos/nuphos](https://github.com/nuphos/nuphos): Open-source Grok Bot alternative for teams.

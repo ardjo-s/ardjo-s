@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**50 repositories.** [Browse all categories →](README.md)
+**69 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,13 +29,22 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS) · review needed: A simple but powerful tweening / animation library for Javascript.
 - [damien-schneider/retouche](https://github.com/damien-schneider/retouche) · review needed: Starred repository.
 - [derekross/omamobile](https://github.com/derekross/omamobile) · review needed: Omamobile: an independent community project running Omarchy on phones.
+- [dqev/rustorizer](https://github.com/dqev/rustorizer) · review needed: Rust based PNG to SVG Vectorizer.
 - [drawcall/Proton](https://github.com/drawcall/Proton) · review needed: Javascript particle animation library.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers) · review needed: Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
 - [Effect-TS/ui](https://github.com/Effect-TS/ui) · review needed: Starred repository.
 - [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills) · review needed: Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
+- [finiteloop/truss](https://github.com/finiteloop/truss) · review needed: Truss is a programming language designed for agent-written software.
+- [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) · review needed: Twelve ordinary UI controls that react like anime.
+- [firecrawl/yoji](https://github.com/firecrawl/yoji) · review needed: yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.
+- [founderdata/founderdata](https://github.com/founderdata/founderdata) · review needed: Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.
 - [franciscop/ola](https://github.com/franciscop/ola) · review needed: 🌊 Smooth animation library for interpolating numbers.
+- [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) · review needed: 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
 - [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) · review needed: Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of.
-- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue) · review needed: Oxlint rules that keep code on the design system: tokens, props, imports and composition.
+- [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio) · review needed: Free, open-source AI film studio that runs on your own PC.
+- [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) · review needed: Typecheck your skills.
+- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue) · review needed: A set of Oxlint rules that keep your design system clean and agent-ready.
+- [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) · review needed: A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington) · review needed: Starred repository.
 - [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) · review needed: The fastest TypeScript animation engine on the web.
 - [JessWeng18/out-of-context](https://github.com/JessWeng18/out-of-context) · review needed: A short escape game that teaches you about LangChain's Deep Agents Harness.
@@ -45,9 +54,12 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute) · review needed: Strange, semi-interactive, voice-narrated lessons for learning Effect.
 - [konvajs/konva](https://github.com/konvajs/konva) · review needed: Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams.
 - [langchain-samples/Persistent-Agent](https://github.com/langchain-samples/Persistent-Agent) · review needed: Persistent Agent is a proactive, always-on, goal-oriented agent.
+- [leostera/cargo-gc](https://github.com/leostera/cargo-gc) · review needed: Autocompactable ./target dir for cargo projects.
+- [leostera/lintbook](https://github.com/leostera/lintbook) · review needed: :book: a fast, reproducible, flexible multi-language linter for the ai age.
 - [lume/lume](https://github.com/lume/lume) · review needed: GPU-powered 3D HTML.
 - [mattdesl/gifenc](https://github.com/mattdesl/gifenc) · review needed: fast GIF encoding.
 - [mattpocock/cookout](https://github.com/mattpocock/cookout) · review needed: Starred repository.
+- [mattzcarey/everystate](https://github.com/mattzcarey/everystate) · review needed: lightning fast, formal verification engine.
 - [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) · review needed: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) · review needed: Visualize Your Ideas With Code.
 - [motiondivision/motion](https://github.com/motiondivision/motion) · review needed: A modern animation library for React and JavaScript.
@@ -55,10 +67,17 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [photon-hq/spectrum-ts](https://github.com/photon-hq/spectrum-ts) · review needed: Bring agents to any interfaces.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · review needed: A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rit3zh/expandable-bottom-tabs](https://github.com/rit3zh/expandable-bottom-tabs) · review needed: 🏓 Expandable Liquid Glass tab bar.
+- [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) · review needed: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
+- [rohit3a/t3code](https://github.com/rohit3a/t3code) · fork · review needed: R3 Code: an unofficial fork of T3 Code with Bots.
+- [rough-stuff/rough](https://github.com/rough-stuff/rough) · review needed: Create graphics with a hand-drawn, sketchy, appearance.
 - [Scale3-Labs/langtrace](https://github.com/Scale3-Labs/langtrace) · review needed: Langtrace 🔍 is an open-source,  Open Telemetry based end-to-end observability tool for LLM applications, providing real-time tracing, evaluations and metrics for popular LLMs, LLM frameworks, vectorDBs and more.
 - [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) · review needed: Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths.
+- [sous-labs/songe](https://github.com/sous-labs/songe) · review needed: A training engine for your local model, using your idle compute.
+- [SummerEngine/summer](https://github.com/SummerEngine/summer) · review needed: The game engine built for AI.
 - [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) · review needed: Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.
+- [tanvesh01/effect-swiftui](https://github.com/tanvesh01/effect-swiftui) · review needed: Render Effect UI components in native SwiftUI apps on macOS and iOS.
 - [unkeyed/byname](https://github.com/unkeyed/byname) · review needed: AEO / GEO / visibility platform that you self host and get the answers you need about your product.
 - [vercel/board](https://github.com/vercel/board) · review needed: A message board for agents.
 - [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge) · review needed: Run T3 Code agents on cloud VMs.
 - [xikhar/papercraft](https://github.com/xikhar/papercraft) · review needed: Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.
+- [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) · review needed: Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.

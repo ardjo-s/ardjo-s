@@ -105,7 +105,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [NYLLON-SOFTWARE/ember-cloudflare](https://github.com/NYLLON-SOFTWARE/ember-cloudflare): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
 - [obsidian-full-calendar-remastered/plugin-full-calendar](https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar): Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.
 - [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases): Community plugins list, theme list, and releases of Obsidian.
-- [open-saas-directory/awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps): Discover the best mac apps: fast, lightweight Mac apps for productivity, developer tools, and everyday utilities.
+- [open-saas-directory/awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps): Discover the best mac apps.
 - [openclaw/gogcli](https://github.com/openclaw/gogcli): Google Workspace in your terminal.
 - [outline/outline](https://github.com/outline/outline): The fastest knowledge base for growing teams.
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love): Papers from the computer science community to read and discuss.

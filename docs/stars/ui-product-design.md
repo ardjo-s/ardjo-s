@@ -154,7 +154,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [shadcn-labs/startercn](https://github.com/shadcn-labs/startercn): A shadcn/ui registry template with built-in landing page, docs, AI agent ready, and baked-in web haptics, audio, and animations.
 - [shadcn-labs/termcn](https://github.com/shadcn-labs/termcn): Beautiful terminal UI components, built on Ink and OpenTUI.
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui): Composable, accessible components with thoughtful defaults.
-- [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) · review needed: WebGPU components for React, Vue, Svelte, Solid, JS &amp; Framer.
+- [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) · review needed: The canvas where agents ship magic.
 - [signerlabs/ShipSwift](https://github.com/signerlabs/ShipSwift): Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.
 - [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp): Your design system as an API.
 - [storybookjs/storybook](https://github.com/storybookjs/storybook): Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation.

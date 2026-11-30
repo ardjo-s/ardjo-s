@@ -38,8 +38,8 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [foldkit/foldkit](https://github.com/foldkit/foldkit): Starred repository.
 - [frappe/frappe](https://github.com/frappe/frappe): Low code web framework for real world applications, in Python and Javascript.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) · review needed: Keep your coding agent up to date with the latest web best practices.
-- [greensock/GSAP](https://github.com/greensock/GSAP): GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web.
-- [hunvreus/pagescms](https://github.com/hunvreus/pagescms): The simplest CMS you'll ever need.
+- [greensock/GSAP](https://github.com/greensock/GSAP): GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.
+- [hunvreus/pagescms](https://github.com/hunvreus/pagescms): Give your team an editor for the content and media you already have in Git.
 - [InsForge/InsForge](https://github.com/InsForge/InsForge): The all-in-one, open-source backend platform for agentic coding.
 - [instantdb/instant](https://github.com/instantdb/instant): Instant is the best backend for AI-coded apps.
 - [ion-design/ditto.site](https://github.com/ion-design/ditto.site) · review needed: Starred repository.

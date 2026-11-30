@@ -32,7 +32,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots): Your always-on AI coworkers that move between text, calls, and Slack.
 - [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse): A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
 - [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent): Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access.
-- [crabtalk/cydonia](https://github.com/crabtalk/cydonia): Agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents.
+- [crabtalk/cydonia](https://github.com/crabtalk/cydonia): Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating role-playing, autonomous AI agents.
 - [dctanner/jelly](https://github.com/dctanner/jelly): A local-first workspace for persistent AI agents.
 - [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo): Chat Demo.
@@ -85,7 +85,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
 - [oritera/Cairn](https://github.com/oritera/Cairn) · review needed: Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
 - [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus): Own your AI.
-- [Osmantic/ODS](https://github.com/Osmantic/ODS): ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch.
+- [Osmantic/ODS](https://github.com/Osmantic/ODS): ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
 - [osolmaz/switch](https://github.com/osolmaz/switch): A framework for building decision-model harnesses for any kind of task.
 - [outsourc-e/clawsuite](https://github.com/outsourc-e/clawsuite): All-in-one command center for OpenClaw agents.
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip): The open-source app everyone uses to manage agents at work.
