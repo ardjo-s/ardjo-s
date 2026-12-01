@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**69 repositories.** [Browse all categories →](README.md)
+**71 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,7 +32,7 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [dqev/rustorizer](https://github.com/dqev/rustorizer) · review needed: Rust based PNG to SVG Vectorizer.
 - [drawcall/Proton](https://github.com/drawcall/Proton) · review needed: Javascript particle animation library.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers) · review needed: Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
-- [Effect-TS/ui](https://github.com/Effect-TS/ui) · review needed: Starred repository.
+- [Effect-TS/ui](https://github.com/Effect-TS/ui) · archived · review needed: Starred repository.
 - [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills) · review needed: Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
 - [finiteloop/truss](https://github.com/finiteloop/truss) · review needed: Truss is a programming language designed for agent-written software.
 - [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx) · review needed: Twelve ordinary UI controls that react like anime.
@@ -42,6 +42,7 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) · review needed: 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
 - [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) · review needed: Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of.
 - [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio) · review needed: Free, open-source AI film studio that runs on your own PC.
+- [icons8/hub](https://github.com/icons8/hub) · review needed: Hub: run 100 Claude Code or Codex sessions like 5.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) · review needed: Typecheck your skills.
 - [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue) · review needed: A set of Oxlint rules that keep your design system clean and agent-ready.
 - [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) · review needed: A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
@@ -70,6 +71,7 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) · review needed: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
 - [rohit3a/t3code](https://github.com/rohit3a/t3code) · fork · review needed: R3 Code: an unofficial fork of T3 Code with Bots.
 - [rough-stuff/rough](https://github.com/rough-stuff/rough) · review needed: Create graphics with a hand-drawn, sketchy, appearance.
+- [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak) · review needed: Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP.
 - [Scale3-Labs/langtrace](https://github.com/Scale3-Labs/langtrace) · review needed: Langtrace 🔍 is an open-source,  Open Telemetry based end-to-end observability tool for LLM applications, providing real-time tracing, evaluations and metrics for popular LLMs, LLM frameworks, vectorDBs and more.
 - [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) · review needed: Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths.
 - [sous-labs/songe](https://github.com/sous-labs/songe) · review needed: A training engine for your local model, using your idle compute.

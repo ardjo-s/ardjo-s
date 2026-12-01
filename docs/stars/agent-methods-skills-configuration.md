@@ -62,7 +62,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Forward-Future/loopy](https://github.com/Forward-Future/loopy): A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.
 - [Forward-Future/relay](https://github.com/Forward-Future/relay): A public skill for routing work through planning -&gt; execution -&gt; review, optimizing cost and efficiency.
 - [foxytanuki/pstack-opencodex](https://github.com/foxytanuki/pstack-opencodex): An independent pstack adaptation for Codex through opencodex, with reproducible builds and delegation diagnostics.
-- [garrytan/gstack](https://github.com/garrytan/gstack): Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA.
+- [garrytan/gstack](https://github.com/garrytan/gstack): Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [gepa-ai/gepa](https://github.com/gepa-ai/gepa) · review needed: Optimize prompts, code, and more with AI-powered Reflective Optimization.
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [github/spec-kit](https://github.com/github/spec-kit): 💫 Toolkit to help you get started with SDD or any other process!.

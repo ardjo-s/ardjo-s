@@ -24,7 +24,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills): Academic Research Skills for Claude Code: research → write → review → revise → finalize.
 - [InterfazeAI/deep-research](https://github.com/InterfazeAI/deep-research): An OpenSource Deep Research library with reasoning.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): Turn any AI agent into an AI Scientist.
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Real-time global intelligence dashboard.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · archived: Starred repository.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.

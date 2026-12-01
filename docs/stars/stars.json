@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1791,
+  "repository_count": 1793,
   "categories": [
     {
       "id": "category_01",
@@ -163,7 +163,7 @@
       "id": "unsorted",
       "name": "Unsorted / to classify",
       "slug": "unsorted",
-      "count": 69
+      "count": 71
     }
   ],
   "repositories": [
@@ -181,7 +181,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source agent and code security. Continuously find, prove and fix vulnerabilities. CLI, web console and GitHub Action. Bring your own model.",
+      "description": "The open-source ai security agent. Continuously find, prove and fix vulnerabilities. CLI, web console and GitHub Action. Bring your own model.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
       "archived": false,
@@ -783,7 +783,7 @@
       "id": "R_kgDOVXpdtg",
       "name": "aidenybai/tla-ts",
       "url": "https://github.com/aidenybai/tla-ts",
-      "description": "A TLA+ interpreter and model checker in TypeScript",
+      "description": "Formally verify TypeScript code with TLA+",
       "category": "Testing, Debugging & Code Quality",
       "category_id": "category_14",
       "archived": false,
@@ -1959,7 +1959,7 @@
       "id": "R_kgDOTnSeLA",
       "name": "BandarLabs/Cobalt",
       "url": "https://github.com/BandarLabs/Cobalt",
-      "description": "SDK for building apps & an app store for your Kobo eInk reader",
+      "description": "SDK & apps for your Kobo eInk reader",
       "category": "App, Web & Mobile Development",
       "category_id": "category_12",
       "archived": false,
@@ -4674,7 +4674,7 @@
       "description": "",
       "category": "Unsorted / to classify",
       "category_id": "unsorted",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -5951,7 +5951,7 @@
       "id": "R_kgDORkolAw",
       "name": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "category": "Agent Methods, Skills & Configuration",
       "category_id": "category_03",
       "archived": false,
@@ -6976,6 +6976,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOQMFwdQ",
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "category": "AI Memory, Context & RAG",
+      "category_id": "category_05",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOPo96cQ",
       "name": "hjunhuh/awesome-rust",
       "url": "https://github.com/hjunhuh/awesome-rust",
@@ -7224,6 +7234,16 @@
       "description": "Skills for Design Engineers",
       "category": "UI & Product Design",
       "category_id": "category_11",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVzu3CA",
+      "name": "icons8/hub",
+      "url": "https://github.com/icons8/hub",
+      "description": "Hub: run 100 Claude Code or Codex sessions like 5",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -8031,7 +8051,7 @@
       "id": "R_kgDOUEHx5A",
       "name": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative.",
+      "description": "The open-source CapCut & Edits alternative.",
       "category": "Image, Video & Presentations",
       "category_id": "category_10",
       "archived": false,
@@ -8469,7 +8489,7 @@
       "id": "R_kgDOQ2MNCA",
       "name": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "category": "Research, Science & Health",
       "category_id": "category_22",
       "archived": false,
@@ -12297,7 +12317,7 @@
       "id": "R_kgDOVGd6mQ",
       "name": "Orva-Studio/beacon",
       "url": "https://github.com/Orva-Studio/beacon",
-      "description": "Beacon by Orva: a macOS screen-recording editor with a Rust/wgpu renderer and an MCP server for AI agents. Signed with Orva Studio's Developer ID and notarized by Apple.",
+      "description": "Beacon by Orva: a macOS screen-recording editor with MCP server for AI agents. ",
       "category": "Image, Video & Presentations",
       "category_id": "category_10",
       "archived": false,
@@ -14300,6 +14320,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDORSwv3A",
+      "name": "ryanfren/AgentCloak",
+      "url": "https://github.com/ryanfren/AgentCloak",
+      "description": "Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOVnlBhw",
       "name": "ryanrhughes/t3code-wow",
       "url": "https://github.com/ryanrhughes/t3code-wow",
@@ -16089,7 +16119,7 @@
       "id": "R_kgDOPYjmOw",
       "name": "TechyCSR/OpenCluely",
       "url": "https://github.com/TechyCSR/OpenCluely",
-      "description": "OpenCluely is a free, open source Cluely (alternative), built for technical interviews like DSA, OAs, and CP. It offers an invisible overlay, real-time AI help, Smart Image Processing for question capture, and multi-language support : 100% customizable and private. ",
+      "description": "OpenCluely V2 : Free, open-source invisible AI desktop copilot (Cluely alternative). Rebuilt in Rust + Tauri v2 with stealth capture protection, offline voice, & 7 AI routes.",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
       "archived": false,
@@ -17014,16 +17044,6 @@
       "description": "Use DeepSeek, GLM, Kimi, OpenRouter and more in Codex CLI and Claude Code: one local endpoint, API translation, failover. Single Rust binary, CLIProxyAPI-compatible.",
       "category": "AI Inference & Gateways",
       "category_id": "category_07",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "id": "R_kgDOQMFwdQ",
-      "name": "vectorize-io/hindsight",
-      "url": "https://github.com/vectorize-io/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "category": "AI Memory, Context & RAG",
-      "category_id": "category_05",
       "archived": false,
       "fork": false
     },

@@ -108,7 +108,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [synergycodes/workflowbuilder](https://github.com/synergycodes/workflowbuilder): Workflow orchestration framework for your product, open source: a white-label React workflow builder, durable execution on your own Temporal, human approval steps for AI agents, and a live view of every run.
 - [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os): Taku OS: An Android system built for agents.
 - [tambo-ai/tambo](https://github.com/tambo-ai/tambo): Generative UI SDK for React.
-- [TechyCSR/OpenCluely](https://github.com/TechyCSR/OpenCluely) · review needed: OpenCluely is a free, open source Cluely (alternative), built for technical interviews like DSA, OAs, and CP.
+- [TechyCSR/OpenCluely](https://github.com/TechyCSR/OpenCluely) · review needed: OpenCluely V2 : Free, open-source invisible AI desktop copilot (Cluely alternative).
 - [TerseAI/durable-actors](https://github.com/TerseAI/durable-actors): Open Source Alternative to Durable Objects.
 - [thunlp/ProactiveAgent](https://github.com/thunlp/ProactiveAgent): A LLM-based Agent that predict its tasks proactively.
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman): The fastest, cheapest, most efficient open-source agent harness.

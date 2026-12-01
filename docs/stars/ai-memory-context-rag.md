@@ -32,6 +32,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [garrytan/gbrain](https://github.com/garrytan/gbrain): Garry's Opinionated OpenClaw/Hermes Agent Brain.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.
 - [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph): Build and query versioned knowledge graphs for AI agents, with any graph database.
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) · review needed: Starred repository.
@@ -64,7 +65,6 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph): Local-first code intelligence graph for MCP and CLI.
 - [topoteretes/cognee](https://github.com/topoteretes/cognee): Cognee is the open-source AI memory platform for agents.
 - [upstash/context7](https://github.com/upstash/context7) · review needed: Context7 Platform -- Up-to-date docs for AI agents.
-- [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight): Hindsight: Agent Memory That Learns.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking): Self-evolving Context Database for AI Agents.
 - [withoneai/knowledge](https://github.com/withoneai/knowledge): The world's largest API knowledge base, built for agents.
 - [xerj-org/xerj](https://github.com/xerj-org/xerj): AI search engine and MCP server for bots and agents.
