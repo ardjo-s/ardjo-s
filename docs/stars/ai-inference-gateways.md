@@ -16,7 +16,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): Never stop coding.
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression.
 - [craigsdennis/talk-to-javascript-openai-workers](https://github.com/craigsdennis/talk-to-javascript-openai-workers) · review needed: Demonstrates how to protect your OpenAI API Key using a Cloudflare Worker to serve your ephemeral token and then do client side tool calling.
 - [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang): Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR.
 - [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve): Native LLM inference server for Apple Silicon.

@@ -27,7 +27,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · archived: Starred repository.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.

@@ -100,7 +100,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat): Your agent team, in one group chat.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo): 🌊 The original agent harness.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) · review needed: Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1.
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT): AutoGPT is the vision of accessible AI for everyone, to use and to build on.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT): AutoGPT gives you a team of AI experts for research, content, sales, and operations.
 - [simstudioai/sim](https://github.com/simstudioai/sim): Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows.
 - [SmythOS/smythos-studio](https://github.com/SmythOS/smythos-studio): SmythOS Studio: Open-Source Visual AI Agent Builder and deployable runtime stack from SmythOS.
 - [stanford-iris-lab/meta-harness](https://github.com/stanford-iris-lab/meta-harness): Official code for Meta-Harness (2603.28052).
