@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**34 repositories.** [Browse all categories →](README.md)
+**37 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,11 +13,13 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) · review needed: ⚙️🦀 Build modular and scalable LLM Applications in Rust.
 - [21st-dev/21st-sdk-examples](https://github.com/21st-dev/21st-sdk-examples): 21st sdk - cookbook.
+- [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide): Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026.
 - [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks): A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 - [anthropics/courses](https://github.com/anthropics/courses) · archived: Anthropic's educational courses.
 - [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps): A collection of projects showcasing RAG, agents, workflows, and other AI use cases.
 - [bryanyzhu/agentic-ai-system-course](https://github.com/bryanyzhu/agentic-ai-system-course): Use agent to learn agent - A skeleton course on how to design, build, and operate production AI agents.
 - [chiphuyen/aie-book](https://github.com/chiphuyen/aie-book): [WIP] Resources for AI engineers.
+- [cs329z/assignment1-harness](https://github.com/cs329z/assignment1-harness): CS 329Z Assignment 1: Building an Agent Harness (starter).
 - [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe): 💻  Vibe Coding 101｜Your First Course For AI Product Builders.
 - [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration): Integrate the DeepSeek API into popular software.
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) · review needed: 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
@@ -25,6 +27,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book): Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai.
 - [huggingface/agents-course](https://github.com/huggingface/agents-course): This repository contains the Hugging Face Agents Course.
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) · review needed: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?.
+- [jiminelee/agent-harness-course](https://github.com/jiminelee/agent-harness-course): A hands-on course for building an AI agent harness from scratch — grows one project from a single LLM call to tool calling, memory management, planning, guardrails, tracing, and multi-agent orchestration.
 - [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Neural Networks: Zero to Hero.
 - [m1guelpf/cog-rust](https://github.com/m1guelpf/cog-rust): Rust containers for machine learning.
 - [MEGA-DOT-DEV/examples](https://github.com/MEGA-DOT-DEV/examples): Examples for the MEGA developer course.

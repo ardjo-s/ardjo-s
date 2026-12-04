@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**41 repositories.** [Browse all categories →](README.md)
+**44 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -23,6 +23,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101): Explain complex systems using visuals and simple terms.
 - [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared): Cloudflare Tunnel client.
 - [coollabsio/coolify](https://github.com/coollabsio/coolify): An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
+- [derekross/omamobile](https://github.com/derekross/omamobile): Omamobile: an independent community project running Omarchy on phones.
 - [devopness/devopness](https://github.com/devopness/devopness): Devopness: AI DevOps on your cloud.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems.
 - [googleapis/release-please](https://github.com/googleapis/release-please): generate release PRs based on the conventionalcommits.org spec.
@@ -39,7 +40,9 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk) · review needed: Add, verify, monitor, and remove customer domains with one TypeScript API.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
+- [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Smart routing for mixing self-hosted and hosted Github runners, without code changes.
 - [replit/datacat](https://github.com/replit/datacat): Self-hosted observability: metrics, logs, traces, dashboards and alerts.
+- [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust.
 - [Ryoku-dev/ryoku](https://github.com/Ryoku-dev/ryoku): Opinionated premium Arch workstation for powerful desktops and laptops.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.

@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**122 repositories.** [Browse all categories →](README.md)
+**135 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 
 - [3b1b/manim](https://github.com/3b1b/manim): Animation engine for explanatory math videos.
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx): The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.
+- [agentnativeinc/v2](https://github.com/agentnativeinc/v2): Version control for video projects made with coding agents.
 - [AhmedAburady/imagine-cli](https://github.com/AhmedAburady/imagine-cli): One CLI.
 - [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra): A hardware-accelerated video editor built on Rust, Tauri v2, and React 19.
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) · review needed: Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent.
@@ -35,9 +36,11 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content): Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook &amp; Instagram on autopilot — from idea → script → video → scheduled posts.
 - [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW): A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
 - [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes): programmatic video rendering framework that is actually fast.
+- [dqev/rustorizer](https://github.com/dqev/rustorizer): Rust based PNG to SVG Vectorizer.
 - [dtinth/superwhite](https://github.com/dtinth/superwhite): display a very bright white color on HDR-enabled displays.
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
 - [enesozturk/dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) · review needed: Create Apple style dimensional drawings of UI components.
+- [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills): Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop): A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.
 - [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo): Make videos on the computer you already own.
@@ -47,9 +50,11 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [grinich/replay](https://github.com/grinich/replay): A beautiful offline video queue for macOS.
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image.
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+- [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [heyderekj/dinky](https://github.com/heyderekj/dinky): Dinky makes files smaller.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes): Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.
 - [heygen-com/hyperframes-launch-video](https://github.com/heygen-com/hyperframes-launch-video): Starred repository.
+- [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio): Free, open-source AI film studio that runs on your own PC.
 - [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals): A tool to generate normal maps from any sprite and animated sprite sheet.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit): Clone any viral video with AI agents.
 - [ideogram-oss/ideogram4](https://github.com/ideogram-oss/ideogram4): Ideogram 4: Open image model at the forefront of design.
@@ -67,9 +72,12 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [mainframecomputer/mainframe-plugins](https://github.com/mainframecomputer/mainframe-plugins): Starred repository.
 - [Makio64/threejs-cinematic-world-zoom](https://github.com/Makio64/threejs-cinematic-world-zoom) · review needed: A cinematic zoom on places in the world.
 - [ManimCommunity/manim](https://github.com/ManimCommunity/manim): A community-maintained Python framework for creating mathematical animations.
+- [mattdesl/gifenc](https://github.com/mattdesl/gifenc): fast GIF encoding.
 - [michaelshimeles/rec-rs](https://github.com/michaelshimeles/rec-rs): Fast macOS screen and camera recorder in Rust, an OBS alternative reverse engineered (clean-room) from OBS Studio.
 - [michaelshimeles/sketch](https://github.com/michaelshimeles/sketch) · review needed: Native Rust (egui/wgpu) infinite canvas design app, a clean-room reimplementation reverse engineered from Paper.
 - [mickadesign/metadata-gen](https://github.com/mickadesign/metadata-gen): Zero-install CLI to generate OG metadata images and favicon sets from your project's existing assets and config.
+- [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V): Lightweight Image Video Action Generation Inference Framework.
+- [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas): Visualize Your Ideas With Code.
 - [msurguy/watercolor-playground](https://github.com/msurguy/watercolor-playground): Realistic watercolor drawings.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
 - [Netflix/void-model](https://github.com/Netflix/void-model): Starred repository.
@@ -79,6 +87,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [nickvasilescu/parallax](https://github.com/nickvasilescu/parallax): Open-source AI image, video and audio studio, with an agent chat you can run on your own Hermes agent on Orgo.
 - [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) · review needed: Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps.
 - [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization): NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting.
+- [NVlabs/Sana](https://github.com/NVlabs/Sana): SANA &amp; Sol: Efficient Generative Models and Full-Stack Training &amp; Inference Engines for Image, Video, World Modeling and Robotics.
 - [obsidianmd/pele](https://github.com/obsidianmd/pele): Renders Mermaid diagrams faster than you'd run from a volcano! 🌋.
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio): OBS Studio - Free and open source software for live streaming and screen recording.
 - [omacom/omasnap](https://github.com/omacom/omasnap): Native Wayland screenshot and annotation editor for Omarchy and Hyprland.
@@ -94,6 +103,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [paulmil11/decks](https://github.com/paulmil11/decks): Agent-first slide decks: comment under a slide, and your coding agent (Claude Code or Codex) makes the change and replies on the slide.
 - [pbakaus/radiant](https://github.com/pbakaus/radiant): A curated collection of generative shader art.
 - [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images): A curated collection of fun and creative examples generated with Nano Banana &amp; Nano Banana Pro🍌, Gemini-2.5-flash-image based model.
+- [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios): [TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model.
 - [prajvis/creative-plugins](https://github.com/prajvis/creative-plugins) · review needed: Creative Work Plugins.
 - [presenton/presenton](https://github.com/presenton/presenton): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative).
 - [qhy991/Scientific-Figure-Design](https://github.com/qhy991/Scientific-Figure-Design): Starred repository.
@@ -106,6 +116,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [rjmahesh/ui-redline-walkthrough](https://github.com/rjmahesh/ui-redline-walkthrough): Claude skill: turn before/after UI screenshots into an animated redline walkthrough video (red ink marks, morphing UI, MP4 export).
 - [robbietilton/Compositor](https://github.com/robbietilton/Compositor): The Photoshop alternative for Mac.
 - [robinebers/noisy-video-generator](https://github.com/robinebers/noisy-video-generator) · archived: GPU-accelerated procedural video generator.
+- [rough-stuff/rough](https://github.com/rough-stuff/rough): Create graphics with a hand-drawn, sketchy, appearance.
 - [scenario-labs/skills](https://github.com/scenario-labs/skills) · review needed: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
 - [shadcn-labs/framecn](https://github.com/shadcn-labs/framecn): Beautiful video components, built on Editframe.
 - [shadcn-labs/ogimagecn](https://github.com/shadcn-labs/ogimagecn): Beautiful Open Graph image components, built on Satori.
@@ -115,6 +126,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [storytold/artcraft](https://github.com/storytold/artcraft): ArtCraft is an intentional crafting engine for artists, designers, and filmmakers.
 - [storytold/photocraft](https://github.com/storytold/photocraft): PhotoCraft: An open-source photo editor written from scratch in pure Rust.
 - [tacyan/AffinityMCP](https://github.com/tacyan/AffinityMCP): Starred repository.
+- [Tencent-Hunyuan/HunyuanWorld-Voyager](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager): Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.
 - [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding): Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
 - [thenextnewthing/design-guide-youtube-shorts](https://github.com/thenextnewthing/design-guide-youtube-shorts): Codex skill for designing high-performing YouTube Shorts thumbnails for The Next New Thing.
 - [TheOrcDev/orcanva](https://github.com/TheOrcDev/orcanva): Orcanva is a free, open-source Canva alternative for YouTube thumbnails and social images.
@@ -127,6 +139,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [wassgha/rescript](https://github.com/wassgha/rescript): 🎬 Open source, transcript-based video/audio editor that lives in the browser.
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly): Create polished demo videos without editing skills.
 - [wevm/ondine](https://github.com/wevm/ondine): Fast and simple diagrams.
+- [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN): Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
 - [ybouane/flashraw](https://github.com/ybouane/flashraw): Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management.
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them.
 - [yoheinakajima/graphcon-deck](https://github.com/yoheinakajima/graphcon-deck) · review needed: Starred repository.

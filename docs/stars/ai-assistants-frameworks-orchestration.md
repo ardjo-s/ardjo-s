@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**112 repositories.** [Browse all categories →](README.md)
+**119 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -45,28 +45,34 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop): Desktop Companion for Hermes Agent.
 - [fayazara/coworkers](https://github.com/fayazara/coworkers): AI teammates that each get their own computer and browser.
 - [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot): A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
+- [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.
 - [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) · archived · review needed: Build AI Agents, Visually.
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob): An easier way to use AI on your own computer.
+- [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io) · review needed · low confidence: Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything): RSI-Anything: Unlocking Recursive Self-Improvement with World Models.
 - [getnao/nao](https://github.com/getnao/nao): 👾 nao is the #1 open source agentic BI.
 - [google-research/harness2](https://github.com/google-research/harness2): Starred repository.
 - [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext): a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task.
 - [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm): AutoSwarm: Unify All Your Agents.
 - [huggingface/ml-intern](https://github.com/huggingface/ml-intern) · archived · review needed: Archived — ML Intern is no longer maintained.
+- [icons8/hub](https://github.com/icons8/hub): Hub: run 100 Claude Code or Codex sessions like 5.
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone) · review needed: AI-first open source operating system for various devices, based on the Android.
 - [jasonkneen/openclicky](https://github.com/jasonkneen/openclicky): openclicky -- the open source version of clicky.
+- [JessWeng18/out-of-context](https://github.com/JessWeng18/out-of-context): A short escape game that teaches you about LangChain's Deep Agents Harness.
 - [ksimback/looper](https://github.com/ksimback/looper) · review needed: Design visual, review-gated agent loops for Claude Code before you run them.
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf): Before I go to bed, I tell my agents: good night, have fun.
 - [kyegomez/swarms](https://github.com/kyegomez/swarms): The Enterprise-Grade Multi-Agent Orchestration Framework.
 - [Kylejeong2/fusion](https://github.com/Kylejeong2/fusion) · review needed: Reference implementation of Devin Fusion.
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents): The batteries-included agent harness.
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain): The agent engineering platform.
+- [langchain-samples/Persistent-Agent](https://github.com/langchain-samples/Persistent-Agent): Persistent Agent is a proactive, always-on, goal-oriented agent.
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow): Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 - [langgenius/dify](https://github.com/langgenius/dify): Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace.
 - [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent): Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption.
 - [maddada/Ghostex](https://github.com/maddada/Ghostex): The Best Native Agents Workspace.
 - [manikv12/OpenAssist](https://github.com/manikv12/OpenAssist): OpenAssist is a voice-first personal AI assistant for macOS and iPhone.
 - [mastra-ai/mastra](https://github.com/mastra-ai/mastra): Mastra is the modern TypeScript framework for AI-powered applications and agents.
+- [mattpocock/cookout](https://github.com/mattpocock/cookout): Starred repository.
 - [microsoft/autogen](https://github.com/microsoft/autogen) · archived: A programming framework for agentic AI.
 - [mikesmullin/chat](https://github.com/mikesmullin/chat): Agentic chat UI in Rust, compiled to wasm — multi-agent conversations with a branching history, with the angela harness embedded in the same process.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot): Open-source Grok Bot alternative with a virtual machine that bots can use.
@@ -90,6 +96,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [outsourc-e/clawsuite](https://github.com/outsourc-e/clawsuite): All-in-one command center for OpenClaw agents.
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip): The open-source app everyone uses to manage agents at work.
 - [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun): AgentRun is an open-source agent operating system that supercharges your agents.
+- [photon-hq/spectrum-ts](https://github.com/photon-hq/spectrum-ts): Bring agents to any interfaces.
 - [plannotator/talkto](https://github.com/plannotator/talkto): Message boards for AI agents.
 - [poteto/noodle](https://github.com/poteto/noodle): Orchestrate agents using skills.
 - [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core): Your Personal AI OS.

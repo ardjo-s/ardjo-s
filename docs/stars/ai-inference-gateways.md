@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**49 repositories.** [Browse all categories →](README.md)
+**54 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 
 - [0xSero/deepseek-v4-flash-0731-spark-sparkinfer](https://github.com/0xSero/deepseek-v4-flash-0731-spark-sparkinfer): Pinned one-DGX-Spark Docker recipe for DeepSeek V4 Flash with EXL3, SparkInfer, and 262K NVFP4 MLA KV cache.
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Next Generation Agentic Proxy for AI Agents and MCP servers.
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm): Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly.
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
@@ -23,6 +24,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [decolua/9router](https://github.com/decolua/9router): Unlimited FREE AI coding.
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer): DeepInfer: High-performance, large-scale inference framework for DeepSeek models.
 - [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe): Starred repository.
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model): 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them.
 - [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs): Fast, flexible LLM inference.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models.
 - [floneum/kalosm](https://github.com/floneum/kalosm) · review needed: Instant, controllable, local pre-trained AI models in Rust.
@@ -42,6 +44,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [omacom/omarchy-local-ai](https://github.com/omacom/omarchy-local-ai): Local model catalog for Omarchy agent use.
 - [openai/openai-cli](https://github.com/openai/openai-cli) · review needed · low confidence: Official CLI for the OpenAI API.
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino): OpenVINO™ is an open source toolkit for optimizing and deploying AI inference.
+- [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
 - [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center): This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring.
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI): Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API.
 - [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI): A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.
@@ -51,12 +54,14 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [standardagents/composer-api](https://github.com/standardagents/composer-api): OpenAI-compatible API proxy for Cursor Composer.
 - [superlinked/sie](https://github.com/superlinked/sie): Open-source inference server and production cluster for all the models your agent needs.
 - [sybil-solutions/codex-shim](https://github.com/sybil-solutions/codex-shim): Local Responses-API shim that exposes Factory BYOK models (and optional ChatGPT GPT-5.5 passthrough) to Codex Desktop.
+- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill): Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.
 - [sybil-solutions/qwen38-b70](https://github.com/sybil-solutions/qwen38-b70) · archived: Starred repository.
 - [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi): 10.1 billion tokens per month.
 - [trymirai/uzu](https://github.com/trymirai/uzu): A high-performance inference engine for AI models.
 - [vayungodara/cliproxy-rs](https://github.com/vayungodara/cliproxy-rs): Use DeepSeek, GLM, Kimi, OpenRouter and more in Codex CLI and Claude Code: one local endpoint, API translation, failover.
 - [vllm-project/vllm](https://github.com/vllm-project/vllm): A high-throughput and memory-efficient inference and serving engine for LLMs.
 - [weave-os/router](https://github.com/weave-os/router): Model router for agentic systems.
+- [yetone/magpie](https://github.com/yetone/magpie): Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock): Your GeForce runs AI at half speed.
 - [ZhiYi-R/moon-bridge](https://github.com/ZhiYi-R/moon-bridge): Moon Bridge 是一个用 Go 编写的协议转换与模型路由代理。对外暴露 OpenAI Responses API（/v1/responses），对内支持 Anthropic Messages、Google Gemini（GenAI）、OpenAI Chat Completions 等多种上游协议。客户端指定不同模型别名时，自动将请求路由到对应上游 Provider 并在协议间自动转换。.
 - [zml/zml](https://github.com/zml/zml): Any model.

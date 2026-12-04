@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**102 repositories.** [Browse all categories →](README.md)
+**105 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -68,6 +68,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux): Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents.
 - [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle): Orchestrate sandboxed coding agents in TypeScript with sandcastle.run().
 - [migasrias2/geckobox](https://github.com/migasrias2/geckobox): Run Claude Code, Codex or any coding agent on any of your computers, and jobs across all of them at once.
+- [mikecann/threadbear](https://github.com/mikecann/threadbear): A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have.
 - [mishushakov/expo-vibe](https://github.com/mishushakov/expo-vibe): Expo app that builds Expo apps.
 - [mitaku/andon](https://github.com/mitaku/andon): A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.
 - [MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) · archived · review needed: [Archived] Legacy Python Kimi CLI, no longer maintained.
@@ -87,8 +88,10 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
 - [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents): A playful way to manage your AI workforce.
 - [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent): A self-improving RLM agent for coding workflows and long-running autonomous tasks.
+- [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog): Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions.
 - [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code): An open-source AI coding agent that lives in your terminal.
 - [react-native-vibe-code/react-native-vibe-code-sdk](https://github.com/react-native-vibe-code/react-native-vibe-code-sdk): The React Native Vibe Code SDK lets you build text to mobile &amp; web apps in seconds.
+- [rohit3a/t3code](https://github.com/rohit3a/t3code) · fork: R3 Code: an unofficial fork of T3 Code with Bots.
 - [rudderlabs/devbox](https://github.com/rudderlabs/devbox): Open source autonomous engineering harness in your cloud.
 - [Runfusion/Fusion](https://github.com/Runfusion/Fusion): Your Software Factory - build faster and better with multi node agents that work 24/7.
 - [savannahfeder/agentbox](https://github.com/savannahfeder/agentbox): A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree.

@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**40 repositories.** [Browse all categories →](README.md)
+**43 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,8 +20,10 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql) · review needed: Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
 - [every-app/open-analytics](https://github.com/every-app/open-analytics): Web analytics for your sites.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies): Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
+- [founderdata/founderdata](https://github.com/founderdata/founderdata): Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.
 - [gnurio/tufte-vdqi-plugin](https://github.com/gnurio/tufte-vdqi-plugin) · review needed: Give your AI agents the skill of visualizing data the way Edward Tufte intended.
 - [HelixDB/helix-db](https://github.com/HelixDB/helix-db): HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.
+- [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry): Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of.
 - [hydra-db/hydradb](https://github.com/hydra-db/hydradb): HydraDB - fast graph database on object storage.
 - [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap): Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data.
 - [jitsucom/jitsu](https://github.com/jitsucom/jitsu): Jitsu is an open-source Segment alternative.
@@ -49,5 +51,6 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [shivamanupadi/traks](https://github.com/shivamanupadi/traks): Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes.
 - [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis): 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference &amp; communities, news, massive open online course, some amazing map sites, and more.
 - [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics): Opensource Revenue-first analytics for indie hackers &amp; solo founders.
+- [tartini-ai/agent-traffic-analytics](https://github.com/tartini-ai/agent-traffic-analytics) · review needed · low confidence: AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.
 - [tordanik/OSM2World](https://github.com/tordanik/OSM2World): converter that creates three-dimensional models of the world from OpenStreetMap data.
 - [umami-software/umami](https://github.com/umami-software/umami): Umami is a privacy-first web and product analytics platform.
