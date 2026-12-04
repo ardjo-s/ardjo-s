@@ -2,11 +2,11 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**54 repositories.** [Browse all categories →](README.md)
+**57 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -17,8 +17,9 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
+- [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
+- [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression.
-- [craigsdennis/talk-to-javascript-openai-workers](https://github.com/craigsdennis/talk-to-javascript-openai-workers) · review needed: Demonstrates how to protect your OpenAI API Key using a Cloudflare Worker to serve your ephemeral token and then do client side tool calling.
 - [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang): Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR.
 - [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve): Native LLM inference server for Apple Silicon.
 - [decolua/9router](https://github.com/decolua/9router): Unlimited FREE AI coding.
@@ -26,15 +27,18 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe): Starred repository.
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model): 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them.
 - [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs): Fast, flexible LLM inference.
+- [exo-explore/exo](https://github.com/exo-explore/exo): Run frontier AI locally.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models.
-- [floneum/kalosm](https://github.com/floneum/kalosm) · review needed: Instant, controllable, local pre-trained AI models in Rust.
+- [floneum/kalosm](https://github.com/floneum/kalosm): Instant, controllable, local pre-trained AI models in Rust.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
 - [katanemo/plano](https://github.com/katanemo/plano): Plano is an AI-native proxy server and data plane for agentic apps.
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex): Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code.
+- [m1guelpf/cog-rust](https://github.com/m1guelpf/cog-rust): Rust containers for machine learning.
 - [meshapplied/goethe](https://github.com/meshapplied/goethe): Serve your models fast on your own infra in 3 steps.
-- [meta-llama/llama](https://github.com/meta-llama/llama) · review needed: Inference code for Llama models.
+- [meta-llama/llama](https://github.com/meta-llama/llama): Inference code for Llama models.
 - [microsoft/BitNet](https://github.com/microsoft/BitNet): Official inference framework for 1-bit LLMs.
 - [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis): List of Permanent Free LLM API  (API Keys).
+- [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V): Lightweight Image Video Action Generation Inference Framework.
 - [MrMarciaOng/composer-api](https://github.com/MrMarciaOng/composer-api): Starred repository.
 - [mw00/project-maya](https://github.com/mw00/project-maya): Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one dashboard, OpenAI- and Anthropic-compatible API.
 - [navaneethkrishnansuresh/Inference-Engineering](https://github.com/navaneethkrishnansuresh/Inference-Engineering): Starred repository.
@@ -42,9 +46,8 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard): Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.
 - [ollama/ollama](https://github.com/ollama/ollama): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [omacom/omarchy-local-ai](https://github.com/omacom/omarchy-local-ai): Local model catalog for Omarchy agent use.
-- [openai/openai-cli](https://github.com/openai/openai-cli) · review needed · low confidence: Official CLI for the OpenAI API.
+- [OnlyTerp/UltraCode-Shim](https://github.com/OnlyTerp/UltraCode-Shim): Give Claude Code's ultracode mode to ANY model you already pay for.
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino): OpenVINO™ is an open source toolkit for optimizing and deploying AI inference.
-- [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
 - [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center): This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring.
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI): Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API.
 - [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI): A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.

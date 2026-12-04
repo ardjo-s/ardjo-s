@@ -2,27 +2,24 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**149 repositories.** [Browse all categories →](README.md)
+**121 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
 
 - [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent): Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
-- [37degree-studio/linejig](https://github.com/37degree-studio/linejig): Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills): Production-grade engineering skills for AI coding agents.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system.
 - [agentcompanies/agentcompanies](https://github.com/agentcompanies/agentcompanies): Starred repository.
 - [agentskills/agentskills](https://github.com/agentskills/agentskills): Specification and documentation for Agent Skills.
 - [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills): Codebase harness + loop engineer.
-- [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer): Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence.
-- [alextnetto/res](https://github.com/alextnetto/res) · review needed: Agent skill to reverse engineer a SaaS product through the browser into a knowledge base for rebuilding it: screens, rules, data model, design tokens and production barriers, without touching production data.
-- [alibey-10/deft](https://github.com/alibey-10/deft): Agent skills for tasteful UI.
+- [alextnetto/res](https://github.com/alextnetto/res): Agent skill to reverse engineer a SaaS product through the browser into a knowledge base for rebuilding it: screens, rules, data model, design tokens and production barriers, without touching production data.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills): 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial &amp; finance, and your daily productivity skills.
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) · review needed: Official, Anthropic-managed directory of high quality Claude Code Plugins.
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Official, Anthropic-managed directory of high quality Claude Code Plugins.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins): Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork.
 - [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial): Anthropic's Interactive Prompt Engineering Tutorial.
 - [anthropics/skills](https://github.com/anthropics/skills): Public repository for Agent Skills.
@@ -30,133 +27,108 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [awesome-busabase/awsome-busabase](https://github.com/awesome-busabase/awsome-busabase): A curated list of plugins, adapters, and integrations for Busabase.
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin): A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd): A skill to stop your coding agent from burying the answer.
-- [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity): Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator): The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
 - [benjitaylor/skills](https://github.com/benjitaylor/skills): Skills for AI coding agents.
 - [blader/humanizer](https://github.com/blader/humanizer): Agent skill that removes signs of AI-generated writing from text.
-- [blakeandersonw/ai-app-playbook](https://github.com/blakeandersonw/ai-app-playbook) · review needed: How to build useful, profitable apps in 2026.
-- [bmad-code-org/bmad-module-creative-intelligence-suite](https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite) · review needed: A BMad Method Compliant stand along module that has agents and workflows to help bring out the creativity of the user through various exercises and disciplines.
-- [breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio) · review needed: CC Workflow Studio.
+- [blakeandersonw/ai-app-playbook](https://github.com/blakeandersonw/ai-app-playbook): How to build useful, profitable apps in 2026.
+- [bmad-code-org/bmad-module-creative-intelligence-suite](https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite): A BMad Method Compliant stand along module that has agents and workflows to help bring out the creativity of the user through various exercises and disciplines.
+- [breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio): CC Workflow Studio.
 - [BuilderIO/skills](https://github.com/BuilderIO/skills): Skills for agents.
 - [caldoai/skills](https://github.com/caldoai/skills): Caldo's skills.
 - [ccheever/llp](https://github.com/ccheever/llp): Linked Literate Programming.
-- [CL-ML/open-collider](https://github.com/CL-ML/open-collider) · review needed: A semantic collision engine for non-trivial LLM idea generation.
+- [CL-ML/open-collider](https://github.com/CL-ML/open-collider): A semantic collision engine for non-trivial LLM idea generation.
 - [codejunkie99/agentic-stack](https://github.com/codejunkie99/agentic-stack): One brain, many harnesses.
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills): A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
 - [crosshatch/traits](https://github.com/crosshatch/traits): Teach your agent to code like you.
-- [cursor/cookbook](https://github.com/cursor/cookbook) · review needed: Starred repository.
-- [cursor/plugins](https://github.com/cursor/plugins) · review needed: Cursor plugin specification and official plugins.
-- [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) · review needed: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
+- [cursor/cookbook](https://github.com/cursor/cookbook): Starred repository.
+- [cursor/plugins](https://github.com/cursor/plugins): Cursor plugin specification and official plugins.
+- [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
 - [DannyMac180/skills](https://github.com/DannyMac180/skills): AI agent skills created by me: Dan McAteer.
-- [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) · review needed: Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
+- [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor): Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
 - [davidondrej/skills](https://github.com/davidondrej/skills): access to david ondrej's personal agent skills.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer): STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
-- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 - [dontriskit/awesome-ai-software-engineering](https://github.com/dontriskit/awesome-ai-software-engineering): Starred repository.
 - [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5): ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents.
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) · review needed: Graphs that teach &gt; graphs that impress.
-- [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack) · review needed: pstack for Claude Code and Codex, tracking Cursor pstack upstream.
-- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything): Your app looks AI-generated.
+- [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack): pstack for Claude Code and Codex, tracking Cursor pstack upstream.
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more.
 - [f/prompts.chat](https://github.com/f/prompts.chat): f.k.a.
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch): A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more.
 - [finna/Finn-loop](https://github.com/finna/Finn-loop): The Finn-loop: a 3-skill AI software factory for Claude Code — spec, build, review.
-- [finna/project-manager-skill](https://github.com/finna/project-manager-skill) · review needed: A self-contained project management skill for ChatGPT: milestones, implementation coordination, exact-build QA, and project records.
+- [finna/project-manager-skill](https://github.com/finna/project-manager-skill): A self-contained project management skill for ChatGPT: milestones, implementation coordination, exact-build QA, and project records.
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec): Spec-driven development (SDD) for AI coding assistants.
 - [Forward-Future/loopy](https://github.com/Forward-Future/loopy): A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.
 - [Forward-Future/relay](https://github.com/Forward-Future/relay): A public skill for routing work through planning -&gt; execution -&gt; review, optimizing cost and efficiency.
 - [foxytanuki/pstack-opencodex](https://github.com/foxytanuki/pstack-opencodex): An independent pstack adaptation for Codex through opencodex, with reproducible builds and delegation diagnostics.
 - [garrytan/gstack](https://github.com/garrytan/gstack): Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-- [gepa-ai/gepa](https://github.com/gepa-ai/gepa) · review needed: Optimize prompts, code, and more with AI-powered Reflective Optimization.
+- [gepa-ai/gepa](https://github.com/gepa-ai/gepa): Optimize prompts, code, and more with AI-powered Reflective Optimization.
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [github/spec-kit](https://github.com/github/spec-kit): 💫 Toolkit to help you get started with SDD or any other process!.
-- [gokapso/agent-skills](https://github.com/gokapso/agent-skills) · review needed: Kapso agent skills for WhatsApp.
-- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills): A library of Agent Skills designed to work with the Stitch MCP server.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model): Open-source plugin for designing and reviewing software with agents.
 - [google/skills](https://github.com/google/skills): Agent Skills for Google products and technologies.
-- [gsd-build/gsd-2](https://github.com/gsd-build/gsd-2) · archived · review needed: A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture.
-- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) · review needed: A skill file for removing AI tells from prose.
-- [harryvondiesel-web/5-persona-advisory-board](https://github.com/harryvondiesel-web/5-persona-advisory-board) · review needed: A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.
-- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) · review needed: A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation).
-- [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
+- [harryvondiesel-web/5-persona-advisory-board](https://github.com/harryvondiesel-web/5-persona-advisory-board): A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code): A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation).
 - [huggingface/skills](https://github.com/huggingface/skills): Give your agents the power of the Hugging Face ecosystem.
-- [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet): Typecheck your skills.
 - [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill): Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate.
 - [janestreet/agent_skills](https://github.com/janestreet/agent_skills): Agent skills.
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): Clone any website with one command using AI coding agents.
-- [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) · review needed: Help AI coding agents write modern Go.
-- [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts): REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program.
+- [jmdarre-v/claude-multiprofile](https://github.com/jmdarre-v/claude-multiprofile): Run multiple Claude Desktop and Claude Code accounts side by side on macOS.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): why use many token when few token do trick.
 - [kitze/council](https://github.com/kitze/council): 🏛 Agent skill: your coding agent must convene the other agent CLIs on your machine and deliberate for X turns before giving you a plan.
 - [kitze/skillbox](https://github.com/kitze/skillbox): Self-hosted, versioned skills library for AI agents.
-- [kunchenguid/axi](https://github.com/kunchenguid/axi) · review needed: Design principles for agent ergonomics.
-- [KylonAI/self-driving-growth](https://github.com/KylonAI/self-driving-growth): Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting.
-- [Lap-Platform/LAP](https://github.com/Lap-Platform/LAP): Your agents are guessing at APIs.
+- [ksimback/looper](https://github.com/ksimback/looper): Design visual, review-gated agent loops for Claude Code before you run them.
+- [kunchenguid/axi](https://github.com/kunchenguid/axi): Design principles for agent ergonomics.
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy): Anti-laziness skill for AI agents.
 - [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt): A collection of GPT system prompts and various prompt injection/leaking knowledge.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Skills for Real Engineers.
 - [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents): 197 production-ready AI agent templates for OpenClaw.
 - [mgechev/skills-best-practices](https://github.com/mgechev/skills-best-practices): Write professional-grade skills for agents, validate them using LLMs, and maintain a lean context window.
 - [michaelshimeles/rstack](https://github.com/michaelshimeles/rstack): Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops.
-- [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) · review needed: Experience-Driven Black-Box Cost Control for Coding Agents.
-- [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills) · review needed: Starred repository.
-- [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares) · review needed · low confidence: Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.
-- [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill): Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
-- [mohi-devhub/antivibe](https://github.com/mohi-devhub/antivibe) · review needed: Learn what AI writes, not just accept it.
-- [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) · review needed: Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config.
-- [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit): A Cursor plugin for Motion.
+- [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer): Experience-Driven Black-Box Cost Control for Coding Agents.
+- [mihail911/modern-software-dev-assignments](https://github.com/mihail911/modern-software-dev-assignments): Assignments for CS146S: The Modern Software Dev (Stanford University Fall 2026/2025).
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents): A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers.
 - [msitarzewski/AGENT-ZERO](https://github.com/msitarzewski/AGENT-ZERO): Operational framework and patterns for high-quality, AI-assisted software development.
-- [mubarakmarafa/designloop](https://github.com/mubarakmarafa/designloop): Agent skill: capture → judge → fix loop that takes an existing UI from a 6 to a 9.
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 - [NDilanka/pvstack](https://github.com/NDilanka/pvstack): Lauren Tan's pstack for Droid, with per-role models chosen from VulcanBench data.
-- [nickwinder/synthteam](https://github.com/nickwinder/synthteam) · review needed: Consult distilled personas of colleagues — build them from Slack history, get one colleague's take, or convene a deliberating panel.
+- [nickwinder/synthteam](https://github.com/nickwinder/synthteam): Consult distilled personas of colleagues — build them from Slack history, get one colleague's take, or convene a deliberating panel.
 - [nikilster/clawflows](https://github.com/nikilster/clawflows): ⚡️ Superpowers for your Openclaw.
-- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.
 - [NVIDIA/skills](https://github.com/NVIDIA/skills): Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.
 - [nykooi1/vibe-wise](https://github.com/nykooi1/vibe-wise): A Claude Code / Codex plugin that helps you learn how to build while AI writes the code.
 - [obra/superpowers](https://github.com/obra/superpowers): An agentic skills framework &amp; software development methodology that works.
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) · review needed: Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 - [OnlyTerp/hermes-optimization-guide](https://github.com/OnlyTerp/hermes-optimization-guide): Hermes Agent setup, migration, LightRAG, Telegram, and skill creation guide.
-- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc): Use Codex from Claude Code to review code or delegate tasks.
+- [openai/plugins](https://github.com/openai/plugins): OpenAI Plugins.
 - [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex.
 - [openclaw/clawhub](https://github.com/openclaw/clawhub): Skill + Plugin Registry for OpenClaw.
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors.
-- [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness) · review needed: An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.
-- [QwenLM/Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins) · review needed: Make any agent harness multimodal-native.
 - [r0b0tlab/hermes-buzz-shared-profile](https://github.com/r0b0tlab/hermes-buzz-shared-profile): macOS Hermes skill for sharing one canonical writable profile across Buzz and ACP surfaces.
 - [Railly/agentfiles](https://github.com/Railly/agentfiles): Browse, create, and edit AI agent files across Claude Code, Cursor, Codex, and 12 coding tools — from Obsidian.
-- [remotion-dev/skills](https://github.com/remotion-dev/skills): Agent Skills.
-- [revfactory/harness](https://github.com/revfactory/harness) · review needed: A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.
-- [rjs/shaping-skills](https://github.com/rjs/shaping-skills) · archived · review needed: Skills I use with Claude for shaping.
+- [revfactory/harness](https://github.com/revfactory/harness): A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.
+- [rjs/shaping-skills](https://github.com/rjs/shaping-skills) · archived: Skills I use with Claude for shaping.
 - [robinebers/skills](https://github.com/robinebers/skills): A selection of personal Cursor agents/commands/rules/skills that I use for my work.
 - [ryana/jevify](https://github.com/ryana/jevify): Prompts to jev-ify your projects.
-- [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills): AI agent skills for social media research.
-- [secemp9/goal](https://github.com/secemp9/goal) · review needed: /goal port from codex to arbitrary agents and harnesses, opencode, claude code, etc.
+- [secemp9/goal](https://github.com/secemp9/goal): /goal port from codex to arbitrary agents and harnesses, opencode, claude code, etc.
 - [sermakarevich/sddw](https://github.com/sermakarevich/sddw): Spec Driven Development Workflow.
 - [shadcn-labs/agentcn](https://github.com/shadcn-labs/agentcn): shadcn/ui, but for building agents.
 - [shadcn/improve](https://github.com/shadcn/improve): Use your most capable model to audit your codebase and write plans for cheaper models to execute.
 - [Shpigford/chops](https://github.com/Shpigford/chops): Your AI agent skills, finally organized.
 - [slavingia/skills](https://github.com/slavingia/skills): Based on The Minimalist Entrepreneur by Sahil Lavingia.
+- [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks): A simple task management system for managing AI dev agents.
+- [soleio/luck](https://github.com/soleio/luck): A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework.
 - [spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins): Starred repository.
 - [standardagents/spec](https://github.com/standardagents/spec): Standard Agent Specification — an open-source standard for creating portable, composable, domain-specific agents.
-- [stdevMac/orb-audio](https://github.com/stdevMac/orb-audio): Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents.
-- [SummerEngine/summer](https://github.com/SummerEngine/summer): The game engine built for AI.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack): The agent skills I use every day.
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli): Make Every Team AI Native.
-- [thirdlayerinc/autoagent](https://github.com/thirdlayerinc/autoagent) · review needed: autonomous harness engineering.
+- [thirdlayerinc/autoagent](https://github.com/thirdlayerinc/autoagent): autonomous harness engineering.
 - [tokensize/skills](https://github.com/tokensize/skills): Starred repository.
 - [tractorjuice/arc-kit](https://github.com/tractorjuice/arc-kit): Enterprise architecture governance for Claude Code and other AI coding assistants.
 - [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills): A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code.
 - [typesafe-ai/skills](https://github.com/typesafe-ai/skills): Agent skills for building with TypeSafe's System One API.
-- [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes) · review needed: Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build.
+- [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes): Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build.
 - [vercel-labs/skills](https://github.com/vercel-labs/skills): The open agent skills tool - npx skills.
-- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · review needed: Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill): Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
 - [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents): A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases.
-- [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) · review needed: A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
+- [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents): A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
 - [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills): The awesome collection of OpenClaw skills.
-- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy): An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.
-- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) · review needed: FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0.
-- [xikhar/papercraft](https://github.com/xikhar/papercraft): Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.
-- [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) · review needed: A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.
+- [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering): Harness engineering beginner tutorial, from 0 to 1.
+- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0.

@@ -9,6 +9,8 @@ on:
       - docs/stars/**
       - scripts/README-stars.md
       - scripts/sync-github-stars.py
+      - scripts/sync-native-star-lists.py
+      - scripts/test_native_star_lists.py
       - scripts/classify-github-stars.py
       - scripts/test_github_stars.py
       - scripts/test_star_classifier.py
@@ -16,12 +18,7 @@ on:
       - .github/workflows/sync-github-stars.yml
       - .github/workflows/classify-github-stars.yml
   schedule:
-    # GitHub has no event for changes to the authenticated user's stars.
-    # Target every 10 minutes so a new star can be published in about 15 minutes
-    # (sync + classify + squash-merge). Hosted-runner schedules on this repo have
-    # historically been delayed to every 4–8 hours, even with an hourly cron;
-    # `*/15` was similarly delayed. Keep the 10-minute cron anyway: when GitHub
-    # does honour it, that is the intended latency.
+    # Requested cadence only; GitHub can delay scheduled runs.
     - cron: "*/10 * * * *"
   workflow_dispatch:
 

@@ -2,23 +2,22 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**58 repositories.** [Browse all categories →](README.md)
+**55 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
 
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory): Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors.
 - [andrewyng/context-hub](https://github.com/andrewyng/context-hub): Starred repository.
-- [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) · review needed: Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents.
+- [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki): Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents.
 - [Artistsyn/cortex_suite](https://github.com/Artistsyn/cortex_suite): Local MCP servers that give coding agents a reliable project memory.
 - [asimons81/hermes-dreaming](https://github.com/asimons81/hermes-dreaming): Staged self-improvement engine for Hermes-style memory, skill, and fact updates with explicit review and apply/discard gates.
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon): The cross-harness, self-improving memory layer for AI agents.
-- [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive) · review needed: Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
-- [busabase/busabase](https://github.com/busabase/busabase) · review needed: Open-source database &amp; workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter.
+- [busabase/busabase](https://github.com/busabase/busabase): Open-source database &amp; workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter.
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin): Deepseek Harness Plugin for Busabase.
 - [ClaudioDrews/memory-os](https://github.com/ClaudioDrews/memory-os): A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection.
 - [claudioemmanuel/squeez](https://github.com/claudioemmanuel/squeez): Hook-based token compressor for 7 AI CLI hosts (Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI, Pi, Hermes).
@@ -35,27 +34,25 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.
 - [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph): Build and query versioned knowledge graphs for AI agents, with any graph database.
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
-- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) · review needed: Starred repository.
-- [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template) · review needed: Starred repository.
-- [kody-hq/kody](https://github.com/kody-hq/kody): 🐨 The cloud for your team's agents.
+- [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): Starred repository.
+- [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template): Starred repository.
+- [Lap-Platform/LAP](https://github.com/Lap-Platform/LAP): Your agents are guessing at APIs.
 - [Lesur-ai/hivemind](https://github.com/Lesur-ai/hivemind): The open memory layer for collective agent awareness — a vendor-neutral MCP service for shared AI-agent memory.
-- [letta-ai/claude-subconscious](https://github.com/letta-ai/claude-subconscious) · review needed: Give Claude Code a subconscious.
+- [letta-ai/claude-subconscious](https://github.com/letta-ai/claude-subconscious): Give Claude Code a subconscious.
 - [mem0ai/mem0](https://github.com/mem0ai/mem0): The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps.
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace): The best-benchmarked open-source AI memory system.
 - [memvid/memvid](https://github.com/memvid/memvid): Memory layer for AI Agents.
-- [mex-memory/mex](https://github.com/mex-memory/mex) · review needed: Team memory for engineers and their AI agents.
+- [mex-memory/mex](https://github.com/mex-memory/mex): Team memory for engineers and their AI agents.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode): Free, local plugin that keeps tool output out of your coding agent's context window.
 - [nduckmink/arkon](https://github.com/nduckmink/arkon): Arkon: Enterprise AI Knowledge Hub &amp; MCP Server.
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology): Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data.
 - [okyssta/Ariadne](https://github.com/okyssta/Ariadne) · archived: Next-generation AI memory system — sub-millisecond search across 100K memories.
-- [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) · review needed: Open Source AI Platform - AI Chat with advanced features that works with every LLM.
+- [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx): Open Source AI Platform - AI Chat with advanced features that works with every LLM.
 - [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context): A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): #1 Persistent memory for AI coding agents based on real-world benchmarks.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands.
 - [run-llama/llama_index](https://github.com/run-llama/llama_index): LlamaIndex is the document processing platform for AI.
-- [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings.
-- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) · review needed: YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
-- [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) · review needed: [MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276.
+- [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN): [MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276.
 - [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG): https://arxiv.org/abs/2606.28344.
 - [sulabhdubey/rta-smriti-brain](https://github.com/sulabhdubey/rta-smriti-brain): Local-first, evidence-aware project memory for AI coding agents.
 - [Supercompress/Supercompress](https://github.com/Supercompress/Supercompress): Query-aware context compression for LLMs and coding agents.
@@ -64,7 +61,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions.
 - [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph): Local-first code intelligence graph for MCP and CLI.
 - [topoteretes/cognee](https://github.com/topoteretes/cognee): Cognee is the open-source AI memory platform for agents.
-- [upstash/context7](https://github.com/upstash/context7) · review needed: Context7 Platform -- Up-to-date docs for AI agents.
+- [upstash/context7](https://github.com/upstash/context7): Context7 Platform -- Up-to-date docs for AI agents.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking): Self-evolving Context Database for AI Agents.
 - [withoneai/knowledge](https://github.com/withoneai/knowledge): The world's largest API knowledge base, built for agents.
 - [xerj-org/xerj](https://github.com/xerj-org/xerj): AI search engine and MCP server for bots and agents.

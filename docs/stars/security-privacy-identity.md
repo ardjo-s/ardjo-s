@@ -6,7 +6,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -16,15 +16,16 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
 - [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step.
+- [BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker): Open-source intelligence for the global theater.
 - [clawvisor/clawvisor](https://github.com/clawvisor/clawvisor): API gateway for purpose-based authorization for AI agents.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.
 - [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio): An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data.
-- [ente/ente](https://github.com/ente/ente) · review needed: 💚 End-to-end encrypted cloud for everything.
+- [ente/ente](https://github.com/ente/ente): 💚 End-to-end encrypted cloud for everything.
 - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything): Find the holes before someone else does.
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks): Find secrets with Gitleaks 🔑.
 - [google/mantis](https://github.com/google/mantis): A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.
 - [google/oss-fuzz](https://github.com/google/oss-fuzz): OSS-Fuzz - continuous fuzzing for open source software.
-- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) · review needed: A privacy-first app that strips AI watermarks from content you own.
+- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover): A privacy-first app that strips AI watermarks from content you own.
 - [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking): A collection of various awesome lists for hackers, pentesters and security researchers.
 - [heycupola/relic](https://github.com/heycupola/relic): End-to-end encrypted secrets for developers and AI agents.
 - [heyderekj/slinky](https://github.com/heyderekj/slinky): Slinky keeps secrets out of files.
@@ -33,13 +34,13 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [JamesANZ/JevPromptShield](https://github.com/JamesANZ/JevPromptShield): Protect LLM agents against malicious prompts using JEV.
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist): 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026.
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive): Protect your SSH keys with your Mac's Secure Enclave.
-- [megadose/holehe](https://github.com/megadose/holehe) · review needed: holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
+- [megadose/holehe](https://github.com/megadose/holehe): holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
 - [Michaelliv/psst](https://github.com/Michaelliv/psst): 🤫 AI-native secrets manager.
 - [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit): AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents.
 - [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research): Starred repository.
 - [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering): Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
-- [morluto/rea](https://github.com/morluto/rea) · review needed: Reverse engineer anything with agents, from app behavior down to native binaries.
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&amp;CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF &amp; MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI &amp; 20+ platforms · 29 security domains · Apache 2.0.
+- [mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie): Your agent runs on a Mac that isn't your daily driver.
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra): Ghidra is a software reverse engineering (SRE) framework.
 - [NVIDIA/garak](https://github.com/NVIDIA/garak): the LLM vulnerability scanner.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector): Security scanner for AI agent skills.
@@ -47,14 +48,13 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [openai/codex-security](https://github.com/openai/codex-security): OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities.
 - [openai/privacy-filter](https://github.com/openai/privacy-filter): OpenAI Privacy Filter.
 - [perplexityai/bumblebee](https://github.com/perplexityai/bumblebee): Read-only developer endpoint scanner for on-disk package, extension, and developer-tool metadata, built to check exposure to known software supply-chain compromises.
-- [perplexityai/numbat](https://github.com/perplexityai/numbat) · review needed: Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction.
+- [perplexityai/numbat](https://github.com/perplexityai/numbat): Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction.
 - [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy): Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
 - [qazbnm456/awesome-web-security](https://github.com/qazbnm456/awesome-web-security): 🐶 A curated list of Web Security materials and resources.
 - [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal): OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.
 - [RedHatProductSecurity/prodsec-skills](https://github.com/RedHatProductSecurity/prodsec-skills): Security skills for AI coding assistants and agentic systems.
 - [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak): Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP.
-- [soxoj/maigret](https://github.com/soxoj/maigret) · review needed: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
-- [spacesheep-dev/sessionpipe](https://github.com/spacesheep-dev/sessionpipe): An open protocol and client for what your coding agents are doing: hooks for every harness, four privacy tiers, any sink.
+- [soxoj/maigret](https://github.com/soxoj/maigret): 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection.
 - [usestrix/strix](https://github.com/usestrix/strix): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.

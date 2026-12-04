@@ -6,7 +6,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -17,7 +17,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [documenso/documenso](https://github.com/documenso/documenso): The Open Source DocuSign Alternative.
 - [docusealco/docuseal](https://github.com/docusealco/docuseal): Open source DocuSign alternative.
 - [enatega/food-delivery-multivendor](https://github.com/enatega/food-delivery-multivendor): Enatega is a fully customizable and scalable delivery management system that supports multiple business models and service verticals.
-- [gokapso/whatsapp-spend-tracker](https://github.com/gokapso/whatsapp-spend-tracker) · review needed: An agent that helps you manage daily expenses through whatsapp with Kapso and Chat SDK.
+- [gokapso/whatsapp-spend-tracker](https://github.com/gokapso/whatsapp-spend-tracker): An agent that helps you manage daily expenses through whatsapp with Kapso and Chat SDK.
 - [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): "AI-Trader: 100% Fully-Automated Agent-Native Trading".
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): "Vibe-Trading: Your Personal Trading Agent".
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): A source-available invoice, quote, project and time-tracking app built with Laravel.
@@ -26,13 +26,13 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source document signature platform.
 - [open-legal-products/mike](https://github.com/open-legal-products/mike): Open Source Legal AI Platform.
-- [paulklayvc/skills](https://github.com/paulklayvc/skills) · review needed: Agent skills from a VC.
+- [paulklayvc/skills](https://github.com/paulklayvc/skills): Agent skills from a VC.
 - [polarsource/polar](https://github.com/polarsource/polar): Polar — A billing platform for the intelligence era.
-- [remoteoss/remote-cli](https://github.com/remoteoss/remote-cli) · review needed: Interact with the Remote.com API to manage your company and employees directly from your terminal.
+- [remoteoss/remote-cli](https://github.com/remoteoss/remote-cli): Interact with the Remote.com API to manage your company and employees directly from your terminal.
 - [romainsimon/paperasse](https://github.com/romainsimon/paperasse): 🇫🇷  Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, .
-- [shipaleks/raise-hackathon-flowtwin](https://github.com/shipaleks/raise-hackathon-flowtwin) · review needed: Starred repository.
+- [shipaleks/raise-hackathon-flowtwin](https://github.com/shipaleks/raise-hackathon-flowtwin): Starred repository.
 - [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos): Kronos: A Foundation Model for the Language of Financial Markets.
-- [swiss/opensource-guidelines](https://github.com/swiss/opensource-guidelines) · review needed: Open Source Guidelines (Swiss Government).
+- [swiss/opensource-guidelines](https://github.com/swiss/opensource-guidelines): Open Source Guidelines (Swiss Government).
 - [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents): TradingAgents: Towards Agentic Finance Research.
 - [tinyhumansai/opencompany](https://github.com/tinyhumansai/opencompany): Run a hive mind of agents to focus on a specific goal.
 - [tissad-101010/LoiHub](https://github.com/tissad-101010/LoiHub): Starred repository.

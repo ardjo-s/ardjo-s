@@ -2,11 +2,11 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**40 repositories.** [Browse all categories →](README.md)
+**41 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -17,7 +17,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [cathrynlavery/voice-memo-organizer](https://github.com/cathrynlavery/voice-memo-organizer): Claude Code skill that organizes hundreds of Apple Voice Memos into a searchable archive with transcriptions, summaries, and key quotes.
 - [cjpais/Handy](https://github.com/cjpais/Handy): A free, open source, and extensible speech-to-text application that works completely offline.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
-- [fikrikarim/volocal](https://github.com/fikrikarim/volocal) · review needed: Fully local voice AI for iOS.
+- [fikrikarim/volocal](https://github.com/fikrikarim/volocal): Fully local voice AI for iOS.
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech): SOTA Open Source TTS.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
@@ -43,6 +43,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat): Open Source framework for voice agents, multimodal apps, and realtime AI.
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
 - [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper): macOS dictation app.
+- [stdevMac/orb-audio](https://github.com/stdevMac/orb-audio): Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents.
 - [suno-ai/bark](https://github.com/suno-ai/bark): 🔊 Text-Prompted Generative Audio Model.
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) · archived: Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.
 - [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper): Faster Whisper transcription with CTranslate2.

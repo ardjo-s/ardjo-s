@@ -2,11 +2,11 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**31 repositories.** [Browse all categories →](README.md)
+**36 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -20,18 +20,21 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [brandonmcconnell/geld](https://github.com/brandonmcconnell/geld): Browser extension to hide tests when reviewing PRs on Github.
 - [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent): The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification.
 - [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop): Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything): Don't rewrite it in Rust.
 - [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check): Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jetpack Compose apps.
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger): A native, user-mode, multi-process, graphical debugger.
-- [Institute-for-Progress/checkpoint-forensics-verification-public](https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public): Independent GPU replay of published checkpoint forensics results.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines): Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
+- [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet): Typecheck your skills.
 - [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of Oxlint rules that keep your design system clean and agent-ready.
 - [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) · fork: Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
+- [kieranklaassen/riffrec](https://github.com/kieranklaassen/riffrec): Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.
 - [leostera/lintbook](https://github.com/leostera/lintbook): :book: a fast, reproducible, flexible multi-language linter for the ai age.
 - [mattzcarey/everystate](https://github.com/mattzcarey/everystate): lightning fast, formal verification engine.
 - [microsoft/playwright](https://github.com/microsoft/playwright): Playwright is a framework for Web Testing and Automation.
+- [modem-dev/hunk](https://github.com/modem-dev/hunk): Review-first terminal diff viewer for agentic coders.
 - [nanoapi-io/napi](https://github.com/nanoapi-io/napi): Software architecture tooling for the AI age.
-- [openreplay/openreplay](https://github.com/openreplay/openreplay) · review needed: Session replay, cobrowsing and product analytics you can self-host.
-- [pbakaus/agent-reviews](https://github.com/pbakaus/agent-reviews) · review needed: Token efficient, automated Github review workflows and bug fixing.
+- [openreplay/openreplay](https://github.com/openreplay/openreplay): Session replay, cobrowsing and product analytics you can self-host.
+- [pbakaus/agent-reviews](https://github.com/pbakaus/agent-reviews): Token efficient, automated Github review workflows and bug fixing.
 - [peteromallet/desloppify](https://github.com/peteromallet/desloppify): Agent harness to make your slop code well-engineered and beautiful.
 - [prassoai/macroscope-local](https://github.com/prassoai/macroscope-local): Macroscope CLI releases.
 - [pwa-today/pwa-check](https://github.com/pwa-today/pwa-check): Automated PWA health check tool to make sure your PWA looks, feels, and behaves like a real app.
@@ -41,4 +44,6 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [subsy/gardener](https://github.com/subsy/gardener): Starred repository.
 - [TheOrcDev/shadscan](https://github.com/TheOrcDev/shadscan): Deterministic UI audits for shadcn apps, built for your terminal, your CI, and your AI agent.
 - [tns-research/counterpoint](https://github.com/tns-research/counterpoint): A producer-critic loop inside Claude Code: Claude Opus and OpenAI Codex cross-check each other before a turn ships.
+- [vercel-labs/dev3000](https://github.com/vercel-labs/dev3000): Captures your web app's complete development timeline - server logs, browser events, console messages, network requests, and automatic screenshots - in a unified, timestamped feed for AI debugging.
 - [vercel-labs/emulate](https://github.com/vercel-labs/emulate): API emulators for local dev, CI and sandboxes.
+- [whiskerrs/benchmarks](https://github.com/whiskerrs/benchmarks): The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone.

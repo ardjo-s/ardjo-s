@@ -12,67 +12,67 @@ A review flag means the evidence or category boundary needs checking, not that t
 
 ## AI & Agents
 
-- [🤖 AI Coding Agents](ai-coding-agents.md) · 105 repositories
+- [🤖 AI Coding Agents](ai-coding-agents.md) · 104 repositories
   - AI agents whose primary job is building and maintaining software.
-- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 119 repositories
+- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 108 repositories
   - General-purpose AI assistants, agent frameworks and orchestration platforms.
-- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 149 repositories
+- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 121 repositories
   - Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 88 repositories
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 81 repositories
   - Agent tools, MCP interfaces, sandboxes and computer-use environments.
-- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 58 repositories
+- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 55 repositories
   - Memory, context management, semantic retrieval and RAG for AI systems.
-- [🧠 AI Models & Training](ai-models-training.md) · 44 repositories
+- [🧠 AI Models & Training](ai-models-training.md) · 41 repositories
   - Model architectures, machine learning, datasets, fine-tuning and training.
-- [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 54 repositories
+- [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 57 repositories
   - Inference runtimes, model servers, API gateways and request routing.
-- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 48 repositories
+- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 52 repositories
   - AI evaluations, traces, diagnostics, token usage, costs and quotas.
-- [📚 AI Engineering & Learning](ai-engineering-learning.md) · 37 repositories
+- [📚 AI Engineering & Learning](ai-engineering-learning.md) · 34 repositories
   - AI application SDKs, structured outputs, examples and engineering courses.
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 40 repositories
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 41 repositories
   - Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 135 repositories
   - Image and video creation, capture, editing, animation and presentations.
-- [🎨 UI & Product Design](ui-product-design.md) · 174 repositories
+- [🎨 UI & Product Design](ui-product-design.md) · 194 repositories
   - UI components, design systems, typography, prototyping and product design.
-- [🎮 Games & 3D](games-3d.md) · 135 repositories
+- [🎮 Games & 3D](games-3d.md) · 144 repositories
   - Games, rendering, geometry, avatars and interactive 3D worlds.
 
 ## Development, Infrastructure & Data
 
-- [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 95 repositories
+- [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 86 repositories
   - Web, backend, native and mobile frameworks for building applications.
-- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 92 repositories
+- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 103 repositories
   - Languages, editors, terminals, Git tools and general developer resources.
-- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 31 repositories
+- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 36 repositories
   - Software testing, debugging, code review and technical quality checks.
-- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 44 repositories
+- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 52 repositories
   - Operating systems, networking, deployment, cloud infrastructure and DevOps.
-- [🗄 Data, Databases & GIS](data-databases-gis.md) · 43 repositories
+- [🗄 Data, Databases & GIS](data-databases-gis.md) · 48 repositories
   - Databases, data pipelines, analytics, visualization and geospatial tools.
-- [⚙️ Web & Document Automation](web-document-automation.md) · 26 repositories
+- [⚙️ Web & Document Automation](web-document-automation.md) · 30 repositories
   - Web extraction, scraping, OCR, document conversion and automation.
 - [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 49 repositories
   - Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business
 
-- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 138 repositories
+- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 132 repositories
   - Notes, writing, reading, tasks, calendars and collaboration.
-- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 54 repositories
+- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 55 repositories
   - Marketing, SEO, sales, customer relationships, recruiting and careers.
 - [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 34 repositories
   - Finance, payments, legal work and business operations.
-- [🔬 Research, Science & Health](research-science-health.md) · 22 repositories
+- [🔬 Research, Science & Health](research-science-health.md) · 24 repositories
   - Research, source discovery, science, health and fitness.
 
 ## Hardware & Devices
 
-- [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 12 repositories
+- [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 repositories
   - Robotics, electronics, embedded systems, CAD and physical fabrication.
-- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 52 repositories
+- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 47 repositories
   - Browsers, desktop utilities, file transfers and device tools.

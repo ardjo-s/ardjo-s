@@ -2,38 +2,42 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**26 repositories.** [Browse all categories →](README.md)
+**30 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
 
 - [0xMassi/webclaw](https://github.com/0xMassi/webclaw): Fast, local-first web content extraction for LLMs.
 - [Ademking/MD-This-Page](https://github.com/Ademking/MD-This-Page): Convert any web page to clean, readable Markdown with just one click.
-- [apify/agent-skills](https://github.com/apify/agent-skills) · review needed: Collection of Apify agent skills.
-- [averygan/reclip](https://github.com/averygan/reclip): Download videos from almost any website.
+- [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
+- [apify/agent-skills](https://github.com/apify/agent-skills): Collection of Apify agent skills.
 - [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR): Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 - [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser): Stealth Chromium that passes every bot detection test.
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev.
 - [datalab-to/chandra](https://github.com/datalab-to/chandra): OCR model that handles complex tables, forms, handwriting with full layout.
 - [datalab-to/marker](https://github.com/datalab-to/marker): Convert PDF to markdown + JSON quickly with high accuracy.
-- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) · review needed: 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
+- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
 - [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector): Fast Rust library for PDF inspection, classification, and text extraction.
-- [google/langextract](https://github.com/google/langextract) · review needed: A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+- [google/langextract](https://github.com/google/langextract): A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+- [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files.
 - [jkrup/jeveryword](https://github.com/jkrup/jeveryword): Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev.
 - [Kozea/WeasyPrint](https://github.com/Kozea/WeasyPrint): The awesome document factory.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown): Python tool for converting files and office documents to Markdown.
-- [openclaw/notcrawl](https://github.com/openclaw/notcrawl) · review needed: Local-first Notion crawler into SQLite and normalized Markdown.
+- [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
+- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+- [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn): Beautiful pdf components, built on Takumi and Forme.
 - [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit): 🖍️ Convert anything to markdown.
 - [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR): An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.
+- [steipete/summarize](https://github.com/steipete/summarize): Point at any URL/YouTube/Podcast or file.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents.
-- [xevrion/gyotaku](https://github.com/xevrion/gyotaku) · review needed: search every screenshot you've ever taken by the text inside it.
+- [xevrion/gyotaku](https://github.com/xevrion/gyotaku): search every screenshot you've ever taken by the text inside it.
 - [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR): GLM-OCR: Accurate ×  Fast × Comprehensive.

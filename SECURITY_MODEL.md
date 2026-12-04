@@ -1,27 +1,35 @@
 # Security model: ardjo-s
 
-This is the threat model the Devin security scan profile uses to rerank findings for this repository. **(user)** marks a fact the owner confirmed; everything else is inferred from the code. Update this file when entry points, account types or assets change.
+This document records the repository threat model and publication boundaries. **(user)** marks a fact the owner confirmed; everything else is inferred from the code. Update this file when entry points, account types or assets change.
 
 ## Component
-- **Local Tools & Hooks**: Profile README, `scripts/`, `.github/workflows/`
-- Exposure: Runs only on the owner's machine or in CI. Nothing is hosted.
+
+Public GitHub profile, star catalog, native star lists, and owner-operated maintenance scripts. There is no application server in this repository. GitHub serves the committed profile and generated artifacts publicly.
 
 ## Entry points and who can reach them
-- Agent lifecycle hooks and scripts that Claude Code, Cursor or Codex run on the owner's machine.
-- GitHub Actions workflows.
-- Committed configuration and git history, readable by anyone with repository access.
+
+- Public README, generated pages, SVG assets, and Git history.
+- GitHub Actions schedules, manual dispatches, relevant pull requests, and classifier-triggering main pushes or workflow completions.
+- Owner-operated scripts that read GitHub metadata, classify stars, or download public Tokscale cards.
+- The owner-authenticated native list synchronizer, which writes list names, descriptions, and public repository memberships through GitHub GraphQL.
 
 ## Assets
 - Secrets or API keys committed to the repository or its history **(user: committed secrets anywhere are a top asset)**.
-- The owner's machine and shell environment, which agent hooks and scripts run in.
+- The owner's machines, shell environment, GitHub credentials, star classifications, and private repository memberships.
 
 ## Attackers that matter
-- A malicious local process, or crafted input (a file, an MCP request, a web page calling a loopback port) reaching the tool.
-- A supply-chain or CI attacker working through GitHub Actions workflows or dependencies.
+
+- Crafted repository metadata or README content consumed during classification.
+- A supply-chain or CI attacker working through workflow dependencies or a compromised owner credential.
+- A malicious local process that can read credentials or change files used by maintenance scripts.
 
 ## Existing controls
-- Workflow secrets are never printed.
-- A guarded rolling PR auto-merge.
+
+- Workflow secrets are never intentionally printed or committed.
+- The rolling PR merge checks its branch, allowed paths, exact head SHA, tests, and generated export.
+- Public exports filter private stars before rendering. Native list synchronization preserves private-repository memberships and never changes stars.
+- Native list writes require the authenticated catalog owner. Empty or incompletely classified public inventories fail before writes.
+- Both Tokscale SVGs are validated before publication. Failed downloads preserve the previous published images.
 
 ## Out of scope / accepted risk
 - None recorded.
