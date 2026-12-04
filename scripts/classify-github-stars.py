@@ -299,17 +299,16 @@ def strip_markup(text: str) -> str:
 
 def tokens(text: str) -> list[str]:
     words = []
+    compounds = []
     for match in TOKEN.finditer(fold(strip_markup(text))):
-        raw = match.group(0)
-        parts = raw.split('-')
-        pieces = [raw.replace('-', '_'), *parts] if len(parts) > 1 else [raw]
-        for word in pieces:
-            if len(word) < 2 or word in STOP or word.isdigit():
-                continue
-            words.append(word)
-    out = list(words)
-    out.extend(f'{left}_{right}' for left, right in zip(words, words[1:]))
-    return out
+        parts = match.group(0).split('-')
+        kept = [word for word in parts if len(word) >= 2 and word not in STOP and not word.isdigit()]
+        words.extend(kept)
+        # Two retained words already form a bigram. Preserve other hyphenated names.
+        if len(parts) > 2 or (len(parts) == 2 and len(kept) < 2):
+            compounds.append('_'.join(parts))
+    bigrams = [f'{left}_{right}' for left, right in zip(words, words[1:])]
+    return words + bigrams + compounds
 
 
 def cosine(left: dict[str, float], right: dict[str, float]) -> float:
