@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**20 repositories.** [Browse all categories →](README.md)
+**22 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 ## Stars
 
 - [0xNyk/xint](https://github.com/0xNyk/xint): Local-first X Intelligence CLI for search, monitoring, analysis, exports, OAuth actions, and agent tooling.
+- [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures): math drop, curated by myself and 6.2-astra.
 - [adidshaft/atria](https://github.com/adidshaft/atria): Open-source, local-first iOS companion for compatible WHOOP straps.
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Fully autonomous &amp; self-evolving research from idea to paper.
 - [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr): Self-hosted fitness tracker.
@@ -28,6 +29,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · archived: Starred repository.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
+- [OpenMOSS/Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM): A curated collection of papers, explainers, and resources on World Action Models for embodied AI.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.

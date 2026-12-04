@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**11 repositories.** [Browse all categories →](README.md)
+**12 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -16,6 +16,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
+- [hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2): FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry.
 - [homeassistant-ai/skills](https://github.com/homeassistant-ai/skills): Home Assistant skills for agents.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) solid modeling.

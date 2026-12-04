@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**84 repositories.** [Browse all categories →](README.md)
+**92 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -35,24 +35,29 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ericdrowell/brometal](https://github.com/ericdrowell/brometal): BroMetal is an LLVM-inspired compiler that transforms TypeScript into highly optimized GPU shaders for WebGPU.
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): Rewrite your app in Rust, piece by piece, checked against the original at every step.
 - [feder-cr/git-ai](https://github.com/feder-cr/git-ai): Git designed for AI agents.
+- [finiteloop/truss](https://github.com/finiteloop/truss): Truss is a programming language designed for agent-written software.
 - [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty): 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 - [git/git](https://github.com/git/git): Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/).
 - [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler): The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte.
 - [github/docs](https://github.com/github/docs): The open-source repo for docs.github.com.
 - [google/rust-skills](https://github.com/google/rust-skills): Starred repository.
+- [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli): A CLI for interacting with Google Colab runtimes.
 - [harshkedia177/axon](https://github.com/harshkedia177/axon): Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.
 - [hemanth/functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon): Jargon from the functional programming world in simple terms!.
 - [heynickc/awesome-ddd](https://github.com/heynickc/awesome-ddd): A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
 - [hjunhuh/awesome-rust](https://github.com/hjunhuh/awesome-rust) · fork: A curated list of Rust code and resources.
 - [indexable-inc/blaze](https://github.com/indexable-inc/blaze): Incremental rust builds up to 92x faster than cargo/rustc.
 - [jbee37142/Interview_Question_for_Beginner](https://github.com/jbee37142/Interview_Question_for_Beginner): :boy: :girl: Technical-Interview guidelines written for those who started studying programming.
+- [jdx/mr-boxington](https://github.com/jdx/mr-boxington): Starred repository.
 - [jj-vcs/jj](https://github.com/jj-vcs/jj): A Git-compatible VCS that is both simple and powerful.
 - [jpmorganchase/python-training](https://github.com/jpmorganchase/python-training): Python training for business analysts and traders.
 - [jxnl/dots](https://github.com/jxnl/dots): Starred repository.
+- [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute): Strange, semi-interactive, voice-narrated lessons for learning Effect.
 - [kitlangton/stack](https://github.com/kitlangton/stack): Starred repository.
 - [Kristories/awesome-guidelines](https://github.com/Kristories/awesome-guidelines): Programming style, best practices, and coding conventions.
 - [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes): git push no-mistakes.
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache): Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more.
+- [leostera/cargo-gc](https://github.com/leostera/cargo-gc): Autocompactable ./target dir for cargo projects.
 - [lewagon/setup](https://github.com/lewagon/setup): Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp.
 - [lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming): :gem: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources.
 - [markets/awesome-ruby](https://github.com/markets/awesome-ruby): 💎 A collection of awesome Ruby libraries, tools, frameworks and software.
@@ -67,13 +72,16 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) · review needed: A list of awesome beginners-friendly projects.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
+- [nubjs/nub](https://github.com/nubjs/nub): The fast all-in-one Node.js toolkit.
 - [ossu/computer-science](https://github.com/ossu/computer-science) · review needed · low confidence: 🎓 Path to a free self-taught education in Computer Science!.
 - [oven-sh/bun](https://github.com/oven-sh/bun): Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.
 - [oxc-project/tsrs](https://github.com/oxc-project/tsrs) · review needed: Rust port of the TypeScript 7 type checker.
 - [PaulSolt/DocSetQuery](https://github.com/PaulSolt/DocSetQuery) · review needed: Tooling for Agents to Create Markdown Documentation from DocSet Bundles.
+- [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) · review needed · low confidence: Daily updated list of Tech Company OAs and Interview Problems.
 - [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre) · review needed: pierre’s open source code.
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Curated list of project-based tutorials.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): :books: List of awesome university courses for learning Computer Science!.
+- [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 - [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui) · review needed: A curated list of TUI apps and libraries built with Ratatui.
 - [ratatui/ratatui-website](https://github.com/ratatui/ratatui-website): Ratatui Website/Documentation.
 - [ruma/ruma](https://github.com/ruma/ruma): A set of Rust crates for interacting with the Matrix chat network.

@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**48 repositories.** [Browse all categories →](README.md)
+**49 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [qazbnm456/awesome-web-security](https://github.com/qazbnm456/awesome-web-security): 🐶 A curated list of Web Security materials and resources.
 - [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal): OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.
 - [RedHatProductSecurity/prodsec-skills](https://github.com/RedHatProductSecurity/prodsec-skills): Security skills for AI coding assistants and agentic systems.
+- [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak): Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP.
 - [soxoj/maigret](https://github.com/soxoj/maigret) · review needed: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
 - [spacesheep-dev/sessionpipe](https://github.com/spacesheep-dev/sessionpipe): An open protocol and client for what your coding agents are doing: hooks for every harness, four privacy tiers, any sink.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.

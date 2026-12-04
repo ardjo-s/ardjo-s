@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**167 repositories.** [Browse all categories →](README.md)
+**174 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -46,6 +46,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [cocopon/tweakpane](https://github.com/cocopon/tweakpane): :control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes.
 - [codse/animata](https://github.com/codse/animata): Bring your site to life with easy to use animation &amp; interaction code.
 - [CopilotKit/shadify](https://github.com/CopilotKit/shadify): Stream AI generated Shadcn components, not just text.
+- [damien-schneider/retouche](https://github.com/damien-schneider/retouche): Starred repository.
 - [danilo-znamerovszkij/draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font) · review needed: Turn a photo of your handwriting into a real font (TTF/WOFF/WOFF2) - free, open source, no uploads.
 - [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui): A library of creative canvas components.
 - [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits): The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences.
@@ -61,6 +62,8 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ExpoKit/ExpoKit](https://github.com/ExpoKit/ExpoKit): Copy-paste UI components, screens and charts for Expo.
 - [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill): A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) · review needed: A guide on how to use the Figma MCP server.
+- [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx): Twelve ordinary UI controls that react like anime.
+- [franciscop/ola](https://github.com/franciscop/ola) · review needed · low confidence: 🌊 Smooth animation library for interpolating numbers.
 - [frappe/charts](https://github.com/frappe/charts): Simple, responsive, modern SVG Charts with zero dependencies.
 - [frappe/datatable](https://github.com/frappe/datatable): The Missing Javascript Datatable for the Web.
 - [frappe/frappe-ui](https://github.com/frappe/frappe-ui): The all-in-one toolkit for modern frontends.
@@ -75,6 +78,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hunvreus/basecoat](https://github.com/hunvreus/basecoat): A components library built with Tailwind CSS that works with any web stack.
 - [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Skills for Design Engineers.
 - [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui): Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI.
+- [inkspireadi/fabric-kit](https://github.com/inkspireadi/fabric-kit): Components that move like real material.
 - [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp): Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites.
 - [itsthecsguy/shelf-serif](https://github.com/itsthecsguy/shelf-serif): A near-monoline, squared serif with hairline shelf serifs.
 - [Jakubantalik/Libraries.dev](https://github.com/Jakubantalik/Libraries.dev): Libraries and models for next-gen UI.
@@ -84,6 +88,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [jakubkrehel/loading](https://github.com/jakubkrehel/loading): A lightweight library full of beautiful loading indicators for React.
 - [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better): An agent skill that helps make your interface feel better.
 - [jamesrochabrun/Easel](https://github.com/jamesrochabrun/Easel): Easel is a Codex and Claude macOS workspace for AI-assisted product design and frontend iteration.
+- [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation): A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
 - [joe-bell/cva](https://github.com/joe-bell/cva) · review needed: Class Variance Authority.
 - [joshpuckett/dialkit](https://github.com/joshpuckett/dialkit): A library to help you dial in interface parameters of any kind.
 - [justinwetch/HIGAgentSkills](https://github.com/justinwetch/HIGAgentSkills): Apple Human Interface Guidelines for Agents.
@@ -137,6 +142,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [recharts/recharts](https://github.com/recharts/recharts) · review needed: Redefined chart library built with React and D3.
 - [resend/react-email](https://github.com/resend/react-email) · review needed: 💌 Build and send emails using React.
 - [ricocc/ricoui-blocks](https://github.com/ricocc/ricoui-blocks): RICOUI -  Animated React/HTML components、blocks、Templates.
+- [rit3zh/expandable-bottom-tabs](https://github.com/rit3zh/expandable-bottom-tabs): 🏓 Expandable Liquid Glass tab bar.
 - [Runeicons/runeicons](https://github.com/Runeicons/runeicons): Open-source icon library: 900+ icons in five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and npm packages.
 - [rust-ui/ui](https://github.com/rust-ui/ui): A Shadcn-inspired component registry for Rust.
 - [ruucm/shadergradient](https://github.com/ruucm/shadergradient): Create beautiful moving gradients on Framer, Figma and React.
@@ -165,6 +171,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [swamimalode07/rare-ui](https://github.com/swamimalode07/rare-ui): A collection of rare, ready-to-use UI components and animations you can actually drop into your next project.
 - [synergycodes/ng-diagram](https://github.com/synergycodes/ng-diagram): ngDiagram – open-source Angular library for interactive diagrams, node-based editors, and workflow builders.
 - [TahaSh/wayflow](https://github.com/TahaSh/wayflow): An embeddable visual workflow editor for the web.
+- [tanvesh01/effect-swiftui](https://github.com/tanvesh01/effect-swiftui): Render Effect UI components in native SwiftUI apps on macOS and iOS.
 - [thesysdev/appless](https://github.com/thesysdev/appless) · review needed: What if your phone had no apps.
 - [timhanlon/fluid-functionalism-foldkit](https://github.com/timhanlon/fluid-functionalism-foldkit): Effect UI components adapted from Fluid Functionalism.
 - [tuan3w/linearapp_clone](https://github.com/tuan3w/linearapp_clone): A Linear App clone with React and Tailwind CSS.

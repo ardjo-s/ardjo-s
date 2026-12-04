@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**45 repositories.** [Browse all categories →](README.md)
+**48 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -19,7 +19,9 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ccusage/ccusage](https://github.com/ccusage/ccusage): npx ccusage.
 - [comet-ml/opik](https://github.com/comet-ml/opik): Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval): The LLM Evaluation Framework.
+- [cs329z/assignment2-evals](https://github.com/cs329z/assignment2-evals): CS 329Z Assignment 2: Building an Evaluation Task (starter).
 - [datacurve-ai/deep-swe](https://github.com/datacurve-ai/deep-swe): Measuring frontier coding agents on original, long-horizon engineering tasks.
+- [dosu-ai/seshi](https://github.com/dosu-ai/seshi): Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions.
 - [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Understand Your Agents.
 - [Entelligence-AI/agentplay](https://github.com/Entelligence-AI/agentplay): Replay your coding agent sessions as a map and a timeline.
 - [evidentlyai/evidently](https://github.com/evidentlyai/evidently): Evidently is ​​an open-source ML and LLM observability framework.
@@ -39,6 +41,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [raindrop-ai/workshop](https://github.com/raindrop-ai/workshop): Give your coding agent the power to write and run agent evals.
 - [robinebers/openusage](https://github.com/robinebers/openusage): Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing.
 - [RubricLab/tokenmaxx](https://github.com/RubricLab/tokenmaxx): A local proxy that aggregates usage across your Codex and Claude Code accounts — with live token-throughput analytics.
+- [Scale3-Labs/langtrace](https://github.com/Scale3-Labs/langtrace): Langtrace 🔍 is an open-source,  Open Telemetry based end-to-end observability tool for LLM applications, providing real-time tracing, evaluations and metrics for popular LLMs, LLM frameworks, vectorDBs and more.
 - [sculptdotfun/viberank](https://github.com/sculptdotfun/viberank): 🏆 The AI coding usage leaderboard — Claude Code, Codex, Gemini CLI &amp; more.
 - [sivchari/ccowl](https://github.com/sivchari/ccowl): A cross-platform status bar application that monitors Claude Code usage in real-time.
 - [sodiumsun/agenttrail](https://github.com/sodiumsun/agenttrail): Local observability for AI coding agents.

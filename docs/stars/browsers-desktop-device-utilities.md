@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**51 repositories.** [Browse all categories →](README.md)
+**52 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
+- [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
 - [asadm/mechpad](https://github.com/asadm/mechpad): Simulate mechanical keyboard sounds through your MacBook's Force Touch trackpad (no speakers).
 - [aspauldingcode/macwmfx](https://github.com/aspauldingcode/macwmfx): mac window manager effects.

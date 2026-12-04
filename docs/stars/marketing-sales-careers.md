@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**51 repositories.** [Browse all categories →](README.md)
+**54 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,9 +34,11 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [frappe/crm](https://github.com/frappe/crm): Fully featured, open source CRM.
 - [frappe/helpdesk](https://github.com/frappe/helpdesk): Modern, Streamlined, Free and Open Source Customer Service Software.
 - [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2): Automate the process of making money online.
+- [getcargohq/lurka](https://github.com/getcargohq/lurka): Find buyers engaged with your X posts.
 - [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app): 📨 The ultimate agentic social media scheduling tool 🤖.
 - [Illyism/seo-skills](https://github.com/Illyism/seo-skills): 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex &amp; AI agents: technical SEO roasts, Ahrefs &amp; DataForSEO SERP workflows, first-hand proof KBs, backlinks &amp; GEO.
 - [Infinite-Labs-AI/infinite-skills](https://github.com/Infinite-Labs-AI/infinite-skills): Installable Codex skills for goal-setting and marketing operator work.
+- [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill): Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer.
 - [joeyism/linkedin_scraper](https://github.com/joeyism/linkedin_scraper) · review needed: A library that scrapes Linkedin for user data.
 - [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume): free online AI resume editor，the only official website is  https://magicv.art.
 - [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill): A Codex skill that finds evidence-backed potential first customers from recent public signals.
@@ -58,6 +60,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [themobilefirstco/grok-allo](https://github.com/themobilefirstco/grok-allo): Starred repository.
 - [trycompai/crm](https://github.com/trycompai/crm): Comp AI CRM is an open source, CRM designed for AI agents.
 - [twentyhq/twenty](https://github.com/twentyhq/twenty): The open alternative to Salesforce, designed for AI.
+- [unkeyed/byname](https://github.com/unkeyed/byname): AEO / GEO / visibility platform that you self host and get the answers you need about your product.
 - [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory): AI Agent Skills built for Founders who hate Marketing.
 - [warmbly/warmbly](https://github.com/warmbly/warmbly): The largest open-source B2B cold outreach and email warmup service.
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.

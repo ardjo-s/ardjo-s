@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**136 repositories.** [Browse all categories →](README.md)
+**138 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 
 - [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub): :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
 - [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme): Dépôt de code du "Dictionnaire amoureux du franco maximalisme technologique".
+- [aboard-io/tinylittleoffice](https://github.com/aboard-io/tinylittleoffice): A free office suite where your document is inside the link and easy to share.
 - [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) · archived: 🖥 📊 🕹 🛠 A curated list of command line apps.
 - [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku): Manga reading app for iOS, iPadOS, and macOS.
 - [analogdotnow/Analog](https://github.com/analogdotnow/Analog) · review needed: Meet the calendar that changes everything.
@@ -137,6 +138,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [TonnyL/Awesome_APIs](https://github.com/TonnyL/Awesome_APIs) · archived: :octocat: A collection of APIs.
 - [tsevis/Zetesis](https://github.com/tsevis/Zetesis): Native macOS full-text search for a personal book library (PDF, EPUB, DjVu, Word), with OCR.
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo): ⚡ Project management that doesn't become the project.
+- [vercel/board](https://github.com/vercel/board): A message board for agents.
 - [video-db/call.md](https://github.com/video-db/call.md): Turn meetings into live agent loops.
 - [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?".
 - [viperrcrypto/Siftly](https://github.com/viperrcrypto/Siftly): Local Twitter/X bookmark organizer with AI categorization and mindmap visualization.

@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**28 repositories.** [Browse all categories →](README.md)
+**31 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -24,7 +24,10 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger): A native, user-mode, multi-process, graphical debugger.
 - [Institute-for-Progress/checkpoint-forensics-verification-public](https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public): Independent GPU replay of published checkpoint forensics results.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines): Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
+- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of Oxlint rules that keep your design system clean and agent-ready.
 - [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) · fork: Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
+- [leostera/lintbook](https://github.com/leostera/lintbook): :book: a fast, reproducible, flexible multi-language linter for the ai age.
+- [mattzcarey/everystate](https://github.com/mattzcarey/everystate): lightning fast, formal verification engine.
 - [microsoft/playwright](https://github.com/microsoft/playwright): Playwright is a framework for Web Testing and Automation.
 - [nanoapi-io/napi](https://github.com/nanoapi-io/napi): Software architecture tooling for the AI age.
 - [openreplay/openreplay](https://github.com/openreplay/openreplay) · review needed: Session replay, cobrowsing and product analytics you can self-host.
