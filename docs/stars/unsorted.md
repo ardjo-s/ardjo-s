@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**133 repositories.** [Browse all categories →](README.md)
+**156 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,21 +32,27 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [autonomousvision/gaussian-opacity-fields](https://github.com/autonomousvision/gaussian-opacity-fields) · review needed: [SIGGRAPH Asia'24 &amp; TOG] Gaussian Opacity Fields: Efficient Adaptive Surface Reconstruction in Unbounded Scenes.
 - [Awesome3DGS/3D-Gaussian-Splatting-Papers](https://github.com/Awesome3DGS/3D-Gaussian-Splatting-Papers) · review needed: 3D高斯论文，持续更新，欢迎交流讨论。.
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) · review needed: Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) · review needed: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
 - [benjitaylor/skills](https://github.com/benjitaylor/skills) · review needed: Skills for AI coding agents.
 - [blender/blender](https://github.com/blender/blender) · review needed: Official mirror of Blender.
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo) · review needed: Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
 - [city-super/Scaffold-GS](https://github.com/city-super/Scaffold-GS) · review needed: [CVPR 2024 Highlight] Scaffold-GS: Structured 3D Gaussians for View-Adaptive Rendering.
 - [codepawl/crucible](https://github.com/codepawl/crucible) · review needed: 3D engine that AI agents drive.
+- [Contrastive-LM/CLM](https://github.com/Contrastive-LM/CLM) · review needed: Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.
 - [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS) · review needed: A simple but powerful tweening / animation library for Javascript.
 - [cs329z/assignment1-harness](https://github.com/cs329z/assignment1-harness) · review needed: CS 329Z Assignment 1: Building an Agent Harness (starter).
 - [cs329z/assignment2-evals](https://github.com/cs329z/assignment2-evals) · review needed: CS 329Z Assignment 2: Building an Evaluation Task (starter).
+- [cullenwebber/wprs](https://github.com/cullenwebber/wprs) · review needed: WPRS: a standalone native Rust CMS compiled into a single binary.
 - [damien-schneider/retouche](https://github.com/damien-schneider/retouche) · review needed: Starred repository.
 - [danijar/dreamerv3](https://github.com/danijar/dreamerv3) · review needed: Mastering Diverse Domains through World Models.
 - [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs) · review needed: Image-driven 3D scene generation system.
+- [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits) · review needed: Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
 - [derekross/omamobile](https://github.com/derekross/omamobile) · review needed: Omamobile: an independent community project running Omarchy on phones.
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat) · review needed: 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.
+- [dosu-ai/seshi](https://github.com/dosu-ai/seshi) · review needed: Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions.
 - [dqev/rustorizer](https://github.com/dqev/rustorizer) · review needed: Rust based PNG to SVG Vectorizer.
 - [drawcall/Proton](https://github.com/drawcall/Proton) · review needed: Javascript particle animation library.
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) · review needed: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers) · review needed: Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
 - [Effect-TS/ui](https://github.com/Effect-TS/ui) · archived · review needed: Starred repository.
 - [eloialonso/diamond](https://github.com/eloialonso/diamond) · review needed: DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model.
@@ -57,8 +63,11 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [firecrawl/yoji](https://github.com/firecrawl/yoji) · review needed: yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.
 - [founderdata/founderdata](https://github.com/founderdata/founderdata) · review needed: Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.
 - [franciscop/ola](https://github.com/franciscop/ola) · review needed: 🌊 Smooth animation library for interpolating numbers.
+- [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io) · review needed: Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio) · review needed: A Modular Framework for 3D Gaussian Splatting and Beyond.
+- [getcargohq/lurka](https://github.com/getcargohq/lurka) · review needed: Find buyers engaged with your X posts.
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) · review needed: 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) · review needed: A library of Agent Skills designed to work with the Stitch MCP server.
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) · review needed: A CLI for interacting with Google Colab runtimes.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio) · review needed: Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting) · review needed: [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
@@ -70,6 +79,8 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [icons8/hub](https://github.com/icons8/hub) · review needed: Hub: run 100 Claude Code or Codex sessions like 5.
 - [inkspireadi/fabric-kit](https://github.com/inkspireadi/fabric-kit) · review needed: Components that move like real material.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) · review needed: Typecheck your skills.
+- [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) · review needed: Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer.
+- [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) · review needed: Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate.
 - [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue) · review needed: A set of Oxlint rules that keep your design system clean and agent-ready.
 - [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) · review needed: A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington) · review needed: Starred repository.
@@ -83,6 +94,7 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute) · review needed: Strange, semi-interactive, voice-narrated lessons for learning Effect.
 - [knightnemo/Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models) · review needed: A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.
 - [konvajs/konva](https://github.com/konvajs/konva) · review needed: Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams.
+- [KylonAI/self-driving-growth](https://github.com/KylonAI/self-driving-growth) · review needed: Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting.
 - [langchain-samples/Persistent-Agent](https://github.com/langchain-samples/Persistent-Agent) · review needed: Persistent Agent is a proactive, always-on, goal-oriented agent.
 - [leostera/cargo-gc](https://github.com/leostera/cargo-gc) · review needed: Autocompactable ./target dir for cargo projects.
 - [leostera/lintbook](https://github.com/leostera/lintbook) · review needed: :book: a fast, reproducible, flexible multi-language linter for the ai age.
@@ -96,6 +108,7 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [mattpocock/cookout](https://github.com/mattpocock/cookout) · review needed: Starred repository.
 - [mattzcarey/everystate](https://github.com/mattzcarey/everystate) · review needed: lightning fast, formal verification engine.
 - [maximeraafat/BlenderNeRF](https://github.com/maximeraafat/BlenderNeRF) · review needed: Easy NeRF synthetic dataset creation within Blender.
+- [mikecann/threadbear](https://github.com/mikecann/threadbear) · review needed: A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have.
 - [mkkellogg/GaussianSplats3D](https://github.com/mkkellogg/GaussianSplats3D) · review needed: Three.js-based implementation of 3D Gaussian splatting.
 - [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) · review needed: Lightweight Image Video Action Generation Inference Framework.
 - [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) · review needed: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
@@ -103,9 +116,11 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [motiondivision/motion](https://github.com/motiondivision/motion) · review needed: A modern animation library for React and JavaScript.
 - [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting) · review needed: Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
 - [muskie82/MonoGS](https://github.com/muskie82/MonoGS) · review needed: [CVPR'24 Highlight &amp; Best Demo Award] Gaussian Splatting SLAM.
+- [mvanhorn/agent-tincan](https://github.com/mvanhorn/agent-tincan) · review needed: Let your AI agents ask each other for help, over Tailscale.
 - [nerfstudio-project/gsplat](https://github.com/nerfstudio-project/gsplat) · review needed: CUDA accelerated rasterization of gaussian splatting.
 - [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio) · review needed: A collaboration friendly studio for NeRFs.
 - [niconielsen32/open-reality-view](https://github.com/niconielsen32/open-reality-view) · review needed: Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera.
+- [nubjs/nub](https://github.com/nubjs/nub) · review needed: The fast all-in-one Node.js toolkit.
 - [nv-tlabs/3dgrut](https://github.com/nv-tlabs/3dgrut) · review needed: Ray tracing and hybrid rasterization of Gaussian particles.
 - [nv-tlabs/Difix3D](https://github.com/nv-tlabs/Difix3D) · review needed: [CVPR 2025 Oral &amp; Best Paper Finalist] Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models.
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin) · review needed: A PyTorch Library for Accelerating 3D Deep Learning Research.
@@ -121,6 +136,10 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas) · review needed: A curated list of awesome PlayCanvas assets, resources, and more.
 - [playcanvas/create-playcanvas](https://github.com/playcanvas/create-playcanvas) · review needed: Quickly scaffold a PlayCanvas project.
 - [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform) · review needed: CLI tool and library for 3D Gaussian splat processing and conversion.
+- [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog) · review needed: Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions.
+- [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork · review needed: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
+- [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner) · review needed: Smart routing for mixing self-hosted and hosted Github runners, without code changes.
+- [reylosql/reylo](https://github.com/reylosql/reylo) · review needed: Import .sql files into TypeScript with full type inference and zero codegen.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · review needed: A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rit3zh/expandable-bottom-tabs](https://github.com/rit3zh/expandable-bottom-tabs) · review needed: 🏓 Expandable Liquid Glass tab bar.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) · review needed: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
@@ -135,6 +154,7 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [SummerEngine/summer](https://github.com/SummerEngine/summer) · review needed: The game engine built for AI.
 - [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) · review needed: Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.
 - [tanvesh01/effect-swiftui](https://github.com/tanvesh01/effect-swiftui) · review needed: Render Effect UI components in native SwiftUI apps on macOS and iOS.
+- [tartini-ai/agent-traffic-analytics](https://github.com/tartini-ai/agent-traffic-analytics) · review needed: AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.
 - [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0) · review needed: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels with Hunyuan3D World Model.
 - [Tencent-Hunyuan/HunyuanWorld-Voyager](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager) · review needed: Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay) · review needed: HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
@@ -143,5 +163,8 @@ Low-confidence automatic picks are published in an existing category and tagged 
 - [vercel/board](https://github.com/vercel/board) · review needed: A message board for agents.
 - [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge) · review needed: Run T3 Code agents on cloud VMs.
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM) · review needed: Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
+- [voyager-so/vork](https://github.com/voyager-so/vork) · review needed: 3D, VFX and motion graphics engine for AI agents.
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) · review needed: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server.
 - [xikhar/papercraft](https://github.com/xikhar/papercraft) · review needed: Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) · review needed: Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
+- [yetone/magpie](https://github.com/yetone/magpie) · review needed: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.

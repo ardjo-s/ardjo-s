@@ -25,7 +25,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source document signature platform.
-- [open-legal-products/mike](https://github.com/open-legal-products/mike): OSS Legal AI Platform.
+- [open-legal-products/mike](https://github.com/open-legal-products/mike): Open Source Legal AI Platform.
 - [paulklayvc/skills](https://github.com/paulklayvc/skills) · review needed: Agent skills from a VC.
 - [polarsource/polar](https://github.com/polarsource/polar): Polar — A billing platform for the intelligence era.
 - [remoteoss/remote-cli](https://github.com/remoteoss/remote-cli) · review needed: Interact with the Remote.com API to manage your company and employees directly from your terminal.

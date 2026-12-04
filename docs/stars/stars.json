@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1855,
+  "repository_count": 1878,
   "categories": [
     {
       "id": "category_01",
@@ -163,7 +163,7 @@
       "id": "unsorted",
       "name": "Unsorted / to classify",
       "slug": "unsorted",
-      "count": 133
+      "count": 156
     }
   ],
   "repositories": [
@@ -2036,6 +2036,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOQv43sg",
+      "name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOS-KLqg",
       "name": "baidu/Unlimited-OCR",
       "url": "https://github.com/baidu/Unlimited-OCR",
@@ -2703,7 +2713,7 @@
       "id": "R_kgDOVp-M8A",
       "name": "burakgon/OpenScreens",
       "url": "https://github.com/burakgon/OpenScreens",
-      "description": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, and Linux, Windows and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.",
+      "description": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.",
       "category": "Browsers, Desktop & Device Utilities",
       "category_id": "category_25",
       "archived": false,
@@ -3622,6 +3632,16 @@
       "classification_rounds": 1
     },
     {
+      "id": "R_kgDOUn-bXw",
+      "name": "Contrastive-LM/CLM",
+      "url": "https://github.com/Contrastive-LM/CLM",
+      "description": "Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOORyNkg",
       "name": "convex/chef",
       "url": "https://github.com/convex/chef",
@@ -3840,6 +3860,16 @@
       "description": "Full decompilation of Pokémon HeartGold and SoulSilver.",
       "category": "Games & 3D",
       "category_id": "category_23",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVvQD_A",
+      "name": "cullenwebber/wprs",
+      "url": "https://github.com/cullenwebber/wprs",
+      "description": "WPRS: a standalone native Rust CMS compiled into a single binary. No PHP.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -4300,6 +4330,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWDxscg",
+      "name": "deqwreew-oss/haruko-waits",
+      "url": "https://github.com/deqwreew-oss/haruko-waits",
+      "description": "Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches & creation prompt",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOVFZdOg",
       "name": "derekross/omamobile",
       "url": "https://github.com/derekross/omamobile",
@@ -4626,6 +4666,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVcPf6A",
+      "name": "dosu-ai/seshi",
+      "url": "https://github.com/dosu-ai/seshi",
+      "description": "Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMzYwNjIyNDA=",
       "name": "DovAmir/awesome-design-patterns",
       "url": "https://github.com/DovAmir/awesome-design-patterns",
@@ -4804,6 +4854,16 @@
       "description": "Design physical products with AI",
       "category": "Robotics, Hardware & CAD",
       "category_id": "category_24",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOUpsZ_w",
+      "name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -6086,6 +6146,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV3LWug",
+      "name": "gameautoresearch/gameautoresearch.github.io",
+      "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+      "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOTDo3lw",
       "name": "gamedev-skills/awesome-gamedev-agent-skills",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
@@ -6226,6 +6296,16 @@
       "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
       "category": "AI Evaluation & Observability",
       "category_id": "category_08",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOV_w7Hg",
+      "name": "getcargohq/lurka",
+      "url": "https://github.com/getcargohq/lurka",
+      "description": "Find buyers engaged with your X posts. Paste a post, see how many of the people who engaged could buy.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -6578,6 +6658,16 @@
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "category": "UI & Product Design",
       "category_id": "category_11",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOQ7Opvg",
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -7804,6 +7894,26 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUZDaWQ",
+      "name": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOU6HY4w",
+      "name": "Jakeschincariol/replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOSAvt2w",
       "name": "Jakubantalik/Libraries.dev",
       "url": "https://github.com/Jakubantalik/Libraries.dev",
@@ -8964,6 +9074,16 @@
       "description": "Reference implementation of Devin Fusion",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOWCcbKg",
+      "name": "KylonAI/self-driving-growth",
+      "url": "https://github.com/KylonAI/self-driving-growth",
+      "description": "Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting. Packaged as Skills and Automation templates for Kylon or your own agent.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -10598,6 +10718,16 @@
       "classification_rounds": 3
     },
     {
+      "id": "R_kgDOVXvmHA",
+      "name": "mikecann/threadbear",
+      "url": "https://github.com/mikecann/threadbear",
+      "description": "A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have. Comes with an iPhone app, and you get all the source.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDORtSRxA",
       "name": "mikelikesdesign/dialkit-ios",
       "url": "https://github.com/mikelikesdesign/dialkit-ios",
@@ -11164,6 +11294,16 @@
       "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
       "category": "Image, Video & Presentations",
       "category_id": "category_10",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOUmZbHA",
+      "name": "mvanhorn/agent-tincan",
+      "url": "https://github.com/mvanhorn/agent-tincan",
+      "description": "Let your AI agents ask each other for help, over Tailscale. Wherever they run.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -11750,6 +11890,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOSwTR0g",
+      "name": "nubjs/nub",
+      "url": "https://github.com/nubjs/nub",
+      "description": "The fast all-in-one Node.js toolkit",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDORR018w",
       "name": "nullclaw/nullclaw",
       "url": "https://github.com/nullclaw/nullclaw",
@@ -12309,7 +12459,7 @@
       "id": "R_kgDOSQHNCg",
       "name": "open-legal-products/mike",
       "url": "https://github.com/open-legal-products/mike",
-      "description": "OSS Legal AI Platform",
+      "description": "Open Source Legal AI Platform",
       "category": "Finance, Legal & Business Operations",
       "category_id": "category_21",
       "archived": false,
@@ -13834,6 +13984,26 @@
       "fork": false
     },
     {
+      "id": "R_kgDOPY6B3g",
+      "name": "pullfrog/pullfrog",
+      "url": "https://github.com/pullfrog/pullfrog",
+      "description": "Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOQrvxkQ",
+      "name": "pullfrog/rust-zed",
+      "url": "https://github.com/pullfrog/rust-zed",
+      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": true
+    },
+    {
       "id": "R_kgDOTQ0Ljg",
       "name": "pwa-today/pwa-check",
       "url": "https://github.com/pwa-today/pwa-check",
@@ -14200,6 +14370,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVhqfJQ",
+      "name": "relayrunner/relayrunner",
+      "url": "https://github.com/relayrunner/relayrunner",
+      "description": "Smart routing for mixing self-hosted and hosted Github runners, without code changes.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzMDc0ODkyODQ=",
       "name": "remix-run/remix",
       "url": "https://github.com/remix-run/remix",
@@ -14320,6 +14500,16 @@
       "description": "Pre-submission compliance scanner for the Apple App Store and Google Play. Scans code, privacy manifests, Android manifests, and IPA/APK/AAB binaries against the review guidelines. Offline, no account.",
       "category": "Testing, Debugging & Code Quality",
       "category_id": "category_14",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVRjs8w",
+      "name": "reylosql/reylo",
+      "url": "https://github.com/reylosql/reylo",
+      "description": "Import .sql files into TypeScript with full type inference and zero codegen.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -16644,6 +16834,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVtSrsA",
+      "name": "tartini-ai/agent-traffic-analytics",
+      "url": "https://github.com/tartini-ai/agent-traffic-analytics",
+      "description": "AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOSIqPOQ",
       "name": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
@@ -16829,7 +17029,7 @@
       "id": "R_kgDOREUIYg",
       "name": "thaw-app/Thaw",
       "url": "https://github.com/thaw-app/Thaw",
-      "description": "The open source menu bar manager",
+      "description": "The open source menu bar manager. Home of Thaw and Punkto",
       "category": "Browsers, Desktop & Device Utilities",
       "category_id": "category_25",
       "archived": false,
@@ -17521,7 +17721,7 @@
       "id": "R_kgDOKznBOA",
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "category": "AI Models & Training",
       "category_id": "category_06",
       "archived": false,
@@ -17975,7 +18175,7 @@
       "id": "R_kgDOSRUoTw",
       "name": "virgiliojr94/book-to-skill",
       "url": "https://github.com/virgiliojr94/book-to-skill",
-      "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
+      "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
       "category": "Agent Methods, Skills & Configuration",
       "category_id": "category_03",
       "archived": false,
@@ -18088,6 +18288,16 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "category": "Browsers, Desktop & Device Utilities",
       "category_id": "category_25",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVkho6Q",
+      "name": "voyager-so/vork",
+      "url": "https://github.com/voyager-so/vork",
+      "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -18418,6 +18628,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWEgLcw",
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOR62MAA",
       "name": "wxtsky/CodeIsland",
       "url": "https://github.com/wxtsky/CodeIsland",
@@ -18704,6 +18924,16 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 1
+    },
+    {
+      "id": "R_kgDOUns_9A",
+      "name": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
     },
     {
       "id": "R_kgDORgejOw",
