@@ -12742,6 +12742,45 @@
       "fork": false
     },
     {
+      "id": "R_kgDOSJtOOQ",
+      "name": "EveryInc/riffrec",
+      "url": "https://github.com/EveryInc/riffrec",
+      "description": "Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.",
+      "category": "category_14",
+      "purpose": "Capture des sessions de retour produit avec écran, voix, clics, réseau et console.",
+      "keywords": [
+        "voix",
+        "mémoire",
+        "agents",
+        "sessions"
+      ],
+      "review_required": false,
+      "evidence_quote": "`riffrec` is a React-first package for capturing golden feedback: high-signal product sessions with screen video, microphone narration, clicks, navigation, network outcomes, and console errors. Installing the R",
+      "evidence_status": "read",
+      "archived": false,
+      "fork": false,
+      "classification_review": {
+        "date": "2026-12-04",
+        "reviewer": "Codex gpt-6.2-sol, checked by Codex gpt-6-astra",
+        "category": "category_14",
+        "confidence": "moderate",
+        "rationale": "Riffrec deliberately captures reproducible product problems with clicks, navigation, console errors, and network outcomes. Video and narration accompany the evidence for diagnosing a concrete bug.",
+        "evidence_url": "https://github.com/kieranklaassen/riffrec/blob/789716cd31ce6e37a239f184b61bd8f3ce4c5153/README.md",
+        "evidence_sha256": "59e06c59cff186193254aa25dd0c0a54d10baa789bce35df5de05125eaab870b",
+        "previous": {
+          "category": "category_04",
+          "review_required": true
+        }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "name": "kieranklaassen/riffrec",
+          "url": "https://github.com/kieranklaassen/riffrec"
+        },
+        "date": "2026-12-04"
+      }
+    },
+    {
       "id": "R_kgDOJOQ5hw",
       "name": "EveryInc/tend",
       "url": "https://github.com/EveryInc/tend",
@@ -19451,7 +19490,7 @@
       "id": "R_kgDOT-nLJQ",
       "name": "jdx/mr-boxington",
       "url": "https://github.com/jdx/mr-boxington",
-      "description": "",
+      "description": "A build cache for Rust. mbx reuses Cargo's compiler outputs across worktrees and CI, makes CI builds incremental, and keeps target directories within a disk budget.",
       "category": "category_13",
       "purpose": "Auto-classified as Developer Tools & Languages.",
       "keywords": [
@@ -19466,7 +19505,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": ""
+        },
+        "date": "2026-12-04"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxNzc0NjAw",
@@ -21016,38 +21061,6 @@
       "classification_source": "jev:2026-11-16",
       "classification_rounds": 2,
       "classification_confidence": "high"
-    },
-    {
-      "id": "R_kgDOSJtOOQ",
-      "name": "kieranklaassen/riffrec",
-      "url": "https://github.com/kieranklaassen/riffrec",
-      "description": "Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.",
-      "category": "category_14",
-      "purpose": "Capture des sessions de retour produit avec écran, voix, clics, réseau et console.",
-      "keywords": [
-        "voix",
-        "mémoire",
-        "agents",
-        "sessions"
-      ],
-      "review_required": false,
-      "evidence_quote": "`riffrec` is a React-first package for capturing golden feedback: high-signal product sessions with screen video, microphone narration, clicks, navigation, network outcomes, and console errors. Installing the R",
-      "evidence_status": "read",
-      "archived": false,
-      "fork": false,
-      "classification_review": {
-        "date": "2026-12-04",
-        "reviewer": "Codex gpt-6.2-sol, checked by Codex gpt-6-astra",
-        "category": "category_14",
-        "confidence": "moderate",
-        "rationale": "Riffrec deliberately captures reproducible product problems with clicks, navigation, console errors, and network outcomes. Video and narration accompany the evidence for diagnosing a concrete bug.",
-        "evidence_url": "https://github.com/kieranklaassen/riffrec/blob/789716cd31ce6e37a239f184b61bd8f3ce4c5153/README.md",
-        "evidence_sha256": "59e06c59cff186193254aa25dd0c0a54d10baa789bce35df5de05125eaab870b",
-        "previous": {
-          "category": "category_04",
-          "review_required": true
-        }
-      }
     },
     {
       "id": "R_kgDOVJ3Y2w",

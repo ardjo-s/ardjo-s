@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1878,
+  "repository_count": 1880,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 47
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 2
     }
   ],
   "repositories": [
@@ -3264,6 +3270,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVxeUWQ",
+      "name": "cleverlang/cleverlang",
+      "url": "https://github.com/cleverlang/cleverlang",
+      "description": "The fast systems programming language with formal verification built-in",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyMTI2MTMwNDk=",
       "name": "cli/cli",
       "url": "https://github.com/cli/cli",
@@ -5474,6 +5490,16 @@
       "description": "Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOSJtOOQ",
+      "name": "EveryInc/riffrec",
+      "url": "https://github.com/EveryInc/riffrec",
+      "description": "Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false
     },
@@ -8285,7 +8311,7 @@
       "id": "R_kgDOT-nLJQ",
       "name": "jdx/mr-boxington",
       "url": "https://github.com/jdx/mr-boxington",
-      "description": "",
+      "description": "A build cache for Rust. mbx reuses Cargo's compiler outputs across worktrees and CI, makes CI builds incremental, and keeps target directories within a disk budget.",
       "category": "Developer Tools & Languages",
       "category_id": "category_13",
       "archived": false,
@@ -8934,16 +8960,6 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 2
-    },
-    {
-      "id": "R_kgDOSJtOOQ",
-      "name": "kieranklaassen/riffrec",
-      "url": "https://github.com/kieranklaassen/riffrec",
-      "description": "Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.",
-      "category": "Testing, Debugging & Code Quality",
-      "category_id": "category_14",
-      "archived": false,
-      "fork": false
     },
     {
       "id": "R_kgDOVJ3Y2w",
@@ -18813,6 +18829,16 @@
       "description": "The Cursor for Writing ",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOWFFkxw",
+      "name": "willdphan/willphan-skills",
+      "url": "https://github.com/willdphan/willphan-skills",
+      "description": "Agent skills for making and showing interface work.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },

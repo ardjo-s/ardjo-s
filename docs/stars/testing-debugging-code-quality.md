@@ -23,11 +23,11 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything): Don't rewrite it in Rust.
 - [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check): Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jetpack Compose apps.
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger): A native, user-mode, multi-process, graphical debugger.
+- [EveryInc/riffrec](https://github.com/EveryInc/riffrec): Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines): Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet): Typecheck your skills.
 - [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of Oxlint rules that keep your design system clean and agent-ready.
 - [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) · fork: Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
-- [kieranklaassen/riffrec](https://github.com/kieranklaassen/riffrec): Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.
 - [leostera/lintbook](https://github.com/leostera/lintbook): :book: a fast, reproducible, flexible multi-language linter for the ai age.
 - [mattzcarey/everystate](https://github.com/mattzcarey/everystate): lightning fast, formal verification engine.
 - [microsoft/playwright](https://github.com/microsoft/playwright): Playwright is a framework for Web Testing and Automation.

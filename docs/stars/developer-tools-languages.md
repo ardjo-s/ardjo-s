@@ -52,7 +52,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hjunhuh/awesome-rust](https://github.com/hjunhuh/awesome-rust) · fork: A curated list of Rust code and resources.
 - [indexable-inc/blaze](https://github.com/indexable-inc/blaze): Incremental rust builds up to 92x faster than cargo/rustc.
 - [jbee37142/Interview_Question_for_Beginner](https://github.com/jbee37142/Interview_Question_for_Beginner): :boy: :girl: Technical-Interview guidelines written for those who started studying programming.
-- [jdx/mr-boxington](https://github.com/jdx/mr-boxington): Starred repository.
+- [jdx/mr-boxington](https://github.com/jdx/mr-boxington): A build cache for Rust.
 - [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines): Help AI coding agents write modern Go.
 - [jj-vcs/jj](https://github.com/jj-vcs/jj): A Git-compatible VCS that is both simple and powerful.
 - [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts): REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program.
