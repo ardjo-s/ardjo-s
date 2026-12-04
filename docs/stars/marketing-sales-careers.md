@@ -2,11 +2,11 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**54 repositories.** [Browse all categories →](README.md)
+**55 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -16,8 +16,8 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code.
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search): The job search that runs on your machine.
 - [AienTech/dossier](https://github.com/AienTech/dossier): A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
+- [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide): Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026.
 - [appeeky/ua-skills](https://github.com/appeeky/ua-skills): Agent skills for mobile app paid growth powered by real-time data with APPEEKY MCP.
-- [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) · review needed: 💬 Typebot is a powerful chatbot builder that you can self-host.
 - [brainstormity/LightPost](https://github.com/brainstormity/LightPost): A lightweight system to automate posting to all of your socials from one dashboard.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops): Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker.
 - [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills): Starred repository.
@@ -39,22 +39,23 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Illyism/seo-skills](https://github.com/Illyism/seo-skills): 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex &amp; AI agents: technical SEO roasts, Ahrefs &amp; DataForSEO SERP workflows, first-hand proof KBs, backlinks &amp; GEO.
 - [Infinite-Labs-AI/infinite-skills](https://github.com/Infinite-Labs-AI/infinite-skills): Installable Codex skills for goal-setting and marketing operator work.
 - [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill): Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer.
-- [joeyism/linkedin_scraper](https://github.com/joeyism/linkedin_scraper) · review needed: A library that scrapes Linkedin for user data.
+- [joeyism/linkedin_scraper](https://github.com/joeyism/linkedin_scraper): A library that scrapes Linkedin for user data.
 - [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume): free online AI resume editor，the only official website is  https://magicv.art.
 - [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill): A Codex skill that finds evidence-backed potential first customers from recent public signals.
-- [Kappaemme-git/MengToFrontend](https://github.com/Kappaemme-git/MengToFrontend) · review needed: Starred repository.
+- [KylonAI/self-driving-growth](https://github.com/KylonAI/self-driving-growth): Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting.
 - [linkcraftstudio/feedlog](https://github.com/linkcraftstudio/feedlog): Open-source AI customer support for SaaS teams — AI agent, help center, shared inbox, and feedback-to-changelog loop in one self-hostable platform.
 - [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job): A curated list of awesome remote jobs and resources.
 - [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm): A full-featured CRM built with React, shadcn/ui, and Supabase.
 - [matthewdonsemail-lab/log](https://github.com/matthewdonsemail-lab/log): Open-source CLI and MCP server that lets your AI agent (Claude Code, Codex) run your social media: DMs, replies, inbox and outbound on X, Discord, Slack, Instagram, Reddit and LinkedIn, in your own voice.
 - [mautic/mautic](https://github.com/mautic/mautic): Mautic: Open Source Marketing Automation Software.
-- [mddanishyusuf/traffic-source](https://github.com/mddanishyusuf/traffic-source) · review needed: Open-source web analytics you deploy in one click.
 - [noamseg/interview-coach-skill](https://github.com/noamseg/interview-coach-skill): Starred repository.
+- [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions): Daily updated list of Tech Company OAs and Interview Problems.
 - [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV): :page_facing_up: Awesome CV is LaTeX template for your outstanding job application.
 - [qbeka/jev-job-search](https://github.com/qbeka/jev-job-search): Find software internships and new-grad jobs, fill the application forms, check every answer on the page, and send the ones you approve.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume): A one-of-a-kind resume builder that keeps your privacy in mind.
 - [romangojiberryAI/gojiberryai-sales-os](https://github.com/romangojiberryAI/gojiberryai-sales-os): GojiberryAI Sales OS: a full AI outbound team for Grok Bot, powered by the GojiberryAI MCP.
-- [santmun/forja](https://github.com/santmun/forja) · review needed: Chatbot de IA self-hosted para WhatsApp, Instagram y Telegram en tu propia Cloudflare.
+- [santmun/forja](https://github.com/santmun/forja): Chatbot de IA self-hosted para WhatsApp, Instagram y Telegram en tu propia Cloudflare.
+- [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills): AI agent skills for social media research.
 - [Shudesu/x-harness-oss](https://github.com/Shudesu/x-harness-oss): X Harness — self-hosted X (Twitter) scheduling, DM and analytics on Cloudflare Workers, with MCP and TypeScript SDK.
 - [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy): Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt &amp; BDJobs.
 - [themobilefirstco/grok-allo](https://github.com/themobilefirstco/grok-allo): Starred repository.

@@ -5,32 +5,37 @@ GitHub profile README and curated public star catalog for ardjo-s.
 ## Start here
 
 - [AGENTS.md](AGENTS.md): purpose, layout, regenerate/test commands, edit rules
-- [docs/stars/catalog.json](docs/stars/catalog.json): source of truth (one category per public star)
+- [docs/stars/catalog.json](docs/stars/catalog.json): classification source of truth, including historical assignments
 - [docs/stars/schema.md](docs/stars/schema.md): catalog JSON fields
-- [scripts/classify-github-stars.py](scripts/classify-github-stars.py): assigns every unsorted live star to an existing category; up to three enrichment rounds before a pick is published; low-confidence fallback is tagged `classification_confidence: low` with `classification_rounds`
-- [.github/workflows/classify-github-stars.yml](.github/workflows/classify-github-stars.yml): rolling PR after sync when `unsorted.md` has repository rows; squash-merges that PR only; the PR body lists low-confidence rows and enrichment rounds; Jev responses are cached across runs
-- [docs/stars/stars.json](docs/stars/stars.json): generated {id, name, url, description, category, category_id, archived, fork}
+- [scripts/classify-github-stars.py](scripts/classify-github-stars.py): assigns unsorted stars to existing categories, retains uncertainty and reports name collisions
+- [.github/workflows/classify-github-stars.yml](.github/workflows/classify-github-stars.yml): guarded rolling PR and native list synchronization; see the maintainer guide for triggers and credentials
+- [docs/stars/stars.json](docs/stars/stars.json): generated public-star snapshot; fields are documented in the schema
+- [scripts/sync-native-star-lists.py](scripts/sync-native-star-lists.py): checks or synchronizes native lists from catalog classifications and live public stars
 - [docs/stars/README.md](docs/stars/README.md): human index of categories
 
 ## Generated (do not hand-edit)
 
 - README.md between `<!-- starred-repos-start -->` and `<!-- starred-repos-end -->`
-- README.md between `<!-- tokscale-embed-start -->` and `<!-- tokscale-embed-end -->`
 - docs/stars/*.md files that contain `<!-- generated: sol-star-catalog -->`
 - docs/stars/stars.json
 - assets/tokscale/light.svg
 - assets/tokscale/dark.svg
+
+The Tokscale README block is a protected static reference to the generated SVGs.
 
 ## Maintainer notes
 
 - [scripts/README-stars.md](scripts/README-stars.md)
 - [scripts/README-tokscale.md](scripts/README-tokscale.md)
 
+The offline export previews catalog history. Use the live export to refresh current membership. The classifier command below is a network-free preview.
+
 ## Commands
 
 ```
 python3 scripts/sync-github-stars.py --output-dir docs/stars --offline
 python3 scripts/sync-github-stars.py --output-dir docs/stars --check
-python3 scripts/classify-github-stars.py --output-dir docs/stars --offline --features-json scripts/testdata/pr14_classify_fixtures.json
+env -u TYPESAFE_API_KEY python3 scripts/classify-github-stars.py --output-dir docs/stars --offline --features-json scripts/testdata/pr14_classify_fixtures.json --no-cache
+python3 scripts/sync-native-star-lists.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
 ```

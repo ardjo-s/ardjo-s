@@ -2,11 +2,11 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**138 repositories.** [Browse all categories →](README.md)
+**132 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -16,15 +16,15 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [aboard-io/tinylittleoffice](https://github.com/aboard-io/tinylittleoffice): A free office suite where your document is inside the link and easy to share.
 - [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) · archived: 🖥 📊 🕹 🛠 A curated list of command line apps.
 - [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku): Manga reading app for iOS, iPadOS, and macOS.
-- [analogdotnow/Analog](https://github.com/analogdotnow/Analog) · review needed: Meet the calendar that changes everything.
-- [anishfn/shapeshift](https://github.com/anishfn/shapeshift) · review needed: An input that becomes what you mean: one text box that morphs into the right UI as you type.
+- [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer): Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence.
+- [analogdotnow/Analog](https://github.com/analogdotnow/Analog): Meet the calendar that changes everything.
 - [Ansub/wiki-os](https://github.com/Ansub/wiki-os): UI Layer for Karpathy's LLM Wiki.
 - [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy): Bring projects, wikis, and teams together with AI.
-- [AppFlowy-IO/AppFlowy-Cloud](https://github.com/AppFlowy-IO/AppFlowy-Cloud) · archived · review needed: Bring projects, wikis, and teams together with AI.
-- [ARahim3/DigUp](https://github.com/ARahim3/DigUp) · review needed: Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code.
-- [ardjo-s/ardjo-s](https://github.com/ardjo-s/ardjo-s) · review needed: Starred repository.
+- [AppFlowy-IO/AppFlowy-Cloud](https://github.com/AppFlowy-IO/AppFlowy-Cloud) · archived: Bring projects, wikis, and teams together with AI.
+- [ARahim3/DigUp](https://github.com/ARahim3/DigUp): Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code.
+- [ardjo-s/ardjo-s](https://github.com/ardjo-s/ardjo-s): Starred repository.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): A list of Free Software network services and web applications which can be hosted on your own servers.
-- [benoror/obsidianos_work](https://github.com/benoror/obsidianos_work) · review needed: ObsidianOS - Work Vault.
+- [benoror/obsidianos_work](https://github.com/benoror/obsidianos_work): ObsidianOS - Work Vault.
 - [better-vault/better-vault](https://github.com/better-vault/better-vault): Open-source NotebookLM alternative.
 - [bholmesdev/hubble.md](https://github.com/bholmesdev/hubble.md): The best notepad for you and your agents.
 - [block/buzz](https://github.com/block/buzz): A hive mind communication platform.
@@ -34,15 +34,15 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [callumalpass/tasknotes](https://github.com/callumalpass/tasknotes): Task and time-tracking management with calendar integration for Obsidian.
 - [campsite/campsite](https://github.com/campsite/campsite): The Campsite monorepo.
 - [carbogninalberto/kuayle](https://github.com/carbogninalberto/kuayle): ⚡ Open-source alternative to Linear: issues, cycles, projects &amp; real-time collaboration.
-- [Cloeille/maman-books](https://github.com/Cloeille/maman-books) · review needed: Starred repository.
-- [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) · review needed: Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
+- [Cloeille/maman-books](https://github.com/Cloeille/maman-books): Starred repository.
+- [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os): Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
 - [convos-chat/convos](https://github.com/convos-chat/convos): Convos :busts_in_silhouette: is the simplest way to use IRC in your browser.
+- [crabtalk/cydonia](https://github.com/crabtalk/cydonia): Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents.
 - [criptogus/HermesOffice](https://github.com/criptogus/HermesOffice): Free, open-source AI Office suite (Word, Excel, PowerPoint, PDF, Markdown) — macOS build, one-click install.
 - [croffasia/itsaplan](https://github.com/croffasia/itsaplan): ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane.
 - [davidmyersdev/octo](https://github.com/davidmyersdev/octo): A local-first knowledge management app.
 - [Devlaner/devlane](https://github.com/Devlaner/devlane): Open-source Jira, Linear, Monday, ClickUp and Plane alternative.
-- [DioxusLabs/awesome-dioxus](https://github.com/DioxusLabs/awesome-dioxus) · review needed: An awesome list of Dioxus-related content and resources.
-- [DivePADI/InboxZeroTokens](https://github.com/DivePADI/InboxZeroTokens) · review needed: Your AI agents stop paying to check empty inboxes.
+- [DivePADI/InboxZeroTokens](https://github.com/DivePADI/InboxZeroTokens): Your AI agents stop paying to check empty inboxes.
 - [dream-num/univer](https://github.com/dream-num/univer): Build your own AI office with Univer Office SDK.
 - [EfficientStreet/youtube-subscriptions-ingest](https://github.com/EfficientStreet/youtube-subscriptions-ingest): Pull YouTube subscription metadata into a real cross-linked knowledge graph in your second-brain vault.
 - [element-hq/element-call](https://github.com/element-hq/element-call): Group calls powered by Matrix.
@@ -50,28 +50,27 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo): Self-hosted, sharable kanban for humans and agents.
 - [every-app/open-mail](https://github.com/every-app/open-mail): A team inbox with an AI agent that reads, drafts and sends email on your domain.
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.
-- [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) · review needed: An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
+- [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master): An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
 - [farhansrambiyan/openhoy](https://github.com/farhansrambiyan/openhoy): A menu bar messenger for macOS, powered by your own iMessage.
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog): Open-source, local-first AI notepad for private meetings.
 - [fayazara/Lotion](https://github.com/fayazara/Lotion): A local notes app.
 - [frappe/wiki](https://github.com/frappe/wiki): Free and Open Source Wiki built on top of Frappe.
-- [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · review needed: freeCodeCamp.org's open-source codebase and curriculum.
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt): Private AI meeting notes that stay on your computer.
 - [FuJacob/cotabby](https://github.com/FuJacob/cotabby): Cotabby is local AI autocomplete for your entire Mac.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice): Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally.
 - [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community): TaskView is a self-hosted project and task management platform focused on clarity, ownership, and control.
 - [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew): Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda.
 - [gokapso/whatsapp-cloud-inbox](https://github.com/gokapso/whatsapp-cloud-inbox): Open source Inbox for the official WhatsApp Cloud API.
-- [googleworkspace/cli](https://github.com/googleworkspace/cli) · review needed: Community CLI for Google Workspace APIs.
+- [googleworkspace/cli](https://github.com/googleworkspace/cli): Community CLI for Google Workspace APIs.
 - [gr8rstudio/gr8r-studio](https://github.com/gr8rstudio/gr8r-studio): Gr8r Studio: a calm, structured project management workspace.
 - [hackerkid/Mind-Expanding-Books](https://github.com/hackerkid/Mind-Expanding-Books): :books: Find your next book to read!.
-- [haydenbleasel/blume](https://github.com/haydenbleasel/blume) · review needed: The open-source docs framework for humans and agents.
+- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop): A skill file for removing AI tells from prose.
 - [hieunc229/mailflare-macos](https://github.com/hieunc229/mailflare-macos): Email client for macOS.
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring.
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook): Offline knowledge AI, maps and videos for survival and rebuilding.
 - [inline-chat/inline](https://github.com/inline-chat/inline): Inline is the chat app you always wanted.
 - [ionutdecebal/rsvpnano](https://github.com/ionutdecebal/rsvpnano): Starred repository.
-- [ItsssssJack/SlopMonster](https://github.com/ItsssssJack/SlopMonster) · review needed: Turn AI-written copy into copy a human would ship.
+- [ItsssssJack/SlopMonster](https://github.com/ItsssssJack/SlopMonster): Turn AI-written copy into copy a human would ship.
 - [iwe-org/iwe](https://github.com/iwe-org/iwe): Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents.
 - [jasonkneen/codefolio](https://github.com/jasonkneen/codefolio): Starred repository.
 - [jasonkneen/stacks](https://github.com/jasonkneen/stacks): Stacks -- an infinite imaginative canvas.
@@ -83,40 +82,38 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep): A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search.
 - [kiloforgeai/codenamejo](https://github.com/kiloforgeai/codenamejo): A hands-free voice assistant for your inbox and tools.
 - [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto): A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups.
+- [kunchenguid/lavish-axi](https://github.com/kunchenguid/lavish-axi): HTML is the new markdown.
 - [LayerNorm/overlay](https://github.com/LayerNorm/overlay): The AI Chief of Staff that works with your team.
 - [Lex-Inc/roughdraft](https://github.com/Lex-Inc/roughdraft): Review markdown docs in a nice interface that lets you leave comments.
 - [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook): An Open Source implementation of Notebook LM with more flexibility and features.
-- [linuz90/gists.sh](https://github.com/linuz90/gists.sh) · review needed: Starred repository.
-- [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
+- [lxyeternal/Trace](https://github.com/lxyeternal/Trace): Free, open-source alternative to Timing for macOS.
 - [m1guelpf/Exo](https://github.com/m1guelpf/Exo): A fast, local and native Gmail client for macOS, inspired by Superhuman.
 - [macro-inc/macro](https://github.com/macro-inc/macro): Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [maillab/cloud-mail](https://github.com/maillab/cloud-mail): An all-in-one email service platform powered by Cloudflare  | 基于 Cloudflare 的一站式邮箱服务平台  | Cloudflare Email 邮箱 Mail.
 - [makeplane/plane](https://github.com/makeplane/plane): 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative.
 - [mandgie/minne](https://github.com/mandgie/minne): Starred repository.
-- [mattpocock/dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding) · review needed: AI coding jargon, explained in plain English.
 - [maximelebras/ai-library](https://github.com/maximelebras/ai-library): My library of resources about AI.
 - [maxliebscher/PlotMapperTool](https://github.com/maxliebscher/PlotMapperTool): A lightweight tool to map story plots visually.
 - [michaelshimeles/bible](https://github.com/michaelshimeles/bible): A very fast native Bible reader for the Mac, written in Rust: typeset Scripture, instant search, highlights, notes, bookmarks.
 - [michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla): Open-source AI meeting notes for Mac.
 - [mshll/ghostwriter](https://github.com/mshll/ghostwriter): System-wide, on-device AI autocomplete for macOS.
-- [Narcooo/inkos](https://github.com/Narcooo/inkos) · review needed: Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content.
+- [Narcooo/inkos](https://github.com/Narcooo/inkos): Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content.
 - [nateherkai/snagtime](https://github.com/nateherkai/snagtime): Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments.
 - [ncvgl/slawk](https://github.com/ncvgl/slawk): A 14 day experiment to clone Slack with Claude Code.
 - [normen/whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp.
 - [NYLLON-SOFTWARE/ember-cloudflare](https://github.com/NYLLON-SOFTWARE/ember-cloudflare): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
 - [obsidian-full-calendar-remastered/plugin-full-calendar](https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar): Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.
 - [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases): Community plugins list, theme list, and releases of Obsidian.
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills): Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 - [open-saas-directory/awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps): Discover the best mac apps.
 - [openclaw/gogcli](https://github.com/openclaw/gogcli): Google Workspace in your terminal.
 - [outline/outline](https://github.com/outline/outline): The fastest knowledge base for growing teams.
-- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love): Papers from the computer science community to read and discuss.
 - [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat): bluetooth mesh chat, IRC vibes.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop): Removes 20+ patterns of AI slop from any piece of writing.
-- [photon-hq/imessage-kit](https://github.com/photon-hq/imessage-kit) · archived · review needed: A type-safe, elegant iMessage SDK for macOS with zero dependencies.
 - [pimalaya/himalaya](https://github.com/pimalaya/himalaya): CLI to manage emails.
 - [puang59/nuza](https://github.com/puang59/nuza): a lightning-fast, privacy-first, and fully open-source alternative to obsidian.
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) · review needed: A collective list of free APIs.
-- [rajatkulkarni95/octarine-feedback](https://github.com/rajatkulkarni95/octarine-feedback) · review needed: Feedback/Issue tracker for Octarine - The private, markdown note taker.
+- [public-apis/public-apis](https://github.com/public-apis/public-apis): A collective list of free APIs.
+- [rajatkulkarni95/octarine-feedback](https://github.com/rajatkulkarni95/octarine-feedback): Feedback/Issue tracker for Octarine - The private, markdown note taker.
 - [rami-maalouf/multiplexer](https://github.com/rami-maalouf/multiplexer): self-host your own beeper.
 - [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria): Desktop app to manage markdown knowledge bases.
 - [robinebers/augenblick](https://github.com/robinebers/augenblick) · archived: An ADHD-friendly note-taking app where your notes disappear—on purpose.
@@ -127,24 +124,21 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [scopeclient/scope](https://github.com/scopeclient/scope): discord client for power users.
 - [Shpigford/clearly](https://github.com/Shpigford/clearly): Markdown editor for Mac, iOS and iPadOS.
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones].
-- [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks) · review needed: A simple task management system for managing AI dev agents.
 - [sophiamyang/ai-weekly-reads](https://github.com/sophiamyang/ai-weekly-reads): Starred repository.
-- [steipete/summarize](https://github.com/steipete/summarize): Point at any URL/YouTube/Podcast or file.
 - [szmichalczyk/focus-app](https://github.com/szmichalczyk/focus-app): A calm, local time tracker for macOS that also shows you what you actually did: apps, windows, tabs and Claude Code sessions next to your logged time.
 - [TfTHacker/group-enhancer-for-bases](https://github.com/TfTHacker/group-enhancer-for-bases): Enhances the base functionality of bases group features.
 - [theoephraim/awesome-cloudflare-selfhosted](https://github.com/theoephraim/awesome-cloudflare-selfhosted): 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account.
 - [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC): Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click.
-- [tobi/qmd](https://github.com/tobi/qmd) · review needed: mini cli search engine for your docs, knowledge bases, meeting notes, whatever.
+- [tobi/qmd](https://github.com/tobi/qmd): mini cli search engine for your docs, knowledge bases, meeting notes, whatever.
 - [TonnyL/Awesome_APIs](https://github.com/TonnyL/Awesome_APIs) · archived: :octocat: A collection of APIs.
 - [tsevis/Zetesis](https://github.com/tsevis/Zetesis): Native macOS full-text search for a personal book library (PDF, EPUB, DjVu, Word), with OCR.
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo): ⚡ Project management that doesn't become the project.
 - [vercel/board](https://github.com/vercel/board): A message board for agents.
 - [video-db/call.md](https://github.com/video-db/call.md): Turn meetings into live agent loops.
-- [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?".
 - [viperrcrypto/Siftly](https://github.com/viperrcrypto/Siftly): Local Twitter/X bookmark organizer with AI categorization and mindmap visualization.
-- [will-lp1/saru](https://github.com/will-lp1/saru) · review needed: The Cursor for Writing.
+- [will-lp1/saru](https://github.com/will-lp1/saru): The Cursor for Writing.
 - [xaelophone/hermes](https://github.com/xaelophone/hermes): Markdown editor with intelligence.
-- [xykong/flux-markdown](https://github.com/xykong/flux-markdown) · review needed: Markdown Preview Enhanced for macOS QuickLook.
+- [xykong/flux-markdown](https://github.com/xykong/flux-markdown): Markdown Preview Enhanced for macOS QuickLook.
 - [ywEdAi/OpenLanguageKit](https://github.com/ywEdAi/OpenLanguageKit): Knowledge layer for building language-learning apps: knowledge points for English, Japanese and Chinese, pedagogical primitives, building blocks and a blueprint planner.
 - [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily): Privacy-first AI meeting note taker for Windows, macOS and Linux.
 - [zilvestro/grammai](https://github.com/zilvestro/grammai): AI writing assistance.

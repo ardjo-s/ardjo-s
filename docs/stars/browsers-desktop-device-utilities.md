@@ -2,11 +2,11 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**52 repositories.** [Browse all categories →](README.md)
+**47 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -25,7 +25,6 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
-- [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios): A terminal window manager that knows what your agents are doing.
 - [ggaabe/vibe-controller](https://github.com/ggaabe/vibe-controller): Use an Xbox controller as a customizable macOS desktop input device.
 - [govijr/fix-storage](https://github.com/govijr/fix-storage): A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.
 - [heyderekj/binky](https://github.com/heyderekj/binky): Binky sorts your files.
@@ -34,25 +33,21 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [iliyami/MacSai](https://github.com/iliyami/MacSai): Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner.
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
-- [jmdarre-v/claude-multiprofile](https://github.com/jmdarre-v/claude-multiprofile): Run multiple Claude Desktop and Claude Code accounts side by side on macOS.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.
 - [justrach/nanolight](https://github.com/justrach/nanolight): A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X.
 - [kaolti/phantomat](https://github.com/kaolti/phantomat): Phantomat: a zoomable, infinite-canvas window manager for Hyprland.
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
-- [lxyeternal/Trace](https://github.com/lxyeternal/Trace): Free, open-source alternative to Timing for macOS.
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.
 - [os6/nospeaker](https://github.com/os6/nospeaker): make your macbook's trackpad talk using its haptic motor.
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
-- [realfishsam/agent-notch](https://github.com/realfishsam/agent-notch): The open-source alternative to vibe-island.
 - [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): A native Mac app for making space and earning your tea.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk): An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
-- [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [schollz/croc](https://github.com/schollz/croc): Easily and securely send things from one computer to another :crocodile: :package:.
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.

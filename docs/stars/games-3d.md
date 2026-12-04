@@ -2,11 +2,11 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**135 repositories.** [Browse all categories →](README.md)
+**144 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -32,19 +32,21 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js): Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
 - [blendi-remade/fal-3d-unreal](https://github.com/blendi-remade/fal-3d-unreal): Starred repository.
-- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) · review needed: Tool for automatic PS5 executables porting to Linux and Windows.
+- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows.
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3): Depth Anything 3.
 - [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot): A curated list of free/libre plugins, scripts and add-ons for Godot.
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo): Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
 - [city-super/Scaffold-GS](https://github.com/city-super/Scaffold-GS): [CVPR 2024 Highlight] Scaffold-GS: Structured 3D Gaussians for View-Adaptive Rendering.
 - [codepawl/crucible](https://github.com/codepawl/crucible): 3D engine that AI agents drive.
-- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) · review needed: MCP server for interfacing with Godot game engine.
+- [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity): Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf and other IDEs.
+- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp): MCP server for interfacing with Godot game engine.
 - [colyseus/colyseus](https://github.com/colyseus/colyseus): ⚔ Multiplayer Framework for Node.js.
 - [ConfettiFX/The-Forge](https://github.com/ConfettiFX/The-Forge): The Forge Cross-Platform Framework PC Windows, Steamdeck (native), Ray Tracing, macOS / iOS, Android, XBOX, PS4, PS5, Switch, Quest 2.
 - [ctrl-cheeb-del/pokeheartgold](https://github.com/ctrl-cheeb-del/pokeheartgold): Full decompilation of Pokémon HeartGold and SoulSilver.
 - [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs): Image-driven 3D scene generation system.
 - [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits): Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat): 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.
 - [drawcall/Proton](https://github.com/drawcall/Proton): Javascript particle animation library.
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer): Starred repository.
@@ -52,13 +54,16 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin): Starred repository.
 - [fastgs/FastGS](https://github.com/fastgs/FastGS): [CVPR 2026 Highlight, the CVPR Compute Gold Star] Offical code for "FastGS: Training 3D Gaussian Splatting in 100 Seconds".
 - [fedesanchez0/shader-lab](https://github.com/fedesanchez0/shader-lab): A playground for live Metal shaders on iPhone, iPad, iPhone Duo, Apple TV, Apple Vision Pro and Apple Watch.
+- [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
 - [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes): Agent skill and toolkit for reconstructing Gaussian splats as editable Blender Geometry Nodes meshes and Shader Node materials.
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies): 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
 - [gokayfem/reference-to-game](https://github.com/gokayfem/reference-to-game): Input-agnostic reference-to-game skill: preserve style and colors while building playable games.
+- [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills): Procedural GLSL for AI coding agents.
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
+- [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
@@ -67,13 +72,14 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
+- [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.
 - [Leonxlnx/procedural-fire](https://github.com/Leonxlnx/procedural-fire): A fully procedural, physically based campfire in WebGPU: 3D combustion sim, blackbody rendering and synthesized sound.
 - [lightningpixel/modly](https://github.com/lightningpixel/modly): Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU.
 - [Linketic/CityGaussian](https://github.com/Linketic/CityGaussian): [ECCV`24&amp;ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians.
 - [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple): Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal.
 - [louis-e/arnis](https://github.com/louis-e/arnis): Generate any location from the real world in Minecraft with a high level of detail.
-- [lovisdotio/video-to-game](https://github.com/lovisdotio/video-to-game) · review needed: Starred repository.
-- [luigifreda/pyslam](https://github.com/luigifreda/pyslam) · review needed · low confidence: pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras.
+- [lovisdotio/video-to-game](https://github.com/lovisdotio/video-to-game): Starred repository.
+- [luigifreda/pyslam](https://github.com/luigifreda/pyslam): pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras.
 - [lume/lume](https://github.com/lume/lume): GPU-powered 3D HTML.
 - [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames): Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad.
 - [markaren/threepp](https://github.com/markaren/threepp): A cross-platform C++20 3D library with Python bindings and the high-level API of three.js.
@@ -83,6 +89,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and interactive Three.js demos.
 - [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app): AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting.
 - [mkkellogg/GaussianSplats3D](https://github.com/mkkellogg/GaussianSplats3D): Three.js-based implementation of 3D Gaussian splatting.
+- [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill): Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
 - [mrdoob/three.js](https://github.com/mrdoob/three.js): JavaScript 3D Library.
 - [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting): Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
 - [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio): Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
@@ -112,15 +119,14 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier): 🤺 Rapier physics in React.
 - [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen): Infinite Photorealistic Worlds using Procedural Generation.
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
-- [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) · review needed · low confidence: [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
-- [RodZill4/material-maker](https://github.com/RodZill4/material-maker) · review needed: A procedural textures authoring and 3D model painting tool based on the Godot game engine.
+- [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
+- [RodZill4/material-maker](https://github.com/RodZill4/material-maker): A procedural textures authoring and 3D model painting tool based on the Godot game engine.
 - [rommapp/romm](https://github.com/rommapp/romm): A beautiful, powerful, self-hosted ROM manager and player.
-- [ryanrhughes/t3code-wow](https://github.com/ryanrhughes/t3code-wow) · review needed: Watch and run your T3 Code agent threads inside World of Warcraft: Forever.
 - [Sam1983Aing/casa-serra](https://github.com/Sam1983Aing/casa-serra): A flat floor plan that becomes a house as you scroll.
 - [SamG-Coder/SmartImposter](https://github.com/SamG-Coder/SmartImposter): Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores.
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d): 3D modeling in Python, built for LLMs.
 - [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin): Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents.
-- [seedds/nxnative](https://github.com/seedds/nxnative) · review needed: Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal).
+- [seedds/nxnative](https://github.com/seedds/nxnative): Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal).
 - [shinyobjectz/raea](https://github.com/shinyobjectz/raea): Render Anything Engine: tell your AI what to make.
 - [sloemo01/diorama](https://github.com/sloemo01/diorama): Playbook and Three.js code kit for detailed dioramas: classic pixel art, stroked toon or pixel + stroke; two intake gates for look and model sourcing; free orbit, palette snap and ink; animated toy-scale cast; per-entity frame QA.
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk): Idol: a single image to 3D Gaussians.
@@ -128,6 +134,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [sprmn24/hermes-game-forge](https://github.com/sprmn24/hermes-game-forge): Starred repository.
 - [sshkeda/minecraft-server-on-orange-cloud](https://github.com/sshkeda/minecraft-server-on-orange-cloud): Run a Minecraft Java server entirely on Cloudflare.
 - [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games): Rated, auto-refreshed list of decompiled, recompiled &amp; reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.
+- [SummerEngine/summer](https://github.com/SummerEngine/summer): The game engine built for AI.
 - [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0): Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels with Hunyuan3D World Model.
 - [Tencent-Hunyuan/HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0): HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds.
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
@@ -138,8 +145,10 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR): TripoSR: Fast 3D Object Reconstruction from a Single Image.
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM): Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
 - [voyager-so/vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine for AI agents.
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy): An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame): The open-source studio for making games with AI.
 - [wrong-nebula/forma](https://github.com/wrong-nebula/forma): A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server.
+- [xikhar/papercraft](https://github.com/xikhar/papercraft): Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.
 - [xikhar/spiderbench](https://github.com/xikhar/spiderbench): Anyone can make games.
 - [xy-gao/DA3-blender](https://github.com/xy-gao/DA3-blender): Blender addon for Depth-Anything-3 3D reconstruction.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.

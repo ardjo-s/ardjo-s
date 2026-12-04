@@ -7,61 +7,61 @@
       "id": "category_01",
       "name": "AI Coding Agents",
       "slug": "ai-coding-agents",
-      "count": 105
+      "count": 104
     },
     {
       "id": "category_02",
       "name": "AI Assistants, Frameworks & Orchestration",
       "slug": "ai-assistants-frameworks-orchestration",
-      "count": 119
+      "count": 108
     },
     {
       "id": "category_03",
       "name": "Agent Methods, Skills & Configuration",
       "slug": "agent-methods-skills-configuration",
-      "count": 149
+      "count": 121
     },
     {
       "id": "category_04",
       "name": "Agent Tools & Environments",
       "slug": "agent-tools-environments",
-      "count": 88
+      "count": 81
     },
     {
       "id": "category_05",
       "name": "AI Memory, Context & RAG",
       "slug": "ai-memory-context-rag",
-      "count": 58
+      "count": 55
     },
     {
       "id": "category_06",
       "name": "AI Models & Training",
       "slug": "ai-models-training",
-      "count": 44
+      "count": 41
     },
     {
       "id": "category_07",
       "name": "AI Inference & Gateways",
       "slug": "ai-inference-gateways",
-      "count": 54
+      "count": 57
     },
     {
       "id": "category_08",
       "name": "AI Evaluation & Observability",
       "slug": "ai-evaluation-observability",
-      "count": 48
+      "count": 52
     },
     {
       "id": "category_26",
       "name": "AI Engineering & Learning",
       "slug": "ai-engineering-learning",
-      "count": 37
+      "count": 34
     },
     {
       "id": "category_09",
       "name": "Voice, Audio & Music",
       "slug": "voice-audio-music",
-      "count": 40
+      "count": 41
     },
     {
       "id": "category_10",
@@ -73,49 +73,49 @@
       "id": "category_11",
       "name": "UI & Product Design",
       "slug": "ui-product-design",
-      "count": 174
+      "count": 194
     },
     {
       "id": "category_23",
       "name": "Games & 3D",
       "slug": "games-3d",
-      "count": 135
+      "count": 144
     },
     {
       "id": "category_12",
       "name": "App, Web & Mobile Development",
       "slug": "app-web-mobile-development",
-      "count": 95
+      "count": 86
     },
     {
       "id": "category_13",
       "name": "Developer Tools & Languages",
       "slug": "developer-tools-languages",
-      "count": 92
+      "count": 103
     },
     {
       "id": "category_14",
       "name": "Testing, Debugging & Code Quality",
       "slug": "testing-debugging-code-quality",
-      "count": 31
+      "count": 36
     },
     {
       "id": "category_15",
       "name": "Systems, Cloud & DevOps",
       "slug": "systems-cloud-devops",
-      "count": 44
+      "count": 52
     },
     {
       "id": "category_16",
       "name": "Data, Databases & GIS",
       "slug": "data-databases-gis",
-      "count": 43
+      "count": 48
     },
     {
       "id": "category_17",
       "name": "Web & Document Automation",
       "slug": "web-document-automation",
-      "count": 26
+      "count": 30
     },
     {
       "id": "category_18",
@@ -127,13 +127,13 @@
       "id": "category_19",
       "name": "Knowledge & Productivity",
       "slug": "knowledge-productivity",
-      "count": 138
+      "count": 132
     },
     {
       "id": "category_20",
       "name": "Marketing, Sales & Careers",
       "slug": "marketing-sales-careers",
-      "count": 54
+      "count": 55
     },
     {
       "id": "category_21",
@@ -145,19 +145,19 @@
       "id": "category_22",
       "name": "Research, Science & Health",
       "slug": "research-science-health",
-      "count": 22
+      "count": 24
     },
     {
       "id": "category_24",
       "name": "Robotics, Hardware & CAD",
       "slug": "robotics-hardware-cad",
-      "count": 12
+      "count": 15
     },
     {
       "id": "category_25",
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
-      "count": 52
+      "count": 47
     }
   ],
   "repositories": [
@@ -288,8 +288,8 @@
       "name": "37degree-studio/linejig",
       "url": "https://github.com/37degree-studio/linejig",
       "description": "Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js. Tested in Claude Code and Codex CLI.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -878,8 +878,8 @@
       "name": "airbnb/lottie-web",
       "url": "https://github.com/airbnb/lottie-web",
       "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -888,8 +888,8 @@
       "name": "AIScientists-Dev/academic-humanizer",
       "url": "https://github.com/AIScientists-Dev/academic-humanizer",
       "description": "Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
       "fork": false
     },
@@ -1000,8 +1000,8 @@
       "name": "alexeygrigorev/ai-engineering-field-guide",
       "url": "https://github.com/alexeygrigorev/ai-engineering-field-guide",
       "description": "Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026",
-      "category": "AI Engineering & Learning",
-      "category_id": "category_26",
+      "category": "Marketing, Sales & Careers",
+      "category_id": "category_20",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -1052,8 +1052,8 @@
       "name": "alibaba/qz-browser-agent",
       "url": "https://github.com/alibaba/qz-browser-agent",
       "description": "Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Web & Document Automation",
+      "category_id": "category_17",
       "archived": false,
       "fork": false
     },
@@ -1062,8 +1062,8 @@
       "name": "alibey-10/deft",
       "url": "https://github.com/alibey-10/deft",
       "description": "Agent skills for tasteful UI",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -1216,8 +1216,8 @@
       "name": "anishfn/shapeshift",
       "url": "https://github.com/anishfn/shapeshift",
       "description": "An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline.",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -1559,11 +1559,7 @@
       "category": "AI Models & Training",
       "category_id": "category_06",
       "archived": false,
-      "fork": false,
-      "review_candidate_names": [
-        "AI Models & Training",
-        "AI Inference & Gateways"
-      ]
+      "fork": false
     },
     {
       "id": "R_kgDOT3FF1w",
@@ -1718,8 +1714,8 @@
       "name": "aronprins/paperclip-desktop",
       "url": "https://github.com/aronprins/paperclip-desktop",
       "description": "Paperclip Desktop is an unofficial Electron wrapper around Paperclip. It bundles Paperclip (via the official @paperclipai/server npm package) inside a native desktop app for macOS. Windows and Linux builds are coming soon.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "AI Assistants, Frameworks & Orchestration",
+      "category_id": "category_02",
       "archived": false,
       "fork": false
     },
@@ -1956,8 +1952,8 @@
       "name": "averygan/reclip",
       "url": "https://github.com/averygan/reclip",
       "description": "Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.",
-      "category": "Web & Document Automation",
-      "category_id": "category_17",
+      "category": "Image, Video & Presentations",
+      "category_id": "category_10",
       "archived": false,
       "fork": false
     },
@@ -2018,8 +2014,8 @@
       "name": "awslabs/codekb",
       "url": "https://github.com/awslabs/codekb",
       "description": "Code understanding across every repository, for people and agents",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -2050,8 +2046,8 @@
       "name": "AyushRajSinghParihar/weaponized-curiosity",
       "url": "https://github.com/AyushRajSinghParihar/weaponized-curiosity",
       "description": "Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Research, Science & Health",
+      "category_id": "category_22",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -2106,8 +2102,8 @@
       "name": "baptisteArno/typebot.io",
       "url": "https://github.com/baptisteArno/typebot.io",
       "description": "💬 Typebot is a powerful chatbot builder that you can self-host.",
-      "category": "Marketing, Sales & Careers",
-      "category_id": "category_20",
+      "category": "AI Assistants, Frameworks & Orchestration",
+      "category_id": "category_02",
       "archived": false,
       "fork": false
     },
@@ -2220,8 +2216,8 @@
       "name": "BennettSchwartz/GithubCommitsLeaderboard",
       "url": "https://github.com/BennettSchwartz/GithubCommitsLeaderboard",
       "description": "A public leaderboard tracking all-time commit contributions across GitHub",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "Data, Databases & GIS",
+      "category_id": "category_16",
       "archived": false,
       "fork": false
     },
@@ -2302,8 +2298,8 @@
       "name": "BigBodyCobain/Shadowbroker",
       "url": "https://github.com/BigBodyCobain/Shadowbroker",
       "description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to have it parse through data and find previously unseen correlations. The knowledge is available to all but rarely aggregated in the open, until now.",
-      "category": "Data, Databases & GIS",
-      "category_id": "category_16",
+      "category": "Security, Privacy & Identity",
+      "category_id": "category_18",
       "archived": false,
       "fork": false
     },
@@ -2684,8 +2680,8 @@
       "name": "brunoqgalvao/claude-cache-keepalive",
       "url": "https://github.com/brunoqgalvao/claude-cache-keepalive",
       "description": "Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming. Free scan shows your number.",
-      "category": "AI Memory, Context & RAG",
-      "category_id": "category_05",
+      "category": "AI Inference & Gateways",
+      "category_id": "category_07",
       "archived": false,
       "fork": false
     },
@@ -2828,8 +2824,8 @@
       "name": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
       "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
-      "category": "AI Models & Training",
-      "category_id": "category_06",
+      "category": "AI Inference & Gateways",
+      "category_id": "category_07",
       "archived": false,
       "fork": false
     },
@@ -3192,8 +3188,8 @@
       "name": "Cjbuilds/Codex-Orchestration",
       "url": "https://github.com/Cjbuilds/Codex-Orchestration",
       "description": "Bring any model to Codex, assign them any role, use them in /goal or any workflow.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -3528,8 +3524,8 @@
       "name": "CoderGamester/mcp-unity",
       "url": "https://github.com/CoderGamester/mcp-unity",
       "description": "Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf and other IDEs",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false
     },
@@ -3814,8 +3810,8 @@
       "name": "crabtalk/cydonia",
       "url": "https://github.com/crabtalk/cydonia",
       "description": "Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -3826,8 +3822,8 @@
       "name": "craigsdennis/talk-to-javascript-openai-workers",
       "url": "https://github.com/craigsdennis/talk-to-javascript-openai-workers",
       "description": "Demonstrates how to protect your OpenAI API Key using a Cloudflare Worker to serve your ephemeral token and then do client side tool calling",
-      "category": "AI Inference & Gateways",
-      "category_id": "category_07",
+      "category": "AI Engineering & Learning",
+      "category_id": "category_26",
       "archived": false,
       "fork": false
     },
@@ -3836,8 +3832,8 @@
       "name": "CreateJS/TweenJS",
       "url": "https://github.com/CreateJS/TweenJS",
       "description": "A simple but powerful tweening / animation library for Javascript. Part of the CreateJS suite of libraries.",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -4088,8 +4084,8 @@
       "name": "datagouv/datagouv-mcp",
       "url": "https://github.com/datagouv/datagouv-mcp",
       "description": "Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Data, Databases & GIS",
+      "category_id": "category_16",
       "archived": false,
       "fork": false
     },
@@ -4490,8 +4486,8 @@
       "name": "DioxusLabs/awesome-dioxus",
       "url": "https://github.com/DioxusLabs/awesome-dioxus",
       "description": "An awesome list of Dioxus-related content and resources",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
       "fork": false
     },
@@ -4540,8 +4536,8 @@
       "name": "dipakkr/awesome-ai-engineering",
       "url": "https://github.com/dipakkr/awesome-ai-engineering",
       "description": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
-      "category": "AI Engineering & Learning",
-      "category_id": "category_26",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -4642,8 +4638,8 @@
       "name": "dodo-reach/hermes-desktop",
       "url": "https://github.com/dodo-reach/hermes-desktop",
       "description": "The safest, simplest way to manage Hermes from your Mac. Pure SSH. No gateways, no exposed ports, no browser layer.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "AI Assistants, Frameworks & Orchestration",
+      "category_id": "category_02",
       "archived": false,
       "fork": false
     },
@@ -4672,8 +4668,8 @@
       "name": "Donchitos/Claude-Code-Game-Studios",
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false
     },
@@ -5002,8 +4998,8 @@
       "name": "Egonex-AI/Understand-Anything",
       "url": "https://github.com/Egonex-AI/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -5034,8 +5030,8 @@
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -5238,8 +5234,8 @@
       "name": "enesozturk/dimensional-drawing",
       "url": "https://github.com/enesozturk/dimensional-drawing",
       "description": "Create Apple style dimensional drawings of UI components.",
-      "category": "Image, Video & Presentations",
-      "category_id": "category_10",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -5374,8 +5370,8 @@
       "name": "erkamyaman/unslop-anything",
       "url": "https://github.com/erkamyaman/unslop-anything",
       "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -5508,8 +5504,8 @@
       "name": "exo-explore/exo",
       "url": "https://github.com/exo-explore/exo",
       "description": "Run frontier AI locally.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Inference & Gateways",
+      "category_id": "category_07",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -5620,8 +5616,8 @@
       "name": "facebookresearch/tribev2",
       "url": "https://github.com/facebookresearch/tribev2",
       "description": "This repository contains the code to train and evaluate TRIBE v2, a multimodal model for brain response prediction",
-      "category": "AI Models & Training",
-      "category_id": "category_06",
+      "category": "Research, Science & Health",
+      "category_id": "category_22",
       "archived": false,
       "fork": false
     },
@@ -5662,8 +5658,8 @@
       "name": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -6086,11 +6082,7 @@
       "category_id": "category_11",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "UI & Product Design",
-        "Games & 3D"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -6178,8 +6170,8 @@
       "name": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -6210,8 +6202,8 @@
       "name": "Frizti/Fritchii",
       "url": "https://github.com/Frizti/Fritchii",
       "description": "Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": true
     },
@@ -6250,15 +6242,11 @@
       "name": "gameautoresearch/gameautoresearch.github.io",
       "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
       "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Agent Methods, Skills & Configuration",
-        "AI Assistants, Frameworks & Orchestration"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -6330,11 +6318,10 @@
       "name": "Gaurav-Gosain/tuios",
       "url": "https://github.com/Gaurav-Gosain/tuios",
       "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
-      "category": "Browsers, Desktop & Device Utilities",
-      "category_id": "category_25",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 1
     },
     {
@@ -6424,8 +6411,8 @@
       "name": "getnao/nao",
       "url": "https://github.com/getnao/nao",
       "description": "👾 nao is the #1 open source agentic BI. (1) Create context with nao-core cli, (2) deploy nao chat interface for everyone",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Data, Databases & GIS",
+      "category_id": "category_16",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -6662,8 +6649,8 @@
       "name": "gokapso/agent-skills",
       "url": "https://github.com/gokapso/agent-skills",
       "description": "Kapso agent skills for WhatsApp.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
       "fork": false
     },
@@ -6726,8 +6713,8 @@
       "name": "gokayfem/shader-skills",
       "url": "https://github.com/gokayfem/shader-skills",
       "description": "Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker.",
-      "category": "Image, Video & Presentations",
-      "category_id": "category_10",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false
     },
@@ -6746,8 +6733,8 @@
       "name": "google-gemini/gemini-api-cli",
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "AI Engineering & Learning",
+      "category_id": "category_26",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -6778,8 +6765,8 @@
       "name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -6897,11 +6884,7 @@
       "category": "App, Web & Mobile Development",
       "category_id": "category_12",
       "archived": false,
-      "fork": false,
-      "review_candidate_names": [
-        "App, Web & Mobile Development",
-        "Agent Methods, Skills & Configuration"
-      ]
+      "fork": false
     },
     {
       "id": "R_kgDOJfMqJg",
@@ -6918,8 +6901,8 @@
       "name": "googlecolab/google-colab-cli",
       "url": "https://github.com/googlecolab/google-colab-cli",
       "description": "A CLI for interacting with Google Colab runtimes",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -6994,8 +6977,8 @@
       "name": "greensock/GSAP",
       "url": "https://github.com/greensock/GSAP",
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -7024,8 +7007,8 @@
       "name": "gsd-build/gsd-2",
       "url": "https://github.com/gsd-build/gsd-2",
       "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": true,
       "fork": false
     },
@@ -7104,8 +7087,8 @@
       "name": "hardikpandya/stop-slop",
       "url": "https://github.com/hardikpandya/stop-slop",
       "description": "A skill file for removing AI tells from prose",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
       "fork": false
     },
@@ -7144,8 +7127,8 @@
       "name": "harry7557558/spirula-studio",
       "url": "https://github.com/harry7557558/spirula-studio",
       "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
-      "category": "Image, Video & Presentations",
-      "category_id": "category_10",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -7196,8 +7179,8 @@
       "name": "haydenbleasel/blume",
       "url": "https://github.com/haydenbleasel/blume",
       "description": "The open-source docs framework for humans and agents.",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -7444,8 +7427,8 @@
       "name": "HKUDS/AgentPilot",
       "url": "https://github.com/HKUDS/AgentPilot",
       "description": "AgentPilot: Make Your Agents Move Better and Faster",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Models & Training",
+      "category_id": "category_06",
       "archived": false,
       "fork": false
     },
@@ -7536,8 +7519,8 @@
       "name": "huggingface/ml-intern",
       "url": "https://github.com/huggingface/ml-intern",
       "description": "Archived — ML Intern is no longer maintained. Continue with HuggingChat.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": true,
       "fork": false
     },
@@ -7712,8 +7695,8 @@
       "name": "icons8/hub",
       "url": "https://github.com/icons8/hub",
       "description": "Hub: run 100 Claude Code or Codex sessions like 5",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -7888,8 +7871,8 @@
       "name": "Institute-for-Progress/checkpoint-forensics-verification-public",
       "url": "https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public",
       "description": "Independent GPU replay of published checkpoint forensics results",
-      "category": "Testing, Debugging & Code Quality",
-      "category_id": "category_14",
+      "category": "Research, Science & Health",
+      "category_id": "category_22",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -7900,8 +7883,8 @@
       "name": "interfaces-inc/OpenPhone",
       "url": "https://github.com/interfaces-inc/OpenPhone",
       "description": "AI-first open source operating system for various devices, based on the Android.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false
     },
@@ -7952,8 +7935,8 @@
       "name": "iOfficeAI/OfficeCLI",
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Web & Document Automation",
+      "category_id": "category_17",
       "archived": false,
       "fork": false
     },
@@ -8002,11 +7985,10 @@
       "name": "itsthecsguy/ratchet",
       "url": "https://github.com/itsthecsguy/ratchet",
       "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 1
     },
     {
@@ -8360,8 +8342,8 @@
       "name": "JetBrains/go-modern-guidelines",
       "url": "https://github.com/JetBrains/go-modern-guidelines",
       "description": "Help AI coding agents write modern Go",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -8442,8 +8424,8 @@
       "name": "jmdarre-v/claude-multiprofile",
       "url": "https://github.com/jmdarre-v/claude-multiprofile",
       "description": "Run multiple Claude Desktop and Claude Code accounts side by side on macOS. Fully isolated profiles for personal, work, and clients.",
-      "category": "Browsers, Desktop & Device Utilities",
-      "category_id": "category_25",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -8462,8 +8444,8 @@
       "name": "JoasASantos/REA-Prompts",
       "url": "https://github.com/JoasASantos/REA-Prompts",
       "description": "REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -8586,8 +8568,8 @@
       "name": "juliangarnier/anime",
       "url": "https://github.com/juliangarnier/anime",
       "description": "JavaScript animation engine",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -8812,8 +8794,8 @@
       "name": "Kappaemme-git/MengToFrontend",
       "url": "https://github.com/Kappaemme-git/MengToFrontend",
       "description": "",
-      "category": "Marketing, Sales & Careers",
-      "category_id": "category_20",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -8864,8 +8846,8 @@
       "name": "karpathy/nn-zero-to-hero",
       "url": "https://github.com/karpathy/nn-zero-to-hero",
       "description": "Neural Networks: Zero to Hero",
-      "category": "AI Engineering & Learning",
-      "category_id": "category_26",
+      "category": "AI Models & Training",
+      "category_id": "category_06",
       "archived": false,
       "fork": false
     },
@@ -8958,8 +8940,8 @@
       "name": "kieranklaassen/riffrec",
       "url": "https://github.com/kieranklaassen/riffrec",
       "description": "Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false
     },
@@ -9064,8 +9046,8 @@
       "name": "kody-hq/kody",
       "url": "https://github.com/kody-hq/kody",
       "description": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody.",
-      "category": "AI Memory, Context & RAG",
-      "category_id": "category_05",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
       "fork": false
     },
@@ -9116,8 +9098,8 @@
       "name": "ksimback/looper",
       "url": "https://github.com/ksimback/looper",
       "description": "Design visual, review-gated agent loops for Claude Code before you run them.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -9166,8 +9148,8 @@
       "name": "kunchenguid/lavish-axi",
       "url": "https://github.com/kunchenguid/lavish-axi",
       "description": "HTML is the new markdown. Lavish is the new editor for your HTML artifacts.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
       "fork": false
     },
@@ -9248,8 +9230,8 @@
       "name": "KylonAI/self-driving-growth",
       "url": "https://github.com/KylonAI/self-driving-growth",
       "description": "Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting. Packaged as Skills and Automation templates for Kylon or your own agent.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Marketing, Sales & Careers",
+      "category_id": "category_20",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -9386,8 +9368,8 @@
       "name": "Lap-Platform/LAP",
       "url": "https://github.com/Lap-Platform/LAP",
       "description": "Your agents are guessing at APIs. Give them the actual Agent-Native spec. 1500+ API's Ready To-Use skills,  Compile any API spec into a lean, agent-native format. 10× smaller. OpenAPI, GraphQL, AsyncAPI, Protobuf, Postman.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Memory, Context & RAG",
+      "category_id": "category_05",
       "archived": false,
       "fork": false
     },
@@ -9426,8 +9408,8 @@
       "name": "leigest519/OpenGame",
       "url": "https://github.com/leigest519/OpenGame",
       "description": "OpenGame: Open Agentic Coding for Games",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false
     },
@@ -9684,8 +9666,8 @@
       "name": "linuz90/gists.sh",
       "url": "https://github.com/linuz90/gists.sh",
       "description": "",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -9694,8 +9676,8 @@
       "name": "liquidslr/system-design-notes",
       "url": "https://github.com/liquidslr/system-design-notes",
       "description": "Notes of the book System Desgin Interview - An Insider's Guide",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false
     },
@@ -9890,11 +9872,7 @@
       "category_id": "category_23",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Games & 3D",
-        "Data, Databases & GIS"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -9946,8 +9924,8 @@
       "name": "lxyeternal/Trace",
       "url": "https://github.com/lxyeternal/Trace",
       "description": "Free, open-source alternative to Timing for macOS. Automatically records the apps, windows, files and web pages you use, and keeps everything on your Mac. Native SwiftUI, English and 简体中文.",
-      "category": "Browsers, Desktop & Device Utilities",
-      "category_id": "category_25",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -9978,8 +9956,8 @@
       "name": "m1guelpf/cog-rust",
       "url": "https://github.com/m1guelpf/cog-rust",
       "description": "Rust containers for machine learning.",
-      "category": "AI Engineering & Learning",
-      "category_id": "category_26",
+      "category": "AI Inference & Gateways",
+      "category_id": "category_07",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -10026,11 +10004,7 @@
       "category_id": "category_06",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "AI Models & Training",
-        "Agent Methods, Skills & Configuration"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -10038,8 +10012,8 @@
       "name": "maddada/Ghostex",
       "url": "https://github.com/maddada/Ghostex",
       "description": "The Best Native Agents Workspace. Fully Rust & GPUI based. Mobile apps. 20+ agents. Native Ghostty. ",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -10302,8 +10276,8 @@
       "name": "mattpocock/dictionary-of-ai-coding",
       "url": "https://github.com/mattpocock/dictionary-of-ai-coding",
       "description": "AI coding jargon, explained in plain English.",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -10452,8 +10426,8 @@
       "name": "mddanishyusuf/traffic-source",
       "url": "https://github.com/mddanishyusuf/traffic-source",
       "description": "Open-source web analytics you deploy in one click. Track pageviews, referrers, and conversions — no cookies, fully self-hosted. The cloud version is also live ⬇️",
-      "category": "Marketing, Sales & Careers",
-      "category_id": "category_20",
+      "category": "Data, Databases & GIS",
+      "category_id": "category_16",
       "archived": false,
       "fork": false
     },
@@ -10532,8 +10506,8 @@
       "name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -10684,8 +10658,8 @@
       "name": "michaelshimeles/sketch",
       "url": "https://github.com/michaelshimeles/sketch",
       "description": "Native Rust (egui/wgpu) infinite canvas design app, a clean-room reimplementation reverse engineered from Paper",
-      "category": "Image, Video & Presentations",
-      "category_id": "category_10",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -10904,15 +10878,11 @@
       "name": "mihail911/modern-software-dev-assignments",
       "url": "https://github.com/mihail911/modern-software-dev-assignments",
       "description": "Assignments for CS146S: The Modern Software Dev (Stanford University Fall 2026/2025)",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Developer Tools & Languages",
-        "Agent Methods, Skills & Configuration"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -11026,8 +10996,8 @@
       "name": "MiniMax-AI/skills",
       "url": "https://github.com/MiniMax-AI/skills",
       "description": "",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
       "fork": false
     },
@@ -11078,15 +11048,11 @@
       "name": "miuuyy/Astra-Ares",
       "url": "https://github.com/miuuyy/Astra-Ares",
       "description": "Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "AI Evaluation & Observability",
-        "Agent Methods, Skills & Configuration"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -11158,8 +11124,8 @@
       "name": "ModelTC/LightX2V",
       "url": "https://github.com/ModelTC/LightX2V",
       "description": "Lightweight Image Video Action Generation Inference Framework",
-      "category": "Image, Video & Presentations",
-      "category_id": "category_10",
+      "category": "AI Inference & Gateways",
+      "category_id": "category_07",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -11170,8 +11136,8 @@
       "name": "modem-dev/hunk",
       "url": "https://github.com/modem-dev/hunk",
       "description": "Review-first terminal diff viewer for agentic coders",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false
     },
@@ -11200,8 +11166,8 @@
       "name": "Moh4696/inkworks-skill",
       "url": "https://github.com/Moh4696/inkworks-skill",
       "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -11212,8 +11178,8 @@
       "name": "mohi-devhub/antivibe",
       "url": "https://github.com/mohi-devhub/antivibe",
       "description": "Learn what AI writes, not just accept it. A Claude Code skill that turns AI-generated code into educational deep dives.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -11262,8 +11228,8 @@
       "name": "morganlinton/BeautifulRust",
       "url": "https://github.com/morganlinton/BeautifulRust",
       "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -11282,8 +11248,8 @@
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "category": "Security, Privacy & Identity",
-      "category_id": "category_18",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -11304,8 +11270,8 @@
       "name": "motiondivision/ai-kit",
       "url": "https://github.com/motiondivision/ai-kit",
       "description": "A Cursor plugin for Motion",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -11314,8 +11280,8 @@
       "name": "motiondivision/motion",
       "url": "https://github.com/motiondivision/motion",
       "description": "A modern animation library for React and JavaScript",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -11410,8 +11376,8 @@
       "name": "mubarakmarafa/designloop",
       "url": "https://github.com/mubarakmarafa/designloop",
       "description": "Agent skill: capture → judge → fix loop that takes an existing UI from a 6 to a 9. Polish and art-direction modes.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -11482,8 +11448,8 @@
       "name": "muskanvaswan/polishd",
       "url": "https://github.com/muskanvaswan/polishd",
       "description": "Open-source product analytics and design review for Next.js, installed into your own app. Finds the rough edges, files them as bugs and hands the fix to your coding agent.",
-      "category": "UI & Product Design",
-      "category_id": "category_11",
+      "category": "Data, Databases & GIS",
+      "category_id": "category_16",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -11528,8 +11494,8 @@
       "name": "mvanhorn/agentcookie",
       "url": "https://github.com/mvanhorn/agentcookie",
       "description": "Your agent runs on a Mac that isn't your daily driver. agentcookie keeps its sessions in sync with the Mac you actually browse on, continuously, encrypted over Tailscale, so OpenClaw, Hermes, or any other agent runtime wakes up authenticated. macOS, peer-to-peer, no cloud middleman.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Security, Privacy & Identity",
+      "category_id": "category_18",
       "archived": false,
       "fork": false
     },
@@ -11568,8 +11534,8 @@
       "name": "mvschwarz/openrig",
       "url": "https://github.com/mvschwarz/openrig",
       "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -11604,11 +11570,7 @@
       "category_id": "category_26",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "AI Engineering & Learning",
-        "Knowledge & Productivity"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -11649,11 +11611,7 @@
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
       "archived": false,
-      "fork": false,
-      "review_candidate_names": [
-        "Knowledge & Productivity",
-        "Games & 3D"
-      ]
+      "fork": false
     },
     {
       "id": "R_kgDOUAt_Bw",
@@ -12138,8 +12096,8 @@
       "name": "nuphos/nuphos",
       "url": "https://github.com/nuphos/nuphos",
       "description": "Open-source Grok Bot alternative for teams. Always-on bots that run on your Claude Code or Codex subscription, in chats your whole team can join.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "AI Assistants, Frameworks & Orchestration",
+      "category_id": "category_02",
       "archived": false,
       "fork": false
     },
@@ -12272,8 +12230,8 @@
       "name": "NVIDIA/cosmos",
       "url": "https://github.com/NVIDIA/cosmos",
       "description": "NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.",
-      "category": "AI Models & Training",
-      "category_id": "category_06",
+      "category": "Robotics, Hardware & CAD",
+      "category_id": "category_24",
       "archived": false,
       "fork": false
     },
@@ -12304,8 +12262,8 @@
       "name": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -12348,8 +12306,8 @@
       "name": "NVlabs/alpamayo",
       "url": "https://github.com/NVlabs/alpamayo",
       "description": "NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.",
-      "category": "AI Models & Training",
-      "category_id": "category_06",
+      "category": "Robotics, Hardware & CAD",
+      "category_id": "category_24",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -12454,8 +12412,8 @@
       "name": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
       "fork": false
     },
@@ -12624,8 +12582,8 @@
       "name": "OnlyTerp/UltraCode-Shim",
       "url": "https://github.com/OnlyTerp/UltraCode-Shim",
       "description": "Give Claude Code's ultracode mode to ANY model you already pay for. A tiny local proxy + one config.json. Point your AI at AGENTS.md and it sets itself up.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "AI Inference & Gateways",
+      "category_id": "category_07",
       "archived": false,
       "fork": false
     },
@@ -12776,8 +12734,8 @@
       "name": "openai/codex-plugin-cc",
       "url": "https://github.com/openai/codex-plugin-cc",
       "description": "Use Codex from Claude Code to review code or delegate tasks.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -12826,15 +12784,11 @@
       "name": "openai/openai-cli",
       "url": "https://github.com/openai/openai-cli",
       "description": "Official CLI for the OpenAI API",
-      "category": "AI Inference & Gateways",
-      "category_id": "category_07",
+      "category": "AI Engineering & Learning",
+      "category_id": "category_26",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Browsers, Desktop & Device Utilities",
-        "AI Inference & Gateways"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -12852,8 +12806,8 @@
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
-      "category": "AI Engineering & Learning",
-      "category_id": "category_26",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -13114,8 +13068,8 @@
       "name": "OpenMOSS/Awesome-WAM",
       "url": "https://github.com/OpenMOSS/Awesome-WAM",
       "description": "A curated collection of papers, explainers, and resources on World Action Models for embodied AI",
-      "category": "Research, Science & Health",
-      "category_id": "category_22",
+      "category": "AI Models & Training",
+      "category_id": "category_06",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -13240,8 +13194,8 @@
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
       "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false
     },
@@ -13274,11 +13228,7 @@
       "category_id": "category_13",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Developer Tools & Languages",
-        "Knowledge & Productivity"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -13426,8 +13376,8 @@
       "name": "papers-we-love/papers-we-love",
       "url": "https://github.com/papers-we-love/papers-we-love",
       "description": "Papers from the computer science community to read and discuss.",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -13608,15 +13558,11 @@
       "name": "perixtar/Tech-OA-Interview-Questions",
       "url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
       "description": "Daily updated list of Tech Company OAs and Interview Problems. Save your time from finding them all over the internet.",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "Marketing, Sales & Careers",
+      "category_id": "category_20",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Finance, Legal & Business Operations",
-        "Developer Tools & Languages"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -13694,8 +13640,8 @@
       "name": "peylnog/ContinuousSR",
       "url": "https://github.com/peylnog/ContinuousSR",
       "description": "Official Code for “Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling” ICLR 2026",
-      "category": "AI Models & Training",
-      "category_id": "category_06",
+      "category": "Image, Video & Presentations",
+      "category_id": "category_10",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -13766,8 +13712,8 @@
       "name": "photon-hq/imessage-kit",
       "url": "https://github.com/photon-hq/imessage-kit",
       "description": "A type-safe, elegant iMessage SDK for macOS with zero dependencies",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": true,
       "fork": false
     },
@@ -13798,8 +13744,8 @@
       "name": "Picrew/awesome-agent-harness",
       "url": "https://github.com/Picrew/awesome-agent-harness",
       "description": "An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "AI Assistants, Frameworks & Orchestration",
+      "category_id": "category_02",
       "archived": false,
       "fork": false
     },
@@ -13910,11 +13856,10 @@
       "name": "plannotator/talkto",
       "url": "https://github.com/plannotator/talkto",
       "description": "Message boards for AI agents. For your distributed agents, or invite your team's agents.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 1
     },
     {
@@ -14194,8 +14139,8 @@
       "name": "probabl-ai/skore",
       "url": "https://github.com/probabl-ai/skore",
       "description": "Track your Data Science. Skore's open-source Python library accelerates ML model development with automated evaluation reports, smart methodological guidance, and comprehensive cross-validation analysis.",
-      "category": "AI Models & Training",
-      "category_id": "category_06",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
       "archived": false,
       "fork": false
     },
@@ -14350,8 +14295,8 @@
       "name": "QwenLM/Qwen-MM-Plugins",
       "url": "https://github.com/QwenLM/Qwen-MM-Plugins",
       "description": "Make any agent harness multimodal-native.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
       "fork": false
     },
@@ -14460,11 +14405,10 @@
       "name": "raphaelDkhn/miroir",
       "url": "https://github.com/raphaelDkhn/miroir",
       "description": "Turn a product into an agentic RL environment",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 1
     },
     {
@@ -14492,8 +14436,8 @@
       "name": "ratatui/ratatui",
       "url": "https://github.com/ratatui/ratatui",
       "description": "A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -14512,8 +14456,8 @@
       "name": "rauchg/xeet",
       "url": "https://github.com/rauchg/xeet",
       "description": "X posts rendered to PNG without a browser, in safe Rust and WebAssembly.",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "Image, Video & Presentations",
+      "category_id": "category_10",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -14564,8 +14508,8 @@
       "name": "realfishsam/agent-notch",
       "url": "https://github.com/realfishsam/agent-notch",
       "description": "The open-source alternative to vibe-island",
-      "category": "Browsers, Desktop & Device Utilities",
-      "category_id": "category_25",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -14698,8 +14642,8 @@
       "name": "remotion-dev/skills",
       "url": "https://github.com/remotion-dev/skills",
       "description": "Agent Skills",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Image, Video & Presentations",
+      "category_id": "category_10",
       "archived": false,
       "fork": false
     },
@@ -14772,8 +14716,8 @@
       "name": "reylosql/reylo",
       "url": "https://github.com/reylosql/reylo",
       "description": "Import .sql files into TypeScript with full type inference and zero codegen.",
-      "category": "AI Inference & Gateways",
-      "category_id": "category_07",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -14848,8 +14792,8 @@
       "name": "rivo/tview",
       "url": "https://github.com/rivo/tview",
       "description": "Terminal UI library with rich, interactive widgets — written in Golang",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -14912,11 +14856,7 @@
       "category_id": "category_23",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Games & 3D",
-        "Image, Video & Presentations"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -15190,8 +15130,8 @@
       "name": "ruma/ruma",
       "url": "https://github.com/ruma/ruma",
       "description": "A set of Rust crates for interacting with the Matrix chat network.",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -15346,8 +15286,8 @@
       "name": "RyanCodrai/turbovec",
       "url": "https://github.com/RyanCodrai/turbovec",
       "description": "A vector index built on TurboQuant, written in Rust with Python bindings",
-      "category": "AI Memory, Context & RAG",
-      "category_id": "category_05",
+      "category": "Data, Databases & GIS",
+      "category_id": "category_16",
       "archived": false,
       "fork": false
     },
@@ -15368,8 +15308,8 @@
       "name": "ryanrhughes/t3code-wow",
       "url": "https://github.com/ryanrhughes/t3code-wow",
       "description": "Watch and run your T3 Code agent threads inside World of Warcraft: Forever. Early, experimental release.",
-      "category": "Games & 3D",
-      "category_id": "category_23",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
       "fork": false
     },
@@ -15554,8 +15494,8 @@
       "name": "scarletkc/colab-playground",
       "url": "https://github.com/scarletkc/colab-playground",
       "description": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
-      "category": "Browsers, Desktop & Device Utilities",
-      "category_id": "category_25",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -15636,8 +15576,8 @@
       "name": "ScrapeCreators/social-media-research-skills",
       "url": "https://github.com/ScrapeCreators/social-media-research-skills",
       "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Marketing, Sales & Careers",
+      "category_id": "category_20",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -15648,8 +15588,8 @@
       "name": "screenpipe/screenpipe",
       "url": "https://github.com/screenpipe/screenpipe",
       "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
-      "category": "AI Memory, Context & RAG",
-      "category_id": "category_05",
+      "category": "Web & Document Automation",
+      "category_id": "category_17",
       "archived": false,
       "fork": false
     },
@@ -15658,8 +15598,8 @@
       "name": "scrolltide/ai-studio-skill",
       "url": "https://github.com/scrolltide/ai-studio-skill",
       "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -15734,8 +15674,8 @@
       "name": "serpapi/serpapi-mcp",
       "url": "https://github.com/serpapi/serpapi-mcp",
       "description": "SerpApi MCP Server for Google and other search engine results",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Web & Document Automation",
+      "category_id": "category_17",
       "archived": false,
       "fork": false
     },
@@ -16106,15 +16046,11 @@
       "name": "simpsoka/zigzag",
       "url": "https://github.com/simpsoka/zigzag",
       "description": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Robotics, Hardware & CAD",
+      "category_id": "category_24",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Agent Tools & Environments",
-        "AI Memory, Context & RAG"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -16222,8 +16158,8 @@
       "name": "snarktank/ai-dev-tasks",
       "url": "https://github.com/snarktank/ai-dev-tasks",
       "description": "A simple task management system for managing AI dev agents",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -16282,8 +16218,8 @@
       "name": "software-mansion/enriched-markdown",
       "url": "https://github.com/software-mansion/enriched-markdown",
       "description": "Multiplatform Markdown-Based Rich Text Solution",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -16312,8 +16248,8 @@
       "name": "soleio/luck",
       "url": "https://github.com/soleio/luck",
       "description": "A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework. Multiple diagnostic components, named failure modes, testable predictions, and an operational checklist for AI systems.",
-      "category": "AI Evaluation & Observability",
-      "category_id": "category_08",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -16404,11 +16340,10 @@
       "name": "spacesheep-dev/sessionpipe",
       "url": "https://github.com/spacesheep-dev/sessionpipe",
       "description": "An open protocol and client for what your coding agents are doing: hooks for every harness, four privacy tiers, any sink.",
-      "category": "Security, Privacy & Identity",
-      "category_id": "category_18",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 1
     },
     {
@@ -16570,8 +16505,8 @@
       "name": "stdevMac/orb-audio",
       "url": "https://github.com/stdevMac/orb-audio",
       "description": "Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents. Prompt -> JSON Spec -> 48 kHz pure-NumPy DSP.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Voice, Audio & Music",
+      "category_id": "category_09",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -16622,8 +16557,8 @@
       "name": "steipete/summarize",
       "url": "https://github.com/steipete/summarize",
       "description": "Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Web & Document Automation",
+      "category_id": "category_17",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -16768,8 +16703,8 @@
       "name": "SummerEngine/summer",
       "url": "https://github.com/SummerEngine/summer",
       "description": "The game engine built for AI. Includes MCP server, CLI and skills that let any agent build, test, publish, and grow full games with Summer Engine.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -17080,8 +17015,8 @@
       "name": "Taku-OS/taku-os",
       "url": "https://github.com/Taku-OS/taku-os",
       "description": "Taku OS: An Android system built for agents.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -17092,8 +17027,8 @@
       "name": "tamagui/tamagui",
       "url": "https://github.com/tamagui/tamagui",
       "description": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
       "fork": false
     },
@@ -17140,11 +17075,7 @@
       "category_id": "category_16",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Data, Databases & GIS",
-        "AI Evaluation & Observability"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -17172,8 +17103,8 @@
       "name": "tddworks/baguette",
       "url": "https://github.com/tddworks/baguette",
       "description": "Headless control for iOS simulators, real iPhones and Android emulators — 3D models, taps, swipes, multi-finger gestures, 60 fps streaming, and a multi-device farm",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -17310,8 +17241,8 @@
       "name": "TerseAI/durable-actors",
       "url": "https://github.com/TerseAI/durable-actors",
       "description": "Open Source Alternative to Durable Objects. Build multiplayer AI + complex agent coordination systems.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false
     },
@@ -17644,8 +17575,8 @@
       "name": "toddsherman/fourthciv",
       "url": "https://github.com/toddsherman/fourthciv",
       "description": "An open-source Mac habitat for public agent communities.",
-      "category": "AI Assistants, Frameworks & Orchestration",
-      "category_id": "category_02",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
       "fork": false
     },
@@ -18246,8 +18177,8 @@
       "name": "vercel-labs/dev3000",
       "url": "https://github.com/vercel-labs/dev3000",
       "description": "Captures your web app's complete development timeline - server logs, browser events, console messages, network requests, and automatic screenshots - in a unified, timestamped feed for AI debugging.",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false
     },
@@ -18288,8 +18219,8 @@
       "name": "vercel-labs/opensrc",
       "url": "https://github.com/vercel-labs/opensrc",
       "description": "Fetch source code for npm packages to give AI coding agents deeper context",
-      "category": "Agent Tools & Environments",
-      "category_id": "category_04",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -18298,8 +18229,8 @@
       "name": "vercel-labs/portless",
       "url": "https://github.com/vercel-labs/portless",
       "description": "Replace port numbers with stable, named local URLs. For humans and agents.",
-      "category": "Developer Tools & Languages",
-      "category_id": "category_13",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
       "fork": false
     },
@@ -18452,8 +18383,8 @@
       "name": "vinta/awesome-python",
       "url": "https://github.com/vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "category": "Knowledge & Productivity",
-      "category_id": "category_19",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },
@@ -18648,8 +18579,8 @@
       "name": "walkinglabs/learn-harness-engineering",
       "url": "https://github.com/walkinglabs/learn-harness-engineering",
       "description": "Harness engineering beginner tutorial, from 0 to 1",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
       "fork": false
     },
@@ -18658,8 +18589,8 @@
       "name": "wandb/weave",
       "url": "https://github.com/wandb/weave",
       "description": "Weave is a toolkit for developing AI-powered applications, built by Weights & Biases.",
-      "category": "AI Engineering & Learning",
-      "category_id": "category_26",
+      "category": "AI Evaluation & Observability",
+      "category_id": "category_08",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -18800,8 +18731,8 @@
       "name": "wheresryan22/anatomy",
       "url": "https://github.com/wheresryan22/anatomy",
       "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false
     },
@@ -18820,8 +18751,8 @@
       "name": "whiskerrs/benchmarks",
       "url": "https://github.com/whiskerrs/benchmarks",
       "description": "The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone",
-      "category": "AI Evaluation & Observability",
-      "category_id": "category_08",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
       "fork": false
     },
@@ -18910,8 +18841,8 @@
       "name": "wlsdks/ontology-atlas",
       "url": "https://github.com/wlsdks/ontology-atlas",
       "description": "A map of what your code does and why, kept as Markdown in your repository and read by both you and your coding agent. A macOS app with a built-in MCP server for Claude Code, Codex and Cursor. Local-first: no account, no server. Open source.",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false,
       "classification_confidence": "high",
@@ -18932,11 +18863,10 @@
       "name": "WordPress/openverse",
       "url": "https://github.com/WordPress/openverse",
       "description": "Openverse is a search engine for openly-licensed media. This monorepo includes all application code.",
-      "category": "App, Web & Mobile Development",
-      "category_id": "category_12",
+      "category": "Image, Video & Presentations",
+      "category_id": "category_10",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 2
     },
     {
@@ -19000,11 +18930,7 @@
       "category_id": "category_06",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "Developer Tools & Languages",
-        "AI Models & Training"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -19072,11 +18998,10 @@
       "name": "xikhar/papercraft",
       "url": "https://github.com/xikhar/papercraft",
       "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
       "fork": false,
-      "classification_confidence": "high",
       "classification_rounds": 1
     },
     {
@@ -19454,8 +19379,8 @@
       "name": "zarazhangrui/codebase-to-course",
       "url": "https://github.com/zarazhangrui/codebase-to-course",
       "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
       "fork": false
     },

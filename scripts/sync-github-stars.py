@@ -12,6 +12,7 @@ import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 
 API = 'https://api.github.com'
@@ -172,6 +173,28 @@ def validate_catalog(catalog: dict) -> None:
         seen_names.add(name)
 
 
+def refresh_catalog_metadata(catalog: dict, stars: list[dict]) -> None:
+    live = {repo['id']: repo for repo in stars}
+    names = [live.get(row['id'], row)['name'].casefold() for row in catalog['repositories']]
+    can_rename = len(names) == len(set(names))
+    fields = ('name', 'url', 'description', 'archived', 'fork') if can_rename else ('description', 'archived', 'fork')
+    for row in catalog['repositories']:
+        current = live.get(row['id'])
+        if current is None:
+            continue
+        changes = {key: current[key] for key in fields
+                   if row.get(key) != current[key]}
+        if not changes:
+            continue
+        audit = row.setdefault('metadata_refresh', {'previous': {}})
+        for key in changes:
+            audit['previous'].setdefault(key, row[key])
+        audit['date'] = date.today().isoformat()
+        row.update(changes)
+    catalog['repositories'].sort(key=lambda row: row['name'].casefold())
+    validate_catalog(catalog)
+
+
 def group_stars(stars: list[dict], catalog: dict) -> dict[str, list[dict]]:
     validate_catalog(catalog)
     by_id = {r['id']: r for r in catalog['repositories']}
@@ -254,7 +277,7 @@ def render_list(category: dict, repos: list[dict]) -> str:
     lines = [
         f"# {category['emoji']} {category['name']}", '', f"> {category['description']}", '',
         f'**{len(repos)} repositories.** [Browse all categories →](README.md)', '', GENERATED, '',
-        'Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).',
+        'Classified by primary use. [Structured catalog and evidence](catalog.json).',
         'A review flag marks uncertain evidence or category boundaries; every repository still has a category.',
     ]
     if category['id'] == UNSORTED_ID:
@@ -632,6 +655,7 @@ def main() -> int:
         if not token:
             parser.error('GH_TOKEN or GITHUB_TOKEN is required unless --offline is used')
         stars = fetch_stars(token, catalog['account'])
+        refresh_catalog_metadata(catalog, stars)
     export(
         stars,
         catalog,
@@ -639,6 +663,8 @@ def main() -> int:
         args.readme,
         unsorted_notes=load_unsorted_notes(args.output_dir / 'stars.json') or None,
     )
+    if not args.offline:
+        args.catalog.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return 0
 
 

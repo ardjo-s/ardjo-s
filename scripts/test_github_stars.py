@@ -31,13 +31,25 @@ class StarsTest(unittest.TestCase):
         self.assertNotIn(stars.UNSORTED_ID, groups)
 
     def test_original_sol_records_are_unchanged(self):
-        original = [r for r in self.catalog['repositories'] if 'classification_source' not in r]
+        baseline = copy.deepcopy(self.catalog)
+        for row in baseline['repositories']:
+            review = row.pop('classification_review', None)
+            if review:
+                self.assertEqual(review['category'], row['category'])
+                self.assertTrue(review['rationale'])
+                self.assertRegex(review['evidence_sha256'], r'^[0-9a-f]{64}$')
+                self.assertRegex(review['evidence_url'], r'^https://github\.com/[^/]+/[^/]+/blob/[0-9a-f]{40}/.+')
+                row.update(review['previous'])
+            metadata = row.pop('metadata_refresh', None)
+            if metadata:
+                row.update(metadata['previous'])
+        original = [r for r in baseline['repositories'] if 'classification_source' not in r]
         self.assertEqual(len(original), 1299)
         self.assertEqual(sum(r['review_required'] for r in original), 235)
         payload = json.dumps(sorted(original, key=lambda r: r['id']), ensure_ascii=False, sort_keys=True)
         self.assertEqual(hashlib.sha256(payload.encode()).hexdigest(), 'e5c74a1d4fd15843bbfae462e6da497a0fb7cba80fb3a7591aa2e5bbd7efc1ab')
         additions_2026_11_05 = [
-            r for r in self.catalog['repositories']
+            r for r in baseline['repositories']
             if r.get('evidence_read_at') == '2026-11-05'
         ]
         self.assertEqual(len(additions_2026_11_05), 56)
@@ -55,7 +67,7 @@ class StarsTest(unittest.TestCase):
                 self.assertTrue(resolution['previous_reason'])
         self.assertEqual(sum('review_resolution' in r for r in additions_2026_11_05), 4)
         additions_2026_11_14 = [
-            r for r in self.catalog['repositories']
+            r for r in baseline['repositories']
             if r.get('classification_source') == 'https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551'
         ]
         self.assertEqual(len(additions_2026_11_14), 79)
@@ -72,7 +84,7 @@ class StarsTest(unittest.TestCase):
             self.assertEqual(repo['url'], f"https://github.com/{repo['name']}")
             self.assertIn('classification_source', repo)
         live_unsorted = [
-            r for r in self.catalog['repositories']
+            r for r in baseline['repositories']
             if r.get('classification_source') == 'https://github.com/ardjo-s/ardjo-s/actions/runs/43636181890'
         ]
         self.assertEqual(len(live_unsorted), 6)
@@ -104,7 +116,7 @@ class StarsTest(unittest.TestCase):
             self.assertEqual(repo['url'], f"https://github.com/{repo['name']}")
             self.assertEqual(repo['evidence_read_at'], '2026-11-14')
         additions_2026_11_15 = [
-            r for r in self.catalog['repositories']
+            r for r in baseline['repositories']
             if r.get('classification_source') == 'human:2026-11-15'
         ]
         self.assertEqual(len(additions_2026_11_15), 102)
@@ -167,7 +179,7 @@ class StarsTest(unittest.TestCase):
                 'review_required': False,
             },
         }
-        by_all = {r['name']: r for r in self.catalog['repositories']}
+        by_all = {r['name']: r for r in baseline['repositories']}
         for name, expected in published_loop.items():
             repo = by_all[name]
             for key, value in expected.items():
@@ -177,6 +189,55 @@ class StarsTest(unittest.TestCase):
                 self.assertTrue(repo.get('review_candidates'), name)
             else:
                 self.assertFalse(repo.get('review_candidates'), name)
+
+    def test_live_metadata_refresh_preserves_classification_and_original_evidence(self):
+        catalog = copy.deepcopy(self.catalog)
+        row = catalog['repositories'][0]
+        baseline = copy.deepcopy(row)
+        live = {key: row[key] for key in ('id', 'name', 'url', 'description', 'archived', 'fork')}
+        live.update(name='new-owner/renamed-repo', url='https://github.com/new-owner/renamed-repo',
+                    description='Current purpose', archived=not row['archived'])
+        stars.refresh_catalog_metadata(catalog, [live])
+        for key in ('category', 'evidence_quote', 'evidence_status'):
+            self.assertEqual(row[key], baseline[key])
+        for key in ('name', 'url', 'description', 'archived'):
+            self.assertEqual(row[key], live[key])
+        first = copy.deepcopy(catalog)
+        stars.refresh_catalog_metadata(catalog, [live])
+        self.assertEqual(catalog, first)
+        restored = copy.deepcopy(row)
+        previous = restored.pop('metadata_refresh')['previous']
+        restored.update(previous)
+        expected = copy.deepcopy(baseline)
+        old_refresh = expected.pop('metadata_refresh', None)
+        if old_refresh:
+            expected.update(old_refresh['previous'])
+        self.assertEqual(restored, expected)
+
+    def test_review_evidence_survives_a_later_rename(self):
+        catalog = copy.deepcopy(self.catalog)
+        row = next(row for row in catalog['repositories'] if row.get('classification_review'))
+        evidence = copy.deepcopy(row['classification_review'])
+        live = {key: row[key] for key in ('id', 'name', 'url', 'description', 'archived', 'fork')}
+        live.update(name='future-owner/reviewed', url='https://github.com/future-owner/reviewed')
+        stars.refresh_catalog_metadata(catalog, [live])
+        self.assertEqual(row['classification_review'], evidence)
+        self.catalog = catalog
+        self.test_original_sol_records_are_unchanged()
+
+    def test_historical_name_reuse_does_not_block_current_export(self):
+        catalog = copy.deepcopy(self.catalog)
+        row, historical = catalog['repositories'][:2]
+        old_name, category = row['name'], row['category']
+        live = {key: row[key] for key in ('id', 'name', 'url', 'description', 'archived', 'fork')}
+        live.update(name=historical['name'], url=historical['url'], description='Current public description')
+        stars.refresh_catalog_metadata(catalog, [live])
+        self.assertEqual(row['name'], old_name)
+        self.assertEqual(row['description'], live['description'])
+        grouped = stars.group_stars([live], catalog)
+        self.assertEqual(grouped[category][0]['id'], row['id'])
+        self.assertEqual(grouped[category][0]['name'], historical['name'])
+        self.assertEqual(len(catalog['repositories']), len(self.catalog['repositories']))
 
     def test_renamed_repository_keeps_reviewed_category(self):
         repo = copy.deepcopy(self.catalog['repositories'][0])

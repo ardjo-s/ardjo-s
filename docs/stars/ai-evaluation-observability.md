@@ -2,11 +2,11 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**48 repositories.** [Browse all categories →](README.md)
+**52 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -25,6 +25,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Understand Your Agents.
 - [Entelligence-AI/agentplay](https://github.com/Entelligence-AI/agentplay): Replay your coding agent sessions as a map and a timeline.
 - [evidentlyai/evidently](https://github.com/evidentlyai/evidently): Evidently is ​​an open-source ML and LLM observability framework.
+- [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io): Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.
 - [garrytan/g-harness-evals](https://github.com/garrytan/g-harness-evals): Open source harness evals: which agent harness does tasks the best, for the least cost?.
 - [garrytan/gbrain-evals](https://github.com/garrytan/gbrain-evals): Starred repository.
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn): Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task.
@@ -36,17 +37,20 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [llm-as-a-verifier/llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier): LLM-as-a-Verifier is a general-purpose framework that provides fine-grained feedback for any agent without requiring additional training.
 - [microsoft/waza](https://github.com/microsoft/waza): CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.
 - [NVIDIA-NeMo/nemo-helix](https://github.com/NVIDIA-NeMo/nemo-helix): NeMo Helix: Make the agents you ship faster, more accurate, and safer.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.
 - [open-telemetry/semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai): Starred repository.
+- [probabl-ai/skore](https://github.com/probabl-ai/skore): Track your Data Science.
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo): Test your prompts, agents, and RAGs.
 - [raindrop-ai/workshop](https://github.com/raindrop-ai/workshop): Give your coding agent the power to write and run agent evals.
+- [raphaelDkhn/miroir](https://github.com/raphaelDkhn/miroir): Turn a product into an agentic RL environment.
 - [robinebers/openusage](https://github.com/robinebers/openusage): Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing.
 - [RubricLab/tokenmaxx](https://github.com/RubricLab/tokenmaxx): A local proxy that aggregates usage across your Codex and Claude Code accounts — with live token-throughput analytics.
 - [Scale3-Labs/langtrace](https://github.com/Scale3-Labs/langtrace): Langtrace 🔍 is an open-source,  Open Telemetry based end-to-end observability tool for LLM applications, providing real-time tracing, evaluations and metrics for popular LLMs, LLM frameworks, vectorDBs and more.
 - [sculptdotfun/viberank](https://github.com/sculptdotfun/viberank): 🏆 The AI coding usage leaderboard — Claude Code, Codex, Gemini CLI &amp; more.
 - [sivchari/ccowl](https://github.com/sivchari/ccowl): A cross-platform status bar application that monitors Claude Code usage in real-time.
 - [sodiumsun/agenttrail](https://github.com/sodiumsun/agenttrail): Local observability for AI coding agents.
-- [soleio/luck](https://github.com/soleio/luck) · review needed: A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework.
 - [soulduse/ai-token-monitor](https://github.com/soulduse/ai-token-monitor): macOS menu bar app for tracking Claude Code token usage and costs.
+- [spacesheep-dev/sessionpipe](https://github.com/spacesheep-dev/sessionpipe): An open protocol and client for what your coding agents are doing: hooks for every harness, four privacy tiers, any sink.
 - [steipete/CodexBar](https://github.com/steipete/CodexBar): Show usage stats for OpenAI Codex and Claude Code, without having to login.
 - [stevibe/BenchLocal](https://github.com/stevibe/BenchLocal): Test LLMs on real tasks.
 - [sylearn/AIUsage](https://github.com/sylearn/AIUsage): One dashboard to manage all your AI subscriptions — track quotas, costs, accounts, Claude Code proxy, and Codex proxy in one place.
@@ -57,5 +61,5 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Vela3202019/wisen](https://github.com/Vela3202019/wisen): Your coding agents repeat mistakes you already corrected.
 - [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas): Supercharge Your LLM Application Evaluations 🚀.
 - [vinzdg/codenotch](https://github.com/vinzdg/codenotch): A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a screen edge.
-- [whiskerrs/benchmarks](https://github.com/whiskerrs/benchmarks): The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone.
+- [wandb/weave](https://github.com/wandb/weave): Weave is a toolkit for developing AI-powered applications, built by Weights &amp; Biases.
 - [xiufengsun/TokenTracker](https://github.com/xiufengsun/TokenTracker): Local-first AI token usage &amp; cost tracker for 31 coding tools incl.

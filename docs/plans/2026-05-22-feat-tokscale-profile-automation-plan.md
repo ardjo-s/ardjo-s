@@ -7,6 +7,8 @@ type: feat
 
 # Tokscale profile README automation
 
+Historical completed plan. The launchd setup and URL cache-busting design below have been superseded. Follow [the current Tokscale guide](../../scripts/README-tokscale.md) for usage collection and tracked SVG publication.
+
 ## Problem
 
 Profile README should show a full-width Tokscale 3D embed that stays current (daily) with light/dark variants. Bio text stays in GitHub Settings only. Sync must be reliable on macOS without burning Codex tokens.

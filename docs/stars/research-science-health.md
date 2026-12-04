@@ -2,11 +2,11 @@
 
 > Research, source discovery, science, health and fitness.
 
-**22 repositories.** [Browse all categories →](README.md)
+**24 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
@@ -15,21 +15,23 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures): math drop, curated by myself and 6.2-astra.
 - [adidshaft/atria](https://github.com/adidshaft/atria): Open-source, local-first iOS companion for compatible WHOOP straps.
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Fully autonomous &amp; self-evolving research from idea to paper.
+- [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity): Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization.
 - [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr): Self-hosted fitness tracker.
 - [celltype/celltype-agent](https://github.com/celltype/celltype-agent): Starred repository.
 - [charles-postiaux/caffeine-day](https://github.com/charles-postiaux/caffeine-day): How much caffeine is still in you at bedtime.
 - [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman): The open source AI research agent.
 - [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym): Open-source gym &amp; body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK.
+- [facebookresearch/tribev2](https://github.com/facebookresearch/tribev2): This repository contains the code to train and evaluate TRIBE v2, a multimodal model for brain response prediction.
 - [google-deepmind/alphafold3](https://github.com/google-deepmind/alphafold3): AlphaFold 3 inference pipeline.
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra): PaperOrchestra is a multi-agent framework for automated AI research paper writing.
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills): Academic Research Skills for Claude Code: research → write → review → revise → finalize.
+- [Institute-for-Progress/checkpoint-forensics-verification-public](https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public): Independent GPU replay of published checkpoint forensics results.
 - [InterfazeAI/deep-research](https://github.com/InterfazeAI/deep-research): An OpenSource Deep Research library with reasoning.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): Turn any AI agent into an AI Scientist.
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · archived: Starred repository.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
-- [OpenMOSS/Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM): A curated collection of papers, explainers, and resources on World Action Models for embodied AI.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.

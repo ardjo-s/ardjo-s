@@ -2,19 +2,19 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**44 repositories.** [Browse all categories →](README.md)
+**52 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
-Classified by primary use with Sol. [Structured catalog and evidence](catalog.json).
+Classified by primary use. [Structured catalog and evidence](catalog.json).
 A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
 
-- [ai-infra-curriculum/ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) · review needed: AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience).
+- [ai-infra-curriculum/ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning): AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience).
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy): Infrastructure as Effects.
 - [alchemy-run/alchemy-async](https://github.com/alchemy-run/alchemy-async): Infrastructure as TypeScript.
-- [alchemy-run/distilled](https://github.com/alchemy-run/distilled) · review needed: Effect-native SDKs for cloud providers.
+- [alchemy-run/distilled](https://github.com/alchemy-run/distilled): Effect-native SDKs for cloud providers.
 - [apple/container](https://github.com/apple/container): A tool for creating and running Linux containers using lightweight virtual machines on a Mac.
 - [AshishKumar4/armada](https://github.com/AshishKumar4/armada): Fast, mappable compute on Cloudflare Containers.
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources): Learn System Design concepts and prepare for interviews using free resources.
@@ -27,17 +27,21 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [devopness/devopness](https://github.com/devopness/devopness): Devopness: AI DevOps on your cloud.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems.
 - [googleapis/release-please](https://github.com/googleapis/release-please): generate release PRs based on the conventionalcommits.org spec.
+- [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli): A CLI for interacting with Google Colab runtimes.
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.
+- [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
+- [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
 - [MapleTechLabs/maple](https://github.com/MapleTechLabs/maple): OpenTelemetry observability platform.
 - [Melvynx/portly](https://github.com/Melvynx/portly): One native macOS supervisor for every local development server.
-- [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) · review needed: Monoscope lets you ingest and explore your logs, traces and metrics.
+- [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope): Monoscope lets you ingest and explore your logs, traces and metrics.
 - [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server): Starred repository.
 - [oblien/openship](https://github.com/oblien/openship): Self-hosted deployment platform.
-- [omacom/omarchy](https://github.com/omacom/omarchy) · review needed: Beautiful, Modern &amp; Opinionated Linux.
-- [omacom/try-omarchy](https://github.com/omacom/try-omarchy) · review needed: Run Omarchy on MacOS without any setup.
-- [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk) · review needed: Add, verify, monitor, and remove customer domains with one TypeScript API.
+- [omacom/omarchy](https://github.com/omacom/omarchy): Beautiful, Modern &amp; Opinionated Linux.
+- [omacom/try-omarchy](https://github.com/omacom/try-omarchy): Run Omarchy on MacOS without any setup.
+- [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
+- [Osmantic/ODS](https://github.com/Osmantic/ODS): ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Smart routing for mixing self-hosted and hosted Github runners, without code changes.
@@ -45,13 +49,17 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust.
 - [Ryoku-dev/ryoku](https://github.com/Ryoku-dev/ryoku): Opinionated premium Arch workstation for powerful desktops and laptops.
+- [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
 - [tailscale/tailcat](https://github.com/tailscale/tailcat): like netcat, but over Tailscale's data plane, without Tailscale's control plane.
-- [telemt/telemt](https://github.com/telemt/telemt) · review needed: MTProxy for Telegram on Rust + Tokio.
+- [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os): Taku OS: An Android system built for agents.
+- [telemt/telemt](https://github.com/telemt/telemt): MTProxy for Telegram on Rust + Tokio.
 - [temporalio/temporal](https://github.com/temporalio/temporal): Temporal service.
+- [TerseAI/durable-actors](https://github.com/TerseAI/durable-actors): Open Source Alternative to Durable Objects.
 - [torvalds/linux](https://github.com/torvalds/linux): Linux kernel source tree.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre): The open-source agent for CI/CD reliability.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
+- [vercel-labs/portless](https://github.com/vercel-labs/portless): Replace port numbers with stable, named local URLs.
 - [wieandteduard/port-menu](https://github.com/wieandteduard/port-menu): A tiny macOS menu bar app that tracks your dev servers across projects.
 - [workersio/breakscale](https://github.com/workersio/breakscale): Build a system, load it until it breaks, and watch why.
