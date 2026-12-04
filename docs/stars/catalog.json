@@ -7567,6 +7567,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVxeUWQ",
+      "name": "cleverlang/cleverlang",
+      "url": "https://github.com/cleverlang/cleverlang",
+      "description": "The fast systems programming language with formal verification built-in",
+      "category": "category_13",
+      "purpose": "The fast systems programming language with formal verification built-in",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The fast systems programming language with formal verification built-in",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/cleverlang/cleverlang",
+      "evidence_read_at": "2026-12-04",
+      "classification_source": "jev:2026-12-04",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyMTI2MTMwNDk=",
       "name": "cli/cli",
       "url": "https://github.com/cli/cli",
@@ -44948,6 +44967,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWFFkxw",
+      "name": "willdphan/willphan-skills",
+      "url": "https://github.com/willdphan/willphan-skills",
+      "description": "Agent skills for making and showing interface work.",
+      "category": "category_03",
+      "purpose": "Agent skills for making and showing interface work",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skills for making and showing interface work.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/willdphan/willphan-skills",
+      "evidence_read_at": "2026-12-04",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47397509260",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORPwFwQ",

@@ -19,7 +19,7 @@
       "id": "category_03",
       "name": "Agent Methods, Skills & Configuration",
       "slug": "agent-methods-skills-configuration",
-      "count": 121
+      "count": 122
     },
     {
       "id": "category_04",
@@ -91,7 +91,7 @@
       "id": "category_13",
       "name": "Developer Tools & Languages",
       "slug": "developer-tools-languages",
-      "count": 103
+      "count": 104
     },
     {
       "id": "category_14",
@@ -158,12 +158,6 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 47
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 2
     }
   ],
   "repositories": [
@@ -3274,10 +3268,12 @@
       "name": "cleverlang/cleverlang",
       "url": "https://github.com/cleverlang/cleverlang",
       "description": "The fast systems programming language with formal verification built-in",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyMTI2MTMwNDk=",
@@ -18837,10 +18833,12 @@
       "name": "willdphan/willphan-skills",
       "url": "https://github.com/willdphan/willphan-skills",
       "description": "Agent skills for making and showing interface work.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDORPwFwQ",
