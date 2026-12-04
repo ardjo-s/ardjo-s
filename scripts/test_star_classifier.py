@@ -176,6 +176,15 @@ class StarClassifierTest(unittest.TestCase):
                 self.assertNotIn(banned, rule_reasons, msg=f'{name} rule reason leaked {banned!r}: {top_reasons}')
         self.assertEqual(misses, [], msg=f'quality fixture misses: {misses}')
 
+    def test_hyphenating_two_words_does_not_change_their_weight(self):
+        for phrase in ('community contributed', 'printing press'):
+            with self.subTest(phrase=phrase):
+                spaced = f'{phrase} and {phrase} catalog'
+                self.assertCountEqual(
+                    classify.tokens(spaced.replace(phrase, phrase.replace(' ', '-'))),
+                    classify.tokens(spaced),
+                )
+
     def test_hyphenated_awesome_needles_match_underscore_tokens(self):
         remote = self.quality_features['lukasz-madon/awesome-remote-job']
         title = classify.title_token_set('lukasz-madon/awesome-remote-job', remote)
