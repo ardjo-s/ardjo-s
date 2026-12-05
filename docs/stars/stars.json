@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1898,
+  "repository_count": 1900,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 2
     }
   ],
   "repositories": [
@@ -9502,6 +9508,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWGGshg",
+      "name": "Learnmore-smart/software-craft-glossary",
+      "url": "https://github.com/Learnmore-smart/software-craft-glossary",
+      "description": "A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOPNfo9w",
       "name": "legions-developer/evilcharts",
       "url": "https://github.com/legions-developer/evilcharts",
@@ -16677,6 +16693,16 @@
       "description": "https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/",
       "category": "AI Memory, Context & RAG",
       "category_id": "category_05",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxMjM3MjcxMTY=",
+      "name": "stateright/stateright",
+      "url": "https://github.com/stateright/stateright",
+      "description": "A model checker for implementing distributed systems.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
