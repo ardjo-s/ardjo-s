@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**122 repositories.** [Browse all categories →](README.md)
+**124 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -70,6 +70,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [harryvondiesel-web/5-persona-advisory-board](https://github.com/harryvondiesel-web/5-persona-advisory-board): A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.
 - [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code): A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation).
 - [huggingface/skills](https://github.com/huggingface/skills): Give your agents the power of the Hugging Face ecosystem.
+- [ibelick/skills](https://github.com/ibelick/skills): Making things with agents.
 - [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill): Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate.
 - [janestreet/agent_skills](https://github.com/janestreet/agent_skills): Agent skills.
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): Clone any website with one command using AI coding agents.
@@ -117,6 +118,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [soleio/luck](https://github.com/soleio/luck): A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework.
 - [spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins): Starred repository.
 - [standardagents/spec](https://github.com/standardagents/spec): Standard Agent Specification — an open-source standard for creating portable, composable, domain-specific agents.
+- [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill): Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack): The agent skills I use every day.
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli): Make Every Team AI Native.
 - [thirdlayerinc/autoagent](https://github.com/thirdlayerinc/autoagent): autonomous harness engineering.

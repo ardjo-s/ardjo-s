@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**47 repositories.** [Browse all categories →](README.md)
+**49 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
 - [ggaabe/vibe-controller](https://github.com/ggaabe/vibe-controller): Use an Xbox controller as a customizable macOS desktop input device.
 - [govijr/fix-storage](https://github.com/govijr/fix-storage): A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.
+- [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet): Comfortably monitor your network traffic 🕵️‍♂️.
 - [heyderekj/binky](https://github.com/heyderekj/binky): Binky sorts your files.
 - [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland): Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
 - [ianyh/Amethyst](https://github.com/ianyh/Amethyst): Automatic tiling window manager for macOS à la xmonad.
@@ -53,6 +54,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw): The open source menu bar manager.
 - [tobi/disktree](https://github.com/tobi/disktree): A treemap for finding and removing what fills your disk, for Omarchy.
+- [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein): Tiny, Performant &amp; 100% Native client for Discord made in Rust.
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils): Free and open-source macOS menu bar toolkit.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip): HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only.
 - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab): Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion.

@@ -11267,6 +11267,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVbVabw",
+      "name": "Drums-Labs/drumsd",
+      "url": "https://github.com/Drums-Labs/drumsd",
+      "description": "Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL",
+      "category": "category_04",
+      "purpose": "Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Drums-Labs/drumsd",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVUjxEg",
       "name": "ds-spec/detent-ui",
       "url": "https://github.com/ds-spec/detent-ui",
@@ -12381,6 +12400,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWE4KyQ",
+      "name": "ericflo/webgpu-virtual-mesh",
+      "url": "https://github.com/ericflo/webgpu-virtual-mesh",
+      "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "category": "category_23",
+      "purpose": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ericflo/webgpu-virtual-mesh",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOLYZHzg",
@@ -15995,6 +16033,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOIp7dzQ",
+      "name": "google/comprehensive-rust",
+      "url": "https://github.com/google/comprehensive-rust",
+      "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
+      "category": "category_13",
+      "purpose": "This is the Rust course used by the Android team at Google",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/google/comprehensive-rust",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUZMgZg",
       "name": "google/elephant-goldfish-model",
       "url": "https://github.com/google/elephant-goldfish-model",
@@ -16603,6 +16660,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOHvz5Qw",
+      "name": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "category": "category_25",
+      "purpose": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/GyulyVGC/sniffnet",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSBUdsQ",
@@ -17246,6 +17322,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOV269WA",
+      "name": "heyadam/tango",
+      "url": "https://github.com/heyadam/tango",
+      "description": "A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer",
+      "category": "category_11",
+      "purpose": "A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/heyadam/tango",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOP8Ud_w",
@@ -18016,6 +18111,25 @@
       "classification_source": "jev:2026-11-15"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyMzUwMDg2NQ==",
+      "name": "hyperium/hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
+      "category": "category_12",
+      "purpose": "An HTTP library for Rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An HTTP library for Rust",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/hyperium/hyper",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOK5QfTg",
       "name": "hyperknot/openfreemap",
       "url": "https://github.com/hyperknot/openfreemap",
@@ -18141,6 +18255,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWBHA9g",
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "description": "Making things with agents.",
+      "category": "category_03",
+      "purpose": "Making things with agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Making things with agents.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ibelick/skills",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47549145924",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQ1ld0A",
@@ -30280,6 +30413,25 @@
       }
     },
     {
+      "id": "R_kgDOWDaUMw",
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "category": "category_04",
+      "purpose": "MCP Filesystem Tools",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "MCP Filesystem Tools",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openai/mcpfs",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOGidpw",
       "name": "openai/openai-agents-python",
       "url": "https://github.com/openai/openai-agents-python",
@@ -40500,6 +40652,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV2KKwQ",
+      "name": "sybil-solutions/skill-distill",
+      "url": "https://github.com/sybil-solutions/skill-distill",
+      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "category": "category_03",
+      "purpose": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sybil-solutions/skill-distill",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOR_nWbg",
       "name": "sylearn/AIUsage",
       "url": "https://github.com/sylearn/AIUsage",
@@ -40969,6 +41140,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxOTY3MDE2MTk=",
+      "name": "tauri-apps/tauri",
+      "url": "https://github.com/tauri-apps/tauri",
+      "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+      "category": "category_12",
+      "purpose": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/tauri-apps/tauri",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDONjF_4A",
@@ -43950,6 +44140,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOUUDEfQ",
+      "name": "ViceVerse-cz/Serein",
+      "url": "https://github.com/ViceVerse-cz/Serein",
+      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
+      "category": "category_25",
+      "purpose": "Tiny, Performant & 100% Native client for Discord made in Rust",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Serein A lightweight, native Discord desktop client written in Rust, powered by egui and wgpu.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ViceVerse-cz/Serein/blob/main/README.md",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORYkBQg",
       "name": "video-db/call.md",
       "url": "https://github.com/video-db/call.md",
@@ -44738,6 +44949,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVom8mg",
+      "name": "weavon/weavon",
+      "url": "https://github.com/weavon/weavon",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "category": "category_17",
+      "purpose": "Drop-in Pandoc 3.13 replacement in safe Rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/weavon/weavon",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORlpVZA",

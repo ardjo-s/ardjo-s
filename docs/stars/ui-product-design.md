@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**195 repositories.** [Browse all categories →](README.md)
+**196 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -83,6 +83,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [greensock/GSAP](https://github.com/greensock/GSAP): GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.
 - [harshjdhv/componentry](https://github.com/harshjdhv/componentry): Animated, production-ready UI components.
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui): 🚀 Beautiful, fast and modern React UI library.
+- [heyadam/tango](https://github.com/heyadam/tango): A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer.
 - [heyfabrika/styleui](https://github.com/heyfabrika/styleui): Starred repository.
 - [hunvreus/basecoat](https://github.com/hunvreus/basecoat): A components library built with Tailwind CSS that works with any web stack.
 - [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Skills for Design Engineers.

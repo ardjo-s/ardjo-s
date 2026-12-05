@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**87 repositories.** [Browse all categories →](README.md)
+**89 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -43,6 +43,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [gokapso/agent-skills](https://github.com/gokapso/agent-skills): Kapso agent skills for WhatsApp.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src): Keep your coding agent up to date with the latest web best practices.
 - [hunvreus/pagescms](https://github.com/hunvreus/pagescms): Give your team an editor for the content and media you already have in Git.
+- [hyperium/hyper](https://github.com/hyperium/hyper): An HTTP library for Rust.
 - [InsForge/InsForge](https://github.com/InsForge/InsForge): The all-in-one, open-source backend platform for agentic coding.
 - [instantdb/instant](https://github.com/instantdb/instant): Instant is the best backend for AI-coded apps.
 - [ion-design/ditto.site](https://github.com/ion-design/ditto.site): Starred repository.
@@ -85,6 +86,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [supabase/supabase](https://github.com/supabase/supabase): The Postgres development platform.
 - [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app): The best way to start a full-stack, typesafe Next.js app.
 - [TanStack/redact](https://github.com/TanStack/redact): An alternative logical projection of React with 100% API compliancy but simpler implementation resulting in smaller bundle size and better performance.
+- [tauri-apps/tauri](https://github.com/tauri-apps/tauri): Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
 - [thesysdev/openui](https://github.com/thesysdev/openui): The Open Standard for Generative UI.
 - [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic): First class CMS experience, TypeScript API, Markdown &amp; YAML/JSON based, no DB.
 - [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat): A batteries-included framework for building web apps.

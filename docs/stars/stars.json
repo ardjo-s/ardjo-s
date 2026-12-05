@@ -19,13 +19,13 @@
       "id": "category_03",
       "name": "Agent Methods, Skills & Configuration",
       "slug": "agent-methods-skills-configuration",
-      "count": 122
+      "count": 124
     },
     {
       "id": "category_04",
       "name": "Agent Tools & Environments",
       "slug": "agent-tools-environments",
-      "count": 82
+      "count": 84
     },
     {
       "id": "category_05",
@@ -73,25 +73,25 @@
       "id": "category_11",
       "name": "UI & Product Design",
       "slug": "ui-product-design",
-      "count": 195
+      "count": 196
     },
     {
       "id": "category_23",
       "name": "Games & 3D",
       "slug": "games-3d",
-      "count": 144
+      "count": 145
     },
     {
       "id": "category_12",
       "name": "App, Web & Mobile Development",
       "slug": "app-web-mobile-development",
-      "count": 87
+      "count": 89
     },
     {
       "id": "category_13",
       "name": "Developer Tools & Languages",
       "slug": "developer-tools-languages",
-      "count": 105
+      "count": 106
     },
     {
       "id": "category_14",
@@ -115,7 +115,7 @@
       "id": "category_17",
       "name": "Web & Document Automation",
       "slug": "web-document-automation",
-      "count": 30
+      "count": 31
     },
     {
       "id": "category_18",
@@ -157,13 +157,7 @@
       "id": "category_25",
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
-      "count": 47
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 12
+      "count": 49
     }
   ],
   "repositories": [
@@ -4850,10 +4844,12 @@
       "name": "Drums-Labs/drumsd",
       "url": "https://github.com/Drums-Labs/drumsd",
       "description": "Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOVUjxEg",
@@ -5342,10 +5338,12 @@
       "name": "ericflo/webgpu-virtual-mesh",
       "url": "https://github.com/ericflo/webgpu-virtual-mesh",
       "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOLYZHzg",
@@ -6857,10 +6855,12 @@
       "name": "google/comprehensive-rust",
       "url": "https://github.com/google/comprehensive-rust",
       "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOUZMgZg",
@@ -7095,10 +7095,12 @@
       "name": "GyulyVGC/sniffnet",
       "url": "https://github.com/GyulyVGC/sniffnet",
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Browsers, Desktop & Device Utilities",
+      "category_id": "category_25",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOSBUdsQ",
@@ -7361,10 +7363,12 @@
       "name": "heyadam/tango",
       "url": "https://github.com/heyadam/tango",
       "description": "A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOP8Ud_w",
@@ -7711,10 +7715,12 @@
       "name": "hyperium/hyper",
       "url": "https://github.com/hyperium/hyper",
       "description": "An HTTP library for Rust",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOK5QfTg",
@@ -7773,10 +7779,12 @@
       "name": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
       "description": "Making things with agents.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOQ1ld0A",
@@ -12898,10 +12906,12 @@
       "name": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
       "description": "MCP Filesystem Tools",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOOGidpw",
@@ -17063,10 +17073,12 @@
       "name": "sybil-solutions/skill-distill",
       "url": "https://github.com/sybil-solutions/skill-distill",
       "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOR_nWbg",
@@ -17273,10 +17285,12 @@
       "name": "tauri-apps/tauri",
       "url": "https://github.com/tauri-apps/tauri",
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDONjF_4A",
@@ -18533,10 +18547,12 @@
       "name": "ViceVerse-cz/Serein",
       "url": "https://github.com/ViceVerse-cz/Serein",
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Browsers, Desktop & Device Utilities",
+      "category_id": "category_25",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDORYkBQg",
@@ -18871,10 +18887,12 @@
       "name": "weavon/weavon",
       "url": "https://github.com/weavon/weavon",
       "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Web & Document Automation",
+      "category_id": "category_17",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDORlpVZA",
