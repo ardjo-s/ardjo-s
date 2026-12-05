@@ -33,7 +33,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
 - [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
-- [lucasgelfond/xnu-wasm](https://github.com/lucasgelfond/xnu-wasm): WIP / slow still - XNU running in WASM.
+- [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel): emulation to run macOS 26.6 in WASM.
 - [MapleTechLabs/maple](https://github.com/MapleTechLabs/maple): OpenTelemetry observability platform.
 - [Melvynx/portly](https://github.com/Melvynx/portly): One native macOS supervisor for every local development server.
 - [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope): Monoscope lets you ingest and explore your logs, traces and metrics.

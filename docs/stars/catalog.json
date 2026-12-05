@@ -23203,9 +23203,9 @@
     },
     {
       "id": "R_kgDOV_lHtQ",
-      "name": "lucasgelfond/xnu-wasm",
-      "url": "https://github.com/lucasgelfond/xnu-wasm",
-      "description": "WIP / slow still - XNU running in WASM",
+      "name": "lucasgelfond/xnu-metal-unkernel",
+      "url": "https://github.com/lucasgelfond/xnu-metal-unkernel",
+      "description": "emulation to run macOS 26.6 in WASM",
       "category": "category_15",
       "purpose": "WIP / slow still - XNU running in WASM",
       "keywords": [],
@@ -23218,7 +23218,15 @@
       "evidence_read_at": "2026-12-05",
       "classification_source": "jev:2026-12-05",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "lucasgelfond/xnu-wasm",
+          "url": "https://github.com/lucasgelfond/xnu-wasm",
+          "description": "WIP / slow still - XNU running in WASM"
+        },
+        "date": "2026-12-05"
+      }
     },
     {
       "id": "R_kgDOU3OHTg",
@@ -26573,7 +26581,7 @@
       "id": "R_kgDOSB6hVQ",
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "category": "category_13",
       "purpose": "Outils agentiques de rétro-ingénierie du comportement d’applications jusqu’aux binaires natifs.",
       "keywords": [
@@ -43991,7 +43999,7 @@
       "id": "R_kgDOPmULpg",
       "name": "vinhnx/VTCode",
       "url": "https://github.com/vinhnx/VTCode",
-      "description": "VT Code is an open-source coding agent for everyone",
+      "description": "VT Code is an open-source agent harness.",
       "category": "category_01",
       "purpose": "Agent de programmation Rust en terminal avec planification, politiques et vérification auditable.",
       "keywords": [
@@ -44016,7 +44024,7 @@
         "previous": {
           "description": "VT Code is an open-source Rust terminal coding agent."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       }
     },
     {

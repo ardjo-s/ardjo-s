@@ -106,7 +106,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [thruwire/foreman](https://github.com/thruwire/foreman): An agent supervisor and software factory foreman powered by decision models.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): runs anywhere.
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code): An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
-- [vinhnx/VTCode](https://github.com/vinhnx/VTCode): VT Code is an open-source coding agent for everyone.
+- [vinhnx/VTCode](https://github.com/vinhnx/VTCode): VT Code is an open-source agent harness.
 - [warpdotdev/oz-agent-action](https://github.com/warpdotdev/oz-agent-action): Use the Oz coding agent in GitHub Actions.
 - [warpdotdev/warp](https://github.com/warpdotdev/warp): Warp is an agentic development environment, born out of the terminal.
 - [wxtsky/CodeIsland](https://github.com/wxtsky/CodeIsland): Real-time AI coding agent status panel in your MacBook notch — live status, approvals &amp; replies for 30+ AI coding tools, with iPhone &amp; Apple Watch companions.
