@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**124 repositories.** [Browse all categories →](README.md)
+**125 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -80,6 +80,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [kitze/skillbox](https://github.com/kitze/skillbox): Self-hosted, versioned skills library for AI agents.
 - [ksimback/looper](https://github.com/ksimback/looper): Design visual, review-gated agent loops for Claude Code before you run them.
 - [kunchenguid/axi](https://github.com/kunchenguid/axi): Design principles for agent ergonomics.
+- [Learnmore-smart/software-craft-glossary](https://github.com/Learnmore-smart/software-craft-glossary): A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy): Anti-laziness skill for AI agents.
 - [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt): A collection of GPT system prompts and various prompt injection/leaking knowledge.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Skills for Real Engineers.
