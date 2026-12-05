@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**105 repositories.** [Browse all categories →](README.md)
+**106 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -45,6 +45,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [git/git](https://github.com/git/git): Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/).
 - [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler): The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte.
 - [github/docs](https://github.com/github/docs): The open-source repo for docs.github.com.
+- [google/comprehensive-rust](https://github.com/google/comprehensive-rust): This is the Rust course used by the Android team at Google.
 - [google/rust-skills](https://github.com/google/rust-skills): Starred repository.
 - [harshkedia177/axon](https://github.com/harshkedia177/axon): Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.
 - [haydenbleasel/blume](https://github.com/haydenbleasel/blume): The open-source docs framework for humans and agents.
