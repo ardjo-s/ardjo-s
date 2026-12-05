@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "The open-source ai security agent. Continuously find, prove and fix vulnerabilities. CLI, web console and GitHub Action. Bring your own model.",
+      "description": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
@@ -294,7 +294,7 @@
           "url": "https://github.com/0sec-labs/0",
           "description": "The open-source cybersecurity harness. Automate code analysis, pentesting, LLM redteaming, reverse engineering, vulnerability verification, and fixing. Web Interface, CLI and MCP for agents."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-05"
       }
     },
     {
@@ -2241,7 +2241,7 @@
       "id": "R_kgDOV7QhCQ",
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "category": "category_07",
       "purpose": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly",
       "keywords": [],
@@ -2254,7 +2254,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
+        },
+        "date": "2026-12-05"
+      }
     },
     {
       "id": "R_kgDOVGhMOg",
@@ -11264,7 +11270,7 @@
       "id": "R_kgDOVUjxEg",
       "name": "ds-spec/detent-ui",
       "url": "https://github.com/ds-spec/detent-ui",
-      "description": "Premium React components you install with shadcn. Styled by your theme, yours to change. Free and open source.",
+      "description": "React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens. Installs with shadcn. Free and MIT, with Pro for more.",
       "category": "category_11",
       "purpose": "Installer des composants React animés via shadcn, stylés par le thème.",
       "keywords": [
@@ -11287,7 +11293,13 @@
       "fork": false,
       "evidence_url": "https://github.com/ds-spec/detent-ui",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Premium React components you install with shadcn. Styled by your theme, yours to change. Free and open source."
+        },
+        "date": "2026-12-05"
+      }
     },
     {
       "id": "R_kgDOJwlitg",
@@ -15047,7 +15059,7 @@
       "id": "R_kgDOV_w7Hg",
       "name": "getcargohq/lurka",
       "url": "https://github.com/getcargohq/lurka",
-      "description": "Find buyers engaged with your X posts. Paste a post, see how many of the people who engaged could buy.",
+      "description": "Find buyers engaged with your posts. Paste a post on X or LinkedIn and see how many of the people who engaged could buy.",
       "category": "category_20",
       "purpose": "Find buyers engaged with your X posts",
       "keywords": [],
@@ -15060,7 +15072,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Find buyers engaged with your X posts. Paste a post, see how many of the people who engaged could buy."
+        },
+        "date": "2026-12-05"
+      }
     },
     {
       "id": "R_kgDOQxTvrg",
@@ -26498,7 +26516,7 @@
       "id": "R_kgDOSB6hVQ",
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.",
       "category": "category_13",
       "purpose": "Outils agentiques de rétro-ingénierie du comportement d’applications jusqu’aux binaires natifs.",
       "keywords": [
@@ -26532,6 +26550,12 @@
           "category": "category_18",
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Reverse engineer anything with agents, from app behavior down to native binaries."
+        },
+        "date": "2026-12-05"
       }
     },
     {
@@ -34735,7 +34759,7 @@
       "id": "R_kgDOVhqfJQ",
       "name": "relayrunner/relayrunner",
       "url": "https://github.com/relayrunner/relayrunner",
-      "description": "Smart routing for mixing self-hosted and hosted Github runners, without code changes.",
+      "description": "Unified CI routing for GitHub Action runners. Mix self-hosted and cloud providers, without code changes.",
       "category": "category_15",
       "purpose": "Smart routing for mixing self-hosted and hosted Github runners, without code changes",
       "keywords": [],
@@ -34748,7 +34772,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Smart routing for mixing self-hosted and hosted Github runners, without code changes."
+        },
+        "date": "2026-12-05"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzMDc0ODkyODQ=",

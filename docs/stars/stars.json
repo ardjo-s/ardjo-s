@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1880,
+  "repository_count": 1886,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 47
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 6
     }
   ],
   "repositories": [
@@ -175,7 +181,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "The open-source ai security agent. Continuously find, prove and fix vulnerabilities. CLI, web console and GitHub Action. Bring your own model.",
+      "description": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
       "archived": false,
@@ -977,7 +983,7 @@
       "id": "R_kgDOV7QhCQ",
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "category": "AI Inference & Gateways",
       "category_id": "category_07",
       "archived": false,
@@ -4843,7 +4849,7 @@
       "id": "R_kgDOVUjxEg",
       "name": "ds-spec/detent-ui",
       "url": "https://github.com/ds-spec/detent-ui",
-      "description": "Premium React components you install with shadcn. Styled by your theme, yours to change. Free and open source.",
+      "description": "React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens. Installs with shadcn. Free and MIT, with Pro for more.",
       "category": "UI & Product Design",
       "category_id": "category_11",
       "archived": false,
@@ -6420,7 +6426,7 @@
       "id": "R_kgDOV_w7Hg",
       "name": "getcargohq/lurka",
       "url": "https://github.com/getcargohq/lurka",
-      "description": "Find buyers engaged with your X posts. Paste a post, see how many of the people who engaged could buy.",
+      "description": "Find buyers engaged with your posts. Paste a post on X or LinkedIn and see how many of the people who engaged could buy.",
       "category": "Marketing, Sales & Careers",
       "category_id": "category_20",
       "archived": false,
@@ -7731,6 +7737,16 @@
       "description": "Ideogram 4: Open image model at the forefront of design",
       "category": "Image, Video & Presentations",
       "category_id": "category_10",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOWGIZHQ",
+      "name": "igorsyrbu/openboard",
+      "url": "https://github.com/igorsyrbu/openboard",
+      "description": "A native macOS project management tool",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -9764,6 +9780,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOPzpwHQ",
+      "name": "lochie/torph",
+      "url": "https://github.com/lochie/torph",
+      "description": "Dependency-free animated text component.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOUoXAtg",
       "name": "longbridge/gpui-fast",
       "url": "https://github.com/longbridge/gpui-fast",
@@ -9854,6 +9880,16 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 2
+    },
+    {
+      "id": "R_kgDOV_lHtQ",
+      "name": "lucasgelfond/xnu-wasm",
+      "url": "https://github.com/lucasgelfond/xnu-wasm",
+      "description": "WIP / slow still - XNU running in WASM",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
     },
     {
       "id": "R_kgDOU3OHTg",
@@ -11259,7 +11295,7 @@
       "id": "R_kgDOSB6hVQ",
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.",
       "category": "Developer Tools & Languages",
       "category_id": "category_13",
       "archived": false,
@@ -14591,7 +14627,7 @@
       "id": "R_kgDOVhqfJQ",
       "name": "relayrunner/relayrunner",
       "url": "https://github.com/relayrunner/relayrunner",
-      "description": "Smart routing for mixing self-hosted and hosted Github runners, without code changes.",
+      "description": "Unified CI routing for GitHub Action runners. Mix self-hosted and cloud providers, without code changes.",
       "category": "Systems, Cloud & DevOps",
       "category_id": "category_15",
       "archived": false,
@@ -14626,6 +14662,36 @@
       "description": "Agent-native video editor",
       "category": "Image, Video & Presentations",
       "category_id": "category_10",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOREJiEQ",
+      "name": "remorses/gpuix",
+      "url": "https://github.com/remorses/gpuix",
+      "description": "Node.js & Bun bindings for Zed’s GPUI. Build memory efficient native apps with React or Solid.js",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNTQ2OTAyMTE=",
+      "name": "remorses/holocron",
+      "url": "https://github.com/remorses/holocron",
+      "description": "Open source drop-in replacement for Mintlify as a Vite plugin",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOQVLZ-g",
+      "name": "remorses/playwriter",
+      "url": "https://github.com/remorses/playwriter",
+      "description": "Chrome extension & CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },

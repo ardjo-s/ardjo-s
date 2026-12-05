@@ -60,7 +60,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [DioxusLabs/dioxus-components](https://github.com/DioxusLabs/dioxus-components): Accessible, unstyled, foundational components for Dioxus.
 - [dip/cmdk](https://github.com/dip/cmdk): Fast, unstyled command menu React component.
 - [doop-design/doop](https://github.com/doop-design/doop): The open-source alternative to Paper.design.
-- [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui): Premium React components you install with shadcn.
+- [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui): React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens.
 - [emilkowalski/skills](https://github.com/emilkowalski/skills): Skills for Designers and Engineers.
 - [emilkowalski/sonner](https://github.com/emilkowalski/sonner): An opinionated toast component for React.
 - [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios): A list of developer portfolios for your inspiration.

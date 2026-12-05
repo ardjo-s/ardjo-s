@@ -44,7 +44,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Osmantic/ODS](https://github.com/Osmantic/ODS): ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
-- [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Smart routing for mixing self-hosted and hosted Github runners, without code changes.
+- [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Unified CI routing for GitHub Action runners.
 - [replit/datacat](https://github.com/replit/datacat): Self-hosted observability: metrics, logs, traces, dashboards and alerts.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust.
