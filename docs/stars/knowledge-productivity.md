@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**132 repositories.** [Browse all categories →](README.md)
+**133 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -67,6 +67,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop): A skill file for removing AI tells from prose.
 - [hieunc229/mailflare-macos](https://github.com/hieunc229/mailflare-macos): Email client for macOS.
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring.
+- [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard): A native macOS project management tool.
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook): Offline knowledge AI, maps and videos for survival and rebuilding.
 - [inline-chat/inline](https://github.com/inline-chat/inline): Inline is the chat app you always wanted.
 - [ionutdecebal/rsvpnano](https://github.com/ionutdecebal/rsvpnano): Starred repository.

@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**86 repositories.** [Browse all categories →](README.md)
+**87 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -74,6 +74,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [pmndrs/zustand](https://github.com/pmndrs/zustand): 🐻 Bear necessities for state management in React.
 - [RapidNative/reactnative-run](https://github.com/RapidNative/reactnative-run): Run React Native in your browser.
 - [remix-run/remix](https://github.com/remix-run/remix): The fully-stacked web framework.
+- [remorses/gpuix](https://github.com/remorses/gpuix): Node.js &amp; Bun bindings for Zed’s GPUI.
 - [rodrigonso/loopui](https://github.com/rodrigonso/loopui): An agent-first native desktop UI framework for Windows and macOS, in C++.
 - [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI): Fast, scriptable CLI for the App Store Connect API.
 - [ruma/ruma](https://github.com/ruma/ruma): A set of Rust crates for interacting with the Matrix chat network.

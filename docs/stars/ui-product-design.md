@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**194 repositories.** [Browse all categories →](README.md)
+**195 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -114,6 +114,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [legions-developer/evilcharts](https://github.com/legions-developer/evilcharts): EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.
 - [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas): Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.
+- [lochie/torph](https://github.com/lochie/torph): Dependency-free animated text component.
 - [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill): Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
 - [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline): Isometric line figures that answer the pointer.
 - [Meliwat/awesome-ios-design-md](https://github.com/Meliwat/awesome-ios-design-md): 200 production-grade DESIGN.md design systems for the world's best apps.
