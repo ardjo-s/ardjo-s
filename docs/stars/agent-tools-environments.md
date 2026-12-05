@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**81 repositories.** [Browse all categories →](README.md)
+**82 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -69,6 +69,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [QwenLM/Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins): Make any agent harness multimodal-native.
 - [reason-machines/reason-network](https://github.com/reason-machines/reason-network): Reason Network: your team's coding agents, talking to each other.
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro): Use ChatGPT Developer Mode as a local coding agent for your repo through MCP.
+- [remorses/playwriter](https://github.com/remorses/playwriter): Chrome extension &amp; CLI to let agents control your browser.
 - [ronadin2002/jev-cua](https://github.com/ronadin2002/jev-cua): Voice and text control for macOS.
 - [runtm-ai/runtm](https://github.com/runtm-ai/runtm): Open-source sandboxes where coding agents build and deploy.
 - [scaleapi/agentenv-framework](https://github.com/scaleapi/agentenv-framework): Creating realistic RL environments requires collaboration between researchers, engineers, and domain experts across many dimensions: artifacts, environments tools, dynamism of the environment, reproducibility, and more.

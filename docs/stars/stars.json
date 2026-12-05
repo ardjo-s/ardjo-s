@@ -25,7 +25,7 @@
       "id": "category_04",
       "name": "Agent Tools & Environments",
       "slug": "agent-tools-environments",
-      "count": 81
+      "count": 82
     },
     {
       "id": "category_05",
@@ -73,7 +73,7 @@
       "id": "category_11",
       "name": "UI & Product Design",
       "slug": "ui-product-design",
-      "count": 194
+      "count": 195
     },
     {
       "id": "category_23",
@@ -85,13 +85,13 @@
       "id": "category_12",
       "name": "App, Web & Mobile Development",
       "slug": "app-web-mobile-development",
-      "count": 86
+      "count": 87
     },
     {
       "id": "category_13",
       "name": "Developer Tools & Languages",
       "slug": "developer-tools-languages",
-      "count": 104
+      "count": 105
     },
     {
       "id": "category_14",
@@ -103,7 +103,7 @@
       "id": "category_15",
       "name": "Systems, Cloud & DevOps",
       "slug": "systems-cloud-devops",
-      "count": 52
+      "count": 53
     },
     {
       "id": "category_16",
@@ -127,7 +127,7 @@
       "id": "category_19",
       "name": "Knowledge & Productivity",
       "slug": "knowledge-productivity",
-      "count": 132
+      "count": 133
     },
     {
       "id": "category_20",
@@ -158,12 +158,6 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 47
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 6
     }
   ],
   "repositories": [
@@ -7745,10 +7739,12 @@
       "name": "igorsyrbu/openboard",
       "url": "https://github.com/igorsyrbu/openboard",
       "description": "A native macOS project management tool",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Knowledge & Productivity",
+      "category_id": "category_19",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk3NjgzODAxNw==",
@@ -9784,10 +9780,12 @@
       "name": "lochie/torph",
       "url": "https://github.com/lochie/torph",
       "description": "Dependency-free animated text component.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOUoXAtg",
@@ -9886,10 +9884,12 @@
       "name": "lucasgelfond/xnu-wasm",
       "url": "https://github.com/lucasgelfond/xnu-wasm",
       "description": "WIP / slow still - XNU running in WASM",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOU3OHTg",
@@ -14670,30 +14670,36 @@
       "name": "remorses/gpuix",
       "url": "https://github.com/remorses/gpuix",
       "description": "Node.js & Bun bindings for Zed’s GPUI. Build memory efficient native apps with React or Solid.js",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyNTQ2OTAyMTE=",
       "name": "remorses/holocron",
       "url": "https://github.com/remorses/holocron",
       "description": "Open source drop-in replacement for Mintlify as a Vite plugin",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOQVLZ-g",
       "name": "remorses/playwriter",
       "url": "https://github.com/remorses/playwriter",
       "description": "Chrome extension & CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOSasWyQ",
