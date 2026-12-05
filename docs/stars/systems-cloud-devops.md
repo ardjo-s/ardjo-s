@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**53 repositories.** [Browse all categories →](README.md)
+**54 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,6 +53,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
+- [stateright/stateright](https://github.com/stateright/stateright): A model checker for implementing distributed systems.
 - [tailscale/tailcat](https://github.com/tailscale/tailcat): like netcat, but over Tailscale's data plane, without Tailscale's control plane.
 - [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os): Taku OS: An Android system built for agents.
 - [telemt/telemt](https://github.com/telemt/telemt): MTProxy for Telegram on Rust + Tokio.

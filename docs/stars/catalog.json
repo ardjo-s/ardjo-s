@@ -22266,6 +22266,25 @@
       }
     },
     {
+      "id": "R_kgDOWGGshg",
+      "name": "Learnmore-smart/software-craft-glossary",
+      "url": "https://github.com/Learnmore-smart/software-craft-glossary",
+      "description": "A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.",
+      "category": "category_03",
+      "purpose": "A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Learnmore-smart/software-craft-glossary",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47582611733",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPNfo9w",
       "name": "legions-developer/evilcharts",
       "url": "https://github.com/legions-developer/evilcharts",
@@ -39802,6 +39821,31 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxMjM3MjcxMTY=",
+      "name": "stateright/stateright",
+      "url": "https://github.com/stateright/stateright",
+      "description": "A model checker for implementing distributed systems.",
+      "category": "category_15",
+      "purpose": "A model checker for implementing distributed systems",
+      "keywords": [
+        "actor-model",
+        "distributed-systems",
+        "model-checker",
+        "paxos",
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "Correctly implementing distributed algorithms such as the Paxos and Raft consensus protocols is notoriously difficult due to inherent nondetermism such as message reordering by network devices.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/stateright/stateright/blob/master/README.md",
+      "evidence_read_at": "2026-12-05",
+      "classification_source": "jev:2026-12-05",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVx3jDg",
