@@ -411,21 +411,44 @@ class StarsTest(unittest.TestCase):
             self.assertIn('**0 repositories.**', unsorted)
             self.assertNotIn('à trancher', unsorted)
             self.assertNotIn('- [', unsorted)
-            self.assertEqual(readme.read_text().count('<div style="margin-top: 10px;">'), 26)
-            self.assertEqual(readme.read_text().count('variant=outline'), 52)
-            self.assertEqual(readme.read_text().count('<picture>'), 54)
+            text = readme.read_text()
+            block = text.split(stars.START, 1)[1].split(stars.END, 1)[0]
+            self.assertNotIn('<picture>', block)
+            self.assertNotIn('shieldcn', block)
+            self.assertIn('| Category | Repos | Focus |', block)
+            self.assertIn('python3 scripts/search-stars.py', block)
+            self.assertIn(f"{len(self.catalog['repositories']):,} public repositories · 26 categories", block)
+            table_rows = re.findall(r'^\| \[(.+?)\]\((docs/stars/[^)]+)\) \| (\d+) \| (.+) \|$', block, re.M)
+            self.assertEqual(len(table_rows), 26)
+            self.assertEqual(sum(int(row[2]) for row in table_rows), len(self.catalog['repositories']))
             self.assertLess(
-                readme.read_text().index('AI Engineering & Learning'),
-                readme.read_text().index('Voice, Audio & Music'),
+                block.index('AI Engineering & Learning'),
+                block.index('Voice, Audio & Music'),
             )
-            for href in re.findall(r'href="(docs/stars/[^"#]+)', readme.read_text()):
+            for _, href, _, _ in table_rows:
                 self.assertTrue((root / href).is_file(), href)
+            self.assertEqual(text.count('<picture>'), 1)
             rendered = '\n'.join((output / f"{c['slug']}.md").read_text() for c in self.catalog['categories'])
             catalog_n = len(self.catalog['repositories'])
             review_n = sum(r['review_required'] for r in self.catalog['repositories'])
             self.assertEqual(len(re.findall(r'^- \[', rendered, re.M)), catalog_n)
             self.assertEqual(rendered.count(' · review needed'), review_n)
-            snapshot = json.loads((output / 'stars.json').read_text())
+            snapshot_text = (output / 'stars.json').read_text()
+            snapshot = json.loads(snapshot_text)
+            repo_lines = snapshot_text.split('"repositories": [\n', 1)[1].split('\n  ]', 1)[0].splitlines()
+            self.assertEqual([json.loads(line.strip().rstrip(',')) for line in repo_lines], snapshot['repositories'])
+            by_name = {row['name']: row for row in snapshot['repositories']}
+            for repo in self.catalog['repositories']:
+                row = by_name[repo['name']]
+                if repo.get('purpose', '').strip():
+                    self.assertEqual(row['purpose'], repo['purpose'].strip())
+                else:
+                    self.assertNotIn('purpose', row)
+                if repo.get('keywords'):
+                    self.assertEqual(row['keywords'], repo['keywords'])
+                else:
+                    self.assertNotIn('keywords', row)
+            self.assertTrue(any('purpose' in row and 'keywords' in row for row in snapshot['repositories']))
             self.assertEqual(snapshot['repository_count'], catalog_n)
             self.assertTrue(all(row.get('id') for row in snapshot['repositories']))
             self.assertEqual(
@@ -440,6 +463,12 @@ class StarsTest(unittest.TestCase):
                 [row['id'] for row in snapshot['categories']].index('category_26'),
                 [row['id'] for row in snapshot['categories']].index('category_09'),
             )
+
+    def test_readme_escapes_pipes_in_category_cells(self):
+        catalog = copy.deepcopy(self.catalog)
+        catalog['categories'][0]['description'] = 'Autonomy | integration'
+        rendered = stars.render_readme(catalog, {catalog['categories'][0]['id']: []})
+        self.assertIn(r'Autonomy \| integration', rendered)
 
     def test_live_export_preserves_existing_unsorted_notes(self):
         known = self.catalog['repositories'][0]
