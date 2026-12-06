@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**133 repositories.** [Browse all categories →](README.md)
+**134 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [EfficientStreet/youtube-subscriptions-ingest](https://github.com/EfficientStreet/youtube-subscriptions-ingest): Pull YouTube subscription metadata into a real cross-linked knowledge graph in your second-brain vault.
 - [element-hq/element-call](https://github.com/element-hq/element-call): Group calls powered by Matrix.
 - [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios): Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
+- [elie222/inbox-zero](https://github.com/elie222/inbox-zero): The world's best AI personal assistant for email.
 - [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo): Self-hosted, sharable kanban for humans and agents.
 - [every-app/open-mail](https://github.com/every-app/open-mail): A team inbox with an AI agent that reads, drafts and sends email on your domain.
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.

@@ -11866,6 +11866,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOJ6x1uQ",
+      "name": "elie222/inbox-zero",
+      "url": "https://github.com/elie222/inbox-zero",
+      "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "category": "category_19",
+      "purpose": "The world's best AI personal assistant for email",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/elie222/inbox-zero",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47606795968",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOT3ChxQ",
       "name": "elie222/rakazo",
       "url": "https://github.com/elie222/rakazo",
@@ -34735,6 +34754,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOUArthQ",
+      "name": "razvangirgiz/wazap",
+      "url": "https://github.com/razvangirgiz/wazap",
+      "description": "WhatsApp for your AI agent. MCP server over Baileys: pairing-code login, 22 tools, 5 agent skills, stdio or token-protected HTTP.",
+      "category": "category_03",
+      "purpose": "WhatsApp for your AI agent",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "WhatsApp for your AI agent. MCP server over Baileys: pairing-code login, 22 tools, 5 agent skills, stdio or token-protected HTTP.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/razvangirgiz/wazap",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47606795968",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQ0HcFQ",
