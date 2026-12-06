@@ -67,29 +67,22 @@ Auto-classified rows always have `classification_source` and use an existing cat
 
 ## Generated `stars.json`
 
-Produced by `scripts/sync-github-stars.py`. Not a classification source.
+Produced by `scripts/sync-github-stars.py`. Not a classification source. Serialized as valid JSON with one compact object per line inside `categories` and `repositories` so agents can `rg` a single repository record on one line or query it with `scripts/search-stars.py`.
 
 ```json
 {
   "schema_version": 1,
   "account": "ardjo-s",
   "repository_count": 1,
-  "categories": [{"id": "category_01", "name": "AI Coding Agents", "slug": "ai-coding-agents", "count": 1}],
+  "categories": [
+    {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":1}
+  ],
   "repositories": [
-    {
-      "id": "R_kgDO...",
-      "name": "owner/repo",
-      "url": "https://github.com/owner/repo",
-      "description": "…",
-      "category": "AI Coding Agents",
-      "category_id": "category_01",
-      "archived": false,
-      "fork": false
-    }
+    {"id":"R_kgDO...","name":"owner/repo","url":"https://github.com/owner/repo","description":"…","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"…","keywords":["…"]}
   ]
 }
 ```
 
 Repositories are sorted by `name` case-insensitively. `id` is the GitHub node id used for matching. `categories` follows family order, including `unsorted` last when live stars are unclassified. Counts are generated; do not copy live totals into this example. Live membership can be smaller than the catalog when stars were removed.
 
-Optional generated repository fields are `review_candidate_names` (candidate category names), `classification_confidence` (`high` or `low`), and `classification_rounds` (last enrichment stage reached). They appear when the source row carries the corresponding review metadata.
+Optional generated repository fields are `purpose` (usage summary from `catalog.json`), `keywords` (search terms from `catalog.json`), `review_candidate_names` (candidate category names), `classification_confidence` (`high` or `low`), and `classification_rounds` (last enrichment stage reached). `purpose` and `keywords` appear on classified rows when non-empty in `catalog.json`, and are omitted on `unsorted` rows.

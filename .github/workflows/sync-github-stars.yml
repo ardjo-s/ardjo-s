@@ -10,7 +10,9 @@ on:
       - scripts/README-stars.md
       - scripts/sync-github-stars.py
       - scripts/sync-native-star-lists.py
+      - scripts/search-stars.py
       - scripts/test_native_star_lists.py
+      - scripts/test_search_stars.py
       - scripts/classify-github-stars.py
       - scripts/test_github_stars.py
       - scripts/test_star_classifier.py

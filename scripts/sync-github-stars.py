@@ -276,15 +276,9 @@ def repo_list_flags(repo: dict) -> str:
 def render_list(category: dict, repos: list[dict]) -> str:
     lines = [
         f"# {category['emoji']} {category['name']}", '', f"> {category['description']}", '',
-        f'**{len(repos)} repositories.** [Browse all categories →](README.md)', '', GENERATED, '',
-        'Classified by primary use. [Structured catalog and evidence](catalog.json).',
-        'A review flag marks uncertain evidence or category boundaries; every repository still has a category.',
+        f'**{len(repos)} repositories.** [All categories](README.md) · [stars.json](stars.json)', '',
+        GENERATED, '', '## Stars', '',
     ]
-    if category['id'] == UNSORTED_ID:
-        lines.append(
-            'Low-confidence automatic picks are published in an existing category and tagged in the catalog; this page only holds live stars not yet written into catalog.json.'
-        )
-    lines.extend(['', '## Stars', ''])
     for repo in sorted(repos, key=lambda r: r['name'].casefold()):
         lines.append(
             f"- [{repo['name']}]({repo['url']}){repo_list_flags(repo)}: {mini_description(repo['description'])}"
@@ -292,40 +286,28 @@ def render_list(category: dict, repos: list[dict]) -> str:
     return '\n'.join(lines).rstrip() + '\n'
 
 
-def badge(href: str, label: str, alt: str, outline: bool = False) -> str:
-    variant = 'outline' if outline else 'branded'
-    base = f'https://www.shieldcn.dev/badge/{label}-24292F.svg?variant={variant}&amp;size=sm'
-    dark = base + ('&amp;color=ffffff' if outline else '') + '&amp;labelTextColor=ffffff&amp;mode=dark'
-    light = base + ('&amp;color=111827' if outline else '') + '&amp;labelTextColor=111827&amp;mode=light'
-    return (f'<a href="{html.escape(href, quote=True)}"><picture><source media="(prefers-color-scheme: dark)" srcset="{dark}">'
-            f'<img alt="{html.escape(alt, quote=True)}" src="{light}"></picture></a>')
-
-
 def render_readme(catalog: dict, groups: dict[str, list[dict]]) -> str:
-    account = catalog['account']
-    categories = visible_categories(catalog, groups)
     total = sum(len(v) for v in groups.values())
     unsorted_n = len(groups.get(UNSORTED_ID, []))
     summary = f"{total:,} public repositories · {len(catalog['categories'])} categories"
     if unsorted_n:
         summary += f' · {unsorted_n} unsorted'
-    summary += ' · [Browse the catalog](docs/stars/README.md)'
-    lines = ['## ⭐ Starred Repos', '',
-        f'<a href="https://github.com/{account}?tab=stars"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/All-stars-24292F.svg?variant=branded&amp;size=sm&amp;mode=dark"><img alt="Browse all stars" src="https://www.shieldcn.dev/badge/All-stars-24292F.svg?variant=branded&amp;size=sm&amp;mode=light"></picture></a>', '',
-        summary, '']
-    families = dict.fromkeys(c['family'] for c in categories)
-    for family in families:
-        for c in categories:
-            if c['family'] != family:
-                continue
-            path = f"docs/stars/{c['slug']}.md"
-            lines.extend([
-                f"### {c['emoji']} {c['name']}", '', c['description'] + '<br>',
-                '<div style="margin-top: 10px;">',
-                badge(path, 'Summary', f"Read {c['name']} summary", True) + ' ' + badge(path + '#stars', 'Open', f"Browse {c['name']} repositories"),
-                '</div>', '',
-            ])
-    return '\n'.join(lines).rstrip() + '\n'
+    summary += (
+        f" · [All stars](https://github.com/{catalog['account']}?tab=stars)"
+        ' · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)'
+    )
+    lines = [
+        '## ⭐ Starred Repos', '', summary, '',
+        'For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.', '',
+        '| Category | Repos | Focus |', '| --- | ---: | --- |',
+    ]
+    for c in visible_categories(catalog, groups):
+        name = c['name'].replace('|', r'\|')
+        desc = c['description'].replace('|', r'\|')
+        lines.append(
+            f"| [{c['emoji']} {name}](docs/stars/{c['slug']}.md) | {len(groups.get(c['id'], []))} | {desc} |"
+        )
+    return '\n'.join(lines) + '\n'
 
 
 def replace_readme_section(readme: str, section: str) -> str:
@@ -345,24 +327,21 @@ def render_index(catalog: dict, groups: dict[str, list[dict]]) -> str:
     categories = visible_categories(catalog, groups)
     total = sum(len(v) for v in groups.values())
     unsorted_n = len(groups.get(UNSORTED_ID, []))
-    heading = f"**{total:,} public repositories across {len(catalog['categories'])} Sol categories.**"
-    if unsorted_n:
-        heading = (
-            f"**{total:,} public repositories across {len(catalog['categories'])} Sol categories"
-            f" plus {unsorted_n} unsorted.**"
-        )
+    heading = f"**{total:,} public repositories across {len(catalog['categories'])} categories"
+    heading += f' plus {unsorted_n} unsorted.**' if unsorted_n else '.**'
     lines = ['# Starred repositories by primary use', '', GENERATED, '',
         heading, '',
-        'Describe the outcome you need, choose a family below, then open its category. Each repository has one primary category.', '',
-        'For agents: [catalog.json](catalog.json) is the source of truth. [stars.json](stars.json) is the generated machine-readable snapshot (name, url, description, category). [schema.md](schema.md) documents the catalog fields. Search `purpose`, `description` and `keywords`, then verify against `evidence_quote`.', '',
-        'A review flag means the evidence or category boundary needs checking, not that the repository is unclassified. Low-confidence automatic picks are still published in an existing category and tagged `classification_confidence: low`. Live stars missing from the catalog are exported to Unsorted / to classify instead of blocking the refresh, then classified into an existing category. The snapshot is public-only. See [AGENTS.md](../../AGENTS.md) and [maintenance instructions](../../scripts/README-stars.md).', '']
+        'For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run '
+        '`python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); '
+        'fields in [schema.md](schema.md).', '']
     families = dict.fromkeys(c['family'] for c in categories)
     for family in families:
         lines.extend([f'## {family}', ''])
         for c in categories:
             if c['family'] == family:
-                lines.append(f"- [{c['emoji']} {c['name']}]({c['slug']}.md) · {len(groups.get(c['id'], []))} repositories")
-                lines.append(f"  - {c['description']}")
+                lines.append(
+                    f"- [{c['emoji']} {c['name']}]({c['slug']}.md) · {len(groups.get(c['id'], []))} · {c['description']}"
+                )
         lines.append('')
     return '\n'.join(lines).rstrip() + '\n'
 
@@ -372,6 +351,8 @@ def render_stars_json(catalog: dict, groups: dict[str, list[dict]]) -> str:
     repositories = []
     for category in categories:
         for repo in groups.get(category['id'], []):
+            # purpose and keywords come from catalog.json; unsorted stars have no record yet.
+            notes = repo if category['id'] != UNSORTED_ID else {}
             row = {
                 'id': repo['id'],
                 'name': repo['name'],
@@ -382,6 +363,12 @@ def render_stars_json(catalog: dict, groups: dict[str, list[dict]]) -> str:
                 'archived': bool(repo.get('archived')),
                 'fork': bool(repo.get('fork')),
             }
+            purpose = (notes.get('purpose') or '').strip()
+            if purpose:
+                row['purpose'] = purpose
+            keywords = [k for k in notes.get('keywords') or [] if isinstance(k, str) and k.strip()]
+            if keywords:
+                row['keywords'] = keywords
             if repo.get('review_candidate_names'):
                 row['review_candidate_names'] = list(repo['review_candidate_names'])
             if repo.get('classification_confidence'):
@@ -405,7 +392,22 @@ def render_stars_json(catalog: dict, groups: dict[str, list[dict]]) -> str:
         ],
         'repositories': repositories,
     }
-    return json.dumps(payload, ensure_ascii=False, indent=2) + '\n'
+    return dump_rows_json(payload)
+
+
+def dump_rows_json(payload: dict) -> str:
+    """Valid JSON with one compact line per list item, so each repo is one grep hit and one diff line."""
+    def compact(value) -> str:
+        return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+
+    parts = []
+    for key, value in payload.items():
+        if isinstance(value, list) and value:
+            rows = ',\n'.join(f'    {compact(item)}' for item in value)
+            parts.append(f'  {compact(key)}: [\n{rows}\n  ]')
+        else:
+            parts.append(f'  {compact(key)}: {compact(value)}')
+    return '{\n' + ',\n'.join(parts) + '\n}\n'
 
 
 def _page_repo_names(text: str) -> list[str]:
@@ -485,9 +487,9 @@ def validate_export(catalog: dict, groups: dict[str, list[dict]], output_dir: Pa
     if not snapshot_path.is_file():
         errors.append('missing stars.json')
     else:
-        snapshot = json.loads(snapshot_path.read_text(encoding='utf-8'))
-        expected_snapshot = json.loads(render_stars_json(catalog, groups))
-        _collect_errors(errors, snapshot != expected_snapshot, 'stars.json does not match render_stars_json')
+        snapshot_text = snapshot_path.read_text(encoding='utf-8')
+        snapshot = json.loads(snapshot_text)
+        _collect_errors(errors, snapshot_text != render_stars_json(catalog, groups), 'stars.json does not match render_stars_json')
         _collect_errors(
             errors,
             snapshot.get('repository_count') != len(inventory_set),
@@ -531,7 +533,7 @@ def validate_export(catalog: dict, groups: dict[str, list[dict]], output_dir: Pa
             'README starred block does not match render_readme',
         )
         block = section
-        for href in re.findall(r'href="(docs/stars/[^"#]+)', block):
+        for href in re.findall(r'(?:href="|\]\()(docs/stars/[^"#)]+)', block):
             if not (readme.parent / href).is_file():
                 errors.append(f'dead README link {href}')
         for marker in STALE_MARKERS:

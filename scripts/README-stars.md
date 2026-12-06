@@ -2,7 +2,7 @@
 
 `docs/stars/catalog.json` is the classification source of truth. It stores one primary category per reviewed repository, including historical assignments for removed stars. The original Sol review is dated 2026-10-31. Later reviews keep their own evidence and provenance. Current counts belong in the generated pages.
 
-The profile's `Summary` links open category overviews. `Open` links jump to repository lists. Native GitHub lists use the same category definitions and public memberships after synchronization.
+The profile README lists all categories in a compact table linking to each category page (`docs/stars/<slug>.md`). Agents can search `docs/stars/stars.json` directly (one compact JSON line per repo, including `purpose` and `keywords`) or run `python3 scripts/search-stars.py "<query>"`. Native GitHub lists use the same category definitions and public memberships after synchronization.
 
 See the [catalog schema](../docs/stars/schema.md) for field definitions and [AGENTS.md](../AGENTS.md) for edit rules.
 
