@@ -1,1 +1,3 @@
 docs/stars/.classify-jev-cache.json
+__pycache__/
+*.pyc
