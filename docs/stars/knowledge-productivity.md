@@ -60,7 +60,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [FuJacob/cotabby](https://github.com/FuJacob/cotabby): Cotabby is local AI autocomplete for your entire Mac.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice): Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally.
 - [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community): TaskView is a self-hosted project and task management platform focused on clarity, ownership, and control.
-- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew): Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda.
+- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew): Built by a PhD with ADHD who couldn't make any other Obsidian second brain stick.
 - [gokapso/whatsapp-cloud-inbox](https://github.com/gokapso/whatsapp-cloud-inbox): Open source Inbox for the official WhatsApp Cloud API.
 - [googleworkspace/cli](https://github.com/googleworkspace/cli): Community CLI for Google Workspace APIs.
 - [gr8rstudio/gr8r-studio](https://github.com/gr8rstudio/gr8r-studio): Gr8r Studio: a calm, structured project management workspace.
