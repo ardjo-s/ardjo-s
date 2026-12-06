@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1900,
+  "repository_count": 1902,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 2
     }
   ],
   "repositories": [
@@ -5108,6 +5114,16 @@
       "description": "Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOJ6x1uQ",
+      "name": "elie222/inbox-zero",
+      "url": "https://github.com/elie222/inbox-zero",
+      "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -14636,6 +14652,16 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOUArthQ",
+      "name": "razvangirgiz/wazap",
+      "url": "https://github.com/razvangirgiz/wazap",
+      "description": "WhatsApp for your AI agent. MCP server over Baileys: pairing-code login, 22 tools, 5 agent skills, stdio or token-protected HTTP.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },

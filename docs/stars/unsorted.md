@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**0 repositories.** [Browse all categories →](README.md)
+**2 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,3 +11,6 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 Low-confidence automatic picks are published in an existing category and tagged in the catalog; this page only holds live stars not yet written into catalog.json.
 
 ## Stars
+
+- [elie222/inbox-zero](https://github.com/elie222/inbox-zero) · review needed: The world's best AI personal assistant for email.
+- [razvangirgiz/wazap](https://github.com/razvangirgiz/wazap) · review needed: WhatsApp for your AI agent.
