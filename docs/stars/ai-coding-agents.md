@@ -50,7 +50,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hardbeat920/monocode](https://github.com/hardbeat920/monocode): A GUI for your coding agents.
 - [herdrdev/herdr](https://github.com/herdrdev/herdr): the runtime your coding agents live on.
 - [huggingface/ml-intern](https://github.com/huggingface/ml-intern) · archived: Archived — ML Intern is no longer maintained.
-- [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer): The best way to get AI coding agents to solve hard problems in complex codebases.
+- [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer): multiplayer coding agent workspace.
 - [iamlukethedev/Claw3D](https://github.com/iamlukethedev/Claw3D): Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications.
 - [icons8/hub](https://github.com/icons8/hub): Hub: run 100 Claude Code or Codex sessions like 5.
 - [inferstep/ATLAS](https://github.com/inferstep/ATLAS): Adaptive Test-time Learning and Autonomous Specialization.

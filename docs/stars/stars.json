@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1902,
+  "repository_count": 1906,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 4
     }
   ],
   "repositories": [
@@ -710,6 +716,16 @@
       "description": "Infrastructure for coding agents",
       "category": "AI Coding Agents",
       "category_id": "category_01",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOWISngQ",
+      "name": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -3105,7 +3121,7 @@
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+      "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
       "category": "AI Inference & Gateways",
       "category_id": "category_07",
       "archived": false,
@@ -7652,7 +7668,7 @@
       "id": "R_kgDOMfskyA",
       "name": "humanlayer/humanlayer",
       "url": "https://github.com/humanlayer/humanlayer",
-      "description": "The best way to get AI coding agents to solve hard problems in complex codebases.",
+      "description": "multiplayer coding agent workspace",
       "category": "AI Coding Agents",
       "category_id": "category_01",
       "archived": false,
@@ -8346,6 +8362,16 @@
       "description": "openclicky -- the open source version of clicky",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVuxoug",
+      "name": "jasonkneen/r3code",
+      "url": "https://github.com/jasonkneen/r3code",
+      "description": "A rust-based implementation of T3-Code",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -11699,7 +11725,7 @@
       "id": "R_kgDOU-xXog",
       "name": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
-      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one dashboard, OpenAI- and Anthropic-compatible API.",
+      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "category": "AI Inference & Gateways",
       "category_id": "category_07",
       "archived": false,
@@ -15050,6 +15076,16 @@
       "description": "Democratizing Reinforcement Learning for LLMs",
       "category": "AI Models & Training",
       "category_id": "category_06",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOUR8MTA",
+      "name": "rlouf/ansi",
+      "url": "https://github.com/rlouf/ansi",
+      "description": "A place for agents to live.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -18989,6 +19025,16 @@
       "description": "No more Sundays on Finance. We build the infrastructure that retrieves, processes, and routes your financial and business data to your FinOps stack, so founders can ship, not spreadsheet.",
       "category": "Finance, Legal & Business Operations",
       "category_id": "category_21",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOWAj1eg",
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
