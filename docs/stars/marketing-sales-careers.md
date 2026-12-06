@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**55 repositories.** [Browse all categories →](README.md)
+**56 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -65,4 +65,5 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory): AI Agent Skills built for Founders who hate Marketing.
 - [warmbly/warmbly](https://github.com/warmbly/warmbly): The largest open-source B2B cold outreach and email warmup service.
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.
+- [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo): Starred repository.
 - [whoisyurii/checkmygit](https://github.com/whoisyurii/checkmygit): Visualize and share your Github profile in seconds!.

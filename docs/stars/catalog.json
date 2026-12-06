@@ -1570,6 +1570,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWISngQ",
+      "name": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "category": "category_14",
+      "purpose": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/agnogad/ohmyrust",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47654290054",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORKpZAg",
       "name": "AgriciDaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
@@ -19579,6 +19598,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVuxoug",
+      "name": "jasonkneen/r3code",
+      "url": "https://github.com/jasonkneen/r3code",
+      "description": "A rust-based implementation of T3-Code",
+      "category": "category_01",
+      "purpose": "A rust-based implementation of T3-Code",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# R3 Code R3 Code is a native macOS client for agent-assisted development, built to follow the functionality and interaction design of T3 Code .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jasonkneen/r3code/blob/main/README.md",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "jev:2026-12-06",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQzZ1mg",
       "name": "jasonkneen/stacks",
       "url": "https://github.com/jasonkneen/stacks",
@@ -35711,6 +35751,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUR8MTA",
+      "name": "rlouf/ansi",
+      "url": "https://github.com/rlouf/ansi",
+      "description": "A place for agents to live.",
+      "category": "category_04",
+      "purpose": "A place for agents to live",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# ansi **A place for agents to live.** ansi is an open-source agent runtime.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rlouf/ansi/blob/main/README.md",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "jev:2026-12-06",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUd-wKA",
       "name": "robbietilton/Compositor",
       "url": "https://github.com/robbietilton/Compositor",
@@ -45186,6 +45247,27 @@
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "6d12be41c31ec6b11b71e246f00160e56d27a46153428ffac066400595142c46",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+    },
+    {
+      "id": "R_kgDOWAj1eg",
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "category": "category_20",
+      "purpose": "Auto-classified as Marketing, Sales & Careers.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenAEO Free, open-source AEO: how to get your product recommended when buyers ask ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI what to use.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/wespreadjam/openaeo/blob/main/README.md",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "jev:2026-12-06",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVOEZxA",

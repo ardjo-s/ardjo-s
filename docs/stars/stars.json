@@ -7,7 +7,7 @@
       "id": "category_01",
       "name": "AI Coding Agents",
       "slug": "ai-coding-agents",
-      "count": 104
+      "count": 105
     },
     {
       "id": "category_02",
@@ -25,7 +25,7 @@
       "id": "category_04",
       "name": "Agent Tools & Environments",
       "slug": "agent-tools-environments",
-      "count": 84
+      "count": 85
     },
     {
       "id": "category_05",
@@ -97,7 +97,7 @@
       "id": "category_14",
       "name": "Testing, Debugging & Code Quality",
       "slug": "testing-debugging-code-quality",
-      "count": 36
+      "count": 37
     },
     {
       "id": "category_15",
@@ -133,7 +133,7 @@
       "id": "category_20",
       "name": "Marketing, Sales & Careers",
       "slug": "marketing-sales-careers",
-      "count": 55
+      "count": 56
     },
     {
       "id": "category_21",
@@ -158,12 +158,6 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 4
     }
   ],
   "repositories": [
@@ -724,10 +718,12 @@
       "name": "agnogad/ohmyrust",
       "url": "https://github.com/agnogad/ohmyrust",
       "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDORKpZAg",
@@ -8370,10 +8366,12 @@
       "name": "jasonkneen/r3code",
       "url": "https://github.com/jasonkneen/r3code",
       "description": "A rust-based implementation of T3-Code",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "AI Coding Agents",
+      "category_id": "category_01",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDOQzZ1mg",
@@ -15084,10 +15082,12 @@
       "name": "rlouf/ansi",
       "url": "https://github.com/rlouf/ansi",
       "description": "A place for agents to live.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDOUd-wKA",
@@ -19033,10 +19033,12 @@
       "name": "wespreadjam/openaeo",
       "url": "https://github.com/wespreadjam/openaeo",
       "description": "",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Marketing, Sales & Careers",
+      "category_id": "category_20",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDOVOEZxA",

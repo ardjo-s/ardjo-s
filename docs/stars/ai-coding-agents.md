@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**104 repositories.** [Browse all categories →](README.md)
+**105 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -54,6 +54,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [iamlukethedev/Claw3D](https://github.com/iamlukethedev/Claw3D): Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications.
 - [icons8/hub](https://github.com/icons8/hub): Hub: run 100 Claude Code or Codex sessions like 5.
 - [inferstep/ATLAS](https://github.com/inferstep/ATLAS): Adaptive Test-time Learning and Autonomous Specialization.
+- [jasonkneen/r3code](https://github.com/jasonkneen/r3code): A rust-based implementation of T3-Code.
 - [jeremymcs/patchdeck](https://github.com/jeremymcs/patchdeck): Autonomous GitHub PR/Issue babysitter — watches repos, triages Issues &amp; PR review feedback, and dispatches local AI agents to fix code.
 - [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate): Talk to one agent.
 - [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe): An Open-Source Asynchronous Coding Agent.
