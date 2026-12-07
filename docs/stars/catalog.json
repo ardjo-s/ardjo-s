@@ -16540,6 +16540,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOVg4HSg",
+      "name": "govijr/terminal-mac",
+      "url": "https://github.com/govijr/terminal-mac",
+      "description": "Entire MacOS running in your terminal.",
+      "category": "category_25",
+      "purpose": "Entire MacOS running in your terminal",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Entire MacOS running in your terminal.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/govijr/terminal-mac",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU_cJ2g",
       "name": "gr8rstudio/gr8r-studio",
       "url": "https://github.com/gr8rstudio/gr8r-studio",
