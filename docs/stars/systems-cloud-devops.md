@@ -42,7 +42,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [omacom/omarchy](https://github.com/omacom/omarchy): Beautiful, Modern &amp; Opinionated Linux.
 - [omacom/try-omarchy](https://github.com/omacom/try-omarchy): Run Omarchy on MacOS without any setup.
 - [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
-- [Osmantic/ODS](https://github.com/Osmantic/ODS): ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
+- [Osmantic/ODS](https://github.com/Osmantic/ODS): Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Unified CI routing for GitHub Action runners.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1906,
+  "repository_count": 1911,
   "categories": [
     {
       "id": "category_01",
@@ -61,7 +61,7 @@
       "id": "category_09",
       "name": "Voice, Audio & Music",
       "slug": "voice-audio-music",
-      "count": 41
+      "count": 40
     },
     {
       "id": "category_10",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 6
     }
   ],
   "repositories": [
@@ -175,7 +181,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
+      "description": "Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
       "archived": false,
@@ -2142,6 +2148,16 @@
       "classification_rounds": 1
     },
     {
+      "id": "R_kgDOVaZA2g",
+      "name": "bartan34/yardmaster",
+      "url": "https://github.com/bartan34/yardmaster",
+      "description": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOLkKqyg",
       "name": "BasedHardware/omi",
       "url": "https://github.com/BasedHardware/omi",
@@ -3144,6 +3160,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWI9XEw",
+      "name": "chingswy/unrender",
+      "url": "https://github.com/chingswy/unrender",
+      "description": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDONYfztA",
       "name": "chiphuyen/aie-book",
       "url": "https://github.com/chiphuyen/aie-book",
@@ -4022,6 +4048,16 @@
       "classification_rounds": 2
     },
     {
+      "id": "R_kgDOV1o7jg",
+      "name": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOIxniHA",
       "name": "danijar/dreamerv3",
       "url": "https://github.com/danijar/dreamerv3",
@@ -4254,16 +4290,6 @@
       "description": "micro-interactions for react, built for the half-second after a click",
       "category": "UI & Product Design",
       "category_id": "category_11",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "id": "R_kgDOR-gPKw",
-      "name": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "category": "Voice, Audio & Music",
-      "category_id": "category_09",
       "archived": false,
       "fork": false
     },
@@ -6475,6 +6501,16 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 1
+    },
+    {
+      "id": "R_kgDOWC38tA",
+      "name": "gethrbr/harbor",
+      "url": "https://github.com/gethrbr/harbor",
+      "description": "Memory and guardrails for AI coding agents",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
     },
     {
       "id": "R_kgDOQxTvrg",
@@ -11924,6 +11960,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVZyhLA",
+      "name": "neon-solutions/copybook",
+      "url": "https://github.com/neon-solutions/copybook",
+      "description": "Define, test, and track the code snippets and agent prompts your users copy.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOKLkq3w",
       "name": "nerfstudio-project/gsplat",
       "url": "https://github.com/nerfstudio-project/gsplat",
@@ -13385,7 +13431,7 @@
       "id": "R_kgDORMI4oA",
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
-      "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
+      "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
       "category": "Systems, Cloud & DevOps",
       "category_id": "category_15",
       "archived": false,
@@ -17087,6 +17133,16 @@
       "description": "Lets coding agents use Android emulators, iOS simulators and real phones. Mac app with an MCP server, a CLI and SDKs.",
       "category": "Agent Tools & Environments",
       "category_id": "category_04",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOWH69eQ",
+      "name": "suyash-singh101/fast-dpdfnet",
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },

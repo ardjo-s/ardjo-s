@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
+      "description": "Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
@@ -294,7 +294,7 @@
           "url": "https://github.com/0sec-labs/0",
           "description": "The open-source cybersecurity harness. Automate code analysis, pentesting, LLM redteaming, reverse engineering, vulnerability verification, and fixing. Web Interface, CLI and MCP for agents."
         },
-        "date": "2026-12-05"
+        "date": "2026-12-07"
       }
     },
     {
@@ -31594,7 +31594,7 @@
       "id": "R_kgDORMI4oA",
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
-      "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
+      "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
       "category": "category_15",
       "purpose": "Installer une pile de serveur IA privé avec modèles, interface et automatisations.",
       "keywords": [
@@ -31638,7 +31638,7 @@
         "previous": {
           "description": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-07"
       }
     },
     {
