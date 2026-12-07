@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**55 repositories.** [Browse all categories →](README.md)
+**56 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Einsia/OpenChronicle](https://github.com/Einsia/OpenChronicle): Starred repository.
 - [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault.
 - [garrytan/gbrain](https://github.com/garrytan/gbrain): Garry's Opinionated OpenClaw/Hermes Agent Brain.
+- [gethrbr/harbor](https://github.com/gethrbr/harbor): Memory and guardrails for AI coding agents.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.

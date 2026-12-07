@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**1,911 public repositories across 26 Sol categories plus 6 unsorted.**
+**1,911 public repositories across 26 Sol categories.**
 
 Describe the outcome you need, choose a family below, then open its category. Each repository has one primary category.
 
@@ -16,11 +16,11 @@ A review flag means the evidence or category boundary needs checking, not that t
   - AI agents whose primary job is building and maintaining software.
 - [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 108 repositories
   - General-purpose AI assistants, agent frameworks and orchestration platforms.
-- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 126 repositories
+- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 128 repositories
   - Reusable agent methods, instructions, skills, prompts and configuration.
 - [🔌 Agent Tools & Environments](agent-tools-environments.md) · 85 repositories
   - Agent tools, MCP interfaces, sandboxes and computer-use environments.
-- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 55 repositories
+- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 repositories
   - Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 41 repositories
   - Model architectures, machine learning, datasets, fine-tuning and training.
@@ -33,13 +33,13 @@ A review flag means the evidence or category boundary needs checking, not that t
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 40 repositories
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 41 repositories
   - Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 135 repositories
   - Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 196 repositories
   - UI components, design systems, typography, prototyping and product design.
-- [🎮 Games & 3D](games-3d.md) · 145 repositories
+- [🎮 Games & 3D](games-3d.md) · 146 repositories
   - Games, rendering, geometry, avatars and interactive 3D worlds.
 
 ## Development, Infrastructure & Data
@@ -56,7 +56,7 @@ A review flag means the evidence or category boundary needs checking, not that t
   - Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 31 repositories
   - Web extraction, scraping, OCR, document conversion and automation.
-- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 49 repositories
+- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 50 repositories
   - Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business
@@ -76,8 +76,3 @@ A review flag means the evidence or category boundary needs checking, not that t
   - Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 49 repositories
   - Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 6 repositories
-  - Public stars not yet classified in catalog.json.

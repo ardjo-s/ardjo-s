@@ -4946,6 +4946,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOVaZA2g",
+      "name": "bartan34/yardmaster",
+      "url": "https://github.com/bartan34/yardmaster",
+      "description": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
+      "category": "category_18",
+      "purpose": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/bartan34/yardmaster",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLkKqyg",
       "name": "BasedHardware/omi",
       "url": "https://github.com/BasedHardware/omi",
@@ -7285,6 +7304,25 @@
       "classification_source": "jev:2026-11-15"
     },
     {
+      "id": "R_kgDOWI9XEw",
+      "name": "chingswy/unrender",
+      "url": "https://github.com/chingswy/unrender",
+      "description": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
+      "category": "category_23",
+      "purpose": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/chingswy/unrender",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONYfztA",
       "name": "chiphuyen/aie-book",
       "url": "https://github.com/chiphuyen/aie-book",
@@ -9371,6 +9409,25 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOV1o7jg",
+      "name": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "category": "category_03",
+      "purpose": "Agent skill: turn four pixel art views into fake-3D sprites you can spin",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/danielwh2/sprite-stacking",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
@@ -15155,6 +15212,25 @@
         },
         "date": "2026-12-05"
       }
+    },
+    {
+      "id": "R_kgDOWC38tA",
+      "name": "gethrbr/harbor",
+      "url": "https://github.com/gethrbr/harbor",
+      "description": "Memory and guardrails for AI coding agents",
+      "category": "category_05",
+      "purpose": "Memory and guardrails for AI coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Memory and guardrails for AI coding agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gethrbr/harbor",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQxTvrg",
@@ -28040,6 +28116,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVZyhLA",
+      "name": "neon-solutions/copybook",
+      "url": "https://github.com/neon-solutions/copybook",
+      "description": "Define, test, and track the code snippets and agent prompts your users copy.",
+      "category": "category_03",
+      "purpose": "Define, test, and track the code snippets and agent prompts your users copy",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Define, test, and track the code snippets and agent prompts your users copy.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/neon-solutions/copybook",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOKLkq3w",
       "name": "nerfstudio-project/gsplat",
       "url": "https://github.com/nerfstudio-project/gsplat",
@@ -40684,6 +40779,25 @@
       "evidence_url": "https://github.com/sushilk1991/phonedock",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWH69eQ",
+      "name": "suyash-singh101/fast-dpdfnet",
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "category": "category_09",
+      "purpose": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOS2hPTA",
