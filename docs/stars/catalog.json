@@ -7236,7 +7236,7 @@
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "category_07",
       "purpose": "Passerelle IA auto-hébergeable réunissant fournisseurs, routage, quotas et compression.",
       "keywords": [
@@ -7264,7 +7264,7 @@
         "previous": {
           "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors"
         },
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     },
     {
@@ -15606,7 +15606,7 @@
       "id": "R_kgDORsynJA",
       "name": "gnekt/My-Brain-Is-Full-Crew",
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
-      "description": "Built by a PhD with ADHD who couldn't make any other Obsidian second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
       "category": "category_19",
       "purpose": "Organiser un coffre Obsidian, rechercher, transcrire et trier les emails avec des agents.",
       "keywords": [
@@ -15627,7 +15627,7 @@
         "previous": {
           "description": "Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness."
         },
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     },
     {
@@ -15885,7 +15885,7 @@
       "id": "R_kgDOV97DXw",
       "name": "gokayfem/glsl-studies",
       "url": "https://github.com/gokayfem/glsl-studies",
-      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "description": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
       "category": "category_23",
       "purpose": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics",
       "keywords": [],
@@ -15898,7 +15898,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDOVnfLTQ",
@@ -35653,8 +35659,14 @@
       "review_required": false,
       "evidence_quote": "Open-source Agent OS built in Rust. 137K LOC. 14 crates. 1,767+ tests. Zero clippy warnings.<br/>",
       "evidence_status": "read",
-      "archived": false,
-      "fork": false
+      "archived": true,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "archived": false
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDOTgDp-A",
@@ -45223,7 +45235,7 @@
       "id": "R_kgDOVom8mg",
       "name": "weavon/weavon",
       "url": "https://github.com/weavon/weavon",
-      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "category": "category_17",
       "purpose": "Drop-in Pandoc 3.13 replacement in safe Rust",
       "keywords": [],
@@ -45236,7 +45248,13 @@
       "evidence_read_at": "2026-12-05",
       "classification_source": "jev:2026-12-05",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly."
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDORlpVZA",

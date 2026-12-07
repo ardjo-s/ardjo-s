@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1911,
+  "repository_count": 1912,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 1
     }
   ],
   "repositories": [
@@ -3129,7 +3135,7 @@
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "AI Inference & Gateways",
       "category_id": "category_07",
       "archived": false,
@@ -6684,7 +6690,7 @@
       "id": "R_kgDORsynJA",
       "name": "gnekt/My-Brain-Is-Full-Crew",
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
-      "description": "Built by a PhD with ADHD who couldn't make any other Obsidian second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
       "archived": false,
@@ -6796,7 +6802,7 @@
       "id": "R_kgDOV97DXw",
       "name": "gokayfem/glsl-studies",
       "url": "https://github.com/gokayfem/glsl-studies",
-      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "description": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
       "category": "Games & 3D",
       "category_id": "category_23",
       "archived": false,
@@ -7061,6 +7067,16 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 1
+    },
+    {
+      "id": "R_kgDOVg4HSg",
+      "name": "govijr/terminal-mac",
+      "url": "https://github.com/govijr/terminal-mac",
+      "description": "Entire MacOS running in your terminal.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
     },
     {
       "id": "R_kgDOU_cJ2g",
@@ -15040,7 +15056,7 @@
       "description": "Open-source Agent Operating System",
       "category": "AI Assistants, Frameworks & Orchestration",
       "category_id": "category_02",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -19032,7 +19048,7 @@
       "id": "R_kgDOVom8mg",
       "name": "weavon/weavon",
       "url": "https://github.com/weavon/weavon",
-      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "category": "Web & Document Automation",
       "category_id": "category_17",
       "archived": false,

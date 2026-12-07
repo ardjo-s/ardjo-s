@@ -19,7 +19,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
 - [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
 - [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices.
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): ~11.7B free tokens a month.
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): ~11.8B free tokens a month.
 - [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang): Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR.
 - [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve): Native LLM inference server for Apple Silicon.
 - [decolua/9router](https://github.com/decolua/9router): Unlimited FREE AI coding.
