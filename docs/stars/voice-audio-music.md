@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**40 repositories.** [Browse all categories →](README.md)
+**41 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -45,6 +45,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [stdevMac/orb-audio](https://github.com/stdevMac/orb-audio): Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents.
 - [suno-ai/bark](https://github.com/suno-ai/bark): 🔊 Text-Prompted Generative Audio Model.
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) · archived: Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.
+- [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet): Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement.
 - [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper): Faster Whisper transcription with CTranslate2.
 - [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac): Local speech-to-text for macOS  on-device AI, fully private, optional cloud.
 - [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): Starred repository.

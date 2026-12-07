@@ -19,7 +19,7 @@
       "id": "category_03",
       "name": "Agent Methods, Skills & Configuration",
       "slug": "agent-methods-skills-configuration",
-      "count": 126
+      "count": 128
     },
     {
       "id": "category_04",
@@ -31,7 +31,7 @@
       "id": "category_05",
       "name": "AI Memory, Context & RAG",
       "slug": "ai-memory-context-rag",
-      "count": 55
+      "count": 56
     },
     {
       "id": "category_06",
@@ -61,7 +61,7 @@
       "id": "category_09",
       "name": "Voice, Audio & Music",
       "slug": "voice-audio-music",
-      "count": 40
+      "count": 41
     },
     {
       "id": "category_10",
@@ -79,7 +79,7 @@
       "id": "category_23",
       "name": "Games & 3D",
       "slug": "games-3d",
-      "count": 145
+      "count": 146
     },
     {
       "id": "category_12",
@@ -121,7 +121,7 @@
       "id": "category_18",
       "name": "Security, Privacy & Identity",
       "slug": "security-privacy-identity",
-      "count": 49
+      "count": 50
     },
     {
       "id": "category_19",
@@ -158,12 +158,6 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 49
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 6
     }
   ],
   "repositories": [
@@ -2152,10 +2146,12 @@
       "name": "bartan34/yardmaster",
       "url": "https://github.com/bartan34/yardmaster",
       "description": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Security, Privacy & Identity",
+      "category_id": "category_18",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOLkKqyg",
@@ -3164,10 +3160,12 @@
       "name": "chingswy/unrender",
       "url": "https://github.com/chingswy/unrender",
       "description": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Games & 3D",
+      "category_id": "category_23",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDONYfztA",
@@ -4052,10 +4050,12 @@
       "name": "danielwh2/sprite-stacking",
       "url": "https://github.com/danielwh2/sprite-stacking",
       "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOIxniHA",
@@ -6507,10 +6507,12 @@
       "name": "gethrbr/harbor",
       "url": "https://github.com/gethrbr/harbor",
       "description": "Memory and guardrails for AI coding agents",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "AI Memory, Context & RAG",
+      "category_id": "category_05",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOQxTvrg",
@@ -11964,10 +11966,12 @@
       "name": "neon-solutions/copybook",
       "url": "https://github.com/neon-solutions/copybook",
       "description": "Define, test, and track the code snippets and agent prompts your users copy.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Agent Methods, Skills & Configuration",
+      "category_id": "category_03",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOKLkq3w",
@@ -17141,10 +17145,12 @@
       "name": "suyash-singh101/fast-dpdfnet",
       "url": "https://github.com/suyash-singh101/fast-dpdfnet",
       "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Voice, Audio & Music",
+      "category_id": "category_09",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOS2hPTA",

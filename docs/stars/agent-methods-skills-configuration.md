@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**126 repositories.** [Browse all categories →](README.md)
+**128 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -43,6 +43,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [cursor/cookbook](https://github.com/cursor/cookbook): Starred repository.
 - [cursor/plugins](https://github.com/cursor/plugins): Cursor plugin specification and official plugins.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
+- [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking): Agent skill: turn four pixel art views into fake-3D sprites you can spin.
 - [DannyMac180/skills](https://github.com/DannyMac180/skills): AI agent skills created by me: Dan McAteer.
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor): Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
 - [davidondrej/skills](https://github.com/davidondrej/skills): access to david ondrej's personal agent skills.
@@ -93,6 +94,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [msitarzewski/AGENT-ZERO](https://github.com/msitarzewski/AGENT-ZERO): Operational framework and patterns for high-quality, AI-assisted software development.
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 - [NDilanka/pvstack](https://github.com/NDilanka/pvstack): Lauren Tan's pstack for Droid, with per-role models chosen from VulcanBench data.
+- [neon-solutions/copybook](https://github.com/neon-solutions/copybook): Define, test, and track the code snippets and agent prompts your users copy.
 - [nickwinder/synthteam](https://github.com/nickwinder/synthteam): Consult distilled personas of colleagues — build them from Slack history, get one colleague's take, or convene a deliberating panel.
 - [nikilster/clawflows](https://github.com/nikilster/clawflows): ⚡️ Superpowers for your Openclaw.
 - [NVIDIA/skills](https://github.com/NVIDIA/skills): Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.
