@@ -16,7 +16,7 @@
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
 - [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
 - [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices.
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression.
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): ~11.8B free tokens a month.
 - [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang): Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR.
 - [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve): Native LLM inference server for Apple Silicon.
 - [decolua/9router](https://github.com/decolua/9router): Unlimited FREE AI coding.
@@ -37,7 +37,7 @@
 - [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis): List of Permanent Free LLM API  (API Keys).
 - [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V): Lightweight Image Video Action Generation Inference Framework.
 - [MrMarciaOng/composer-api](https://github.com/MrMarciaOng/composer-api): Starred repository.
-- [mw00/project-maya](https://github.com/mw00/project-maya): Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one dashboard, OpenAI- and Anthropic-compatible API.
+- [mw00/project-maya](https://github.com/mw00/project-maya): Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
 - [navaneethkrishnansuresh/Inference-Engineering](https://github.com/navaneethkrishnansuresh/Inference-Engineering): Starred repository.
 - [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm): MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.
 - [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard): Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.

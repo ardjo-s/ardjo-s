@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**133 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -44,6 +44,7 @@
 - [EfficientStreet/youtube-subscriptions-ingest](https://github.com/EfficientStreet/youtube-subscriptions-ingest): Pull YouTube subscription metadata into a real cross-linked knowledge graph in your second-brain vault.
 - [element-hq/element-call](https://github.com/element-hq/element-call): Group calls powered by Matrix.
 - [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios): Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
+- [elie222/inbox-zero](https://github.com/elie222/inbox-zero): The world's best AI personal assistant for email.
 - [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo): Self-hosted, sharable kanban for humans and agents.
 - [every-app/open-mail](https://github.com/every-app/open-mail): A team inbox with an AI agent that reads, drafts and sends email on your domain.
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.
@@ -56,7 +57,7 @@
 - [FuJacob/cotabby](https://github.com/FuJacob/cotabby): Cotabby is local AI autocomplete for your entire Mac.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice): Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally.
 - [Gimanh/taskview-community](https://github.com/Gimanh/taskview-community): TaskView is a self-hosted project and task management platform focused on clarity, ownership, and control.
-- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew): Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda.
+- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew): Built by a PhD who couldn't make any other second brain stick.
 - [gokapso/whatsapp-cloud-inbox](https://github.com/gokapso/whatsapp-cloud-inbox): Open source Inbox for the official WhatsApp Cloud API.
 - [googleworkspace/cli](https://github.com/googleworkspace/cli): Community CLI for Google Workspace APIs.
 - [gr8rstudio/gr8r-studio](https://github.com/gr8rstudio/gr8r-studio): Gr8r Studio: a calm, structured project management workspace.
@@ -99,7 +100,7 @@
 - [nateherkai/snagtime](https://github.com/nateherkai/snagtime): Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments.
 - [ncvgl/slawk](https://github.com/ncvgl/slawk): A 14 day experiment to clone Slack with Claude Code.
 - [normen/whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp.
-- [NYLLON-SOFTWARE/ember-cloudflare](https://github.com/NYLLON-SOFTWARE/ember-cloudflare): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
+- [NYLLON-SOFTWARE/ember](https://github.com/NYLLON-SOFTWARE/ember): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
 - [obsidian-full-calendar-remastered/plugin-full-calendar](https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar): Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.
 - [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases): Community plugins list, theme list, and releases of Obsidian.
 - [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills): Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.

@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -55,6 +55,7 @@
 - [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills): AI agent skills for social media research.
 - [Shudesu/x-harness-oss](https://github.com/Shudesu/x-harness-oss): X Harness — self-hosted X (Twitter) scheduling, DM and analytics on Cloudflare Workers, with MCP and TypeScript SDK.
 - [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy): Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt &amp; BDJobs.
+- [superdesigndev/openclay](https://github.com/superdesigndev/openclay): OpenSource Clay alternative, built on top of EveryApp &amp; Treg.to.
 - [themobilefirstco/grok-allo](https://github.com/themobilefirstco/grok-allo): Starred repository.
 - [trycompai/crm](https://github.com/trycompai/crm): Comp AI CRM is an open source, CRM designed for AI agents.
 - [twentyhq/twenty](https://github.com/twentyhq/twenty): The open alternative to Salesforce, designed for AI.
@@ -62,4 +63,5 @@
 - [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory): AI Agent Skills built for Founders who hate Marketing.
 - [warmbly/warmbly](https://github.com/warmbly/warmbly): The largest open-source B2B cold outreach and email warmup service.
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.
+- [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo): Starred repository.
 - [whoisyurii/checkmygit](https://github.com/whoisyurii/checkmygit): Visualize and share your Github profile in seconds!.

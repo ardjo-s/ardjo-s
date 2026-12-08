@@ -36,6 +36,6 @@
 - [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR): An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.
 - [steipete/summarize](https://github.com/steipete/summarize): Point at any URL/YouTube/Podcast or file.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents.
-- [weavon/weavon](https://github.com/weavon/weavon): Drop-in Pandoc 3.13 replacement in safe Rust.
+- [weavon/weavon](https://github.com/weavon/weavon): Drop-in Pandoc 3.14 replacement in safe Rust.
 - [xevrion/gyotaku](https://github.com/xevrion/gyotaku): search every screenshot you've ever taken by the text inside it.
 - [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR): GLM-OCR: Accurate ×  Fast × Comprehensive.

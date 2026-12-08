@@ -2,17 +2,17 @@
 
 <!-- generated: sol-star-catalog -->
 
-**1,900 public repositories across 26 categories.**
+**1,914 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
 ## AI & Agents
 
-- [🤖 AI Coding Agents](ai-coding-agents.md) · 104 · AI agents whose primary job is building and maintaining software.
+- [🤖 AI Coding Agents](ai-coding-agents.md) · 105 · AI agents whose primary job is building and maintaining software.
 - [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 108 · General-purpose AI assistants, agent frameworks and orchestration platforms.
-- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 125 · Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 84 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
-- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 55 · Memory, context management, semantic retrieval and RAG for AI systems.
+- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 128 · Reusable agent methods, instructions, skills, prompts and configuration.
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 85 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
+- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 41 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 57 · Inference runtimes, model servers, API gateways and request routing.
 - [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 52 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
@@ -22,27 +22,27 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🎙️ Voice, Audio & Music](voice-audio-music.md) · 41 · Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 135 · Image and video creation, capture, editing, animation and presentations.
-- [🎨 UI & Product Design](ui-product-design.md) · 196 · UI components, design systems, typography, prototyping and product design.
-- [🎮 Games & 3D](games-3d.md) · 145 · Games, rendering, geometry, avatars and interactive 3D worlds.
+- [🎨 UI & Product Design](ui-product-design.md) · 197 · UI components, design systems, typography, prototyping and product design.
+- [🎮 Games & 3D](games-3d.md) · 146 · Games, rendering, geometry, avatars and interactive 3D worlds.
 
 ## Development, Infrastructure & Data
 
 - [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 89 · Web, backend, native and mobile frameworks for building applications.
 - [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 106 · Languages, editors, terminals, Git tools and general developer resources.
-- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 36 · Software testing, debugging, code review and technical quality checks.
+- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 37 · Software testing, debugging, code review and technical quality checks.
 - [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 54 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 48 · Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 31 · Web extraction, scraping, OCR, document conversion and automation.
-- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 49 · Authentication, identity, secrets, privacy and security assessment.
+- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 50 · Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business
 
-- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 133 · Notes, writing, reading, tasks, calendars and collaboration.
-- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 55 · Marketing, SEO, sales, customer relationships, recruiting and careers.
+- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 134 · Notes, writing, reading, tasks, calendars and collaboration.
+- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 57 · Marketing, SEO, sales, customer relationships, recruiting and careers.
 - [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 34 · Finance, payments, legal work and business operations.
 - [🔬 Research, Science & Health](research-science-health.md) · 24 · Research, source discovery, science, health and fitness.
 
 ## Hardware & Devices
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 · Robotics, electronics, embedded systems, CAD and physical fabrication.
-- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 49 · Browsers, desktop utilities, file transfers and device tools.
+- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 50 · Browsers, desktop utilities, file transfers and device tools.

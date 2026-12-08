@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security agents for code review, LLM app and agent security, dependency audits, and vulnerability remediation. CLI, web console and CI integrations.",
+      "description": "Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
@@ -294,7 +294,7 @@
           "url": "https://github.com/0sec-labs/0",
           "description": "The open-source cybersecurity harness. Automate code analysis, pentesting, LLM redteaming, reverse engineering, vulnerability verification, and fixing. Web Interface, CLI and MCP for agents."
         },
-        "date": "2026-12-05"
+        "date": "2026-12-07"
       }
     },
     {
@@ -1568,6 +1568,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWISngQ",
+      "name": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "category": "category_14",
+      "purpose": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/agnogad/ohmyrust",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47654290054",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORKpZAg",
@@ -4927,6 +4946,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOVaZA2g",
+      "name": "bartan34/yardmaster",
+      "url": "https://github.com/bartan34/yardmaster",
+      "description": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
+      "category": "category_18",
+      "purpose": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets. Tray app, CLI, and MCP server.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/bartan34/yardmaster",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLkKqyg",
       "name": "BasedHardware/omi",
       "url": "https://github.com/BasedHardware/omi",
@@ -7198,7 +7236,7 @@
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+      "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "category_07",
       "purpose": "Passerelle IA auto-hébergeable réunissant fournisseurs, routage, quotas et compression.",
       "keywords": [
@@ -7226,7 +7264,7 @@
         "previous": {
           "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors"
         },
-        "date": "2026-12-04"
+        "date": "2026-12-07"
       }
     },
     {
@@ -7264,6 +7302,25 @@
       "evidence_url": "https://github.com/ChetasLua/moss-keeper/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
       "classification_source": "jev:2026-11-15"
+    },
+    {
+      "id": "R_kgDOWI9XEw",
+      "name": "chingswy/unrender",
+      "url": "https://github.com/chingswy/unrender",
+      "description": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
+      "category": "category_23",
+      "purpose": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/chingswy/unrender",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDONYfztA",
@@ -9352,6 +9409,25 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOV1o7jg",
+      "name": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "category": "category_03",
+      "purpose": "Agent skill: turn four pixel art views into fake-3D sprites you can spin",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/danielwh2/sprite-stacking",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
@@ -11864,6 +11940,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOJ6x1uQ",
+      "name": "elie222/inbox-zero",
+      "url": "https://github.com/elie222/inbox-zero",
+      "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "category": "category_19",
+      "purpose": "The world's best AI personal assistant for email",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/elie222/inbox-zero",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47606795968",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOT3ChxQ",
@@ -15119,6 +15214,25 @@
       }
     },
     {
+      "id": "R_kgDOWC38tA",
+      "name": "gethrbr/harbor",
+      "url": "https://github.com/gethrbr/harbor",
+      "description": "Memory and guardrails for AI coding agents",
+      "category": "category_05",
+      "purpose": "Memory and guardrails for AI coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Memory and guardrails for AI coding agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gethrbr/harbor",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQxTvrg",
       "name": "getnao/nao",
       "url": "https://github.com/getnao/nao",
@@ -15492,7 +15606,7 @@
       "id": "R_kgDORsynJA",
       "name": "gnekt/My-Brain-Is-Full-Crew",
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
-      "description": "Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness.",
+      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
       "category": "category_19",
       "purpose": "Organiser un coffre Obsidian, rechercher, transcrire et trier les emails avec des agents.",
       "keywords": [
@@ -15508,7 +15622,13 @@
       "evidence_quote": "A team of 8+ AI agents and 14 specialized skills that manage your Obsidian vault",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness."
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDOSM7j9A",
@@ -15765,7 +15885,7 @@
       "id": "R_kgDOV97DXw",
       "name": "gokayfem/glsl-studies",
       "url": "https://github.com/gokayfem/glsl-studies",
-      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "description": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
       "category": "category_23",
       "purpose": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics",
       "keywords": [],
@@ -15778,7 +15898,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDOVnfLTQ",
@@ -16410,6 +16536,25 @@
       "evidence_url": "https://github.com/govijr/fix-storage",
       "evidence_read_at": "2026-11-20",
       "classification_source": "jev:2026-11-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVg4HSg",
+      "name": "govijr/terminal-mac",
+      "url": "https://github.com/govijr/terminal-mac",
+      "description": "Entire MacOS running in your terminal.",
+      "category": "category_25",
+      "purpose": "Entire MacOS running in your terminal",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Entire MacOS running in your terminal.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/govijr/terminal-mac",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -17953,7 +18098,7 @@
       "id": "R_kgDOMfskyA",
       "name": "humanlayer/humanlayer",
       "url": "https://github.com/humanlayer/humanlayer",
-      "description": "The best way to get AI coding agents to solve hard problems in complex codebases.",
+      "description": "multiplayer coding agent workspace",
       "category": "category_01",
       "purpose": "Coordonne les agents de code sur les machines d’équipe avec tâches, plans et revues.",
       "keywords": [
@@ -17974,7 +18119,13 @@
       "evidence_quote": "HumanLayer runs coding agents (Claude Code, Codex, OpenCode, Pi) on your machines and lets your team steer them from one place: tasks, sessions, plans, and reviews, synced between a desktop app, a web app, and",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "The best way to get AI coding agents to solve hard problems in complex codebases."
+        },
+        "date": "2026-12-06"
+      }
     },
     {
       "id": "R_kgDONq-FTA",
@@ -18349,6 +18500,32 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWD8P0w",
+      "name": "iduuck/systomic",
+      "url": "https://github.com/iduuck/systomic",
+      "description": "Oxlint rules (JS plugin) that turn your design system into fixed rules.",
+      "category": "category_11",
+      "purpose": "Oxlint rules (JS plugin) that turn your design system into fixed rules",
+      "keywords": [
+        "antislop",
+        "design",
+        "oxlint",
+        "plugin",
+        "rules",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# systomic Oxlint rules (JS plugin) that turn your design system into fixed rules.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/iduuck/systomic/blob/main/README.md",
+      "evidence_read_at": "2026-12-08",
+      "classification_source": "jev:2026-12-08",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWGIZHQ",
       "name": "igorsyrbu/openboard",
       "url": "https://github.com/igorsyrbu/openboard",
@@ -18665,7 +18842,7 @@
       "id": "R_kgDOUgAPrQ",
       "name": "INSANE0777/Awwwards-mcp",
       "url": "https://github.com/INSANE0777/Awwwards-mcp",
-      "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
+      "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
       "category": "category_11",
       "purpose": "Fournir aux agents des références visuelles issues de sites primés.",
       "keywords": [
@@ -18688,7 +18865,13 @@
       "fork": false,
       "evidence_url": "https://github.com/INSANE0777/Awwwards-mcp",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key."
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDOPUh53w",
@@ -19552,6 +19735,27 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVuxoug",
+      "name": "jasonkneen/r3code",
+      "url": "https://github.com/jasonkneen/r3code",
+      "description": "A rust-based implementation of T3-Code",
+      "category": "category_01",
+      "purpose": "A rust-based implementation of T3-Code",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# R3 Code R3 Code is a native macOS client for agent-assisted development, built to follow the functionality and interaction design of T3 Code .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jasonkneen/r3code/blob/main/README.md",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "jev:2026-12-06",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQzZ1mg",
@@ -27144,7 +27348,7 @@
       "id": "R_kgDOQ5MB9g",
       "name": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "category": "category_01",
       "purpose": "Attribuer des issues aux agents de codage et suivre progression, blocages et revue.",
       "keywords": [
@@ -27161,7 +27365,7 @@
         "previous": {
           "description": "Make humans and AI agents work as one team — open-source and self-hostable."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -27481,7 +27685,7 @@
       "id": "R_kgDOU-xXog",
       "name": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
-      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA and AMD, one dashboard, OpenAI- and Anthropic-compatible API.",
+      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "category": "category_07",
       "purpose": "Exécuter de grands modèles MoE sur son propre GPU.",
       "keywords": [
@@ -27510,7 +27714,7 @@
         "previous": {
           "description": "Project Maya - run GLM-5.3-Flash (321B MoE), DeepSeek-V4.1-Flash-1017 (748B MoE) and MiniMax-M3.1-Flash (428B MoE) privately on your own GPU(s), from one card to 16, NVIDIA or AMD, Linux or Windows. Engine, server, dashboard, OpenAI- and Anthropic-compatible API, quant tools."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-06"
       }
     },
     {
@@ -27967,6 +28171,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVZyhLA",
+      "name": "neon-solutions/copybook",
+      "url": "https://github.com/neon-solutions/copybook",
+      "description": "Define, test, and track the code snippets and agent prompts your users copy.",
+      "category": "category_03",
+      "purpose": "Define, test, and track the code snippets and agent prompts your users copy",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Define, test, and track the code snippets and agent prompts your users copy.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/neon-solutions/copybook",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOKLkq3w",
@@ -29346,8 +29569,8 @@
     },
     {
       "id": "R_kgDOVGem1A",
-      "name": "NYLLON-SOFTWARE/ember-cloudflare",
-      "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare",
+      "name": "NYLLON-SOFTWARE/ember",
+      "url": "https://github.com/NYLLON-SOFTWARE/ember",
       "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.",
       "category": "category_19",
       "purpose": "Déployer un chat d’équipe auto-hébergé sur Cloudflare.",
@@ -29359,7 +29582,14 @@
       "fork": false,
       "evidence_url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "name": "NYLLON-SOFTWARE/ember-cloudflare",
+          "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare"
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDORw9u5A",
@@ -31523,7 +31753,7 @@
       "id": "R_kgDORMI4oA",
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
-      "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
+      "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
       "category": "category_15",
       "purpose": "Installer une pile de serveur IA privé avec modèles, interface et automatisations.",
       "keywords": [
@@ -31567,7 +31797,7 @@
         "previous": {
           "description": "ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-07"
       }
     },
     {
@@ -34737,6 +34967,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUArthQ",
+      "name": "razvangirgiz/wazap",
+      "url": "https://github.com/razvangirgiz/wazap",
+      "description": "WhatsApp for your AI agent. MCP server over Baileys: pairing-code login, 22 tools, 5 agent skills, stdio or token-protected HTTP.",
+      "category": "category_03",
+      "purpose": "WhatsApp for your AI agent",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "WhatsApp for your AI agent. MCP server over Baileys: pairing-code login, 22 tools, 5 agent skills, stdio or token-protected HTTP.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/razvangirgiz/wazap",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47606795968",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQ0HcFQ",
       "name": "react-native-vibe-code/react-native-vibe-code-sdk",
       "url": "https://github.com/react-native-vibe-code/react-native-vibe-code-sdk",
@@ -35468,8 +35717,14 @@
       "review_required": false,
       "evidence_quote": "Open-source Agent OS built in Rust. 137K LOC. 14 crates. 1,767+ tests. Zero clippy warnings.<br/>",
       "evidence_status": "read",
-      "archived": false,
-      "fork": false
+      "archived": true,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "archived": false
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDOTgDp-A",
@@ -35665,6 +35920,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOUR8MTA",
+      "name": "rlouf/ansi",
+      "url": "https://github.com/rlouf/ansi",
+      "description": "A place for agents to live.",
+      "category": "category_04",
+      "purpose": "A place for agents to live",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# ansi **A place for agents to live.** ansi is an open-source agent runtime.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rlouf/ansi/blob/main/README.md",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "jev:2026-12-06",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUd-wKA",
@@ -40408,6 +40684,29 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWJ-TRw",
+      "name": "superdesigndev/openclay",
+      "url": "https://github.com/superdesigndev/openclay",
+      "description": "OpenSource Clay alternative, built on top of EveryApp & Treg.to",
+      "category": "category_20",
+      "purpose": "OpenSource Clay alternative, built on top of EveryApp & Treg.to",
+      "keywords": [
+        "cloudflare-workers",
+        "everyapp",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenClay > **Build a list of companies or people, then enrich every row.** > > Emails, phones, company data and AI judgments, filled in column by column.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/superdesigndev/openclay/blob/main/README.md",
+      "evidence_read_at": "2026-12-08",
+      "classification_source": "jev:2026-12-08",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTZW35A",
       "name": "superdesigndev/treg",
       "url": "https://github.com/superdesigndev/treg",
@@ -40573,6 +40872,25 @@
       "evidence_url": "https://github.com/sushilk1991/phonedock",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWH69eQ",
+      "name": "suyash-singh101/fast-dpdfnet",
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "category": "category_09",
+      "purpose": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "evidence_read_at": "2026-12-07",
+      "classification_source": "jev:2026-12-07",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOS2hPTA",
@@ -44998,7 +45316,7 @@
       "id": "R_kgDOVom8mg",
       "name": "weavon/weavon",
       "url": "https://github.com/weavon/weavon",
-      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "category": "category_17",
       "purpose": "Drop-in Pandoc 3.13 replacement in safe Rust",
       "keywords": [],
@@ -45011,7 +45329,13 @@
       "evidence_read_at": "2026-12-05",
       "classification_source": "jev:2026-12-05",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly."
+        },
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "R_kgDORlpVZA",
@@ -45142,6 +45466,27 @@
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "6d12be41c31ec6b11b71e246f00160e56d27a46153428ffac066400595142c46",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+    },
+    {
+      "id": "R_kgDOWAj1eg",
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "category": "category_20",
+      "purpose": "Auto-classified as Marketing, Sales & Careers.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenAEO Free, open-source AEO: how to get your product recommended when buyers ask ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI what to use.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/wespreadjam/openaeo/blob/main/README.md",
+      "evidence_read_at": "2026-12-06",
+      "classification_source": "jev:2026-12-06",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVOEZxA",
@@ -45608,8 +45953,8 @@
     },
     {
       "id": "R_kgDOWEgLcw",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "category": "category_23",
       "purpose": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
@@ -45623,7 +45968,14 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma"
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDOR62MAA",

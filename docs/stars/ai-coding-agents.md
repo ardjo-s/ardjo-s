@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**104 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**105 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,10 +47,11 @@
 - [hardbeat920/monocode](https://github.com/hardbeat920/monocode): A GUI for your coding agents.
 - [herdrdev/herdr](https://github.com/herdrdev/herdr): the runtime your coding agents live on.
 - [huggingface/ml-intern](https://github.com/huggingface/ml-intern) · archived: Archived — ML Intern is no longer maintained.
-- [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer): The best way to get AI coding agents to solve hard problems in complex codebases.
+- [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer): multiplayer coding agent workspace.
 - [iamlukethedev/Claw3D](https://github.com/iamlukethedev/Claw3D): Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications.
 - [icons8/hub](https://github.com/icons8/hub): Hub: run 100 Claude Code or Codex sessions like 5.
 - [inferstep/ATLAS](https://github.com/inferstep/ATLAS): Adaptive Test-time Learning and Autonomous Specialization.
+- [jasonkneen/r3code](https://github.com/jasonkneen/r3code): A rust-based implementation of T3-Code.
 - [jeremymcs/patchdeck](https://github.com/jeremymcs/patchdeck): Autonomous GitHub PR/Issue babysitter — watches repos, triages Issues &amp; PR review feedback, and dispatches local AI agents to fix code.
 - [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate): Talk to one agent.
 - [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe): An Open-Source Asynchronous Coding Agent.
@@ -68,7 +69,7 @@
 - [mitaku/andon](https://github.com/mitaku/andon): A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.
 - [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares): Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.
 - [MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) · archived: [Archived] Legacy Python Kimi CLI, no longer maintained.
-- [multica-ai/multica](https://github.com/multica-ai/multica): Shared task board where people and AI coding agents work as teammates.
+- [multica-ai/multica](https://github.com/multica-ai/multica): The team workspace for coding agents.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig): Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 - [open-inspect/background-agents](https://github.com/open-inspect/background-agents): An open-source background agents coding system.
 - [openai/codex](https://github.com/openai/codex): Lightweight coding agent that runs in your terminal.

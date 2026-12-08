@@ -91,7 +91,7 @@
 - [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core): Your Personal AI OS.
 - [replit/amuse](https://github.com/replit/amuse): Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions.
 - [rerun-build/rerun](https://github.com/rerun-build/rerun): AI coworkers that run your work.
-- [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang): Open-source Agent Operating System.
+- [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) · archived: Open-source Agent Operating System.
 - [rome-os/rome](https://github.com/rome-os/rome): A compounding agent OS for recursive agents.
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat): Your agent team, in one group chat.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo): 🌊 The original agent harness.

@@ -2,13 +2,14 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**37 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills): Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
+- [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust): AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
 - [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts): Formally verify TypeScript code with TLA+.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review): Secure, fast, efficient, battle-tested at Alibaba's scale.
 - [antithesishq/bombadil](https://github.com/antithesishq/bombadil): Property-based testing for web and terminal UIs.
