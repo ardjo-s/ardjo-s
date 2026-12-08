@@ -24,7 +24,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Blueemi/codex-eu-patcher](https://github.com/Blueemi/codex-eu-patcher) · archived: Starred repository.
 - [brainstormity/System-One-Computer-Use](https://github.com/brainstormity/System-One-Computer-Use): Computer/Phone Use with a System 1 AI model, making is fast and cheap.
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness): Let Claude Code, Codex or Cursor use your real Chrome, logged in as you.
-- [browser-use/browser-use](https://github.com/browser-use/browser-use): Browser Use: open source browser agent infrastructure.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use): Stealth browser infrastructure for AI agents.
 - [browser-use/terminal](https://github.com/browser-use/terminal): Terminal UI to get stuff done in the browser.
 - [callstack/agent-device](https://github.com/callstack/agent-device): Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.
 - [CelestoAI/celesto](https://github.com/CelestoAI/celesto): Sandboxes for coding agents, CI runners and RL training.

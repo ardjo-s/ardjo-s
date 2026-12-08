@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations.",
+      "description": "Open-source AI security to find and fix vulnerabilities in your code, LLMs and dependencies. CLI, web console and CI integrations.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
@@ -294,7 +294,7 @@
           "url": "https://github.com/0sec-labs/0",
           "description": "The open-source cybersecurity harness. Automate code analysis, pentesting, LLM redteaming, reverse engineering, vulnerability verification, and fixing. Web Interface, CLI and MCP for agents."
         },
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     },
     {
@@ -5494,7 +5494,7 @@
       "id": "R_kgDOQ81V_w",
       "name": "bklit/bklit-ui",
       "url": "https://github.com/bklit/bklit-ui",
-      "description": "Open-source UI & Charts library",
+      "description": "Open-source react charts library",
       "category": "category_11",
       "purpose": "Afficher des graphiques et composants UI personnalisables.",
       "keywords": [
@@ -5516,7 +5516,13 @@
       "evidence_quote": "A collection of Open Source charts and utility components that you can customize and extend.",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source UI & Charts library"
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDOLZAciw",
@@ -6142,7 +6148,7 @@
       "id": "R_kgDONIn9tw",
       "name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "description": "Browser Use: open source browser agent infrastructure",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "category": "category_04",
       "purpose": "Bibliothèque d’agents capables de piloter un navigateur, avec service cloud complémentaire.",
       "keywords": [
@@ -6170,7 +6176,7 @@
         "previous": {
           "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -45961,7 +45967,7 @@
       "id": "R_kgDOWEgLcw",
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "category": "category_23",
       "purpose": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "keywords": [],
@@ -45978,7 +45984,8 @@
       "metadata_refresh": {
         "previous": {
           "name": "wrong-nebula/forma",
-          "url": "https://github.com/wrong-nebula/forma"
+          "url": "https://github.com/wrong-nebula/forma",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
         },
         "date": "2026-12-08"
       }

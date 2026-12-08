@@ -36,7 +36,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass): Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 - [bilune/jev-design](https://github.com/bilune/jev-design): Can a model design a dashboard? A console whose whole design system is generated at runtime by Jev from a one-sentence brief.
 - [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui): A curated list of awesome things related to shadcn/ui.
-- [bklit/bklit-ui](https://github.com/bklit/bklit-ui): Open-source UI &amp; Charts library.
+- [bklit/bklit-ui](https://github.com/bklit/bklit-ui): Open-source react charts library.
 - [BoardUI/boardui](https://github.com/BoardUI/boardui): React design system for agentic interfaces.
 - [bogdan239/uberdesigner-studio](https://github.com/bogdan239/uberdesigner-studio): Starred repository.
 - [Boring-Software-Inc/dither-kit](https://github.com/Boring-Software-Inc/dither-kit): Composable, dithered charts for shadcn/ui — area, line, bar, pie &amp; radar.

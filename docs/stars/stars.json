@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1914,
+  "repository_count": 1916,
   "categories": [
     {
       "id": "category_01",
@@ -19,7 +19,7 @@
       "id": "category_03",
       "name": "Agent Methods, Skills & Configuration",
       "slug": "agent-methods-skills-configuration",
-      "count": 128
+      "count": 127
     },
     {
       "id": "category_04",
@@ -61,7 +61,7 @@
       "id": "category_09",
       "name": "Voice, Audio & Music",
       "slug": "voice-audio-music",
-      "count": 41
+      "count": 42
     },
     {
       "id": "category_10",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 50
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 2
     }
   ],
   "repositories": [
@@ -175,7 +181,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations.",
+      "description": "Open-source AI security to find and fix vulnerabilities in your code, LLMs and dependencies. CLI, web console and CI integrations.",
       "category": "Security, Privacy & Identity",
       "category_id": "category_18",
       "archived": false,
@@ -2383,7 +2389,7 @@
       "id": "R_kgDOQ81V_w",
       "name": "bklit/bklit-ui",
       "url": "https://github.com/bklit/bklit-ui",
-      "description": "Open-source UI & Charts library",
+      "description": "Open-source react charts library",
       "category": "UI & Product Design",
       "category_id": "category_11",
       "archived": false,
@@ -2663,7 +2669,7 @@
       "id": "R_kgDONIn9tw",
       "name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "description": "Browser Use: open source browser agent infrastructure",
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "category": "Agent Tools & Environments",
       "category_id": "category_04",
       "archived": false,
@@ -4294,6 +4300,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOR-gPKw",
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "category": "Voice, Audio & Music",
+      "category_id": "category_09",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOQzxPKw",
       "name": "decolua/9router",
       "url": "https://github.com/decolua/9router",
@@ -4670,18 +4686,6 @@
       "category_id": "category_21",
       "archived": false,
       "fork": false
-    },
-    {
-      "id": "R_kgDOVoabYg",
-      "name": "Dodaios/ste80-humanizer",
-      "url": "https://github.com/Dodaios/ste80-humanizer",
-      "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-      "category": "Agent Methods, Skills & Configuration",
-      "category_id": "category_03",
-      "archived": false,
-      "fork": false,
-      "classification_confidence": "high",
-      "classification_rounds": 1
     },
     {
       "id": "R_kgDOR9iTtA",
@@ -5450,6 +5454,16 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 1
+    },
+    {
+      "id": "R_kgDOWLZbvw",
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
     },
     {
       "id": "R_kgDOVojBmg",
@@ -9752,6 +9766,16 @@
       "description": "Review markdown docs in a nice interface that lets you leave comments",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOVajivw",
+      "name": "lexifina/global-law",
+      "url": "https://github.com/lexifina/global-law",
+      "description": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -19317,7 +19341,7 @@
       "id": "R_kgDOWEgLcw",
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "category": "Games & 3D",
       "category_id": "category_23",
       "archived": false,
