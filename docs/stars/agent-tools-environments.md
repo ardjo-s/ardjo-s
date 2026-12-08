@@ -79,7 +79,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [shhivv/arc-cua](https://github.com/shhivv/arc-cua): Superfast action layer for computer-use agents, on MacOS.
 - [showlab/ShowUI-Aloha](https://github.com/showlab/ShowUI-Aloha): Human-taught Computer-use Agent Designed for Real Windows and MacOS Desktops.
 - [smol-machines/smolvm](https://github.com/smol-machines/smolvm): An embeddable, portable, branchable virtual machine to safely run Agents locally.
-- [software-mansion/argent](https://github.com/software-mansion/argent): MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs.
+- [software-mansion/argent](https://github.com/software-mansion/argent): AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps.
 - [superdesigndev/treg](https://github.com/superdesigndev/treg): OpenRouter for agent tools.
 - [sushilk1991/phonedock](https://github.com/sushilk1991/phonedock): Lets coding agents use Android emulators, iOS simulators and real phones.
 - [tddworks/baguette](https://github.com/tddworks/baguette): Headless control for iOS simulators, real iPhones and Android emulators — 3D models, taps, swipes, multi-finger gestures, 60 fps streaming, and a multi-device farm.

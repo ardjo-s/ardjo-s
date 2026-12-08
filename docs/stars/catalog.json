@@ -17863,7 +17863,7 @@
       "id": "R_kgDOQwI8Aw",
       "name": "HKUDS/DeepTutor",
       "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
       "category": "category_19",
       "purpose": "Espace de tutorat personnel avec notes, calendrier et bases documentaires RAG.",
       "keywords": [
@@ -17885,7 +17885,13 @@
       "evidence_quote": "Home is where daily work begins: talk to the tutor, organize next actions, and develop your own notes in the current workspace. Calendar provides an account-wide view while retaining the source workspace for st",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDOR2y1_A",
@@ -39377,7 +39383,7 @@
       "id": "R_kgDORW6-hw",
       "name": "software-mansion/argent",
       "url": "https://github.com/software-mansion/argent",
-      "description": "MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs. Made by Software Mansion.",
+      "description": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.",
       "category": "category_04",
       "purpose": "Donne aux assistants le contrôle, le débogage et le profilage d’applications mobiles et Electron.",
       "keywords": [
@@ -39398,7 +39404,7 @@
         "previous": {
           "description": "An agentic toolkit to control, debug, and profile iOS and Android apps. Made by Software Mansion."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
