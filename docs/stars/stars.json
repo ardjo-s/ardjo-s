@@ -73,7 +73,7 @@
       "id": "category_11",
       "name": "UI & Product Design",
       "slug": "ui-product-design",
-      "count": 196
+      "count": 197
     },
     {
       "id": "category_23",
@@ -133,7 +133,7 @@
       "id": "category_20",
       "name": "Marketing, Sales & Careers",
       "slug": "marketing-sales-careers",
-      "count": 56
+      "count": 57
     },
     {
       "id": "category_21",
@@ -158,12 +158,6 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 50
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 2
     }
   ],
   "repositories": [
@@ -7903,10 +7897,12 @@
       "name": "iduuck/systomic",
       "url": "https://github.com/iduuck/systomic",
       "description": "Oxlint rules (JS plugin) that turn your design system into fixed rules.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "UI & Product Design",
+      "category_id": "category_11",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDOWGIZHQ",
@@ -17101,10 +17097,12 @@
       "name": "superdesigndev/openclay",
       "url": "https://github.com/superdesigndev/openclay",
       "description": "OpenSource Clay alternative, built on top of EveryApp & Treg.to",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Marketing, Sales & Careers",
+      "category_id": "category_20",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDOTZW35A",

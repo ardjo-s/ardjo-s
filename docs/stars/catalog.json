@@ -18500,6 +18500,32 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWD8P0w",
+      "name": "iduuck/systomic",
+      "url": "https://github.com/iduuck/systomic",
+      "description": "Oxlint rules (JS plugin) that turn your design system into fixed rules.",
+      "category": "category_11",
+      "purpose": "Oxlint rules (JS plugin) that turn your design system into fixed rules",
+      "keywords": [
+        "antislop",
+        "design",
+        "oxlint",
+        "plugin",
+        "rules",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# systomic Oxlint rules (JS plugin) that turn your design system into fixed rules.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/iduuck/systomic/blob/main/README.md",
+      "evidence_read_at": "2026-12-08",
+      "classification_source": "jev:2026-12-08",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWGIZHQ",
       "name": "igorsyrbu/openboard",
       "url": "https://github.com/igorsyrbu/openboard",
@@ -40656,6 +40682,29 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWJ-TRw",
+      "name": "superdesigndev/openclay",
+      "url": "https://github.com/superdesigndev/openclay",
+      "description": "OpenSource Clay alternative, built on top of EveryApp & Treg.to",
+      "category": "category_20",
+      "purpose": "OpenSource Clay alternative, built on top of EveryApp & Treg.to",
+      "keywords": [
+        "cloudflare-workers",
+        "everyapp",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenClay > **Build a list of companies or people, then enrich every row.** > > Emails, phones, company data and AI judgments, filled in column by column.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/superdesigndev/openclay/blob/main/README.md",
+      "evidence_read_at": "2026-12-08",
+      "classification_source": "jev:2026-12-08",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTZW35A",

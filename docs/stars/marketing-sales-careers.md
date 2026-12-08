@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**56 repositories.** [Browse all categories →](README.md)
+**57 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -58,6 +58,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills): AI agent skills for social media research.
 - [Shudesu/x-harness-oss](https://github.com/Shudesu/x-harness-oss): X Harness — self-hosted X (Twitter) scheduling, DM and analytics on Cloudflare Workers, with MCP and TypeScript SDK.
 - [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy): Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt &amp; BDJobs.
+- [superdesigndev/openclay](https://github.com/superdesigndev/openclay): OpenSource Clay alternative, built on top of EveryApp &amp; Treg.to.
 - [themobilefirstco/grok-allo](https://github.com/themobilefirstco/grok-allo): Starred repository.
 - [trycompai/crm](https://github.com/trycompai/crm): Comp AI CRM is an open source, CRM designed for AI agents.
 - [twentyhq/twenty](https://github.com/twentyhq/twenty): The open alternative to Salesforce, designed for AI.
