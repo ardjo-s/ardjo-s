@@ -89,7 +89,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Skills for Design Engineers.
 - [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui): Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI.
 - [inkspireadi/fabric-kit](https://github.com/inkspireadi/fabric-kit): Components that move like real material.
-- [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp): Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites.
+- [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp): Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites.
 - [itsthecsguy/shelf-serif](https://github.com/itsthecsguy/shelf-serif): A near-monoline, squared serif with hairline shelf serifs.
 - [Jakubantalik/Libraries.dev](https://github.com/Jakubantalik/Libraries.dev): Libraries and models for next-gen UI.
 - [Jakubantalik/metal-fx](https://github.com/Jakubantalik/metal-fx): Animated WebGL liquid-metal effect for React buttons and UI components.

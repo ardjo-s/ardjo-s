@@ -103,7 +103,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [nateherkai/snagtime](https://github.com/nateherkai/snagtime): Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments.
 - [ncvgl/slawk](https://github.com/ncvgl/slawk): A 14 day experiment to clone Slack with Claude Code.
 - [normen/whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp.
-- [NYLLON-SOFTWARE/ember-cloudflare](https://github.com/NYLLON-SOFTWARE/ember-cloudflare): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
+- [NYLLON-SOFTWARE/ember](https://github.com/NYLLON-SOFTWARE/ember): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
 - [obsidian-full-calendar-remastered/plugin-full-calendar](https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar): Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.
 - [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases): Community plugins list, theme list, and releases of Obsidian.
 - [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills): Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.

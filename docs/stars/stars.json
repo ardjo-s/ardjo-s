@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1912,
+  "repository_count": 1914,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 50
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 2
     }
   ],
   "repositories": [
@@ -7893,6 +7899,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWD8P0w",
+      "name": "iduuck/systomic",
+      "url": "https://github.com/iduuck/systomic",
+      "description": "Oxlint rules (JS plugin) that turn your design system into fixed rules.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOWGIZHQ",
       "name": "igorsyrbu/openboard",
       "url": "https://github.com/igorsyrbu/openboard",
@@ -8032,7 +8048,7 @@
       "id": "R_kgDOUgAPrQ",
       "name": "INSANE0777/Awwwards-mcp",
       "url": "https://github.com/INSANE0777/Awwwards-mcp",
-      "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
+      "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
       "category": "UI & Product Design",
       "category_id": "category_11",
       "archived": false,
@@ -11657,7 +11673,7 @@
       "id": "R_kgDOQ5MB9g",
       "name": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "category": "AI Coding Agents",
       "category_id": "category_01",
       "archived": false,
@@ -12579,8 +12595,8 @@
     },
     {
       "id": "R_kgDOVGem1A",
-      "name": "NYLLON-SOFTWARE/ember-cloudflare",
-      "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare",
+      "name": "NYLLON-SOFTWARE/ember",
+      "url": "https://github.com/NYLLON-SOFTWARE/ember",
       "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.",
       "category": "Knowledge & Productivity",
       "category_id": "category_19",
@@ -17081,6 +17097,16 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWJ-TRw",
+      "name": "superdesigndev/openclay",
+      "url": "https://github.com/superdesigndev/openclay",
+      "description": "OpenSource Clay alternative, built on top of EveryApp & Treg.to",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDOTZW35A",
       "name": "superdesigndev/treg",
       "url": "https://github.com/superdesigndev/treg",
@@ -19291,8 +19317,8 @@
     },
     {
       "id": "R_kgDOWEgLcw",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "category": "Games & 3D",
       "category_id": "category_23",

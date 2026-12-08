@@ -72,7 +72,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [mitaku/andon](https://github.com/mitaku/andon): A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.
 - [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares): Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.
 - [MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) · archived: [Archived] Legacy Python Kimi CLI, no longer maintained.
-- [multica-ai/multica](https://github.com/multica-ai/multica): Shared task board where people and AI coding agents work as teammates.
+- [multica-ai/multica](https://github.com/multica-ai/multica): The team workspace for coding agents.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig): Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 - [open-inspect/background-agents](https://github.com/open-inspect/background-agents): An open-source background agents coding system.
 - [openai/codex](https://github.com/openai/codex): Lightweight coding agent that runs in your terminal.

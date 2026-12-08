@@ -18816,7 +18816,7 @@
       "id": "R_kgDOUgAPrQ",
       "name": "INSANE0777/Awwwards-mcp",
       "url": "https://github.com/INSANE0777/Awwwards-mcp",
-      "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
+      "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.",
       "category": "category_11",
       "purpose": "Fournir aux agents des références visuelles issues de sites primés.",
       "keywords": [
@@ -18839,7 +18839,13 @@
       "fork": false,
       "evidence_url": "https://github.com/INSANE0777/Awwwards-mcp",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key."
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDOPUh53w",
@@ -27316,7 +27322,7 @@
       "id": "R_kgDOQ5MB9g",
       "name": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "category": "category_01",
       "purpose": "Attribuer des issues aux agents de codage et suivre progression, blocages et revue.",
       "keywords": [
@@ -27333,7 +27339,7 @@
         "previous": {
           "description": "Make humans and AI agents work as one team — open-source and self-hostable."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -29537,8 +29543,8 @@
     },
     {
       "id": "R_kgDOVGem1A",
-      "name": "NYLLON-SOFTWARE/ember-cloudflare",
-      "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare",
+      "name": "NYLLON-SOFTWARE/ember",
+      "url": "https://github.com/NYLLON-SOFTWARE/ember",
       "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.",
       "category": "category_19",
       "purpose": "Déployer un chat d’équipe auto-hébergé sur Cloudflare.",
@@ -29550,7 +29556,14 @@
       "fork": false,
       "evidence_url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "name": "NYLLON-SOFTWARE/ember-cloudflare",
+          "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare"
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDORw9u5A",
@@ -45891,8 +45904,8 @@
     },
     {
       "id": "R_kgDOWEgLcw",
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "category": "category_23",
       "purpose": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
@@ -45906,7 +45919,14 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma"
+        },
+        "date": "2026-12-08"
+      }
     },
     {
       "id": "R_kgDOR62MAA",
