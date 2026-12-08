@@ -13,7 +13,7 @@
       "id": "category_02",
       "name": "AI Assistants, Frameworks & Orchestration",
       "slug": "ai-assistants-frameworks-orchestration",
-      "count": 108
+      "count": 109
     },
     {
       "id": "category_03",
@@ -139,7 +139,7 @@
       "id": "category_21",
       "name": "Finance, Legal & Business Operations",
       "slug": "finance-legal-business-operations",
-      "count": 34
+      "count": 35
     },
     {
       "id": "category_22",
@@ -158,12 +158,6 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 50
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 2
     }
   ],
   "repositories": [
@@ -5460,10 +5454,12 @@
       "name": "erkamyaman/sleepytoken",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "AI Assistants, Frameworks & Orchestration",
+      "category_id": "category_02",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOVojBmg",
@@ -9774,10 +9770,12 @@
       "name": "lexifina/global-law",
       "url": "https://github.com/lexifina/global-law",
       "description": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Finance, Legal & Business Operations",
+      "category_id": "category_21",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDOHwFlZQ",

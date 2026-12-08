@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**34 repositories.** [Browse all categories →](README.md)
+**35 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -21,6 +21,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): "AI-Trader: 100% Fully-Automated Agent-Native Trading".
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): "Vibe-Trading: Your Personal Trading Agent".
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): A source-available invoice, quote, project and time-tracking app built with Laravel.
+- [lexifina/global-law](https://github.com/lexifina/global-law): The world's law in git: any provision, any country, any date, and the law that wrote each word.
 - [LexMachinaInc/node-lexmachina-api-client](https://github.com/LexMachinaInc/node-lexmachina-api-client): Client for Lex Machina Litigation Analytics API.
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
