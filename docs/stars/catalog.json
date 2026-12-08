@@ -12637,6 +12637,25 @@
       }
     },
     {
+      "id": "R_kgDOWLZbvw",
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "category": "category_02",
+      "purpose": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/erkamyaman/sleepytoken",
+      "evidence_read_at": "2026-12-08",
+      "classification_source": "jev:2026-12-08",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVojBmg",
       "name": "erkamyaman/unslop-anything",
       "url": "https://github.com/erkamyaman/unslop-anything",
@@ -22831,6 +22850,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVajivw",
+      "name": "lexifina/global-law",
+      "url": "https://github.com/lexifina/global-law",
+      "description": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
+      "category": "category_21",
+      "purpose": "The world's law in git: any provision, any country, any date, and the law that wrote each word",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/lexifina/global-law",
+      "evidence_read_at": "2026-12-08",
+      "classification_source": "jev:2026-12-08",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOHwFlZQ",
