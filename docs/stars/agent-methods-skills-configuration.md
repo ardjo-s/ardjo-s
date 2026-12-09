@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**127 repositories.** [Browse all categories →](README.md)
+**128 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -116,6 +116,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [shadcn-labs/agentcn](https://github.com/shadcn-labs/agentcn): shadcn/ui, but for building agents.
 - [shadcn/improve](https://github.com/shadcn/improve): Use your most capable model to audit your codebase and write plans for cheaper models to execute.
 - [Shpigford/chops](https://github.com/Shpigford/chops): Your AI agent skills, finally organized.
+- [sisyphuslabs/dori-superagent](https://github.com/sisyphuslabs/dori-superagent): A proactive multi-session coding-agent harness on herdr + omo: one lead, a duty loop, many lanes, a gated merge.
 - [slavingia/skills](https://github.com/slavingia/skills): Based on The Minimalist Entrepreneur by Sahil Lavingia.
 - [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks): A simple task management system for managing AI dev agents.
 - [soleio/luck](https://github.com/soleio/luck): A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework.
