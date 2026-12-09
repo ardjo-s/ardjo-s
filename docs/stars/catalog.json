@@ -11817,7 +11817,7 @@
       "id": "R_kgDOV2sUSw",
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "category": "category_14",
       "purpose": "Don't rewrite it in Rust",
       "keywords": [],
@@ -11847,7 +11847,7 @@
         "previous": {
           "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-09"
       }
     },
     {
