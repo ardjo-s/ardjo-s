@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**106 repositories.** [Browse all categories →](README.md)
+**107 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -89,6 +89,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love): Papers from the computer science community to read and discuss.
 - [PaulSolt/DocSetQuery](https://github.com/PaulSolt/DocSetQuery): Tooling for Agents to Create Markdown Documentation from DocSet Bundles.
 - [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre): pierre’s open source code.
+- [pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust): An experimental Rust port of the TypeScript 7 compiler (tsc).
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Curated list of project-based tutorials.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): :books: List of awesome university courses for learning Computer Science!.
 - [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.

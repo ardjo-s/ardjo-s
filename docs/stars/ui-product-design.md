@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**197 repositories.** [Browse all categories →](README.md)
+**198 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -158,6 +158,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui): A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs.
+- [raycanvas-ai/paneloui](https://github.com/raycanvas-ai/paneloui): React components, charts and dashboard pages built on Vercel's UI SDK, made for AI agents to operate.
 - [recharts/recharts](https://github.com/recharts/recharts): Redefined chart library built with React and D3.
 - [resend/react-email](https://github.com/resend/react-email): 💌 Build and send emails using React.
 - [ricocc/ricoui-blocks](https://github.com/ricocc/ricoui-blocks): RICOUI -  Animated React/HTML components、blocks、Templates.

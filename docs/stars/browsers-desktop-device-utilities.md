@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**50 repositories.** [Browse all categories →](README.md)
+**51 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
 - [schollz/croc](https://github.com/schollz/croc): Easily and securely send things from one computer to another :crocodile: :package:.
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
+- [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm): Doriterm: your devices, one terminal.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw): The open source menu bar manager.
 - [tobi/disktree](https://github.com/tobi/disktree): A treemap for finding and removing what fills your disk, for Omarchy.
