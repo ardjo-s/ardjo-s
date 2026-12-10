@@ -12,30 +12,58 @@ from pathlib import Path
 DEFAULT_STARS = Path(__file__).resolve().parents[1] / 'docs/stars/stars.json'
 EXACT_NAME = 100
 ALL_TERMS = 10
-# Points per query term found in a field; a term can score in several fields.
 FIELD_WEIGHTS = (('name', 8), ('keywords', 5), ('purpose', 3), ('description', 2), ('category', 1))
 JSON_FIELDS = ('name', 'url', 'category', 'category_id', 'description', 'purpose', 'keywords', 'archived', 'fork', 'score')
+
+
+def _parse_category(raw: object) -> dict:
+    if not isinstance(raw, dict):
+        raise ValueError('invalid category row in stars.json')
+    count = raw.get('count')
+    if not all(isinstance(raw.get(k), str) for k in ('id', 'slug', 'name')):
+        raise ValueError('invalid category row in stars.json')
+    if not isinstance(count, int) or isinstance(count, bool):
+        raise ValueError('invalid category row in stars.json')
+    return {'id': raw['id'], 'slug': raw['slug'], 'name': raw['name'], 'count': count}
+
+
+def _parse_repo(raw: object) -> dict:
+    if not isinstance(raw, dict) or not all(isinstance(raw.get(k), str) for k in ('name', 'url', 'category', 'category_id')):
+        raise ValueError('invalid repository row in stars.json')
+    description = raw.get('description')
+    purpose = raw.get('purpose')
+    keywords = raw.get('keywords')
+    archived = raw.get('archived', False)
+    fork = raw.get('fork', False)
+    if description is not None and not isinstance(description, str):
+        raise ValueError('invalid repository description in stars.json')
+    if purpose is not None and not isinstance(purpose, str):
+        raise ValueError('invalid repository purpose in stars.json')
+    if keywords is not None and (not isinstance(keywords, list) or not all(isinstance(item, str) for item in keywords)):
+        raise ValueError('invalid repository keywords in stars.json')
+    if not isinstance(archived, bool) or not isinstance(fork, bool):
+        raise ValueError('invalid repository boolean flag in stars.json')
+    return {
+        'name': raw['name'],
+        'url': raw['url'],
+        'category': raw['category'],
+        'category_id': raw['category_id'],
+        'description': description or '',
+        'purpose': purpose or '',
+        'keywords': list(keywords or ()),
+        'archived': archived,
+        'fork': fork,
+    }
 
 
 def load_stars(path: Path | str) -> dict:
     data = json.loads(Path(path).read_text(encoding='utf-8'))
     if not isinstance(data, dict) or not isinstance(data.get('categories'), list) or not isinstance(data.get('repositories'), list):
         raise ValueError('invalid stars.json structure')
-    for category in data['categories']:
-        count = category.get('count') if isinstance(category, dict) else None
-        if not isinstance(category, dict) or not all(isinstance(category.get(k), str) for k in ('id', 'slug', 'name')) or not isinstance(count, int) or isinstance(count, bool):
-            raise ValueError('invalid category row in stars.json')
-    for repo in data['repositories']:
-        if not isinstance(repo, dict) or not all(isinstance(repo.get(k), str) for k in ('name', 'url', 'category', 'category_id')):
-            raise ValueError('invalid repository row in stars.json')
-        for opt in ('description', 'purpose'):
-            if opt in repo and repo[opt] is not None and not isinstance(repo[opt], str):
-                raise ValueError('invalid repository row in stars.json')
-        if 'keywords' in repo and repo['keywords'] is not None and (
-            not isinstance(repo['keywords'], list) or not all(isinstance(item, str) for item in repo['keywords'])
-        ):
-            raise ValueError('invalid repository row in stars.json')
-    return data
+    return {
+        'categories': [_parse_category(item) for item in data['categories']],
+        'repositories': [_parse_repo(item) for item in data['repositories']],
+    }
 
 
 def normalize(text: str) -> str:
@@ -65,17 +93,17 @@ def score_repo(repo: dict, terms: list[str], raw_query: str) -> int:
     score = EXACT_NAME if query and query in (name, name.split('/')[-1]) else 0
     fields = {
         'name': tokens(repo['name']),
-        'keywords': tokens(' '.join(repo.get('keywords') or [])),
-        'purpose': tokens(repo.get('purpose') or ''),
-        'description': tokens(repo.get('description') or ''),
-        'category': tokens(repo.get('category') or ''),
+        'keywords': tokens(' '.join(repo['keywords'])),
+        'purpose': tokens(repo['purpose']),
+        'description': tokens(repo['description']),
+        'category': tokens(repo['category']),
     }
     matched = 0
     for term in terms:
         hits = [weight for field, weight in FIELD_WEIGHTS if any(_token_matches(term, token) for token in fields[field])]
         score += sum(hits)
         matched += bool(hits)
-    if terms and matched == len(terms):
+    if len(terms) > 1 and matched == len(terms):
         score += ALL_TERMS
     return score
 
@@ -102,17 +130,23 @@ def search_stars(
     include_archived: bool = True,
 ) -> list[dict]:
     if limit < 0:
-        raise ValueError('limit must be >= 0')
-    terms = tokens(query)
-    repos = data['repositories']
+        raise ValueError('--limit must be >= 0')
+    has_query = bool(query.strip())
+    if not has_query and category is None:
+        raise ValueError('give a query, --category, or --categories')
+    repos = [_parse_repo(repo) for repo in data['repositories']]
     if category is not None:
         wanted = category_ids(data, category)
         repos = [repo for repo in repos if repo['category_id'] in wanted]
     if not include_archived:
-        repos = [repo for repo in repos if not repo.get('archived')]
+        repos = [repo for repo in repos if not repo['archived']]
+    terms = list(dict.fromkeys(tokens(query)))
+    if has_query and not terms:
+        return []
+    normalized_query = normalize(query).strip()
     matches = []
     for repo in repos:
-        score = score_repo(repo, terms, query) if terms else 0
+        score = score_repo(repo, terms, normalized_query) if terms else 0
         if terms and score == 0:
             continue
         matches.append({**repo, 'score': score})
@@ -121,8 +155,8 @@ def search_stars(
 
 
 def format_match(repo: dict) -> str:
-    flags = (' · archived' if repo.get('archived') else '') + (' · fork' if repo.get('fork') else '')
-    summary = repo.get('purpose') or repo.get('description') or ''
+    flags = (' · archived' if repo['archived'] else '') + (' · fork' if repo['fork'] else '')
+    summary = repo['purpose'] or repo['description']
     return f"{repo['name']} [{repo['category']}]{flags} | {summary} | {repo['url']}"
 
 
@@ -135,9 +169,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument('--no-archived', action='store_true', help='exclude archived repositories')
     parser.add_argument('--json', action='store_true', help='print matches as a JSON array')
     parser.add_argument('--categories', action='store_true', help='list categories and exit')
-    args = parser.parse_args(argv)
-    if args.limit < 0:
-        parser.error('--limit must be >= 0')
+    args = parser.parse_intermixed_args(argv)
     try:
         data = load_stars(args.stars)
     except (OSError, json.JSONDecodeError, ValueError) as error:
@@ -147,17 +179,12 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{category['slug']} | {category['id']} | {category['count']} | {category['name']}")
         return 0
     query = ' '.join(args.query)
-    if not tokens(query) and args.category is None:
-        parser.error('give a query, --category, or --categories')
     try:
         matches = search_stars(data, query, args.category, args.limit, not args.no_archived)
     except ValueError as error:
         parser.error(str(error))
     if args.json:
-        rows = [
-            {field: repo.get(field, [] if field == 'keywords' else '') for field in JSON_FIELDS}
-            for repo in matches
-        ]
+        rows = [{field: repo[field] for field in JSON_FIELDS} for repo in matches]
         print(json.dumps(rows, ensure_ascii=False, separators=(',', ':')))
     else:
         for repo in matches:

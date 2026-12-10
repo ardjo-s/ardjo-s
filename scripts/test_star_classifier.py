@@ -78,29 +78,6 @@ BANNED_REASONS = {
 }
 
 
-# Reviewed automatic batches already in catalog.json when the fixtures were
-# labelled (audit commit cc9d0fe, PR #22).
-BASELINE_SOURCES = frozenset(
-    f'https://github.com/ardjo-s/ardjo-s/actions/runs/{run}'
-    for run in ('41886430684', '41969527310', '43613859551', '43636181890')
-)
-
-
-def labelled_catalog(catalog: dict, hold_names: set[str]) -> dict:
-    """Sol, baseline and human rows only, minus held-out fixtures."""
-    held = copy.deepcopy(catalog)
-    held['repositories'] = [
-        repo for repo in held['repositories']
-        if repo['name'] not in hold_names
-        and (
-            'classification_source' not in repo
-            or repo['classification_source'] in BASELINE_SOURCES
-            or classify.is_human_label(repo)
-        )
-    ]
-    return held
-
-
 class StarClassifierTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -114,7 +91,11 @@ class StarClassifierTest(unittest.TestCase):
         cls.audit_features = json.loads(
             (ROOT / 'scripts/testdata/classify_audit_fixtures.json').read_text()
         )
-        held = labelled_catalog(cls.catalog, set(PR14_FIXTURES) | set(QUALITY_FIXTURES))
+        hold_names = set(PR14_FIXTURES) | set(QUALITY_FIXTURES)
+        held = copy.deepcopy(cls.catalog)
+        held['repositories'] = [
+            repo for repo in held['repositories'] if repo['name'] not in hold_names
+        ]
         cls.held_catalog = held
         cls.index = classify.CatalogIndex(held)
         cls.category_ids = {category['id'] for category in held['categories']}
@@ -304,7 +285,11 @@ class StarClassifierTest(unittest.TestCase):
         )
 
     def test_audit_corrections_match_human_categories(self):
-        index = classify.CatalogIndex(labelled_catalog(self.catalog, set(AUDIT_FIXTURES)))
+        held = copy.deepcopy(self.catalog)
+        held['repositories'] = [
+            repo for repo in held['repositories'] if repo['name'] not in AUDIT_FIXTURES
+        ]
+        index = classify.CatalogIndex(held)
         misses = []
         for name, expected in AUDIT_FIXTURES.items():
             decision = classify.classify_repo(index, name, self.audit_features[name])

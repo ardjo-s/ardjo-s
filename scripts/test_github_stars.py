@@ -350,7 +350,10 @@ class StarsTest(unittest.TestCase):
             )
 
     def test_check_preserves_unknown_id_when_name_matches_catalog(self):
-        known = self.catalog['repositories'][0]
+        known = next(
+            (repo for repo in self.catalog['repositories'] if repo.get('classification_confidence')),
+            self.catalog['repositories'][0],
+        )
         reused = {
             **known,
             'id': 'NEW_NODE',
@@ -368,6 +371,8 @@ class StarsTest(unittest.TestCase):
                 row = next(item for item in snapshot['repositories'] if item['name'] == known['name'])
                 self.assertEqual(row['id'], 'NEW_NODE')
                 self.assertEqual(row['category_id'], stars.UNSORTED_ID)
+                for leaked in ('purpose', 'keywords', 'classification_confidence', 'classification_rounds'):
+                    self.assertNotIn(leaked, row)
                 reconstructed = stars.snapshot_stars(self.catalog, snapshot)
                 self.assertEqual(reconstructed[0]['id'], 'NEW_NODE')
                 stars.check_committed_export(output, readme, ROOT / 'docs/stars/catalog.json')
@@ -435,6 +440,8 @@ class StarsTest(unittest.TestCase):
             self.assertEqual(rendered.count(' · review needed'), review_n)
             snapshot_text = (output / 'stars.json').read_text()
             snapshot = json.loads(snapshot_text)
+            cat_lines = snapshot_text.split('"categories": [\n', 1)[1].split('\n  ]', 1)[0].splitlines()
+            self.assertEqual([json.loads(line.strip().rstrip(',')) for line in cat_lines], snapshot['categories'])
             repo_lines = snapshot_text.split('"repositories": [\n', 1)[1].split('\n  ]', 1)[0].splitlines()
             self.assertEqual([json.loads(line.strip().rstrip(',')) for line in repo_lines], snapshot['repositories'])
             by_name = {row['name']: row for row in snapshot['repositories']}

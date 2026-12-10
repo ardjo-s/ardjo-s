@@ -8,27 +8,32 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location('search_stars', ROOT / 'scripts/search-stars.py')
-search = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(search)
+
+
+def _load_module(name, filename):
+    spec = importlib.util.spec_from_file_location(name, ROOT / 'scripts' / filename)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+search = _load_module('search_stars', 'search-stars.py')
+stars = _load_module('sync_stars', 'sync-github-stars.py')
 
 
 def repo(name, category_id, category, description='', purpose=None, keywords=None, archived=False, fork=False):
-    row = {
+    return {
         'id': name,
         'name': name,
         'url': f'https://github.com/{name}',
         'description': description,
+        'purpose': purpose or '',
+        'keywords': list(keywords or ()),
         'category': category,
         'category_id': category_id,
         'archived': archived,
         'fork': fork,
     }
-    if purpose:
-        row['purpose'] = purpose
-    if keywords:
-        row['keywords'] = keywords
-    return row
 
 
 GAMES = ('category_23', 'Games & 3D')
@@ -60,17 +65,19 @@ def names(matches):
 
 
 class SearchStarsTest(unittest.TestCase):
-    def run_cli(self, *argv):
-        with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp) / 'stars.json'
-            path.write_text(json.dumps(DATA, ensure_ascii=False), encoding='utf-8')
+    def run_cli(self, *argv, stars_path: Path | None = None):
+        if stars_path is not None:
             out, err = StringIO(), StringIO()
             with redirect_stdout(out), redirect_stderr(err):
                 try:
-                    code = search.main(['--stars', str(path), *argv])
+                    code = search.main(['--stars', str(stars_path), *argv])
                 except SystemExit as exit_:
                     code = exit_.code
             return code, out.getvalue(), err.getvalue()
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'stars.json'
+            path.write_text(json.dumps(DATA, ensure_ascii=False), encoding='utf-8')
+            return self.run_cli(*argv, stars_path=path)
 
     def test_normalize_folds_accents_and_case(self):
         self.assertEqual(search.normalize('Mémoire ÉLÉPHANT Çà'), 'memoire elephant ca')
@@ -196,22 +203,84 @@ class SearchStarsTest(unittest.TestCase):
             bad_json.write_text('{not json', encoding='utf-8')
             bad_repo = Path(tmp) / 'bad_repo.json'
             bad_repo.write_text('{"categories":[],"repositories":[{}]}', encoding='utf-8')
+            bad_bool = Path(tmp) / 'bad_bool.json'
+            bad_bool.write_text(
+                '{"categories":[],"repositories":[{"name":"a/b","url":"https://github.com/a/b","category":"C","category_id":"c1","archived":"yes"}]}',
+                encoding='utf-8',
+            )
             bad_cat = Path(tmp) / 'bad_cat.json'
             bad_cat.write_text('{"categories":[{}],"repositories":[]}', encoding='utf-8')
-            cases = (
+            for path, extra in (
                 (missing, ['blender']),
                 (bad_json, ['blender']),
                 (bad_repo, ['blender']),
+                (bad_bool, ['blender']),
                 (bad_cat, ['--categories']),
+            ):
+                code, _, err = self.run_cli(*extra, stars_path=path)
+                self.assertEqual(code, 2)
+                self.assertIn('cannot load', err)
+                self.assertNotIn('Traceback', err)
+
+    def test_cli_json_normalizes_missing_or_null_optional_fields(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'minimal.json'
+            path.write_text(
+                json.dumps({
+                    'categories': [{'id': 'c1', 'slug': 'cat', 'name': 'Cat', 'count': 1}],
+                    'repositories': [{
+                        'name': 'org/minimal',
+                        'url': 'https://github.com/org/minimal',
+                        'category': 'Cat',
+                        'category_id': 'c1',
+                        'purpose': None,
+                        'keywords': None,
+                    }],
+                }),
+                encoding='utf-8',
             )
-            for path, extra in cases:
-                out, err = StringIO(), StringIO()
-                with redirect_stdout(out), redirect_stderr(err):
-                    with self.assertRaises(SystemExit) as ctx:
-                        search.main(['--stars', str(path), *extra])
-                self.assertEqual(ctx.exception.code, 2)
-                self.assertIn('cannot load', err.getvalue())
-                self.assertNotIn('Traceback', err.getvalue())
+            code, out, _ = self.run_cli('minimal', '--json', stars_path=path)
+            self.assertEqual(code, 0)
+            row = json.loads(out)[0]
+            self.assertEqual(row['description'], '')
+            self.assertEqual(row['purpose'], '')
+            self.assertEqual(row['keywords'], [])
+            self.assertIs(row['archived'], False)
+            self.assertIs(row['fork'], False)
+
+    def test_cli_accepts_intermixed_options_and_rejects_un_tokenizable_dump(self):
+        code, out, _ = self.run_cli('blender', '--json', '3d', '--limit', '2')
+        self.assertEqual(code, 0)
+        self.assertEqual([r['name'] for r in json.loads(out)], ['blender/blender', 'other/blender-mcp'])
+        code, out, _ = self.run_cli('--category', 'games-3d', '!!!')
+        self.assertEqual(code, 0)
+        self.assertEqual(out, '')
+        self.assertEqual(search.search_stars(DATA, '---'), [])
+
+    def test_producer_consumer_contract_with_committed_and_rendered_stars_json(self):
+        committed = search.load_stars(search.DEFAULT_STARS)
+        self.assertGreater(len(committed['repositories']), 0)
+        self.assertTrue(search.search_stars(committed, 'blender', limit=3))
+        catalog = json.loads((ROOT / 'docs/stars/catalog.json').read_text(encoding='utf-8'))
+        known = catalog['repositories'][0]
+        unsorted = {
+            'id': 'NEW_UNSORTED',
+            'name': 'owner/fresh-unsorted',
+            'url': 'https://github.com/owner/fresh-unsorted',
+            'description': 'Fresh unsorted repo for contract test',
+            'archived': False,
+            'fork': False,
+        }
+        groups = stars.group_stars([known, unsorted], catalog)
+        rendered = stars.render_stars_json(catalog, groups)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'stars.json'
+            path.write_text(rendered, encoding='utf-8')
+            loaded = search.load_stars(path)
+            hits = search.search_stars(loaded, 'fresh unsorted', limit=5)
+            self.assertEqual([r['name'] for r in hits], ['owner/fresh-unsorted'])
+            self.assertEqual(hits[0]['purpose'], '')
+            self.assertEqual(hits[0]['keywords'], [])
 
     def test_cpp_csharp_and_c_stay_distinct_without_prefix_noise(self):
         lang_data = {

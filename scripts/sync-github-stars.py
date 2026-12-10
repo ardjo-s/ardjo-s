@@ -212,11 +212,19 @@ def group_stars(stars: list[dict], catalog: dict) -> dict[str, list[dict]]:
         seen.add(repo['id'])
         classified = by_id.get(repo['id'])
         if classified is None:
-            unknown.append({
-                **repo,
+            item = {
+                'id': repo['id'],
+                'name': repo['name'],
+                'url': repo['url'],
+                'description': repo.get('description') or '',
+                'archived': bool(repo.get('archived')),
+                'fork': bool(repo.get('fork')),
                 'category': UNSORTED_ID,
                 'review_required': True,
-            })
+            }
+            if repo.get('review_candidate_names'):
+                item['review_candidate_names'] = list(repo['review_candidate_names'])
+            unknown.append(item)
         else:
             item = {**classified, **repo}
             for key in (
@@ -351,8 +359,6 @@ def render_stars_json(catalog: dict, groups: dict[str, list[dict]]) -> str:
     repositories = []
     for category in categories:
         for repo in groups.get(category['id'], []):
-            # purpose and keywords come from catalog.json; unsorted stars have no record yet.
-            notes = repo if category['id'] != UNSORTED_ID else {}
             row = {
                 'id': repo['id'],
                 'name': repo['name'],
@@ -363,10 +369,10 @@ def render_stars_json(catalog: dict, groups: dict[str, list[dict]]) -> str:
                 'archived': bool(repo.get('archived')),
                 'fork': bool(repo.get('fork')),
             }
-            purpose = (notes.get('purpose') or '').strip()
+            purpose = (repo.get('purpose') or '').strip()
             if purpose:
                 row['purpose'] = purpose
-            keywords = [k for k in notes.get('keywords') or [] if isinstance(k, str) and k.strip()]
+            keywords = [k.strip() for k in repo.get('keywords') or [] if isinstance(k, str) and k.strip()]
             if keywords:
                 row['keywords'] = keywords
             if repo.get('review_candidate_names'):
