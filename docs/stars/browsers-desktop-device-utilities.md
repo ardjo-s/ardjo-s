@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**51 repositories.** [Browse all categories →](README.md)
+**53 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -21,6 +21,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens): Remote desktop for Mac, iPhone and iPad.
 - [claration/feather](https://github.com/claration/feather): Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.
 - [cmacrae/spacebar](https://github.com/cmacrae/spacebar) · archived: Unmaintained: see kantan, its successor.
+- [donnes/monodrive](https://github.com/donnes/monodrive): A fast file manager for macOS built with GPUI.
 - [driceroland/Search](https://github.com/driceroland/Search): A small, fast WebKit browser for macOS, by Office Commun.
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
@@ -43,6 +44,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.
+- [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch): Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep.
 - [os6/nospeaker](https://github.com/os6/nospeaker): make your macbook's trackpad talk using its haptic motor.
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.

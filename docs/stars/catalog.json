@@ -11077,6 +11077,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOVa1wZw",
+      "name": "donnes/monodrive",
+      "url": "https://github.com/donnes/monodrive",
+      "description": "A fast file manager for macOS built with GPUI",
+      "category": "category_25",
+      "purpose": "A fast file manager for macOS built with GPUI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A fast file manager for macOS built with GPUI",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/donnes/monodrive",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "jev:2026-12-10",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORA8sUQ",
       "name": "dontriskit/awesome-ai-software-engineering",
       "url": "https://github.com/dontriskit/awesome-ai-software-engineering",
@@ -12770,6 +12789,37 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOGZrXag",
+      "name": "event-catalog/eventcatalog",
+      "url": "https://github.com/event-catalog/eventcatalog",
+      "description": "The architecture catalog for your engineering teams and AI agents.",
+      "category": "category_13",
+      "purpose": "The architecture catalog for your engineering teams and AI agents",
+      "keywords": [
+        "ai",
+        "architecture",
+        "asyncapi",
+        "ddd",
+        "distributed-systems",
+        "documentation",
+        "domain-driven-design",
+        "event-catalog",
+        "event-driven-architecture",
+        "microservices",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "Website · Documentation · Demo · Discord ## EventCatalog EventCatalog is a documentation tool for software architecture.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/event-catalog/eventcatalog/blob/main/README.md",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "jev:2026-12-10",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQVHiOg",
@@ -28917,6 +28967,25 @@
       "evidence_url": "https://github.com/noahdevkagan/meetmouse",
       "evidence_read_at": "2026-11-23",
       "classification_source": "jev:2026-11-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVBZXvw",
+      "name": "noahdunnagan/fsearch",
+      "url": "https://github.com/noahdunnagan/fsearch",
+      "description": "Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files.",
+      "category": "category_25",
+      "purpose": "Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/noahdunnagan/fsearch",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "jev:2026-12-10",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -47383,6 +47452,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOHiJ8Yg",
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "category": "category_12",
+      "purpose": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/zed-industries/gpui",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "jev:2026-12-10",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzNDA1NDc1MjA=",
