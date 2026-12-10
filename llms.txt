@@ -4,12 +4,13 @@ GitHub profile README and curated public star catalog for ardjo-s.
 
 ## Start here
 
+- [docs/stars/stars.json](docs/stars/stars.json): compact generated public-star index (`purpose`, `keywords`, `category`, one JSON object per line, directly `rg`-searchable)
+- [scripts/search-stars.py](scripts/search-stars.py): zero-dependency FR/EN CLI lookup over `docs/stars/stars.json` (`python3 scripts/search-stars.py "<query>" --json`)
 - [AGENTS.md](AGENTS.md): purpose, layout, regenerate/test commands, edit rules
-- [docs/stars/catalog.json](docs/stars/catalog.json): classification source of truth, including historical assignments
-- [docs/stars/schema.md](docs/stars/schema.md): catalog JSON fields
+- [docs/stars/catalog.json](docs/stars/catalog.json): classification source of truth, including evidence and historical assignments
+- [docs/stars/schema.md](docs/stars/schema.md): catalog and `stars.json` field reference
 - [scripts/classify-github-stars.py](scripts/classify-github-stars.py): assigns unsorted stars to existing categories, retains uncertainty and reports name collisions
 - [.github/workflows/classify-github-stars.yml](.github/workflows/classify-github-stars.yml): guarded rolling PR and native list synchronization; see the maintainer guide for triggers and credentials
-- [docs/stars/stars.json](docs/stars/stars.json): generated public-star snapshot; fields are documented in the schema
 - [scripts/sync-native-star-lists.py](scripts/sync-native-star-lists.py): checks or synchronizes native lists from catalog classifications and live public stars
 - [docs/stars/README.md](docs/stars/README.md): human index of categories
 
@@ -33,6 +34,7 @@ The offline export previews catalog history. Use the live export to refresh curr
 ## Commands
 
 ```
+python3 scripts/search-stars.py "<query>" --json
 python3 scripts/sync-github-stars.py --output-dir docs/stars --offline
 python3 scripts/sync-github-stars.py --output-dir docs/stars --check
 env -u TYPESAFE_API_KEY python3 scripts/classify-github-stars.py --output-dir docs/stars --offline --features-json scripts/testdata/pr14_classify_fixtures.json --no-cache

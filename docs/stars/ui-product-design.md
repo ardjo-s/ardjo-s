@@ -2,12 +2,9 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**198 repositories.** [Browse all categories →](README.md)
+**198 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
-
-Classified by primary use. [Structured catalog and evidence](catalog.json).
-A review flag marks uncertain evidence or category boundaries; every repository still has a category.
 
 ## Stars
 

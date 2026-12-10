@@ -2,77 +2,47 @@
 
 <!-- generated: sol-star-catalog -->
 
-**1,933 public repositories across 26 Sol categories.**
+**1,933 public repositories across 26 categories.**
 
-Describe the outcome you need, choose a family below, then open its category. Each repository has one primary category.
-
-For agents: [catalog.json](catalog.json) is the source of truth. [stars.json](stars.json) is the generated machine-readable snapshot (name, url, description, category). [schema.md](schema.md) documents the catalog fields. Search `purpose`, `description` and `keywords`, then verify against `evidence_quote`.
-
-A review flag means the evidence or category boundary needs checking, not that the repository is unclassified. Low-confidence automatic picks are still published in an existing category and tagged `classification_confidence: low`. Live stars missing from the catalog are exported to Unsorted / to classify instead of blocking the refresh, then classified into an existing category. The snapshot is public-only. See [AGENTS.md](../../AGENTS.md) and [maintenance instructions](../../scripts/README-stars.md).
+For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
 ## AI & Agents
 
-- [🤖 AI Coding Agents](ai-coding-agents.md) · 105 repositories
-  - AI agents whose primary job is building and maintaining software.
-- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 109 repositories
-  - General-purpose AI assistants, agent frameworks and orchestration platforms.
-- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 128 repositories
-  - Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 87 repositories
-  - Agent tools, MCP interfaces, sandboxes and computer-use environments.
-- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 repositories
-  - Memory, context management, semantic retrieval and RAG for AI systems.
-- [🧠 AI Models & Training](ai-models-training.md) · 41 repositories
-  - Model architectures, machine learning, datasets, fine-tuning and training.
-- [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 57 repositories
-  - Inference runtimes, model servers, API gateways and request routing.
-- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 52 repositories
-  - AI evaluations, traces, diagnostics, token usage, costs and quotas.
-- [📚 AI Engineering & Learning](ai-engineering-learning.md) · 34 repositories
-  - AI application SDKs, structured outputs, examples and engineering courses.
+- [🤖 AI Coding Agents](ai-coding-agents.md) · 105 · AI agents whose primary job is building and maintaining software.
+- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 109 · General-purpose AI assistants, agent frameworks and orchestration platforms.
+- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 128 · Reusable agent methods, instructions, skills, prompts and configuration.
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 87 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
+- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 · Memory, context management, semantic retrieval and RAG for AI systems.
+- [🧠 AI Models & Training](ai-models-training.md) · 41 · Model architectures, machine learning, datasets, fine-tuning and training.
+- [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 57 · Inference runtimes, model servers, API gateways and request routing.
+- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 52 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
+- [📚 AI Engineering & Learning](ai-engineering-learning.md) · 34 · AI application SDKs, structured outputs, examples and engineering courses.
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 42 repositories
-  - Speech, dictation, transcription, audio processing and music.
-- [🎬 Image, Video & Presentations](image-video-presentations.md) · 135 repositories
-  - Image and video creation, capture, editing, animation and presentations.
-- [🎨 UI & Product Design](ui-product-design.md) · 198 repositories
-  - UI components, design systems, typography, prototyping and product design.
-- [🎮 Games & 3D](games-3d.md) · 146 repositories
-  - Games, rendering, geometry, avatars and interactive 3D worlds.
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 42 · Speech, dictation, transcription, audio processing and music.
+- [🎬 Image, Video & Presentations](image-video-presentations.md) · 135 · Image and video creation, capture, editing, animation and presentations.
+- [🎨 UI & Product Design](ui-product-design.md) · 198 · UI components, design systems, typography, prototyping and product design.
+- [🎮 Games & 3D](games-3d.md) · 146 · Games, rendering, geometry, avatars and interactive 3D worlds.
 
 ## Development, Infrastructure & Data
 
-- [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 90 repositories
-  - Web, backend, native and mobile frameworks for building applications.
-- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 108 repositories
-  - Languages, editors, terminals, Git tools and general developer resources.
-- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 39 repositories
-  - Software testing, debugging, code review and technical quality checks.
-- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 56 repositories
-  - Operating systems, networking, deployment, cloud infrastructure and DevOps.
-- [🗄 Data, Databases & GIS](data-databases-gis.md) · 48 repositories
-  - Databases, data pipelines, analytics, visualization and geospatial tools.
-- [⚙️ Web & Document Automation](web-document-automation.md) · 31 repositories
-  - Web extraction, scraping, OCR, document conversion and automation.
-- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 51 repositories
-  - Authentication, identity, secrets, privacy and security assessment.
+- [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 90 · Web, backend, native and mobile frameworks for building applications.
+- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 108 · Languages, editors, terminals, Git tools and general developer resources.
+- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 39 · Software testing, debugging, code review and technical quality checks.
+- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 56 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
+- [🗄 Data, Databases & GIS](data-databases-gis.md) · 48 · Databases, data pipelines, analytics, visualization and geospatial tools.
+- [⚙️ Web & Document Automation](web-document-automation.md) · 31 · Web extraction, scraping, OCR, document conversion and automation.
+- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 51 · Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business
 
-- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 134 repositories
-  - Notes, writing, reading, tasks, calendars and collaboration.
-- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 57 repositories
-  - Marketing, SEO, sales, customer relationships, recruiting and careers.
-- [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 36 repositories
-  - Finance, payments, legal work and business operations.
-- [🔬 Research, Science & Health](research-science-health.md) · 24 repositories
-  - Research, source discovery, science, health and fitness.
+- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 134 · Notes, writing, reading, tasks, calendars and collaboration.
+- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 57 · Marketing, SEO, sales, customer relationships, recruiting and careers.
+- [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 36 · Finance, payments, legal work and business operations.
+- [🔬 Research, Science & Health](research-science-health.md) · 24 · Research, source discovery, science, health and fitness.
 
 ## Hardware & Devices
 
-- [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 repositories
-  - Robotics, electronics, embedded systems, CAD and physical fabrication.
-- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 54 repositories
-  - Browsers, desktop utilities, file transfers and device tools.
+- [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 · Robotics, electronics, embedded systems, CAD and physical fabrication.
+- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 54 · Browsers, desktop utilities, file transfers and device tools.

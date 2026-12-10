@@ -9,8 +9,9 @@ GitHub profile README for [ardjo-s](https://github.com/ardjo-s). This repository
 | `README.md` | Profile. Hand-edit only outside generated markers. |
 | `docs/stars/catalog.json` | Source of truth for star classification. |
 | `docs/stars/schema.md` | Catalog field reference. |
-| `docs/stars/stars.json` | Generated machine-readable snapshot. |
+| `docs/stars/stars.json` | Generated compact agent index (one JSON object per line, with `purpose` and `keywords`). |
 | `docs/stars/*.md` | Generated category pages (except `schema.md`). |
+| `scripts/search-stars.py` | Fast zero-dependency FR/EN lookup CLI over `docs/stars/stars.json`. |
 | `scripts/sync-github-stars.py` | Live export or offline catalog preview. |
 | `scripts/sync-native-star-lists.py` | Check or reconcile native GitHub lists from the catalog and live public stars. |
 | `scripts/classify-github-stars.py` | Assign unsorted live stars to existing catalog categories. |
@@ -27,6 +28,9 @@ GitHub profile README for [ardjo-s](https://github.com/ardjo-s). This repository
 The sync workflow requests a run every ten minutes on Celesto Micro. Scheduling delays are possible. The classifier workflow validates and merges its guarded rolling PR when needed, then reconciles native lists using the owner's credential. See [the maintainer guide](scripts/README-stars.md) for the full procedure and exceptions.
 
 ```sh
+# Fast agentic lookup over the current public star index
+python3 scripts/search-stars.py "<query>" --json
+
 # Offline preview: includes historical catalog entries (no network)
 python3 scripts/sync-github-stars.py --output-dir docs/stars --offline
 
