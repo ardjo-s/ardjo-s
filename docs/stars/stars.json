@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1921,
+  "repository_count": 1925,
   "categories": [
     {
       "id": "category_01",
@@ -158,6 +158,12 @@
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
       "count": 51
+    },
+    {
+      "id": "unsorted",
+      "name": "Unsorted / to classify",
+      "slug": "unsorted",
+      "count": 4
     }
   ],
   "repositories": [
@@ -4734,6 +4740,16 @@
       "classification_rounds": 1
     },
     {
+      "id": "R_kgDOVa1wZw",
+      "name": "donnes/monodrive",
+      "url": "https://github.com/donnes/monodrive",
+      "description": "A fast file manager for macOS built with GPUI",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDORA8sUQ",
       "name": "dontriskit/awesome-ai-software-engineering",
       "url": "https://github.com/dontriskit/awesome-ai-software-engineering",
@@ -5500,6 +5516,16 @@
       "description": "The `npx serve` of Apple Simulators.",
       "category": "Agent Tools & Environments",
       "category_id": "category_04",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOGZrXag",
+      "name": "event-catalog/eventcatalog",
+      "url": "https://github.com/event-catalog/eventcatalog",
+      "description": "The architecture catalog for your engineering teams and AI agents.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },
@@ -8783,7 +8809,7 @@
       "id": "R_kgDOUEHx5A",
       "name": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative.",
+      "description": "The open-source CapCut alternative (with MCP).",
       "category": "Image, Video & Presentations",
       "category_id": "category_10",
       "archived": false,
@@ -12306,6 +12332,16 @@
       "classification_rounds": 1
     },
     {
+      "id": "R_kgDOVBZXvw",
+      "name": "noahdunnagan/fsearch",
+      "url": "https://github.com/noahdunnagan/fsearch",
+      "description": "Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files.",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
+      "archived": false,
+      "fork": false
+    },
+    {
       "id": "R_kgDORFQQkw",
       "name": "noamseg/interview-coach-skill",
       "url": "https://github.com/noamseg/interview-coach-skill",
@@ -13263,7 +13299,7 @@
       "id": "R_kgDOOpEY6A",
       "name": "opendataloader-project/opendataloader-pdf",
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
-      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "description": "PDF Parser for AI-ready data. Open-source.",
       "category": "Web & Document Automation",
       "category_id": "category_17",
       "archived": false,
@@ -19911,6 +19947,16 @@
       "description": "Permission dialog for accessibility settings as seen in Codex Computer Use https://x.com/lexrus/status/2044929029334245819",
       "category": "App, Web & Mobile Development",
       "category_id": "category_12",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "id": "R_kgDOHiJ8Yg",
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "category": "Unsorted / to classify",
+      "category_id": "unsorted",
       "archived": false,
       "fork": false
     },

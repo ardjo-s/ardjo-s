@@ -20559,7 +20559,7 @@
       "id": "R_kgDOUEHx5A",
       "name": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative.",
+      "description": "The open-source CapCut alternative (with MCP).",
       "category": "category_10",
       "purpose": "Monter de la vidéo en local, cross-platform.",
       "keywords": [],
@@ -20575,7 +20575,7 @@
         "previous": {
           "description": "Beta: The truly free, open-source, local-first, cross-platform video editor. Scriptable through a JSON-RPC API & MCP."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-10"
       }
     },
     {
@@ -31226,7 +31226,7 @@
       "id": "R_kgDOOpEY6A",
       "name": "opendataloader-project/opendataloader-pdf",
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
-      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "description": "PDF Parser for AI-ready data. Open-source.",
       "category": "category_17",
       "purpose": "Extraction PDF structurée et automatisation de l’accessibilité et du balisage.",
       "keywords": [
@@ -31249,7 +31249,13 @@
       "evidence_quote": "name: opendataloader-pdf",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source."
+        },
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "R_kgDOQaVjxQ",
