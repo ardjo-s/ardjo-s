@@ -35,7 +35,7 @@ The classifier uses classified neighbours and domain rules. Rules match reposito
 
 The loop stops when a gate accepts a pick. If the available rounds are exhausted, it publishes a valid stored Jev choice when available, otherwise the classifier's choice. The row retains `review_required`, `classification_confidence: low`, and its last enrichment stage. Missing Jev credentials do not prevent deterministic classification. Identical Jev requests can reuse the local cache; the workflow restores its cache before classification.
 
-The classifier workflow runs after a successful main sync, a main push affecting the Unsorted page, or manual dispatch on `main`. With pending rows, it refreshes the catalog and export. A file diff opens or updates the rolling `auto/classify-stars` PR. The workflow verifies its branch, allowed paths, exact head SHA, tests, and export before squash-merging it. It then synchronizes native lists, including runs with no new classification.
+The classifier workflow runs after a successful main sync, a main push affecting the catalog or Unsorted page, or manual dispatch on `main`. With pending rows, it refreshes the catalog and export. A file diff opens or updates the rolling `auto/classify-stars` PR. The workflow verifies its branch, allowed paths, exact head SHA, tests, and export before squash-merging it. It then synchronizes native lists, including runs with no new classification.
 
 A live repository with a new node ID but an already catalogued name stays in Unsorted for human resolution. Such conflicts are reported in the PR and can remain after a merge. Native list synchronization refuses incomplete classification instead of publishing a guessed membership.
 

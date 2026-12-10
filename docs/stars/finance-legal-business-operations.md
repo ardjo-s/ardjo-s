@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**35 repositories.** [Browse all categories →](README.md)
+**36 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [anthropics/financial-services](https://github.com/anthropics/financial-services): Starred repository.
 - [BigoudOps/Libre-financement](https://github.com/BigoudOps/Libre-financement): Annuaire en français des moyens de financer un projet libre, hors sponsors classiques.
 - [Cloeille/picsou-finance](https://github.com/Cloeille/picsou-finance): Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.
+- [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr): Dématérialiser et simplifier les démarches administratives.
 - [documenso/documenso](https://github.com/documenso/documenso): The Open Source DocuSign Alternative.
 - [docusealco/docuseal](https://github.com/docusealco/docuseal): Open source DocuSign alternative.
 - [enatega/food-delivery-multivendor](https://github.com/enatega/food-delivery-multivendor): Enatega is a fully customizable and scalable delivery management system that supports multiple business models and service verticals.

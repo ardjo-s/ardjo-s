@@ -77,6 +77,15 @@ JEV_DUEL_INSTRUCTIONS = (
 # Match name + description + topics only — README noise must not fire a reason.
 DOMAIN_RULES = (
     {
+        'id': 'agent-phone-control',
+        'any': {'phone_control', 'phone_use', 'iphone_automation', 'android_remote', 'mobile_control'},
+        'also': {'mcp', 'agent', 'agents'},
+        'category': 'category_04',
+        'boost': 0.35,
+        'down': {'category_10': 0.2, 'category_18': 0.2},
+        'reason': 'phone control exposed to agents; video and privacy are supporting features',
+    },
+    {
         'id': 'games-3d-skill',
         'any': {'blender', 'unreal', 'unity', 'godot', 'game_development', '3d_models', 'gaussian_splat'},
         'also': {'skill', 'skills', 'addon', 'mcp'},

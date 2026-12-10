@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1925,
+  "repository_count": 1933,
   "categories": [
     {
       "id": "category_01",
@@ -25,7 +25,7 @@
       "id": "category_04",
       "name": "Agent Tools & Environments",
       "slug": "agent-tools-environments",
-      "count": 85
+      "count": 87
     },
     {
       "id": "category_05",
@@ -97,13 +97,13 @@
       "id": "category_14",
       "name": "Testing, Debugging & Code Quality",
       "slug": "testing-debugging-code-quality",
-      "count": 37
+      "count": 39
     },
     {
       "id": "category_15",
       "name": "Systems, Cloud & DevOps",
       "slug": "systems-cloud-devops",
-      "count": 55
+      "count": 56
     },
     {
       "id": "category_16",
@@ -121,7 +121,7 @@
       "id": "category_18",
       "name": "Security, Privacy & Identity",
       "slug": "security-privacy-identity",
-      "count": 50
+      "count": 51
     },
     {
       "id": "category_19",
@@ -139,7 +139,7 @@
       "id": "category_21",
       "name": "Finance, Legal & Business Operations",
       "slug": "finance-legal-business-operations",
-      "count": 35
+      "count": 36
     },
     {
       "id": "category_22",
@@ -157,7 +157,7 @@
       "id": "category_25",
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
-      "count": 53
+      "count": 54
     }
   ],
   "repositories": [
@@ -1330,6 +1330,18 @@
       "fork": false,
       "classification_confidence": "high",
       "classification_rounds": 1
+    },
+    {
+      "id": "R_kgDOWOhqmg",
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 3
     },
     {
       "id": "R_kgDOSAfLWA",
@@ -4046,6 +4058,18 @@
       "classification_rounds": 2
     },
     {
+      "id": "R_kgDORN9h9g",
+      "name": "danielealbano/android-remote-control-mcp",
+      "url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "description": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
+    },
+    {
       "id": "R_kgDOV1o7jg",
       "name": "danielwh2/sprite-stacking",
       "url": "https://github.com/danielwh2/sprite-stacking",
@@ -4436,6 +4460,18 @@
       "category_id": "category_01",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0NDE2NzY3NA==",
+      "name": "demarche-numerique/demarche.numerique.gouv.fr",
+      "url": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr",
+      "description": "Dématérialiser et simplifier les démarches administratives ",
+      "category": "Finance, Legal & Business Operations",
+      "category_id": "category_21",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 3
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxMzM0NDIzODQ=",
@@ -6947,6 +6983,18 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV6fAmg",
+      "name": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "category": "Testing, Debugging & Code Quality",
+      "category_id": "category_14",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 3
+    },
+    {
       "id": "R_kgDOIp7dzQ",
       "name": "google/comprehensive-rust",
       "url": "https://github.com/google/comprehensive-rust",
@@ -8217,6 +8265,18 @@
       "category_id": "category_19",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWNtMMg",
+      "name": "itsthecsguy/omarchy-makase",
+      "url": "https://github.com/itsthecsguy/omarchy-makase",
+      "description": "Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it",
+      "category": "Browsers, Desktop & Device Utilities",
+      "category_id": "category_25",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 3
     },
     {
       "id": "R_kgDOV-zkEA",
@@ -9832,6 +9892,18 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVgVHyQ",
+      "name": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+      "category": "Systems, Cloud & DevOps",
+      "category_id": "category_15",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 3
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2MzA5NzI5",
       "name": "librosa/librosa",
       "url": "https://github.com/librosa/librosa",
@@ -11177,7 +11249,7 @@
       "id": "R_kgDOVXvmHA",
       "name": "mikecann/threadbear",
       "url": "https://github.com/mikecann/threadbear",
-      "description": "A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have. Comes with an iPhone app, and you get all the source.",
+      "description": "Open-source desktop app (Mac, Windows, Linux) for running Claude Code, Codex, Grok, Cursor, OpenCode and Gemini threads on your own subscriptions, with iPhone and Android apps.",
       "category": "AI Coding Agents",
       "category_id": "category_01",
       "archived": false,
@@ -14032,6 +14104,18 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVa7r8g",
+      "name": "phoneuse-official/phoneuse",
+      "url": "https://github.com/phoneuse-official/phoneuse",
+      "description": "Open-source local iPhone automation. Control your USB-connected iPhone with prompts, live video, REST and MCP. Built by PhoneUse.",
+      "category": "Agent Tools & Environments",
+      "category_id": "category_04",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
+    },
+    {
       "id": "R_kgDOQEsiaQ",
       "name": "photon-hq/imessage-kit",
       "url": "https://github.com/photon-hq/imessage-kit",
@@ -15764,6 +15848,18 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWJy3pA",
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "category": "Security, Privacy & Identity",
+      "category_id": "category_18",
+      "archived": false,
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 3
+    },
+    {
       "id": "R_kgDOTs-KLA",
       "name": "saleh2001k/react-native-nitro-theme-transition",
       "url": "https://github.com/saleh2001k/react-native-nitro-theme-transition",
@@ -16510,11 +16606,7 @@
       "category_id": "category_15",
       "archived": false,
       "fork": false,
-      "review_candidate_names": [
-        "AI Coding Agents",
-        "Systems, Cloud & DevOps"
-      ],
-      "classification_confidence": "low",
+      "classification_confidence": "high",
       "classification_rounds": 3
     },
     {
@@ -18132,7 +18224,7 @@
       "id": "R_kgDOKH31kA",
       "name": "topoteretes/cognee",
       "url": "https://github.com/topoteretes/cognee",
-      "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
+      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
       "category": "AI Memory, Context & RAG",
       "category_id": "category_05",
       "archived": false,

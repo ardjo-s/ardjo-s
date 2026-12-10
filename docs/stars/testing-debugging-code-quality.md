@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**37 repositories.** [Browse all categories →](README.md)
+**39 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust): AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
 - [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts): Formally verify TypeScript code with TLA+.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review): Secure, fast, efficient, battle-tested at Alibaba's scale.
+- [anomalyco/tear](https://github.com/anomalyco/tear): Deterministic simulation and model-based testing.
 - [antithesishq/bombadil](https://github.com/antithesishq/bombadil): Property-based testing for web and terminal UIs.
 - [astral-sh/ruff](https://github.com/astral-sh/ruff): An extremely fast Python linter and code formatter, written in Rust.
 - [astral-sh/ty](https://github.com/astral-sh/ty): An extremely fast Python type checker and language server, written in Rust.
@@ -25,6 +26,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check): Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jetpack Compose apps.
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger): A native, user-mode, multi-process, graphical debugger.
 - [EveryInc/riffrec](https://github.com/EveryInc/riffrec): Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.
+- [google/anneal](https://github.com/google/anneal): Formal verification for Rust programs in Lean 4.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines): Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet): Typecheck your skills.
 - [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of Oxlint rules that keep your design system clean and agent-ready.
