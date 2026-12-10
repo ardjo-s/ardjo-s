@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**1,925 public repositories across 26 Sol categories.**
+**1,933 public repositories across 26 Sol categories.**
 
 Describe the outcome you need, choose a family below, then open its category. Each repository has one primary category.
 
@@ -18,7 +18,7 @@ A review flag means the evidence or category boundary needs checking, not that t
   - General-purpose AI assistants, agent frameworks and orchestration platforms.
 - [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 128 repositories
   - Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 85 repositories
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 87 repositories
   - Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 repositories
   - Memory, context management, semantic retrieval and RAG for AI systems.
@@ -48,15 +48,15 @@ A review flag means the evidence or category boundary needs checking, not that t
   - Web, backend, native and mobile frameworks for building applications.
 - [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 108 repositories
   - Languages, editors, terminals, Git tools and general developer resources.
-- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 37 repositories
+- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 39 repositories
   - Software testing, debugging, code review and technical quality checks.
-- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 55 repositories
+- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 56 repositories
   - Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 48 repositories
   - Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 31 repositories
   - Web extraction, scraping, OCR, document conversion and automation.
-- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 50 repositories
+- [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 51 repositories
   - Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business
@@ -65,7 +65,7 @@ A review flag means the evidence or category boundary needs checking, not that t
   - Notes, writing, reading, tasks, calendars and collaboration.
 - [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 57 repositories
   - Marketing, SEO, sales, customer relationships, recruiting and careers.
-- [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 35 repositories
+- [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 36 repositories
   - Finance, payments, legal work and business operations.
 - [🔬 Research, Science & Health](research-science-health.md) · 24 repositories
   - Research, source discovery, science, health and fitness.
@@ -74,5 +74,5 @@ A review flag means the evidence or category boundary needs checking, not that t
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 repositories
   - Robotics, electronics, embedded systems, CAD and physical fabrication.
-- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 53 repositories
+- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 54 repositories
   - Browsers, desktop utilities, file transfers and device tools.

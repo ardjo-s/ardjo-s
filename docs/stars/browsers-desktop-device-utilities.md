@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**53 repositories.** [Browse all categories →](README.md)
+**54 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,6 +34,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland): Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
 - [ianyh/Amethyst](https://github.com/ianyh/Amethyst): Automatic tiling window manager for macOS à la xmonad.
 - [iliyami/MacSai](https://github.com/iliyami/MacSai): Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner.
+- [itsthecsguy/omarchy-makase](https://github.com/itsthecsguy/omarchy-makase): Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it.
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.

@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**55 repositories.** [Browse all categories →](README.md)
+**56 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
+- [libracoder/kiri](https://github.com/libracoder/kiri): Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
 - [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
 - [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel): emulation to run macOS 26.6 in WASM.
@@ -53,7 +54,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
-- [sisyphuslabs/dori-releases](https://github.com/sisyphuslabs/dori-releases) · review needed · low confidence: dori.bot desktop releases and signed update feeds (published by dori-web's release-desktop.yml; no code here).
+- [sisyphuslabs/dori-releases](https://github.com/sisyphuslabs/dori-releases): dori.bot desktop releases and signed update feeds (published by dori-web's release-desktop.yml; no code here).
 - [stateright/stateright](https://github.com/stateright/stateright): A model checker for implementing distributed systems.
 - [tailscale/tailcat](https://github.com/tailscale/tailcat): like netcat, but over Tailscale's data plane, without Tailscale's control plane.
 - [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os): Taku OS: An Android system built for agents.

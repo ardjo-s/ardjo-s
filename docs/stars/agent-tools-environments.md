@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**85 repositories.** [Browse all categories →](README.md)
+**87 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,6 +32,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite): The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you.
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf): Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
 - [ComposioHQ/composio](https://github.com/ComposioHQ/composio): Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
+- [danielealbano/android-remote-control-mcp](https://github.com/danielealbano/android-remote-control-mcp): An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).
 - [droidrun/mobilerun](https://github.com/droidrun/mobilerun): Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖.
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd): Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL.
 - [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs.
@@ -64,6 +65,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [perplexityai/SPACE](https://github.com/perplexityai/SPACE): Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
 - [phone-harness/mcp](https://github.com/phone-harness/mcp): Connect AI agents to real iPhones and Androids.
 - [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness): let your agent control your phone.
+- [phoneuse-official/phoneuse](https://github.com/phoneuse-official/phoneuse): Open-source local iPhone automation.
 - [pilot-protocol/pilotprotocol](https://github.com/pilot-protocol/pilotprotocol): Pilot Protocol: The Internet of Agents.
 - [plannotator/talkto](https://github.com/plannotator/talkto): Message boards for AI agents.
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp): 🚀 The fast, Pythonic way to build MCP servers and clients.

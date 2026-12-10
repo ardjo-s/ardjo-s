@@ -3105,6 +3105,44 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWOhqmg",
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "category": "category_14",
+      "purpose": "Deterministic simulation and model-based testing",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "Tear Paste this into your agent: **tear** is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, or a browser component) with native multi-language property-based testing.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anomalyco/tear",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 3,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_14",
+        "confidence": "high",
+        "rationale": "Deterministic and property-based testing toolkit for concurrency, state and protocol bugs.",
+        "evidence_url": "https://github.com/anomalyco/tear/blob/ab8703c1ab15d3626a98dd42e90226ad270f20b1/README.md",
+        "evidence_sha256": "040de4e4791f3f144523e6095c6192d5c6445e27f6f2e790328121c234607093",
+        "previous": {
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_14",
+            "category_01"
+          ]
+        }
+      }
+    },
+    {
       "id": "R_kgDOSAfLWA",
       "name": "Ansub/wiki-os",
       "url": "https://github.com/Ansub/wiki-os",
@@ -9418,6 +9456,54 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDORN9h9g",
+      "name": "danielealbano/android-remote-control-mcp",
+      "url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "description": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).",
+      "category": "category_04",
+      "purpose": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of t",
+      "keywords": [
+        "android",
+        "android-phone",
+        "mcp",
+        "mcp-server",
+        "mobile",
+        "mobile-control",
+        "mobile-mcp",
+        "mobile-remote",
+        "mobile-remote-control",
+        "phone",
+        "phone-control",
+        "phone-mcp",
+        "phone-remote",
+        "remote-control",
+        "remote-mcp",
+        "remote-mcp-server"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Android Remote Control MCP Android Remote Control MCP, ARC MCP in short, is an Android app that runs an MCP server on the phone itself, so Claude, ChatGPT, Gemini or any other MCP client can read the screen and use any app on the phone through the accessibility service, with no computer next to the phone, no cable and no root.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/danielealbano/android-remote-control-mcp",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_04",
+        "confidence": "high",
+        "rationale": "Exposes Android phone actions to agents through MCP; privacy is a supporting capability.",
+        "evidence_url": "https://github.com/danielealbano/android-remote-control-mcp/blob/2eb6e558d87401181e24636c84065ae47df595eb/README.md",
+        "evidence_sha256": "5237c89fdb51d63fb1059b2e7a1560f722405c76f371cad3d582a8ac8b0ffb5a",
+        "previous": {
+          "category": "category_18"
+        }
+      }
+    },
+    {
       "id": "R_kgDOV1o7jg",
       "name": "danielwh2/sprite-stacking",
       "url": "https://github.com/danielwh2/sprite-stacking",
@@ -10340,6 +10426,45 @@
         "evidence_sha256": "8ea4a30df3150d26421b670ee55969e3203a54aa7fa9ea3c5c5c5b9157fb5c15",
         "previous": {
           "review_required": true
+        }
+      }
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0NDE2NzY3NA==",
+      "name": "demarche-numerique/demarche.numerique.gouv.fr",
+      "url": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr",
+      "description": "Dématérialiser et simplifier les démarches administratives ",
+      "category": "category_21",
+      "purpose": "Dématérialiser et simplifier les démarches administratives",
+      "keywords": [
+        "Ruby"
+      ],
+      "review_required": false,
+      "evidence_quote": "# demarche-numerique > [!NOTE] > Lire la version française du README ## Context demarche-numerique is a web platform designed to address the French government's urgent need to comply with the directive for 100% digitization of administrative procedures.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 3,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_21",
+        "confidence": "high",
+        "rationale": "Administrative case and procedure management for French public services, rather than a database toolkit.",
+        "evidence_url": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr/blob/c324e0531c5ab84625b6f252e9499559408fb89c/README.md",
+        "evidence_sha256": "f202031f5dd78ab09b7f973cce3d566f8976f4f030e6c5a7514562816caad53f",
+        "previous": {
+          "category": "category_16",
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_16",
+            "category_13"
+          ]
         }
       }
     },
@@ -16234,6 +16359,49 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV6fAmg",
+      "name": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "category": "category_14",
+      "purpose": "Formal verification for Rust programs in Lean 4",
+      "keywords": [
+        "formal-verification",
+        "lean4",
+        "rust",
+        "verification",
+        "Lean"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Anneal **Anneal** is a formal verifier for Rust.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/google/anneal",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 3,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_14",
+        "confidence": "high",
+        "rationale": "Formal verifier checking Rust programs against specifications and proofs.",
+        "evidence_url": "https://github.com/google/anneal/blob/e5fc3ff6c2d07d4e21fbe8ce7ca798e40cb69244/README.md",
+        "evidence_sha256": "63d3865f6ee3dee0508ae29fb756b0d9f776666fccb8e625a42138f9db94909e",
+        "previous": {
+          "category": "category_13",
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_13",
+            "category_14"
+          ]
+        }
+      }
+    },
+    {
       "id": "R_kgDOIp7dzQ",
       "name": "google/comprehensive-rust",
       "url": "https://github.com/google/comprehensive-rust",
@@ -19311,6 +19479,48 @@
         "evidence_sha256": "caf08e593e17dcad4ac7fc1a566940c1537c34c48d7b8bdc7216da8cf2fd3ec5",
         "previous": {
           "review_required": true
+        }
+      }
+    },
+    {
+      "id": "R_kgDOWNtMMg",
+      "name": "itsthecsguy/omarchy-makase",
+      "url": "https://github.com/itsthecsguy/omarchy-makase",
+      "description": "Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it",
+      "category": "category_25",
+      "purpose": "Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it",
+      "keywords": [
+        "hyprland",
+        "omarchy",
+        "omarchy-plugin",
+        "QML"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Makase Press a key, type what you want changed on your Omarchy desktop, press Enter.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/itsthecsguy/omarchy-makase",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 3,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_25",
+        "confidence": "high",
+        "rationale": "Desktop customization plugin for Omarchy, with a local model translating user requests into settings changes.",
+        "evidence_url": "https://github.com/itsthecsguy/omarchy-makase/blob/57a017a4e252568c7e0bcb4b73c988d4cea6b00d/README.md",
+        "evidence_sha256": "7fd7b8654a1404ae0abbecfaba407e10350a397f211ef44e8b669a71be794d05",
+        "previous": {
+          "category": "category_15",
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_15",
+            "category_25"
+          ]
         }
       }
     },
@@ -23011,6 +23221,51 @@
       }
     },
     {
+      "id": "R_kgDOVgVHyQ",
+      "name": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+      "category": "category_15",
+      "purpose": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running",
+      "keywords": [
+        "containers",
+        "docker",
+        "kubernetes",
+        "linux",
+        "macos",
+        "oci",
+        "windows",
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "Kiri: a tiny, fast container runtime for macOS, Windows and Linux Docker Desktop is slow to start and heavy when idle.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/libracoder/kiri",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 3,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_15",
+        "confidence": "high",
+        "rationale": "Container runtime compatible with Docker, Compose and buildx.",
+        "evidence_url": "https://github.com/libracoder/kiri/blob/c5d1349f3fd6ad56810bca302d7f3c8d4031bb12/README.md",
+        "evidence_sha256": "d7e1ffd864a1cdad6240a0a3cf26737cfa73085ac98e15058e2b7a9b8e5314c8",
+        "previous": {
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_15",
+            "category_25"
+          ]
+        }
+      }
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2MzA5NzI5",
       "name": "librosa/librosa",
       "url": "https://github.com/librosa/librosa",
@@ -26114,7 +26369,7 @@
       "id": "R_kgDOVXvmHA",
       "name": "mikecann/threadbear",
       "url": "https://github.com/mikecann/threadbear",
-      "description": "A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have. Comes with an iPhone app, and you get all the source.",
+      "description": "Open-source desktop app (Mac, Windows, Linux) for running Claude Code, Codex, Grok, Cursor, OpenCode and Gemini threads on your own subscriptions, with iPhone and Android apps.",
       "category": "category_01",
       "purpose": "A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have",
       "keywords": [
@@ -26137,7 +26392,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have. Comes with an iPhone app, and you get all the source."
+        },
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "R_kgDORtSRxA",
@@ -33257,6 +33518,50 @@
       }
     },
     {
+      "id": "R_kgDOVa7r8g",
+      "name": "phoneuse-official/phoneuse",
+      "url": "https://github.com/phoneuse-official/phoneuse",
+      "description": "Open-source local iPhone automation. Control your USB-connected iPhone with prompts, live video, REST and MCP. Built by PhoneUse.",
+      "category": "category_04",
+      "purpose": "Open-source local iPhone automation",
+      "keywords": [
+        "ai-agents",
+        "automation",
+        "ios",
+        "iphone",
+        "macos",
+        "mcp",
+        "phone-use",
+        "phone-use-agent",
+        "phone-use-agents",
+        "phoneuse",
+        "webdriveragent",
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# PhoneUse Local Give your AI agent a real iPhone, right on your desk.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/phoneuse-official/phoneuse",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_04",
+        "confidence": "high",
+        "rationale": "Exposes real iPhone control to agents through MCP and REST; video is the live control preview.",
+        "evidence_url": "https://github.com/phoneuse-official/phoneuse/blob/88d38ff287e5694f2633b0fcd103e10760377843/README.md",
+        "evidence_sha256": "045ef7ac19b08cbe1c379830d4601d8e05762ed16332cbc35b7e9fb6b2ff68e4",
+        "previous": {
+          "category": "category_10"
+        }
+      }
+    },
+    {
       "id": "R_kgDOQEsiaQ",
       "name": "photon-hq/imessage-kit",
       "url": "https://github.com/photon-hq/imessage-kit",
@@ -37375,6 +37680,44 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWJy3pA",
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "category": "category_18",
+      "purpose": "The reverse engineering engine built for AI agents",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "The reverse engineering engine built for AI agents.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sai2fast/zword",
+      "evidence_read_at": "2026-12-10",
+      "classification_source": "star-catalog-nn-v2",
+      "classification_rounds": 3,
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_18",
+        "confidence": "high",
+        "rationale": "Binary analysis and reverse-engineering toolkit with a decompiler and MCP interface.",
+        "evidence_url": "https://github.com/sai2fast/zword/blob/677004211c47316c364cd8c55f1bbac34f1e187e/README.md",
+        "evidence_sha256": "028196727d4e26bed2cb2777d16490ac78d7acf3145d76433e5b5506bf5ae2b7",
+        "previous": {
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_18",
+            "category_13"
+          ]
+        }
+      }
+    },
+    {
       "id": "R_kgDOTs-KLA",
       "name": "saleh2001k/react-native-nitro-theme-transition",
       "url": "https://github.com/saleh2001k/react-native-nitro-theme-transition",
@@ -39262,7 +39605,7 @@
       "category": "category_15",
       "purpose": "dori.bot desktop releases and signed update feeds (published by dori-web's release-desktop.yml; no code here)",
       "keywords": [],
-      "review_required": true,
+      "review_required": false,
       "evidence_quote": "# dori.bot releases This repository holds only the published dori.bot desktop releases and the signed update feeds the app reads ( , ).",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
@@ -39271,11 +39614,24 @@
       "evidence_read_at": "2026-12-09",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/48426305575",
       "classification_rounds": 3,
-      "classification_confidence": "low",
-      "review_candidates": [
-        "category_01",
-        "category_15"
-      ]
+      "classification_confidence": "high",
+      "classification_review": {
+        "date": "2026-12-10",
+        "reviewer": "Codex",
+        "category": "category_15",
+        "confidence": "high",
+        "rationale": "Release-distribution repository and signed update feeds; it contains no agent implementation.",
+        "evidence_url": "https://github.com/sisyphuslabs/dori-releases/blob/ef5d1f8c026fe861fb8d67d1b154fb359c492692/README.md",
+        "evidence_sha256": "f201540ab643f1653c61ef7bccf1ced506b829f38434a2e3b31229f159d5a1ef",
+        "previous": {
+          "review_required": true,
+          "classification_confidence": "low",
+          "review_candidates": [
+            "category_01",
+            "category_15"
+          ]
+        }
+      }
     },
     {
       "id": "R_kgDOU-9WPA",
@@ -42955,7 +43311,7 @@
       "id": "R_kgDOKH31kA",
       "name": "topoteretes/cognee",
       "url": "https://github.com/topoteretes/cognee",
-      "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
+      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
       "category": "category_05",
       "purpose": "Plateforme de mémoire persistante transformant documents et conversations en graphe de connaissances.",
       "keywords": [
@@ -42978,7 +43334,13 @@
       "evidence_quote": "Cognee is a free open-source AI memory platform that gives AI agents persistent long-term memory across sessions. Turn documents, code, and conversations into a self-hosted knowledge graph your agents can searc",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free"
+        },
+        "date": "2026-12-10"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk0MjQxMzQw",

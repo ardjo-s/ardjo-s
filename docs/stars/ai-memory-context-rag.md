@@ -61,7 +61,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [teamchong/pxpipe](https://github.com/teamchong/pxpipe): cut Claude Code token usage by rendering text context as images.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions.
 - [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph): Local-first code intelligence graph for MCP and CLI.
-- [topoteretes/cognee](https://github.com/topoteretes/cognee): Cognee is the open-source AI memory platform for agents.
+- [topoteretes/cognee](https://github.com/topoteretes/cognee): Cognee is the open-source agent memory SDK.
 - [upstash/context7](https://github.com/upstash/context7): Context7 Platform -- Up-to-date docs for AI agents.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking): Self-evolving Context Database for AI Agents.
 - [withoneai/knowledge](https://github.com/withoneai/knowledge): The world's largest API knowledge base, built for agents.
