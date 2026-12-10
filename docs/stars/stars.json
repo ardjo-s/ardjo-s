@@ -85,13 +85,13 @@
       "id": "category_12",
       "name": "App, Web & Mobile Development",
       "slug": "app-web-mobile-development",
-      "count": 89
+      "count": 90
     },
     {
       "id": "category_13",
       "name": "Developer Tools & Languages",
       "slug": "developer-tools-languages",
-      "count": 107
+      "count": 108
     },
     {
       "id": "category_14",
@@ -157,13 +157,7 @@
       "id": "category_25",
       "name": "Browsers, Desktop & Device Utilities",
       "slug": "browsers-desktop-device-utilities",
-      "count": 51
-    },
-    {
-      "id": "unsorted",
-      "name": "Unsorted / to classify",
-      "slug": "unsorted",
-      "count": 4
+      "count": 53
     }
   ],
   "repositories": [
@@ -4744,10 +4738,12 @@
       "name": "donnes/monodrive",
       "url": "https://github.com/donnes/monodrive",
       "description": "A fast file manager for macOS built with GPUI",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Browsers, Desktop & Device Utilities",
+      "category_id": "category_25",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDORA8sUQ",
@@ -5524,10 +5520,12 @@
       "name": "event-catalog/eventcatalog",
       "url": "https://github.com/event-catalog/eventcatalog",
       "description": "The architecture catalog for your engineering teams and AI agents.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Developer Tools & Languages",
+      "category_id": "category_13",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 2
     },
     {
       "id": "R_kgDOQVHiOg",
@@ -12336,10 +12334,12 @@
       "name": "noahdunnagan/fsearch",
       "url": "https://github.com/noahdunnagan/fsearch",
       "description": "Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files.",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "Browsers, Desktop & Device Utilities",
+      "category_id": "category_25",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "R_kgDORFQQkw",
@@ -19955,10 +19955,12 @@
       "name": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "category": "Unsorted / to classify",
-      "category_id": "unsorted",
+      "category": "App, Web & Mobile Development",
+      "category_id": "category_12",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "classification_confidence": "high",
+      "classification_rounds": 1
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzNDA1NDc1MjA=",

@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**107 repositories.** [Browse all categories →](README.md)
+**108 repositories.** [Browse all categories →](README.md)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@ A review flag marks uncertain evidence or category boundaries; every repository 
 - [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Graphs that teach &gt; graphs that impress.
 - [ericdrowell/brometal](https://github.com/ericdrowell/brometal): BroMetal is an LLVM-inspired compiler that transforms TypeScript into highly optimized GPU shaders for WebGPU.
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): Rewrite your app in Rust, piece by piece, checked against the original at every step.
+- [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog): The architecture catalog for your engineering teams and AI agents.
 - [feder-cr/git-ai](https://github.com/feder-cr/git-ai): Git designed for AI agents.
 - [finiteloop/truss](https://github.com/finiteloop/truss): Truss is a programming language designed for agent-written software.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): freeCodeCamp.org's open-source codebase and curriculum.
