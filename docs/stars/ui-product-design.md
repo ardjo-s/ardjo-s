@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**197 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**198 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -33,7 +33,7 @@
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass): Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 - [bilune/jev-design](https://github.com/bilune/jev-design): Can a model design a dashboard? A console whose whole design system is generated at runtime by Jev from a one-sentence brief.
 - [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui): A curated list of awesome things related to shadcn/ui.
-- [bklit/bklit-ui](https://github.com/bklit/bklit-ui): Open-source UI &amp; Charts library.
+- [bklit/bklit-ui](https://github.com/bklit/bklit-ui): Open-source react charts library.
 - [BoardUI/boardui](https://github.com/BoardUI/boardui): React design system for agentic interfaces.
 - [bogdan239/uberdesigner-studio](https://github.com/bogdan239/uberdesigner-studio): Starred repository.
 - [Boring-Software-Inc/dither-kit](https://github.com/Boring-Software-Inc/dither-kit): Composable, dithered charts for shadcn/ui — area, line, bar, pie &amp; radar.
@@ -155,6 +155,7 @@
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui): A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs.
+- [raycanvas-ai/paneloui](https://github.com/raycanvas-ai/paneloui): React components, charts and dashboard pages built on Vercel's UI SDK, made for AI agents to operate.
 - [recharts/recharts](https://github.com/recharts/recharts): Redefined chart library built with React and D3.
 - [resend/react-email](https://github.com/resend/react-email): 💌 Build and send emails using React.
 - [ricocc/ricoui-blocks](https://github.com/ricocc/ricoui-blocks): RICOUI -  Animated React/HTML components、blocks、Templates.

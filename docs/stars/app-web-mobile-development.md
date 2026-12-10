@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**89 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -97,3 +97,4 @@
 - [vuejs/core](https://github.com/vuejs/core): 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
 - [whiskerrs/whisker](https://github.com/whiskerrs/whisker): Build native iOS, Android, web and desktop apps in Rust.
 - [zats/permiso](https://github.com/zats/permiso): Permission dialog for accessibility settings as seen in Codex Computer Use https://x.com/lexrus/status/2044929029334245819.
+- [zed-industries/gpui](https://github.com/zed-industries/gpui): A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.

@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [anthropics/financial-services](https://github.com/anthropics/financial-services): Starred repository.
 - [BigoudOps/Libre-financement](https://github.com/BigoudOps/Libre-financement): Annuaire en français des moyens de financer un projet libre, hors sponsors classiques.
 - [Cloeille/picsou-finance](https://github.com/Cloeille/picsou-finance): Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.
+- [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr): Dématérialiser et simplifier les démarches administratives.
 - [documenso/documenso](https://github.com/documenso/documenso): The Open Source DocuSign Alternative.
 - [docusealco/docuseal](https://github.com/docusealco/docuseal): Open source DocuSign alternative.
 - [enatega/food-delivery-multivendor](https://github.com/enatega/food-delivery-multivendor): Enatega is a fully customizable and scalable delivery management system that supports multiple business models and service verticals.
@@ -18,6 +19,7 @@
 - [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): "AI-Trader: 100% Fully-Automated Agent-Native Trading".
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): "Vibe-Trading: Your Personal Trading Agent".
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): A source-available invoice, quote, project and time-tracking app built with Laravel.
+- [lexifina/global-law](https://github.com/lexifina/global-law): The world's law in git: any provision, any country, any date, and the law that wrote each word.
 - [LexMachinaInc/node-lexmachina-api-client](https://github.com/LexMachinaInc/node-lexmachina-api-client): Client for Lex Machina Litigation Analytics API.
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.

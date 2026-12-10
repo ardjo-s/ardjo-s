@@ -64,7 +64,7 @@
 - [mattpocock/dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding): AI coding jargon, explained in plain English.
 - [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle): Orchestrate sandboxed coding agents in TypeScript with sandcastle.run().
 - [migasrias2/geckobox](https://github.com/migasrias2/geckobox): Run Claude Code, Codex or any coding agent on any of your computers, and jobs across all of them at once.
-- [mikecann/threadbear](https://github.com/mikecann/threadbear): A Mac app for running your Claude Code and Codex threads, on the subscriptions you already have.
+- [mikecann/threadbear](https://github.com/mikecann/threadbear): Open-source desktop app (Mac, Windows, Linux) for running Claude Code, Codex, Grok, Cursor, OpenCode and Gemini threads on your own subscriptions, with iPhone and Android apps.
 - [mishushakov/expo-vibe](https://github.com/mishushakov/expo-vibe): Expo app that builds Expo apps.
 - [mitaku/andon](https://github.com/mitaku/andon): A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.
 - [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares): Adaptive reasoning effort for GPT-6 during Codex tasks, powered by Jev to reduce token usage.

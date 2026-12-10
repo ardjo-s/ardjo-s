@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**50 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens): Remote desktop for Mac, iPhone and iPad.
 - [claration/feather](https://github.com/claration/feather): Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.
 - [cmacrae/spacebar](https://github.com/cmacrae/spacebar) · archived: Unmaintained: see kantan, its successor.
+- [donnes/monodrive](https://github.com/donnes/monodrive): A fast file manager for macOS built with GPUI.
 - [driceroland/Search](https://github.com/driceroland/Search): A small, fast WebKit browser for macOS, by Office Commun.
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
@@ -30,6 +31,7 @@
 - [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland): Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
 - [ianyh/Amethyst](https://github.com/ianyh/Amethyst): Automatic tiling window manager for macOS à la xmonad.
 - [iliyami/MacSai](https://github.com/iliyami/MacSai): Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner.
+- [itsthecsguy/omarchy-makase](https://github.com/itsthecsguy/omarchy-makase): Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it.
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.
@@ -40,6 +42,7 @@
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.
+- [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch): Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep.
 - [os6/nospeaker](https://github.com/os6/nospeaker): make your macbook's trackpad talk using its haptic motor.
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
@@ -49,6 +52,7 @@
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
 - [schollz/croc](https://github.com/schollz/croc): Easily and securely send things from one computer to another :crocodile: :package:.
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
+- [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm): Doriterm: your devices, one terminal.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw): The open source menu bar manager.
 - [tobi/disktree](https://github.com/tobi/disktree): A treemap for finding and removing what fills your disk, for Omarchy.

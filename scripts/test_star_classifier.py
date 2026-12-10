@@ -218,6 +218,21 @@ class StarClassifierTest(unittest.TestCase):
             'category_26',
         )
 
+    def test_phone_control_is_an_agent_tool_despite_video_or_privacy_features(self):
+        cases = {
+            'owner/android-remote-control-mcp': 'MCP server for Android phone control with a privacy mode.',
+            'owner/phone-use': 'Local iPhone automation. Control your iPhone with prompts, live video, REST and MCP.',
+        }
+        held = copy.deepcopy(self.held_catalog)
+        held['repositories'] = [r for r in held['repositories'] if r['name'] not in {
+            'danielealbano/android-remote-control-mcp', 'phoneuse-official/phoneuse',
+        }]
+        index = classify.CatalogIndex(held)
+        for name, description in cases.items():
+            with self.subTest(name=name):
+                decision = classify.classify_repo(index, name, {'description': description})
+                self.assertEqual(decision['category'], 'category_04')
+
     def test_audio_podcast_does_not_claim_video_output(self):
         features = {
             'description': 'Podcast recording and editing. Export MP3 audio.',

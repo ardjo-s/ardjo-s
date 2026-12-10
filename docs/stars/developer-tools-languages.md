@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**106 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,6 +34,7 @@
 - [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Graphs that teach &gt; graphs that impress.
 - [ericdrowell/brometal](https://github.com/ericdrowell/brometal): BroMetal is an LLVM-inspired compiler that transforms TypeScript into highly optimized GPU shaders for WebGPU.
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): Rewrite your app in Rust, piece by piece, checked against the original at every step.
+- [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog): The architecture catalog for your engineering teams and AI agents.
 - [feder-cr/git-ai](https://github.com/feder-cr/git-ai): Git designed for AI agents.
 - [finiteloop/truss](https://github.com/finiteloop/truss): Truss is a programming language designed for agent-written software.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): freeCodeCamp.org's open-source codebase and curriculum.
@@ -86,6 +87,7 @@
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love): Papers from the computer science community to read and discuss.
 - [PaulSolt/DocSetQuery](https://github.com/PaulSolt/DocSetQuery): Tooling for Agents to Create Markdown Documentation from DocSet Bundles.
 - [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre): pierre’s open source code.
+- [pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust): An experimental Rust port of the TypeScript 7 compiler (tsc).
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Curated list of project-based tutorials.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): :books: List of awesome university courses for learning Computer Science!.
 - [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
