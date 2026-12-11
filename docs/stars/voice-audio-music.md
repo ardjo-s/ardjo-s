@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**42 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -38,6 +38,7 @@
 - [PatterAI/Patter](https://github.com/PatterAI/Patter): Open-source voice-AI SDK.
 - [pipecat-ai/ios-little-voices](https://github.com/pipecat-ai/ios-little-voices): Starred repository.
 - [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat): Open Source framework for voice agents, multimodal apps, and realtime AI.
+- [Robinnnnn/yt-guitar-tabs](https://github.com/Robinnnnn/yt-guitar-tabs): Synchronized guitar tablature from solo YouTube performances, with visual fingering checks and playable exports.
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
 - [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper): macOS dictation app.
 - [stdevMac/orb-audio](https://github.com/stdevMac/orb-audio): Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents.
