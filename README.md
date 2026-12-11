@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-1,943 public repositories · 26 categories · 1 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+1,943 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -47,7 +47,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 34 | AI application SDKs, structured outputs, examples and engineering courses. |
 | [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 43 | Speech, dictation, transcription, audio processing and music. |
 | [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 135 | Image and video creation, capture, editing, animation and presentations. |
-| [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 198 | UI components, design systems, typography, prototyping and product design. |
+| [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 199 | UI components, design systems, typography, prototyping and product design. |
 | [🎮 Games & 3D](docs/stars/games-3d.md) | 147 | Games, rendering, geometry, avatars and interactive 3D worlds. |
 | [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 92 | Web, backend, native and mobile frameworks for building applications. |
 | [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 108 | Languages, editors, terminals, Git tools and general developer resources. |
@@ -62,5 +62,4 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 24 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 15 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 54 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 1 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

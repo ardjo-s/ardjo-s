@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**198 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**199 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -183,6 +183,7 @@
 - [signerlabs/ShipSwift](https://github.com/signerlabs/ShipSwift): Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.
 - [software-mansion/enriched-markdown](https://github.com/software-mansion/enriched-markdown): Multiplatform Markdown-Based Rich Text Solution.
 - [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp): Your design system as an API.
+- [starc007/ui-components](https://github.com/starc007/ui-components): Free animated components for React, Next.js and React Native.
 - [storybookjs/storybook](https://github.com/storybookjs/storybook): Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation.
 - [storytold/figcraft](https://github.com/storytold/figcraft): FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust.
 - [Subhan-code/Amicro--Micro-transitions-](https://github.com/Subhan-code/Amicro--Micro-transitions-): Starred repository.
