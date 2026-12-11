@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**146 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**147 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -146,6 +146,7 @@
 - [voyager-so/vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine for AI agents.
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy): An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame): The open-source studio for making games with AI.
+- [WilliamLiu-1997/Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite): High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta): A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server.
 - [xikhar/papercraft](https://github.com/xikhar/papercraft): Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.
 - [xikhar/spiderbench](https://github.com/xikhar/spiderbench): Anyone can make games.

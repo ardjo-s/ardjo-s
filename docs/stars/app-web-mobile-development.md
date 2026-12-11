@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,8 +11,10 @@
 - [47ng/nuqs](https://github.com/47ng/nuqs): Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune): OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
+- [anshpay/simbox](https://github.com/anshpay/simbox): Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
 - [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills): A builder, not just a researcher.
 - [appwrite/appwrite](https://github.com/appwrite/appwrite): The open-source cloud for agents &amp; devs.
+- [artembobkin/ImmersiveMap](https://github.com/artembobkin/ImmersiveMap): Native Swift 6 + Metal map rendering engine for SwiftUI.
 - [BandarLabs/Cobalt](https://github.com/BandarLabs/Cobalt): SDK &amp; apps for your Kobo eInk reader.
 - [bendc/frontend-guidelines](https://github.com/bendc/frontend-guidelines): Some HTML, CSS and JS best practices.
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun): Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
