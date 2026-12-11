@@ -66,7 +66,7 @@
 - [ExpoKit/ExpoKit](https://github.com/ExpoKit/ExpoKit): Copy-paste UI components, screens and charts for Expo.
 - [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill): A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide): A guide on how to use the Figma MCP server.
-- [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx): Twelve ordinary UI controls that react like anime.
+- [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx): Thirty-one ordinary UI controls that react like anime.
 - [franciscop/ola](https://github.com/franciscop/ola): 🌊 Smooth animation library for interpolating numbers.
 - [frappe/charts](https://github.com/frappe/charts): Simple, responsive, modern SVG Charts with zero dependencies.
 - [frappe/datatable](https://github.com/frappe/datatable): The Missing Javascript Datatable for the Web.

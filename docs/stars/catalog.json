@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source AI security to find and fix vulnerabilities in your code, LLMs and dependencies. CLI, web console and CI integrations.",
+      "description": "Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
@@ -294,7 +294,7 @@
           "url": "https://github.com/0sec-labs/0",
           "description": "The open-source cybersecurity harness. Automate code analysis, pentesting, LLM redteaming, reverse engineering, vulnerability verification, and fixing. Web Interface, CLI and MCP for agents."
         },
-        "date": "2026-12-08"
+        "date": "2026-12-11"
       }
     },
     {
@@ -14058,7 +14058,7 @@
       "id": "R_kgDOVvptgw",
       "name": "finktheartist/sakuga-vfx",
       "url": "https://github.com/finktheartist/sakuga-vfx",
-      "description": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
+      "description": "Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.",
       "category": "category_11",
       "purpose": "Twelve ordinary UI controls that react like anime",
       "keywords": [],
@@ -14071,7 +14071,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Twelve ordinary UI controls that react like anime. One file each, no dependencies."
+        },
+        "date": "2026-12-11"
+      }
     },
     {
       "id": "R_kgDOTgZ_tQ",
@@ -39517,7 +39523,7 @@
       "id": "R_kgDONmSNmA",
       "name": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
-      "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
+      "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
       "category": "category_02",
       "purpose": "Construire, déployer et surveiller agents et workflows connectés à de nombreux services.",
       "keywords": [
@@ -39538,7 +39544,13 @@
       "evidence_quote": "A workspace to build, deploy and manage AI agents and workflows.",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders."
+        },
+        "date": "2026-12-11"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyMTczNzQ2NQ==",

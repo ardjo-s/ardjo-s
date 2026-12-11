@@ -8,7 +8,7 @@
 
 ## Stars
 
-- [0sec-labs/0security](https://github.com/0sec-labs/0security): Open-source AI security to find and fix vulnerabilities in your code, LLMs and dependencies.
+- [0sec-labs/0security](https://github.com/0sec-labs/0security): Open-source AI security for code, LLMs and dependencies.
 - [1Password/for-open-source](https://github.com/1Password/for-open-source): Get a 1Password team account for free to support your open source initiatives!.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
