@@ -40775,6 +40775,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOLMDXIw",
+      "name": "starc007/ui-components",
+      "url": "https://github.com/starc007/ui-components",
+      "description": "Free animated components for React, Next.js and React Native.",
+      "category": "category_11",
+      "purpose": "Free animated components for React, Next.js and React Native",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free animated components for React, Next.js and React Native.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/starc007/ui-components",
+      "evidence_read_at": "2026-12-11",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/48876208468",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDON1l5xg",
       "name": "Starmel/OpenSuperWhisper",
       "url": "https://github.com/Starmel/OpenSuperWhisper",
