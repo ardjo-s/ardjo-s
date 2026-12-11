@@ -28,7 +28,7 @@
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
-- [libracoder/kiri](https://github.com/libracoder/kiri): Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
+- [libracoder/kiri](https://github.com/libracoder/kiri): Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
 - [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
 - [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel): emulation to run macOS 26.6 in WASM.

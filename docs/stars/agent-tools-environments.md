@@ -30,7 +30,7 @@
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf): Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
 - [ComposioHQ/composio](https://github.com/ComposioHQ/composio): Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
 - [danielealbano/android-remote-control-mcp](https://github.com/danielealbano/android-remote-control-mcp): An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).
-- [droidrun/mobilerun](https://github.com/droidrun/mobilerun): Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖.
+- [droidrun/mobilerun](https://github.com/droidrun/mobilerun): Open-source mobile automation framework for Android and iOS.
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd): Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL.
 - [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs.
 - [e2b-dev/E2B](https://github.com/e2b-dev/E2B): Open-source, secure environment with real-world tools for enterprise-grade agents.

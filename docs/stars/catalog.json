@@ -3207,7 +3207,7 @@
       "id": "R_kgDOWLcHvQ",
       "name": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
-      "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "category": "category_12",
       "purpose": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM",
       "keywords": [],
@@ -3220,7 +3220,13 @@
       "evidence_read_at": "2026-12-11",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/48713135321",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+        },
+        "date": "2026-12-11"
+      }
     },
     {
       "id": "R_kgDOSAfLWA",
@@ -11590,7 +11596,7 @@
       "id": "R_kgDOOYmDuw",
       "name": "droidrun/mobilerun",
       "url": "https://github.com/droidrun/mobilerun",
-      "description": "Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖",
+      "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖",
       "category": "category_04",
       "purpose": "Agent mobile multifornisseur contrôlant Android et iOS avec inspections, captures et gestes.",
       "keywords": [
@@ -11608,7 +11614,13 @@
       "evidence_quote": "It gives agents mobile-native tools to inspect UI state, understand screenshots, tap, swipe, type, plan multi-step workflows, and return results through a CLI or Python API.",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖"
+        },
+        "date": "2026-12-11"
+      }
     },
     {
       "id": "R_kgDOVbVabw",
@@ -23367,7 +23379,7 @@
       "id": "R_kgDOVgVHyQ",
       "name": "libracoder/kiri",
       "url": "https://github.com/libracoder/kiri",
-      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
       "category": "category_15",
       "purpose": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running",
       "keywords": [
@@ -23406,6 +23418,12 @@
             "category_25"
           ]
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running."
+        },
+        "date": "2026-12-11"
       }
     },
     {
