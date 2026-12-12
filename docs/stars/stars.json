@@ -16,7 +16,7 @@
     {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":135},
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":199},
     {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":147},
-    {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":92},
+    {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":93},
     {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":108},
     {"id":"category_14","name":"Testing, Debugging & Code Quality","slug":"testing-debugging-code-quality","count":40},
     {"id":"category_15","name":"Systems, Cloud & DevOps","slug":"systems-cloud-devops","count":56},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":36},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":24},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":54},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":54}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -98,7 +97,7 @@
     {"id":"R_kgDOQJJOnA","name":"ai-infra-curriculum/ai-infra-engineer-learning","url":"https://github.com/ai-infra-curriculum/ai-infra-engineer-learning","description":"AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience)","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"Se former à l’infrastructure IA avec modules et projets pratiques.","keywords":["coder","modèles IA","hébergement","carrière","apprentissage","travail","ai-infrastructure","kubernetes","machine-learning","mlops","curriculum","learning","ai","career-development"]},
     {"id":"R_kgDORqec6w","name":"ai-job-search-dev/ai-job-search","url":"https://github.com/ai-job-search-dev/ai-job-search","description":"The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Évaluer les offres d’emploi et adapter les candidatures au profil.","keywords":["retrouver des informations","agents","carrière","ai","ai-agents","career","claude-code","cover-letter","cv","interview-preparation","job-application"]},
     {"id":"R_kgDORYG5fg","name":"ai-openshell/openshell","url":"https://github.com/ai-openshell/openshell","description":"OpenShell is the safe, private runtime for autonomous AI agents.","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"Exécuter des flottes d’agents dans un runtime isolé contrôlant ressources et accès.","keywords":["agents","inférence"]},
-    {"id":"R_kgDOWNyuCg","name":"aidenybai/fast-justify","url":"https://github.com/aidenybai/fast-justify","description":"Fast paragraph justification for the web","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOWNyuCg","name":"aidenybai/fast-justify","url":"https://github.com/aidenybai/fast-justify","description":"Fast paragraph justification for the web","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Fast paragraph justification for the web","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOVXpdtg","name":"aidenybai/tla-ts","url":"https://github.com/aidenybai/tla-ts","description":"Formally verify TypeScript code with TLA+","category":"Testing, Debugging & Code Quality","category_id":"category_14","archived":false,"fork":false,"purpose":"Interpréter et vérifier des spécifications TLA+ en TypeScript.","keywords":["formal-verification","tlaplus","typescript"]},
     {"id":"R_kgDOJhC06Q","name":"Aider-AI/aider","url":"https://github.com/Aider-AI/aider","description":"aider is AI pair programming in your terminal","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Développer de nouveaux projets ou modifier du code en pair programming avec des LLM.","keywords":["modèles IA","travail","chatgpt","cli","command-line","gpt-4","openai","gpt-3","gpt-35-turbo","claude-3"]},
     {"id":"R_kgDOGnQfvg","name":"Aidoku/Aidoku","url":"https://github.com/Aidoku/Aidoku","description":"Manga reading app for iOS, iPadOS, and macOS","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Lire des mangas sur iOS, iPadOS et macOS."},
