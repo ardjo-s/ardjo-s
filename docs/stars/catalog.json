@@ -1879,6 +1879,25 @@
       }
     },
     {
+      "id": "R_kgDOWNyuCg",
+      "name": "aidenybai/fast-justify",
+      "url": "https://github.com/aidenybai/fast-justify",
+      "description": "Fast paragraph justification for the web",
+      "category": "category_12",
+      "purpose": "Fast paragraph justification for the web",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Fast paragraph justification for the web",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aidenybai/fast-justify",
+      "evidence_read_at": "2026-12-12",
+      "classification_source": "jev:2026-12-12",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVXpdtg",
       "name": "aidenybai/tla-ts",
       "url": "https://github.com/aidenybai/tla-ts",

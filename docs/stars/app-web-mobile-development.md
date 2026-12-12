@@ -2,13 +2,14 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**93 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [47ng/nuqs](https://github.com/47ng/nuqs): Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
+- [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify): Fast paragraph justification for the web.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune): OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
 - [anshpay/simbox](https://github.com/anshpay/simbox): Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
