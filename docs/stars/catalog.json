@@ -11329,7 +11329,7 @@
       "id": "R_kgDOVa1wZw",
       "name": "donnes/monodrive",
       "url": "https://github.com/donnes/monodrive",
-      "description": "A fast file manager for macOS built with GPUI",
+      "description": "A fast file manager built with Rust + GPUI",
       "category": "category_25",
       "purpose": "A fast file manager for macOS built with GPUI",
       "keywords": [],
@@ -11342,7 +11342,13 @@
       "evidence_read_at": "2026-12-10",
       "classification_source": "jev:2026-12-10",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A fast file manager for macOS built with GPUI"
+        },
+        "date": "2026-12-12"
+      }
     },
     {
       "id": "R_kgDORA8sUQ",
@@ -16265,7 +16271,7 @@
       "id": "R_kgDOTAPyzg",
       "name": "gokayfem/shader-skills",
       "url": "https://github.com/gokayfem/shader-skills",
-      "description": "Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker.",
+      "description": "Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 distinct GLSL function names across 25 modules, a dependency bundler and a checker. ",
       "category": "category_23",
       "purpose": "Skills et fonctions GLSL pour créer, déboguer et raffiner des shaders procéduraux.",
       "keywords": [
@@ -16304,7 +16310,7 @@
         "previous": {
           "description": "GLSL and Shadertoy shader skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI. 186 functions, SDF raymarching, procedural terrain, water, clouds and generative art, with a bundler, checker and 11 examples."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-12"
       }
     },
     {
