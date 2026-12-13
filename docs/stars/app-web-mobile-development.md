@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**93 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,6 +20,7 @@
 - [bendc/frontend-guidelines](https://github.com/bendc/frontend-guidelines): Some HTML, CSS and JS best practices.
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun): Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
 - [Budibase/budibase](https://github.com/Budibase/budibase): AI agents, automations and apps that run your operations.
+- [buildzaku/zaku](https://github.com/buildzaku/zaku): Zaku is a native Rust, local-first, open-source API client engineered for speed and productivity.
 - [convex/convex-backend](https://github.com/convex/convex-backend): The open-source reactive database for app developers.
 - [cullenwebber/wprs](https://github.com/cullenwebber/wprs): WPRS: a standalone native Rust CMS compiled into a single binary.
 - [daveebbelaar/bama](https://github.com/daveebbelaar/bama): BAMA: Build Any Mac App.
@@ -29,6 +30,7 @@
 - [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps): :iphone: Collaborative List of Open-Source iOS Apps.
 - [Effect-TS/effect](https://github.com/Effect-TS/effect): Build production-ready applications in TypeScript.
 - [Effect-TS/ui](https://github.com/Effect-TS/ui) · archived: Starred repository.
+- [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice): Ely Office: offline-first desktop apps in Rust and GPUI.
 - [emdash-cms/emdash](https://github.com/emdash-cms/emdash): EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress.
 - [enaqx/awesome-react](https://github.com/enaqx/awesome-react): A collection of awesome things regarding React ecosystem.
 - [erkamyaman/capacitor-foldable](https://github.com/erkamyaman/capacitor-foldable): 📱 Capacitor plugin for foldable phones: 📖 fold state, posture, hinge angle, size classes, rear display and dual screen on Android, plus a polyfill for the Device Posture and Viewport Segments web APIs.
@@ -81,6 +83,7 @@
 - [ruma/ruma](https://github.com/ruma/ruma): A set of Rust crates for interacting with the Matrix chat network.
 - [sanity-io/next-sanity](https://github.com/sanity-io/next-sanity): Sanity toolkit for Next.js.
 - [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app): The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone.
+- [shinycake/quill](https://github.com/shinycake/quill): Fast, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with GPUI and TDLib.
 - [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron): Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
 - [sitepins/sitepins](https://github.com/sitepins/sitepins): The open-source Git-based headless CMS you've been looking for.
 - [supabase/supabase](https://github.com/supabase/supabase): The Postgres development platform.

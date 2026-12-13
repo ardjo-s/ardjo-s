@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**47 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech): SOTA Open Source TTS.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
+- [hummingbird-player/hummingbird](https://github.com/hummingbird-player/hummingbird): [mirror] Modern music player written in Rust using GPUI with a focus on design and performance.
 - [InterfazeAI/insanely-fast-whisper-api](https://github.com/InterfazeAI/insanely-fast-whisper-api): An API to transcribe audio with OpenAI's Whisper Large v3!.
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox): The open-source AI voice studio.
 - [jyoutir/thinkur](https://github.com/jyoutir/thinkur): Dictation &amp; Meeting recording MacOS app.
@@ -42,12 +43,15 @@
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
 - [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper): macOS dictation app.
 - [stdevMac/orb-audio](https://github.com/stdevMac/orb-audio): Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents.
+- [stevyhacker/LokalBot](https://github.com/stevyhacker/LokalBot): Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS, and Android.
 - [suno-ai/bark](https://github.com/suno-ai/bark): 🔊 Text-Prompted Generative Audio Model.
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) · archived: Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.
 - [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet): Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement.
 - [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper): Faster Whisper transcription with CTranslate2.
 - [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac): Local speech-to-text for macOS  on-device AI, fully private, optional cloud.
 - [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): Starred repository.
+- [vleerapp/vleer](https://github.com/vleerapp/vleer): Music, but without the subscription.
 - [xikhar/persona](https://github.com/xikhar/persona): Bringing real-time voice to life.
 - [ygivenx/freeWispr](https://github.com/ygivenx/freeWispr): Free, local, privacy-first dictation for macOS — like Wispr but open source.
 - [zachlatta/freeflow](https://github.com/zachlatta/freeflow): Free &amp; fast alternative to Wispr Flow.
+- [zealsprince/rox](https://github.com/zealsprince/rox): If Foobar2000 was made in the current year.

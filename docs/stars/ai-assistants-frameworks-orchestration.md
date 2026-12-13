@@ -2,13 +2,14 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [666ghj/MiroFish](https://github.com/666ghj/MiroFish): A Simple and Universal Swarm Intelligence Engine, Predicting Anything.
+- [aaen-studios/loom](https://github.com/aaen-studios/loom): A self-hosted app for chatting with your own AI agents from your computer and phone.
 - [aaif-goose/goose](https://github.com/aaif-goose/goose): an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM.
 - [AFK-surf/Comma](https://github.com/AFK-surf/Comma): Best free &amp; open source super agent.
 - [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield): Build, run and scale AI agents like API and microservices.
@@ -80,6 +81,7 @@
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python): A lightweight, powerful framework for multi-agent workflows.
 - [openclaw/openclaw](https://github.com/openclaw/openclaw): The AI that really does things.
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
+- [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): The all-in-one AI agent.
 - [oritera/Cairn](https://github.com/oritera/Cairn): Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
 - [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus): Own your AI.
 - [osolmaz/switch](https://github.com/osolmaz/switch): A framework for building decision-model harnesses for any kind of task.
@@ -116,4 +118,5 @@
 - [whirlchat/whirl](https://github.com/whirlchat/whirl): The AI chat app that sweats the details.
 - [xark-argo/argo](https://github.com/xark-argo/argo): ARGO is an open-source AI Agent platform that brings Local Manus to your desktop.
 - [yc-software/qm](https://github.com/yc-software/qm): Multiplayer agent harness for teams.
+- [yicheng47/runner](https://github.com/yicheng47/runner): Where terminal agents work together.
 - [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw): Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀.

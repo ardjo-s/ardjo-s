@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**88 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**89 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -35,6 +35,7 @@
 - [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs.
 - [e2b-dev/E2B](https://github.com/e2b-dev/E2B): Open-source, secure environment with real-world tools for enterprise-grade agents.
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim): The `npx serve` of Apple Simulators.
+- [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui): Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser.
 - [github/github-mcp-server](https://github.com/github/github-mcp-server): GitHub's official MCP Server.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura): The headless browser for AI agents and web scraping.
 - [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter): HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses.

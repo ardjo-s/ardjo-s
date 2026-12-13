@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -28,6 +28,7 @@
 - [getagentseal/codeburn](https://github.com/getagentseal/codeburn): Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task.
 - [Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss): 🐢 Open-Source Evaluation &amp; Testing library for LLM Agents.
 - [Helicone/helicone](https://github.com/Helicone/helicone): 🧊 Open source LLM observability platform.
+- [iFence/TokenMonitor](https://github.com/iFence/TokenMonitor): 一个基于 Rust + GPUI 的 AI 编程工具 Token 用量追踪桌面应用，内存占用极低。.
 - [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale): 🛰️ Track token usage across AI coding agents from your terminal.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse): 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry.
 - [langwatch/langwatch](https://github.com/langwatch/langwatch): Open-Source Agent Observability &amp; Evals for AI Platform teams.

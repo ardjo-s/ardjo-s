@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -60,3 +60,4 @@
 - [usestrix/strix](https://github.com/usestrix/strix): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec): Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents.
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool): ALL IN ONE Hacking Tool For Hackers.
+- [Zfinix/eleven](https://github.com/Zfinix/eleven): Agent-first reverse engineering for macOS, Windows and Linux: any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you.

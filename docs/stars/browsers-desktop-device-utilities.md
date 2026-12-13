@@ -2,12 +2,13 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [847850277/postman-gpui](https://github.com/847850277/postman-gpui): postman-gpui.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
@@ -22,7 +23,9 @@
 - [driceroland/Search](https://github.com/driceroland/Search): A small, fast WebKit browser for macOS, by Office Commun.
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
+- [feigeCode/navop](https://github.com/feigeCode/navop): Native desktop workspace for databases, servers, and AI — built with Rust and GPUI.
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
+- [gaauwe/fast-forward](https://github.com/gaauwe/fast-forward): A window switcher for macOS built in Rust using the gpui framework.
 - [ggaabe/vibe-controller](https://github.com/ggaabe/vibe-controller): Use an Xbox controller as a customizable macOS desktop input device.
 - [govijr/fix-storage](https://github.com/govijr/fix-storage): A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.
 - [govijr/terminal-mac](https://github.com/govijr/terminal-mac): Entire MacOS running in your terminal.
@@ -43,6 +46,7 @@
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.
 - [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch): Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep.
+- [noh-rs/nohrs](https://github.com/noh-rs/nohrs): Launcher × Explorer - a fast, keyboard-driven Finder alternative, extensible with sandboxed WASM plugins.
 - [os6/nospeaker](https://github.com/os6/nospeaker): make your macbook's trackpad talk using its haptic motor.
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
@@ -51,13 +55,16 @@
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
 - [schollz/croc](https://github.com/schollz/croc): Easily and securely send things from one computer to another :crocodile: :package:.
+- [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd): Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI.
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
 - [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm): Doriterm: your devices, one terminal.
+- [tahayvr/omarchist](https://github.com/tahayvr/omarchist): A GUI app for Omarchy Linux.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw): The open source menu bar manager.
 - [tobi/disktree](https://github.com/tobi/disktree): A treemap for finding and removing what fills your disk, for Omarchy.
 - [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein): Tiny, Performant &amp; 100% Native client for Discord made in Rust.
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils): Free and open-source macOS menu bar toolkit.
+- [weihyo/ropy](https://github.com/weihyo/ropy): Cross-platform, lightweight clipboard manager written in Rust and GPUI.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip): HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only.
 - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab): Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion.
 - [zacharytgray/HyprMac](https://github.com/zacharytgray/HyprMac): Hyprland-style tiling window manager for macOS: automatic dwindle (BSP) layout, 10 workspaces, keyboard-first, SIP stays on.

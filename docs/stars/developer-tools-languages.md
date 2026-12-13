@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,12 +12,14 @@
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus): GitNexus: The Zero-Server Code Intelligence Engine.
 - [adithya-s-k/GitVizz](https://github.com/adithya-s-k/GitVizz): Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
+- [anomalyco/blood](https://github.com/anomalyco/blood): A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
 - [astral-sh/uv](https://github.com/astral-sh/uv): An extremely fast Python package and project manager, written in Rust.
 - [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks, libraries and software.
 - [awslabs/codekb](https://github.com/awslabs/codekb): Code understanding across every repository, for people and agents.
 - [bolshchikov/js-must-watch](https://github.com/bolshchikov/js-must-watch): Must-watch videos about javascript.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow): Paste any GitHub URL → interactive architecture map.
 - [CarterT27/scion](https://github.com/CarterT27/scion): Implementation of Anthropic's version control system.
+- [chobitsX/githalo](https://github.com/chobitsX/githalo): A fast, native desktop Git client built with Rust and GPUI.
 - [cleverlang/cleverlang](https://github.com/cleverlang/cleverlang): The fast systems programming language with formal verification built-in.
 - [cli/cli](https://github.com/cli/cli): GitHub’s official command line tool.
 - [cloudflare/nimbus](https://github.com/cloudflare/nimbus): Docs for humans and agents, built on Astro.
@@ -81,6 +83,7 @@
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
 - [nubjs/nub](https://github.com/nubjs/nub): The fast all-in-one Node.js toolkit.
+- [nyakang/nyaterm](https://github.com/nyakang/nyaterm): A modern remote terminal workspace.
 - [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!.
 - [oven-sh/bun](https://github.com/oven-sh/bun): Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.
 - [oxc-project/tsrs](https://github.com/oxc-project/tsrs): Rust port of the TypeScript 7 type checker.
