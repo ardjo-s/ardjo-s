@@ -24844,8 +24844,8 @@
     },
     {
       "id": "R_kgDOVTvukg",
-      "name": "Lxvi101/t3-fleet",
-      "url": "https://github.com/Lxvi101/t3-fleet",
+      "name": "Lxvi101/t3-grid",
+      "url": "https://github.com/Lxvi101/t3-grid",
       "description": "A live canvas inside T3 Code for tracking agents across machines, checking resource usage and organizing threads, Git changes, previews and notes.",
       "category": "category_04",
       "purpose": "A live canvas inside T3 Code for tracking agents across machines, checking resource usage and organizing threads, Git changes, previews and notes",
@@ -24859,7 +24859,14 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "Lxvi101/t3-fleet",
+          "url": "https://github.com/Lxvi101/t3-fleet"
+        },
+        "date": "2026-12-13"
+      }
     },
     {
       "id": "R_kgDOVtH5Hg",

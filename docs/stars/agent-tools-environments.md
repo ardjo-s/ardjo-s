@@ -46,7 +46,7 @@
 - [kody-hq/kody](https://github.com/kody-hq/kody): 🐨 The cloud for your team's agents.
 - [kunchenguid/treehouse](https://github.com/kunchenguid/treehouse): Manage worktrees without managing worktrees.
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser): Lightpanda: the headless browser designed for AI and automation.
-- [Lxvi101/t3-fleet](https://github.com/Lxvi101/t3-fleet): A live canvas inside T3 Code for tracking agents across machines, checking resource usage and organizing threads, Git changes, previews and notes.
+- [Lxvi101/t3-grid](https://github.com/Lxvi101/t3-grid): A live canvas inside T3 Code for tracking agents across machines, checking resource usage and organizing threads, Git changes, previews and notes.
 - [microsoft/CUAWright](https://github.com/microsoft/CUAWright): A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks.
 - [microsoft/fara](https://github.com/microsoft/fara): Fara1.5 – A family of frontier computer use agent models.
 - [milind-soni/axstream](https://github.com/milind-soni/axstream): A streaming action language for computer-use agents.
