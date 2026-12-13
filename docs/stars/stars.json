@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1982,
+  "repository_count": 1983,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":112},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":37},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":61}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":61},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -747,6 +748,7 @@
     {"id":"R_kgDOQuXhsw","name":"harshjdhv/componentry","url":"https://github.com/harshjdhv/componentry","description":"Animated, production-ready UI components. Built the way real products need them.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Composants React interactifs et animés utilisant Tailwind et Framer Motion.","keywords":["vidéo","design","components","components-library","ui"]},
     {"id":"R_kgDORVSL5Q","name":"harshkedia177/axon","url":"https://github.com/harshkedia177/axon","description":"Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Indexe le code en graphe structurel consultable visuellement ou par agent.","keywords":["notes","agents","automatiser","analyse","jeux","claude-code","code-analysis","code-intelligence","dead-code-detection","knowledge-graph","mcp","python","static-analysis"]},
     {"id":"R_kgDOKQSOaw","name":"harvard-edge/cs249r_book","url":"https://github.com/harvard-edge/cs249r_book","description":"Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai","category":"AI Engineering & Learning","category_id":"category_26","archived":false,"fork":false,"purpose":"Livre d’ingénierie des systèmes ML guidée par mémoire, latence et énergie.","keywords":["mémoire","agents","modèles IA","hébergement","apprentissage","artificial-intelligence","cloud-ml","computer-systems","courseware","deep-learning","edge-machine-learning","embedded-ml","machine-learning"]},
+    {"id":"R_kgDOVSlPFA","name":"Haven-Organization/matrix-appservice-nostr","url":"https://github.com/Haven-Organization/matrix-appservice-nostr","description":"Turns your matrix server into a nostr relay and bridge.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOTAobPg","name":"haydenbleasel/blume","url":"https://github.com/haydenbleasel/blume","description":"The open-source docs framework for humans and agents.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Framework transformant Markdown et MDX en site documentaire destiné aux humains et agents.","keywords":["Markdown","agents","docs","mdx","typescript"]},
     {"id":"R_kgDOLz6IbA","name":"hbb1/2d-gaussian-splatting","url":"https://github.com/hbb1/2d-gaussian-splatting","description":"[SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"[SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQ1mH3Q","name":"headroomlabs-ai/headroom","url":"https://github.com/headroomlabs-ai/headroom","description":"Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Compresse sorties d’outils, logs, documents et historique avant leur transmission aux LLM.","keywords":["mémoire","retrouver des informations","coder","agents","automatiser","modèles IA","inférence","local","agent","ai","anthropic","compression","context-engineering","context-window","fastapi","langchain"]},
