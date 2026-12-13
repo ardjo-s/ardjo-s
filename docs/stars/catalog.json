@@ -36037,6 +36037,25 @@
       }
     },
     {
+      "id": "R_kgDOV_WhIw",
+      "name": "ram-company/pool-cli",
+      "url": "https://github.com/ram-company/pool-cli",
+      "description": "Search your Mac's photos from the terminal, for you and your agents.",
+      "category": "category_25",
+      "purpose": "Search your Mac's photos from the terminal, for you and your agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Search your Mac's photos from the terminal, for you and your agents.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ram-company/pool-cli",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVckgHw",
       "name": "ramenvr/autopilot",
       "url": "https://github.com/ramenvr/autopilot",

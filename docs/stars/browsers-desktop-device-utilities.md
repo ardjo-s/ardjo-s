@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -50,6 +50,7 @@
 - [os6/nospeaker](https://github.com/os6/nospeaker): make your macbook's trackpad talk using its haptic motor.
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
+- [ram-company/pool-cli](https://github.com/ram-company/pool-cli): Search your Mac's photos from the terminal, for you and your agents.
 - [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): A native Mac app for making space and earning your tea.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk): An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
