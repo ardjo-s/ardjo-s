@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**199 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**200 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [cocopon/tweakpane](https://github.com/cocopon/tweakpane): :control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes.
 - [codse/animata](https://github.com/codse/animata): Bring your site to life with easy to use animation &amp; interaction code.
 - [CopilotKit/shadify](https://github.com/CopilotKit/shadify): Stream AI generated Shadcn components, not just text.
+- [cradiy/rovar](https://github.com/cradiy/rovar): A Figma-like desktop design editor built with Rust and GPUI.
 - [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS): A simple but powerful tweening / animation library for Javascript.
 - [damien-schneider/retouche](https://github.com/damien-schneider/retouche): Starred repository.
 - [danilo-znamerovszkij/draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font): Turn a photo of your handwriting into a real font (TTF/WOFF/WOFF2) - free, open source, no uploads.

@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**37 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [anthropics/financial-services](https://github.com/anthropics/financial-services): Starred repository.
 - [BigoudOps/Libre-financement](https://github.com/BigoudOps/Libre-financement): Annuaire en français des moyens de financer un projet libre, hors sponsors classiques.
+- [bloomsynth/latte-books](https://github.com/bloomsynth/latte-books): Accounting software for the AI era.
 - [Cloeille/picsou-finance](https://github.com/Cloeille/picsou-finance): Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.
 - [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr): Dématérialiser et simplifier les démarches administratives.
 - [documenso/documenso](https://github.com/documenso/documenso): The Open Source DocuSign Alternative.

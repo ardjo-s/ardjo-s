@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**24 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**25 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · archived: Starred repository.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
+- [ryanbr/noop](https://github.com/ryanbr/noop) · fork: Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.

@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -65,6 +65,7 @@
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop): A skill file for removing AI tells from prose.
 - [hieunc229/mailflare-macos](https://github.com/hieunc229/mailflare-macos): Email client for macOS.
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring.
+- [iad1tya/Kiku](https://github.com/iad1tya/Kiku): Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases in Rust + GPUI.
 - [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard): A native macOS project management tool.
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook): Offline knowledge AI, maps and videos for survival and rebuilding.
 - [inline-chat/inline](https://github.com/inline-chat/inline): Inline is the chat app you always wanted.
@@ -95,10 +96,12 @@
 - [maxliebscher/PlotMapperTool](https://github.com/maxliebscher/PlotMapperTool): A lightweight tool to map story plots visually.
 - [michaelshimeles/bible](https://github.com/michaelshimeles/bible): A very fast native Bible reader for the Mac, written in Rust: typeset Scripture, instant search, highlights, notes, bookmarks.
 - [michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla): Open-source AI meeting notes for Mac.
+- [mizorewww/course2md](https://github.com/mizorewww/course2md): Turn YouTube, Bilibili, or local course/meeting recordings into slide-illustrated Markdown and HTML lecture notes.
 - [mshll/ghostwriter](https://github.com/mshll/ghostwriter): System-wide, on-device AI autocomplete for macOS.
 - [Narcooo/inkos](https://github.com/Narcooo/inkos): Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content.
 - [nateherkai/snagtime](https://github.com/nateherkai/snagtime): Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments.
 - [ncvgl/slawk](https://github.com/ncvgl/slawk): A 14 day experiment to clone Slack with Claude Code.
+- [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop): Blazing fast mail.
 - [normen/whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp.
 - [NYLLON-SOFTWARE/ember](https://github.com/NYLLON-SOFTWARE/ember): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
 - [obsidian-full-calendar-remastered/plugin-full-calendar](https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar): Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.
@@ -135,6 +138,8 @@
 - [vercel/board](https://github.com/vercel/board): A message board for agents.
 - [video-db/call.md](https://github.com/video-db/call.md): Turn meetings into live agent loops.
 - [viperrcrypto/Siftly](https://github.com/viperrcrypto/Siftly): Local Twitter/X bookmark organizer with AI categorization and mindmap visualization.
+- [Vulkan1125/flowlist](https://github.com/Vulkan1125/flowlist): Local-first task management for macOS.
+- [wes/spool](https://github.com/wes/spool): A fast, keyboard-driven email client for macOS, in Rust on gpui.
 - [will-lp1/saru](https://github.com/will-lp1/saru): The Cursor for Writing.
 - [xaelophone/hermes](https://github.com/xaelophone/hermes): Markdown editor with intelligence.
 - [xykong/flux-markdown](https://github.com/xykong/flux-markdown): Markdown Preview Enhanced for macOS QuickLook.

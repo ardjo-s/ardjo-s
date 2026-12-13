@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**49 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**50 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [qdrant/qdrant](https://github.com/qdrant/qdrant): Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI.
 - [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare): A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 - [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings.
+- [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve): Fast and lightweight DB Client made in Rust and GPUI.
 - [shivamanupadi/traks](https://github.com/shivamanupadi/traks): Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes.
 - [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis): 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference &amp; communities, news, massive open online course, some amazing map sites, and more.
 - [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics): Opensource Revenue-first analytics for indie hackers &amp; solo founders.
