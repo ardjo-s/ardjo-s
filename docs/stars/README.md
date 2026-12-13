@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**1,986 public repositories across 26 categories plus 2 unsorted.**
+**1,986 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -11,7 +11,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🤖 AI Coding Agents](ai-coding-agents.md) · 105 · AI agents whose primary job is building and maintaining software.
 - [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 112 · General-purpose AI assistants, agent frameworks and orchestration platforms.
 - [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 129 · Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 89 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 90 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 41 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 57 · Inference runtimes, model servers, API gateways and request routing.
@@ -23,7 +23,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🎙️ Voice, Audio & Music](voice-audio-music.md) · 47 · Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 138 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 200 · UI components, design systems, typography, prototyping and product design.
-- [🎮 Games & 3D](games-3d.md) · 150 · Games, rendering, geometry, avatars and interactive 3D worlds.
+- [🎮 Games & 3D](games-3d.md) · 151 · Games, rendering, geometry, avatars and interactive 3D worlds.
 
 ## Development, Infrastructure & Data
 
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 61 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.
