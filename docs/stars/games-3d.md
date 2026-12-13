@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**150 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**151 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -79,6 +79,7 @@
 - [Linketic/CityGaussian](https://github.com/Linketic/CityGaussian): [ECCV`24&amp;ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians.
 - [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple): Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal.
 - [louis-e/arnis](https://github.com/louis-e/arnis): Generate any location from the real world in Minecraft with a high level of detail.
+- [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab): Volumetric clouds in WebGL 2.
 - [lovisdotio/video-to-game](https://github.com/lovisdotio/video-to-game): Starred repository.
 - [luigifreda/pyslam](https://github.com/luigifreda/pyslam): pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras.
 - [lume/lume](https://github.com/lume/lume): GPU-powered 3D HTML.
