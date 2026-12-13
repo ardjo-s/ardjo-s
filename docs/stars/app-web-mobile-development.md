@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -44,6 +44,7 @@
 - [frappe/frappe](https://github.com/frappe/frappe): Low code web framework for real world applications, in Python and Javascript.
 - [gokapso/agent-skills](https://github.com/gokapso/agent-skills): Kapso agent skills for WhatsApp.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src): Keep your coding agent up to date with the latest web best practices.
+- [Haven-Organization/matrix-appservice-nostr](https://github.com/Haven-Organization/matrix-appservice-nostr): Turns your matrix server into a nostr relay and bridge.
 - [hunvreus/pagescms](https://github.com/hunvreus/pagescms): Give your team an editor for the content and media you already have in Git.
 - [hyperium/hyper](https://github.com/hyperium/hyper): An HTTP library for Rust.
 - [InsForge/InsForge](https://github.com/InsForge/InsForge): The all-in-one, open-source backend platform for agentic coding.
