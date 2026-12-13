@@ -58,7 +58,7 @@
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
 - [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes): Agent skill and toolkit for reconstructing Gaussian splats as editable Blender Geometry Nodes meshes and Shader Node materials.
-- [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies): 547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
+- [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies): 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
 - [gokayfem/reference-to-game](https://github.com/gokayfem/reference-to-game): Input-agnostic reference-to-game skill: preserve style and colors while building playable games.
 - [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills): Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2.
 - [gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender): Turn a reference video, image or idea into an editable procedural Blender node system: a coding-agent skill with a tested Geometry/Shader/compositor node-group library.

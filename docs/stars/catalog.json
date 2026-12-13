@@ -16577,7 +16577,7 @@
       "id": "R_kgDOV97DXw",
       "name": "gokayfem/glsl-studies",
       "url": "https://github.com/gokayfem/glsl-studies",
-      "description": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "description": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
       "category": "category_23",
       "purpose": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics",
       "keywords": [],
@@ -16595,7 +16595,7 @@
         "previous": {
           "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
         },
-        "date": "2026-12-07"
+        "date": "2026-12-13"
       }
     },
     {
