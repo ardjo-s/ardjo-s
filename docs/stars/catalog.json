@@ -18531,7 +18531,7 @@
       "id": "R_kgDOQwI8Aw",
       "name": "HKUDS/DeepTutor",
       "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
       "category": "category_19",
       "purpose": "Espace de tutorat personnel avec notes, calendrier et bases documentaires RAG.",
       "keywords": [
@@ -18558,7 +18558,7 @@
         "previous": {
           "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
         },
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
