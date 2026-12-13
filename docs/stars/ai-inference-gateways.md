@@ -2,13 +2,14 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [0xSero/deepseek-v4-flash-0731-spark-sparkinfer](https://github.com/0xSero/deepseek-v4-flash-0731-spark-sparkinfer): Pinned one-DGX-Spark Docker recipe for DeepSeek V4 Flash with EXL3, SparkInfer, and 262K NVFP4 MLA KV cache.
+- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash): ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Next Generation Agentic Proxy for AI Agents and MCP servers.
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm): Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.

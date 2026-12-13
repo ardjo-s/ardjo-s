@@ -2,12 +2,13 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [aglose/apksim](https://github.com/aglose/apksim) · review needed · low confidence: Run Android APKs on macOS without an emulator.
 - [ai-infra-curriculum/ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning): AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience).
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy): Infrastructure as Effects.
 - [alchemy-run/alchemy-async](https://github.com/alchemy-run/alchemy-async): Infrastructure as TypeScript.
@@ -16,6 +17,7 @@
 - [AshishKumar4/armada](https://github.com/AshishKumar4/armada): Fast, mappable compute on Cloudflare Containers.
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources): Learn System Design concepts and prepare for interviews using free resources.
 - [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin): A curated list of amazingly awesome open-source sysadmin resources.
+- [BasisResearch/mosshi](https://github.com/BasisResearch/mosshi): An ssh replacement optimised for agents.
 - [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability): The Patterns of Scalable, Reliable, and Performant Large-Scale Systems.
 - [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101): Explain complex systems using visuals and simple terms.
 - [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared): Cloudflare Tunnel client.

@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,6 +25,7 @@
 - [huggingface/agents-course](https://github.com/huggingface/agents-course): This repository contains the Hugging Face Agents Course.
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents): What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?.
 - [jiminelee/agent-harness-course](https://github.com/jiminelee/agent-harness-course): A hands-on course for building an AI agent harness from scratch — grows one project from a single LLM call to tool calling, memory management, planning, guardrails, tracing, and multi-agent orchestration.
+- [leehanchung/awesome-full-stack-machine-learning-courses](https://github.com/leehanchung/awesome-full-stack-machine-learning-courses): Curated list of publicly accessible machine learning engineering courses from CalTech, Columbia, Berkeley, MIT, and Stanford.
 - [MEGA-DOT-DEV/examples](https://github.com/MEGA-DOT-DEV/examples): Examples for the MEGA developer course.
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners): 18 Lessons to Get Started Building AI Agents.
 - [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners): 21 Lessons, Get Started Building with Generative AI.

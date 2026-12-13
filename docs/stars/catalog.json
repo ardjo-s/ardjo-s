@@ -1015,6 +1015,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWPDXgw",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "category": "category_07",
+      "purpose": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49095854536",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPpe8ZA",
       "name": "ACE-Music/ACE-Step-1.5",
       "url": "https://github.com/ACE-Music/ACE-Step-1.5",
@@ -1675,6 +1694,31 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVha7QQ",
+      "name": "aglose/apksim",
+      "url": "https://github.com/aglose/apksim",
+      "description": "Run Android APKs on macOS without an emulator",
+      "category": "category_15",
+      "purpose": "Run Android APKs on macOS without an emulator",
+      "keywords": [
+        "Java"
+      ],
+      "review_required": true,
+      "evidence_quote": "# apksim **Run unmodified Android APKs on an Apple Silicon Mac as one ordinary process: no emulator, no virtual machine, no install step.** Your app is on screen ~0.2–0.5 s after you press Enter, renders at up to 120 fps in a resizable native window, and can be driven by hand, from scripts, or with standard tooling.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aglose/apksim/blob/main/README.md",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49095854536",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_04",
+        "category_15"
+      ]
     },
     {
       "id": "R_kgDOWISngQ",
@@ -5273,6 +5317,27 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWQRaHg",
+      "name": "BasisResearch/mosshi",
+      "url": "https://github.com/BasisResearch/mosshi",
+      "description": "An ssh replacement optimised for agents. mosshi mosshi, anyone there?",
+      "category": "category_15",
+      "purpose": "An ssh replacement optimised for agents",
+      "keywords": [
+        "Lean"
+      ],
+      "review_required": false,
+      "evidence_quote": "mosshi: mosshi mosshi, anyone there?",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/BasisResearch/mosshi/blob/main/README.md",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQHh8ng",
@@ -23334,6 +23399,25 @@
       "evidence_url": "https://github.com/Learnmore-smart/software-craft-glossary",
       "evidence_read_at": "2026-12-05",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47582611733",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyMTg4NDQyMzc=",
+      "name": "leehanchung/awesome-full-stack-machine-learning-courses",
+      "url": "https://github.com/leehanchung/awesome-full-stack-machine-learning-courses",
+      "description": "Curated list of publicly accessible machine learning engineering courses from CalTech, Columbia, Berkeley, MIT, and Stanford.",
+      "category": "category_26",
+      "purpose": "Curated list of publicly accessible machine learning engineering courses from CalTech, Columbia, Berkeley, MIT, and Stanford",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Curated list of publicly accessible machine learning engineering courses from CalTech, Columbia, Berkeley, MIT, and Stanford.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/leehanchung/awesome-full-stack-machine-learning-courses",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
