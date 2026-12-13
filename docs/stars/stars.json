@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1999,
+  "repository_count": 2000,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":112},
@@ -29,7 +29,7 @@
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
     {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":62},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":2}
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":3}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -260,6 +260,7 @@
     {"id":"R_kgDOUi9dtg","name":"bilune/jev-design","url":"https://github.com/bilune/jev-design","description":"Can a model design a dashboard? A console whose whole design system is generated at runtime by Jev from a one-sentence brief.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Générer à l’exécution un design de dashboard cohérent depuis une phrase.","keywords":["design","pilotage","modèles IA","inférence"]},
     {"id":"MDEwOlJlcG9zaXRvcnkxMTU0Nzg4MjA=","name":"binhnguyennus/awesome-scalability","url":"https://github.com/binhnguyennus/awesome-scalability","description":"The Patterns of Scalable, Reliable, and Performant Large-Scale Systems","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"Documenter les motifs de systèmes à grande échelle."},
     {"id":"R_kgDOLOYCoQ","name":"birobirobiro/awesome-shadcn-ui","url":"https://github.com/birobirobiro/awesome-shadcn-ui","description":"A curated list of awesome things related to shadcn/ui.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Répertoire de bibliothèques et composants de l’écosystème shadcn/ui.","keywords":["design","copier","awesome","awesome-list","resources","shadcn","shadcn-ui","list","open-source","shad"]},
+    {"id":"R_kgDOO3L3cg","name":"BitterSecurity/Decepticon","url":"https://github.com/BitterSecurity/Decepticon","description":"Autonomous Hacking Agent for Red Team","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOQ81V_w","name":"bklit/bklit-ui","url":"https://github.com/bklit/bklit-ui","description":"Open-source react charts library","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Afficher des graphiques et composants UI personnalisables.","keywords":["vidéo","image","design","copier","données","base-ui","baseui","charts","data-visualization","motion","shadcn","shadcn-ui","bklit"]},
     {"id":"R_kgDOLZAciw","name":"blackboardsh/electrobun","url":"https://github.com/blackboardsh/electrobun","description":"Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQ8AnQQ","name":"blader/humanizer","url":"https://github.com/blader/humanizer","description":"Agent skill that removes signs of AI-generated writing from text","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Rendre des textes générés par IA plus naturels sans changer leur sens.","keywords":["agents","modèles IA","agent-skills","ai-writing","claude-code","codex","cursor","prompt-engineering","writing-tools","ai-humanizer"]},
