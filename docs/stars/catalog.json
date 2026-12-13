@@ -30158,6 +30158,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV-kH5g",
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "description": "",
+      "category": "category_15",
+      "purpose": "Auto-classified as Systems, Cloud & DevOps.",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# nvdriver > **Platform:** This is the **Linux** driver repository.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nvdriver/nvdriver/blob/master/README.md",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONcdZqw",
       "name": "NVIDIA-AI-Blueprints/pdf-to-podcast",
       "url": "https://github.com/NVIDIA-AI-Blueprints/pdf-to-podcast",
