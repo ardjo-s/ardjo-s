@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [fastapi/fastapi](https://github.com/fastapi/fastapi): FastAPI framework, high performance, easy to learn, fast to code, ready for production.
 - [foldkit/foldkit](https://github.com/foldkit/foldkit): Starred repository.
 - [frappe/frappe](https://github.com/frappe/frappe): Low code web framework for real world applications, in Python and Javascript.
+- [gabimoncha/openui-exact](https://github.com/gabimoncha/openui-exact): Starred repository.
 - [gokapso/agent-skills](https://github.com/gokapso/agent-skills): Kapso agent skills for WhatsApp.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src): Keep your coding agent up to date with the latest web best practices.
 - [Haven-Organization/matrix-appservice-nostr](https://github.com/Haven-Organization/matrix-appservice-nostr): Turns your matrix server into a nostr relay and bridge.
@@ -62,6 +63,7 @@
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit): Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 - [lukeed/clsx](https://github.com/lukeed/clsx): A tiny (239B) utility for constructing `className` strings conditionally.
 - [margelo/nitro-ui](https://github.com/margelo/nitro-ui): Build native iOS and Android apps with React and TypeScript.
+- [marselnenaj/tiny-maps](https://github.com/marselnenaj/tiny-maps): The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.
 - [matrix-org/matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk): Matrix Client-Server SDK for Rust.
 - [mattrobenolt/appify](https://github.com/mattrobenolt/appify): Turn TUI apps into real macOS applications.
 - [mddanishyusuf/kurz](https://github.com/mddanishyusuf/kurz): Starred repository.

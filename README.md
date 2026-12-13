@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-1,996 public repositories · 26 categories · 4 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+1,996 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -48,9 +48,9 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 47 | Speech, dictation, transcription, audio processing and music. |
 | [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 138 | Image and video creation, capture, editing, animation and presentations. |
 | [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 200 | UI components, design systems, typography, prototyping and product design. |
-| [🎮 Games & 3D](docs/stars/games-3d.md) | 153 | Games, rendering, geometry, avatars and interactive 3D worlds. |
-| [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 97 | Web, backend, native and mobile frameworks for building applications. |
-| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 111 | Languages, editors, terminals, Git tools and general developer resources. |
+| [🎮 Games & 3D](docs/stars/games-3d.md) | 154 | Games, rendering, geometry, avatars and interactive 3D worlds. |
+| [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 99 | Web, backend, native and mobile frameworks for building applications. |
+| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 112 | Languages, editors, terminals, Git tools and general developer resources. |
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 40 | Software testing, debugging, code review and technical quality checks. |
 | [🚀 Systems, Cloud & DevOps](docs/stars/systems-cloud-devops.md) | 59 | Operating systems, networking, deployment, cloud infrastructure and DevOps. |
 | [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 50 | Databases, data pipelines, analytics, visualization and geospatial tools. |
@@ -62,5 +62,4 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 25 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 15 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 61 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 4 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

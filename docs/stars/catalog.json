@@ -15452,6 +15452,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWL4STQ",
+      "name": "gabimoncha/openui-exact",
+      "url": "https://github.com/gabimoncha/openui-exact",
+      "description": "",
+      "category": "category_12",
+      "purpose": "Auto-classified as App, Web & Mobile Development.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenUI for expo/exact turns OpenUI Lang into interactive views in an expo/exact app.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gabimoncha/openui-exact/blob/main/README.md",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOV3LWug",
       "name": "gameautoresearch/gameautoresearch.github.io",
       "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
@@ -25381,6 +25402,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWEitvA",
+      "name": "marselnenaj/tiny-maps",
+      "url": "https://github.com/marselnenaj/tiny-maps",
+      "description": "The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.",
+      "category": "category_12",
+      "purpose": "The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/marselnenaj/tiny-maps",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOOMrpQA",
@@ -38718,6 +38758,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWQi-Yw",
+      "name": "SamG-Coder/BlenderCLI",
+      "url": "https://github.com/SamG-Coder/BlenderCLI",
+      "description": "Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection",
+      "category": "category_23",
+      "purpose": "Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/SamG-Coder/BlenderCLI",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49098712125",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVxrfAw",
       "name": "SamG-Coder/SmartImposter",
       "url": "https://github.com/SamG-Coder/SmartImposter",
@@ -39524,6 +39583,25 @@
       "evidence_url": "https://github.com/serveroshq/panel",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOV_cv6g",
+      "name": "servil-software-factory/git-bolt",
+      "url": "https://github.com/servil-software-factory/git-bolt",
+      "description": "Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before.",
+      "category": "category_13",
+      "purpose": "Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/servil-software-factory/git-bolt",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOLCAjRg",
