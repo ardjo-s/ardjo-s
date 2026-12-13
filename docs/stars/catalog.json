@@ -17829,6 +17829,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVSlPFA",
+      "name": "Haven-Organization/matrix-appservice-nostr",
+      "url": "https://github.com/Haven-Organization/matrix-appservice-nostr",
+      "description": "Turns your matrix server into a nostr relay and bridge.",
+      "category": "category_12",
+      "purpose": "Turns your matrix server into a nostr relay and bridge",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Turns your matrix server into a nostr relay and bridge.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Haven-Organization/matrix-appservice-nostr",
+      "evidence_read_at": "2026-12-13",
+      "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTAobPg",
       "name": "haydenbleasel/blume",
       "url": "https://github.com/haydenbleasel/blume",
