@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -43,7 +43,6 @@
 - [linkcraftstudio/feedlog](https://github.com/linkcraftstudio/feedlog): Open-source AI customer support for SaaS teams — AI agent, help center, shared inbox, and feedback-to-changelog loop in one self-hostable platform.
 - [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job): A curated list of awesome remote jobs and resources.
 - [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm): A full-featured CRM built with React, shadcn/ui, and Supabase.
-- [matthewdonsemail-lab/log](https://github.com/matthewdonsemail-lab/log): Open-source CLI and MCP server that lets your AI agent (Claude Code, Codex) run your social media: DMs, replies, inbox and outbound on X, Discord, Slack, Instagram, Reddit and LinkedIn, in your own voice.
 - [mautic/mautic](https://github.com/mautic/mautic): Mautic: Open Source Marketing Automation Software.
 - [noamseg/interview-coach-skill](https://github.com/noamseg/interview-coach-skill): Starred repository.
 - [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions): Daily updated list of Tech Company OAs and Interview Problems.

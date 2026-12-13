@@ -467,7 +467,7 @@
       "id": "R_kgDOVyjcxA",
       "name": "1337isnot1337/solved-conjectures",
       "url": "https://github.com/1337isnot1337/solved-conjectures",
-      "description": "math drop, curated by myself and 6.2-astra",
+      "description": "math drop, curated by GPT Astra and Cinna Davis",
       "category": "category_22",
       "purpose": "math drop, curated by myself and 6.2-astra",
       "keywords": [
@@ -491,7 +491,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "math drop, curated by myself and 6.2-astra"
+        },
+        "date": "2026-12-13"
+      }
     },
     {
       "id": "R_kgDOQz8JRg",
@@ -12116,7 +12122,7 @@
       "id": "R_kgDOV2sUSw",
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "category": "category_14",
       "purpose": "Don't rewrite it in Rust",
       "keywords": [],
@@ -12146,7 +12152,7 @@
         "previous": {
           "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
         },
-        "date": "2026-12-09"
+        "date": "2026-12-13"
       }
     },
     {

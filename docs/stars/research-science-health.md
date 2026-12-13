@@ -9,7 +9,7 @@
 ## Stars
 
 - [0xNyk/xint](https://github.com/0xNyk/xint): Local-first X Intelligence CLI for search, monitoring, analysis, exports, OAuth actions, and agent tooling.
-- [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures): math drop, curated by myself and 6.2-astra.
+- [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures): math drop, curated by GPT Astra and Cinna Davis.
 - [adidshaft/atria](https://github.com/adidshaft/atria): Open-source, local-first iOS companion for compatible WHOOP straps.
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Fully autonomous &amp; self-evolving research from idea to paper.
 - [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity): Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization.
