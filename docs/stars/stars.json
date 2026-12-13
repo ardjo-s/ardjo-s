@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 1997,
+  "repository_count": 1998,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":112},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":37},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":62}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":62},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -964,6 +965,7 @@
     {"id":"R_kgDOVhDS1Q","name":"kvistgaard/horoi","url":"https://github.com/kvistgaard/horoi","description":"Documentation pages for web ontologies.","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Documenter chaque terme d’une ontologie web sur une page à cartes.","keywords":["documentation","ontology","owl","rdfs"]},
     {"id":"R_kgDOJhlbPg","name":"kyegomez/swarms","url":"https://github.com/kyegomez/swarms","description":"The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Framework Python pour construire, déployer et coordonner des systèmes multiagents.","keywords":["agents","sessions","automatiser","hébergement","apprentissage","artificial-intelligence","langchain","machine-learning","swarms","prompt-engineering","prompt-toolkit","prompting"]},
     {"id":"R_kgDOTa1C_A","name":"Kylejeong2/fusion","url":"https://github.com/Kylejeong2/fusion","description":"Reference implementation of Devin Fusion","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Implémentation TypeScript du schéma agent principal et assistant parallèle décrit par Devin Fusion.","keywords":["agents"]},
+    {"id":"R_kgDORl2KhQ","name":"kylezantos/soleio-design-hiring","url":"https://github.com/kylezantos/soleio-design-hiring","description":"Great designers don't respond to generic outreach. Soleio's hiring playbook, turned into an agent skill for sourcing talent or getting found.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOWCcbKg","name":"KylonAI/self-driving-growth","url":"https://github.com/KylonAI/self-driving-growth","description":"Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting. Packaged as Skills and Automation templates for Kylon or your own agent.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOMgXE-g","name":"kyutai-labs/moshi","url":"https://github.com/kyutai-labs/moshi","description":"Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio codec.","category":"Voice, Audio & Music","category_id":"category_09","archived":false,"fork":false,"purpose":"Modèle et framework de dialogue oral full-duplex combinant parole et texte.","keywords":["voix","musique","modèles IA"]},
     {"id":"R_kgDOMCnLrQ","name":"LadybirdBrowser/ladybird","url":"https://github.com/LadybirdBrowser/ladybird","description":"Truly independent web browser","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Naviguer sur le web avec un navigateur et moteur indépendants.","keywords":["navigateur","jeux","browser","browser-engine"]},
