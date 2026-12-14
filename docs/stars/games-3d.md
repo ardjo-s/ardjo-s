@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**171 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**172 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -163,6 +163,7 @@
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp): Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer.
 - [VAST-AI-Research/TriplaneGaussian](https://github.com/VAST-AI-Research/TriplaneGaussian): TriplaneGaussian: A new hybrid representation for single-view 3D reconstruction.
 - [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR): TripoSR: Fast 3D Object Reconstruction from a Single Image.
+- [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair): Mesh to hair.
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM): Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
 - [voyager-so/vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine for AI agents.
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy): An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.

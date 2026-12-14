@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**102 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -73,6 +73,7 @@
 - [nativewind/nativewind](https://github.com/nativewind/nativewind): The utility-first workflow you love from Tailwind CSS in your React Native applications.
 - [nellavio/nellavio](https://github.com/nellavio/nellavio): 🚀 Next.js dashboard starter with auth, i18n, RBAC, 18 pages and 90+ UI components.
 - [ooolzhas/annotatekit](https://github.com/ooolzhas/annotatekit): Visual feedback for iOS apps for coding agents (SwiftUI, UIKit, React Native, Expo).
+- [OpenSwiftUIProject/OpenSwiftUI](https://github.com/OpenSwiftUIProject/OpenSwiftUI): Open source implementation of Apple's SwiftUI.
 - [oxidezap/whatsapp-rust](https://github.com/oxidezap/whatsapp-rust): Whatsapp client written purely in Rust.
 - [pablogdcr/react-native-data-detector](https://github.com/pablogdcr/react-native-data-detector): Cross-platform text data detection for React Native.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers.

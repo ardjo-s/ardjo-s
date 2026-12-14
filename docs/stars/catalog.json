@@ -33684,6 +33684,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOKMzyMw",
+      "name": "OpenSwiftUIProject/OpenSwiftUI",
+      "url": "https://github.com/OpenSwiftUIProject/OpenSwiftUI",
+      "description": "Open source implementation of Apple's SwiftUI.",
+      "category": "category_12",
+      "purpose": "Open source implementation of Apple's SwiftUI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open source implementation of Apple's SwiftUI.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/OpenSwiftUIProject/OpenSwiftUI",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxODY5NTEyODY=",
       "name": "openui/open-ui",
       "url": "https://github.com/openui/open-ui",
@@ -47515,6 +47534,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWTcGdw",
+      "name": "vibegameengine/mesh-2-hair",
+      "url": "https://github.com/vibegameengine/mesh-2-hair",
+      "description": "Mesh to hair",
+      "category": "category_23",
+      "purpose": "Mesh to hair",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mesh to hair",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/vibegameengine/mesh-2-hair",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOJgX1Gg",
