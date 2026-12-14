@@ -20465,7 +20465,7 @@
       "id": "MDEwOlJlcG9zaXRvcnk2NTg2NTY2Ng==",
       "name": "JamesANZ/JevPromptShield",
       "url": "https://github.com/JamesANZ/JevPromptShield",
-      "description": "Protect LLM agents against malicious prompts using JEV",
+      "description": "Learn solidity with examples",
       "category": "category_18",
       "purpose": "Protect LLM agents against malicious prompts using JEV",
       "keywords": [
@@ -20483,7 +20483,13 @@
       "fork": false,
       "evidence_url": "https://github.com/JamesANZ/JevPromptShield/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
-      "classification_source": "jev:2026-11-15"
+      "classification_source": "jev:2026-11-15",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Protect LLM agents against malicious prompts using JEV"
+        },
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "R_kgDOR65J7A",
