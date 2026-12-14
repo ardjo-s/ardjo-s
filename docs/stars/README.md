@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,030 public repositories across 26 categories plus 33 unsorted.**
+**2,031 public repositories across 26 categories plus 34 unsorted.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -49,4 +49,4 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 ## Unsorted
 
-- [❔ Unsorted / to classify](unsorted.md) · 33 · Public stars not yet classified in catalog.json.
+- [❔ Unsorted / to classify](unsorted.md) · 34 · Public stars not yet classified in catalog.json.
