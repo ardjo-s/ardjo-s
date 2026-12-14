@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**39 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**40 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [128-Computer/studio](https://github.com/128-Computer/studio) · review needed: The 128.computer studio: write music as Strudel code with your agent.
 - [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) · review needed: Winkfold avatar studio and SVG avatar library.
 - [afizs/docnano](https://github.com/afizs/docnano) · review needed: A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
+- [anomalyco/baku](https://github.com/anomalyco/baku) · review needed: Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python).
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
 - [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex) · review needed: Open-source router and token management gateway.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.

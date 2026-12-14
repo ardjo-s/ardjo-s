@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2036,
+  "repository_count": 2037,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":112},
@@ -29,7 +29,7 @@
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
     {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":62},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":39}
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":40}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -150,6 +150,7 @@
     {"id":"R_kgDOUlK4vg","name":"anishfn/shapeshift","url":"https://github.com/anishfn/shapeshift","description":"An input that becomes what you mean: one text box that morphs into the right UI as you type. Powered by TypeSafe Jev, works offline.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Transformer une saisie textuelle en interface adaptée à l’intention détectée.","keywords":["design","conversion","local"]},
     {"id":"R_kgDOQwCHGA","name":"AnmolSaini16/mapcn","url":"https://github.com/AnmolSaini16/mapcn","description":"Beautiful map components. 100% Free, Zero config, one command setup.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Intégrer des composants cartographiques personnalisables dans React.","keywords":["design","automatiser"]},
     {"id":"R_kgDOVKrXyg","name":"annnguyentt/anatomy-reveal-skill","url":"https://github.com/annnguyentt/anatomy-reveal-skill","description":"","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Auto-classified as Image, Video & Presentations.","keywords":["JavaScript"]},
+    {"id":"R_kgDOWLplcw","name":"anomalyco/baku","url":"https://github.com/anomalyco/baku","description":"Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOWQMImA","name":"anomalyco/blood","url":"https://github.com/anomalyco/blood","description":"A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOTcCg9w","name":"anomalyco/hex","url":"https://github.com/anomalyco/hex","description":"Local voice dictation for mac, windows and linux","category":"Voice, Audio & Music","category_id":"category_09","archived":false,"fork":false,"purpose":"Dictée locale Rust sur Mac Apple Silicon collant la transcription dans l’application active.","keywords":["dictée","transcription","voix","copier","pilotage","local","dictation","linux","local-first","macos","rust","speech-recognition","speech-to-text","voice-control"]},
     {"id":"R_kgDOO2M_dQ","name":"anomalyco/models.dev","url":"https://github.com/anomalyco/models.dev","description":"An open-source database of AI models.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Base ouverte des caractéristiques, prix et capacités des modèles IA.","keywords":["données","modèles IA"]},
