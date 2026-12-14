@@ -41818,7 +41818,7 @@
       "id": "R_kgDONmSNmA",
       "name": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
-      "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "category": "category_02",
       "purpose": "Construire, déployer et surveiller agents et workflows connectés à de nombreux services.",
       "keywords": [
@@ -41844,7 +41844,7 @@
         "previous": {
           "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders."
         },
-        "date": "2026-12-11"
+        "date": "2026-12-14"
       }
     },
     {
