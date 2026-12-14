@@ -22375,7 +22375,7 @@
       "id": "R_kgDOU7nD1A",
       "name": "Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
       "url": "https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
-      "description": "Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. Plan a film like a crew (Slate workflow by Sam Wasserman), render Qwen-Image-2.1 / FLUX3-K pictures and MiniMax H3 / FastH3 video with sound on TensorFold.",
+      "description": "Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark. Video with sound (MiniMax H3, FastH3), pictures (Qwen-Image, FLUX3-K, MOSS-Image, MiniMax-H3-Image), voices (Fish Audio Drama 3), songs (MiniMax-Music3, YuE2), sound effects (Stable Audio, MMAudio) and motion graphics (HyperFrames).",
       "category": "category_10",
       "purpose": "Planifier et générer films, images, vidéos sonores et voix sur Mac ou GPU NVIDIA.",
       "keywords": [
@@ -22403,9 +22403,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "drowzeys/Imagination-Studio-by-keys-Wasserman",
-          "url": "https://github.com/drowzeys/Imagination-Studio-by-keys-Wasserman"
+          "url": "https://github.com/drowzeys/Imagination-Studio-by-keys-Wasserman",
+          "description": "Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. Plan a film like a crew (Slate workflow by Sam Wasserman), render Qwen-Image-2.1 / FLUX3-K pictures and MiniMax H3 / FastH3 video with sound on TensorFold."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-14"
       }
     },
     {
