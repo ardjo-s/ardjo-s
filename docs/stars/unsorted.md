@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -35,6 +35,7 @@
 - [google/ax](https://github.com/google/ax) · review needed: Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [HisMax/RedInk](https://github.com/HisMax/RedInk) · review needed: Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images.".
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) · review needed: ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
+- [iii-hq/iii](https://github.com/iii-hq/iii) · review needed: Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [inikolax/remiqora](https://github.com/inikolax/remiqora) · review needed: Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu) · review needed: A real-time WebGPU film following a humpback from open water to a coral reef.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d) · review needed: Starred repository.
