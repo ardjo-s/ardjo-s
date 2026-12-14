@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [afizs/docnano](https://github.com/afizs/docnano) · review needed: A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) · review needed: Open-source, AI-native screen recorder.
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic) · review needed: Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
 - [DavidSunok/CLEAR-LeWM](https://github.com/DavidSunok/CLEAR-LeWM) · review needed: An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) · review needed: Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame.
@@ -40,5 +41,6 @@
 - [SurfacePHP/surface](https://github.com/SurfacePHP/surface) · review needed: Framework-agnostic PHP SDK for desktop and mobile apps.
 - [SwitchRECOMP-Dev/SwitchRECOMP](https://github.com/SwitchRECOMP-Dev/SwitchRECOMP) · review needed: Static recompiler for Nintendo Switch games.
 - [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) · review needed: Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnable starters.
+- [utopyin/effect-gpui](https://github.com/utopyin/effect-gpui) · review needed: A native GPUI Shell renderer for Effect UI and Effect Atom.
 - [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA) · review needed: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
