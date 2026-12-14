@@ -2,13 +2,14 @@
 
 > Public stars not yet classified in catalog.json.
 
-**27 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**33 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [128-Computer/studio](https://github.com/128-Computer/studio) · review needed: The 128.computer studio: write music as Strudel code with your agent.
+- [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) · review needed: Winkfold avatar studio and SVG avatar library.
 - [afizs/docnano](https://github.com/afizs/docnano) · review needed: A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.
@@ -19,6 +20,8 @@
 - [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.
 - [google/ax](https://github.com/google/ax) · review needed: Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) · review needed: ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
+- [inikolax/remiqora](https://github.com/inikolax/remiqora) · review needed: Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.
+- [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu) · review needed: A real-time WebGPU film following a humpback from open water to a coral reef.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d) · review needed: Starred repository.
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring) · review needed: Great designers don't respond to generic outreach.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) · review needed: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
@@ -31,7 +34,10 @@
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) · review needed: Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
 - [rokartur/rscode](https://github.com/rokartur/rscode) · review needed: Visual Studio Code, rebuilt in Rust.
 - [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp) · review needed: A native PC port of Super Mario Odyssey 1.0.0 by static recompilation.
+- [sandbox-technologies/radius](https://github.com/sandbox-technologies/radius) · review needed: The super-app for work.
+- [ShipCite/aeo-skills](https://github.com/ShipCite/aeo-skills) · review needed: /shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it.
 - [SurfacePHP/surface](https://github.com/SurfacePHP/surface) · review needed: Framework-agnostic PHP SDK for desktop and mobile apps.
 - [SwitchRECOMP-Dev/SwitchRECOMP](https://github.com/SwitchRECOMP-Dev/SwitchRECOMP) · review needed: Static recompiler for Nintendo Switch games.
 - [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) · review needed: Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnable starters.
+- [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA) · review needed: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
