@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2062,
+  "repository_count": 2063,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":115},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":65}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":65},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -205,6 +206,7 @@
     {"id":"R_kgDOSnYX6w","name":"artembobkin/ImmersiveMap","url":"https://github.com/artembobkin/ImmersiveMap","description":"Native Swift 6 + Metal map rendering engine for SwiftUI. Globe and flat vector-tile maps from PMTiles, online or offline, with labels, SwiftUI annotations and pins, on iOS and macOS.","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Native Swift 6 + Metal map rendering engine for SwiftUI","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOV3aIyg","name":"artembobkin/ImmersiveMapWeb","url":"https://github.com/artembobkin/ImmersiveMapWeb","description":"ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOLXD35w","name":"ArthurBrussee/brush","url":"https://github.com/ArthurBrussee/brush","description":"3D Reconstruction for all","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"3D Reconstruction for all","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOQl5NmQ","name":"ArtificialAnalysis/Stirrup","url":"https://github.com/ArtificialAnalysis/Stirrup","description":"The lightweight framework for building agents","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOWEqfrg","name":"ArtificialAnalysis/Tokedex","url":"https://github.com/ArtificialAnalysis/Tokedex","description":"Open-source router and token management gateway","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Open-source router and token management gateway","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOTtSkPQ","name":"Artistsyn/cortex_suite","url":"https://github.com/Artistsyn/cortex_suite","description":"Local MCP servers that give coding agents a reliable project memory. quartz-ctx serves live code structure in 10 languages, cross-language calls included; cortex keeps learned patterns and traps, pushes them into the agent's context at edits and failing builds, and measures outcomes and token cost from real sessions. No network, no API keys.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Maintenir mémoire de projet et contexte de code à jour pour les agents.","keywords":["mémoire","coder","agents","sessions","automatiser","local","travail"]},
     {"id":"R_kgDOMnw9ZQ","name":"arturbien/balloons-js","url":"https://github.com/arturbien/balloons-js","description":"🎈 Animated balloons effect for your website","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Afficher des ballons animés sur un site web."},
