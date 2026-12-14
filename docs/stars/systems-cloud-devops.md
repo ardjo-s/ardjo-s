@@ -38,7 +38,7 @@
 - [Melvynx/portly](https://github.com/Melvynx/portly): One native macOS supervisor for every local development server.
 - [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope): Monoscope lets you ingest and explore your logs, traces and metrics.
 - [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server): Starred repository.
-- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver): Starred repository.
+- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver): Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility.
 - [oblien/openship](https://github.com/oblien/openship): Self-hosted deployment platform.
 - [omacom/omarchy](https://github.com/omacom/omarchy): Beautiful, Modern &amp; Opinionated Linux.
 - [omacom/try-omarchy](https://github.com/omacom/try-omarchy): Run Omarchy on MacOS without any setup.

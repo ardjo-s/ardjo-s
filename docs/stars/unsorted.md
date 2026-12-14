@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**39 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) · review needed: Winkfold avatar studio and SVG avatar library.
 - [afizs/docnano](https://github.com/afizs/docnano) · review needed: A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
+- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex) · review needed: Open-source router and token management gateway.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.
 - [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) · review needed: Open-source, AI-native screen recorder.
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic) · review needed: Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.

@@ -30382,7 +30382,7 @@
       "id": "R_kgDOV-kH5g",
       "name": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "description": "",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
       "category": "category_15",
       "purpose": "Auto-classified as Systems, Cloud & DevOps.",
       "keywords": [
@@ -30397,7 +30397,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": ""
+        },
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "R_kgDONcdZqw",
