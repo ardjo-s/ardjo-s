@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**37 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -23,6 +23,7 @@
 - [lexifina/global-law](https://github.com/lexifina/global-law): The world's law in git: any provision, any country, any date, and the law that wrote each word.
 - [LexMachinaInc/node-lexmachina-api-client](https://github.com/LexMachinaInc/node-lexmachina-api-client): Client for Lex Machina Litigation Analytics API.
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
+- [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit): Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions).
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source document signature platform.
 - [open-legal-products/mike](https://github.com/open-legal-products/mike): Open Source Legal AI Platform.

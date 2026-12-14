@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**154 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**170 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -16,6 +16,7 @@
 - [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks): Three.quarks is a general purpose particle system /  VFX engine for three.js.
 - [amariichi/VideoDepthViewer3D](https://github.com/amariichi/VideoDepthViewer3D): Real-time 3D video player powered by Depth Anything 3.
 - [amirmushichge/unreal-home-wizard](https://github.com/amirmushichge/unreal-home-wizard): Turn room and home photographs into reviewable, walkable Unreal Engine projects with Codex.
+- [anomalyco/baku](https://github.com/anomalyco/baku): Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python).
 - [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova): Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev.
 - [Anttwo/SuGaR](https://github.com/Anttwo/SuGaR): [CVPR 2024] Official PyTorch implementation of SuGaR: Surface-Aligned Gaussian Splatting for Efficient 3D Mesh Reconstruction and High-Quality Mesh Rendering.
 - [apekshik/anymachine](https://github.com/apekshik/anymachine): Working mechanical rigs from a generated mesh: hinges, legs, and soft goods, every control a 0-1 parameter.
@@ -28,6 +29,7 @@
 - [Awesome3DGS/3D-Gaussian-Splatting-Papers](https://github.com/Awesome3DGS/3D-Gaussian-Splatting-Papers): 3D高斯论文，持续更新，欢迎交流讨论。.
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js): Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
+- [blendi-remade/dioramas](https://github.com/blendi-remade/dioramas): A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal).
 - [blendi-remade/fal-3d-unreal](https://github.com/blendi-remade/fal-3d-unreal): Starred repository.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows.
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3): Depth Anything 3.
@@ -48,11 +50,14 @@
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat): 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.
 - [drawcall/Proton](https://github.com/drawcall/Proton): Javascript particle animation library.
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer): Starred repository.
+- [egeozin/open-scenes](https://github.com/egeozin/open-scenes): One image.
 - [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
 - [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin): Starred repository.
 - [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh): Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests.
+- [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame.
 - [fastgs/FastGS](https://github.com/fastgs/FastGS): [CVPR 2026 Highlight, the CVPR Compute Gold Star] Offical code for "FastGS: Training 3D Gaussian Splatting in 100 Seconds".
 - [fedesanchez0/shader-lab](https://github.com/fedesanchez0/shader-lab): A playground for live Metal shaders on iPhone, iPad, iPhone Duo, Apple TV, Apple Vision Pro and Apple Watch.
+- [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed · low confidence: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Make a game with AI from a single prompt.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
@@ -70,10 +75,12 @@
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
+- [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
 - [JDhruv14/glyphform](https://github.com/JDhruv14/glyphform): Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
 - [ketansingrole/KChess-V2](https://github.com/ketansingrole/KChess-V2): Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train.
+- [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.
 - [Leonxlnx/procedural-fire](https://github.com/Leonxlnx/procedural-fire): A fully procedural, physically based campfire in WebGPU: 3D combustion sim, blackbody rendering and synthesized sound.
@@ -91,6 +98,7 @@
 - [maximeraafat/BlenderNeRF](https://github.com/maximeraafat/BlenderNeRF): Easy NeRF synthetic dataset creation within Blender.
 - [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead): Talking Head (3D): A JavaScript class for real-time lip-sync using full-body 3D avatars.
 - [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and interactive Three.js demos.
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio): LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
 - [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app): AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting.
 - [mkkellogg/GaussianSplats3D](https://github.com/mkkellogg/GaussianSplats3D): Three.js-based implementation of 3D Gaussian splatting.
 - [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill): Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
@@ -99,6 +107,7 @@
 - [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio): Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
 - [Mugen87/yuka](https://github.com/Mugen87/yuka): JavaScript library for developing Game AI.
 - [muskie82/MonoGS](https://github.com/muskie82/MonoGS): [CVPR'24 Highlight &amp; Best Demo Award] Gaussian Splatting SLAM.
+- [nathsou/nx](https://github.com/nathsou/nx): Static recompilation of Metroid Dread and ACNH to native macOS.
 - [neilsonnn/image-blaster](https://github.com/neilsonnn/image-blaster): An image-to-world skillset for Claude.
 - [nerfstudio-project/gsplat](https://github.com/nerfstudio-project/gsplat): CUDA accelerated rasterization of gaussian splatting.
 - [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio): A collaboration friendly studio for NeRFs.
@@ -124,9 +133,12 @@
 - [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen): Infinite Photorealistic Worlds using Procedural Generation.
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
+- [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp): Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
 - [RodZill4/material-maker](https://github.com/RodZill4/material-maker): A procedural textures authoring and 3D model painting tool based on the Godot game engine.
 - [rommapp/romm](https://github.com/rommapp/romm): A beautiful, powerful, self-hosted ROM manager and player.
+- [rtmandreyev/construct](https://github.com/rtmandreyev/construct): Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.
+- [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp): A native PC port of Super Mario Odyssey 1.0.0 by static recompilation.
 - [Sam1983Aing/casa-serra](https://github.com/Sam1983Aing/casa-serra): A flat floor plan that becomes a house as you scroll.
 - [SamG-Coder/BlenderCLI](https://github.com/SamG-Coder/BlenderCLI): Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection.
 - [SamG-Coder/SmartImposter](https://github.com/SamG-Coder/SmartImposter): Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores.
@@ -141,6 +153,7 @@
 - [sshkeda/minecraft-server-on-orange-cloud](https://github.com/sshkeda/minecraft-server-on-orange-cloud): Run a Minecraft Java server entirely on Cloudflare.
 - [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games): Rated, auto-refreshed list of decompiled, recompiled &amp; reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.
 - [SummerEngine/summer](https://github.com/SummerEngine/summer): The game engine built for AI.
+- [SwitchRECOMP-Dev/SwitchRECOMP](https://github.com/SwitchRECOMP-Dev/SwitchRECOMP): Static recompiler for Nintendo Switch games.
 - [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0): Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels with Hunyuan3D World Model.
 - [Tencent-Hunyuan/HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0): HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds.
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
@@ -156,8 +169,11 @@
 - [WilliamLiu-1997/Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite): High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta): A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server.
 - [xikhar/papercraft](https://github.com/xikhar/papercraft): Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style.
+- [xikhar/playbanana3](https://github.com/xikhar/playbanana3): Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene.
 - [xikhar/spiderbench](https://github.com/xikhar/spiderbench): Anyone can make games.
+- [xikhar/terrabanana](https://github.com/xikhar/terrabanana): Paint a layout, let Nano Banana 3 turn it into 3D terrain.
 - [xy-gao/DA3-blender](https://github.com/xy-gao/DA3-blender): Blender addon for Depth-Anything-3 3D reconstruction.
+- [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed · low confidence: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.
 - [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer): Mesh optimization library that makes meshes smaller and faster to render.
 - [ZiYang-xie/WorldGen](https://github.com/ZiYang-xie/WorldGen): 🌍 WorldGen - Generate Any 3D Scene in Seconds.

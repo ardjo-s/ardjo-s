@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**200 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**201 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [37degree-studio/linejig](https://github.com/37degree-studio/linejig): Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js.
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui): Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [AdityaKodez/trazo](https://github.com/AdityaKodez/trazo): Hand-drawn crayon sticker SVGs for React and the web.
+- [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold): Winkfold avatar studio and SVG avatar library.
 - [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios): An iOS library to natively render After Effects vector animations.
 - [airbnb/lottie-web](https://github.com/airbnb/lottie-web): Render After Effects animations natively on Web, Android and iOS, and React Native.
 - [alexburlis/glassyui](https://github.com/alexburlis/glassyui): Glass components for React and React Native.
