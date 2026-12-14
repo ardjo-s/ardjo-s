@@ -31990,7 +31990,7 @@
       "id": "R_kgDOSRzt9w",
       "name": "openai/openai-cli",
       "url": "https://github.com/openai/openai-cli",
-      "description": "Official CLI for the OpenAI API",
+      "description": "Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows.",
       "category": "category_26",
       "purpose": "Official CLI for the OpenAI API",
       "keywords": [
@@ -32023,6 +32023,12 @@
             "category_07"
           ]
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Official CLI for the OpenAI API"
+        },
+        "date": "2026-12-14"
       }
     },
     {

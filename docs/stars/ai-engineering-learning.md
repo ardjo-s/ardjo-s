@@ -32,7 +32,7 @@
 - [MiniMax-AI/cli](https://github.com/MiniMax-AI/cli): Generate text, images, video, speech, and music by MiniMax.
 - [nagavineerpasam/systems-to-ai-reading-map](https://github.com/nagavineerpasam/systems-to-ai-reading-map): 132 topics from 14 well-known engineering books, in a suggested reading order.
 - [Nicolepcx/ai-agents-the-definitive-guide](https://github.com/Nicolepcx/ai-agents-the-definitive-guide): Repo for AI Agents The Definitive Guide.
-- [openai/openai-cli](https://github.com/openai/openai-cli): Official CLI for the OpenAI API.
+- [openai/openai-cli](https://github.com/openai/openai-cli): Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows.
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook): Examples and guides for using the OpenAI API.
 - [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub): In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering! Learn it.
