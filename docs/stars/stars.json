@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2034,
+  "repository_count": 2035,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":112},
@@ -29,7 +29,7 @@
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":15},
     {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":62},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":37}
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":38}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1616,6 +1616,7 @@
     {"id":"R_kgDOUFaneA","name":"s0xDk/refactoring-ui-skill","url":"https://github.com/s0xDk/refactoring-ui-skill","description":"A Claude Code skill that applies the concrete design rules from the book Refactoring UI (Wathan & Schoger) — constrained spacing/type/color/shadow scales, hierarchy through weight and color, and depth through emulated light — to building and fixing interfaces.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Skill appliquant les règles concrètes de conception du livre Refactoring UI.","keywords":["design","CAO"]},
     {"id":"R_kgDOVfGaKA","name":"s1dashu/quiet-md","url":"https://github.com/s1dashu/quiet-md","description":"Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Écrire des notes locales natives avec Rust et GPUI."},
     {"id":"R_kgDOUlHPLQ","name":"Saffsanity/sill","url":"https://github.com/Saffsanity/sill","description":"Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Affiche et contrôle une fenêtre Mac depuis iPhone ou iPad avec saisie tactile et Pencil.","keywords":["local","apple-pencil","hevc","ios","ipad","ipados","iphone","iphone-duo","macos"]},
+    {"id":"R_kgDOWRkx1A","name":"sahenjp/RustXNG","url":"https://github.com/sahenjp/RustXNG","description":"Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOWJy3pA","name":"sai2fast/zword","url":"https://github.com/sai2fast/zword","description":"The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.","category":"Security, Privacy & Identity","category_id":"category_18","archived":false,"fork":false,"purpose":"The reverse engineering engine built for AI agents","keywords":["Rust"],"classification_confidence":"high","classification_rounds":3},
     {"id":"R_kgDOTs-KLA","name":"saleh2001k/react-native-nitro-theme-transition","url":"https://github.com/saleh2001k/react-native-nitro-theme-transition","description":"Native theme transitions for React Native with Nitro Modules","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Transitions natives de changement de thème React Native accélérées GPU.","keywords":["GPU"]},
     {"id":"R_kgDOVGvJUg","name":"Sam1983Aing/casa-serra","url":"https://github.com/Sam1983Aing/casa-serra","description":"A flat floor plan that becomes a house as you scroll. Work in progress.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Explorer une maison 3D dont le plan se transforme au défilement.","keywords":["maison","house","3D","scroll"]},

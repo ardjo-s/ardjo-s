@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**37 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [rossark0/rossark-viral-scout](https://github.com/rossark0/rossark-viral-scout) · review needed: Skill for your AI agent: finds TikTok accounts that promote one app and are going viral right now, and files their formats in an Obsidian vault.
 - [rtmandreyev/construct](https://github.com/rtmandreyev/construct) · review needed: Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.
 - [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp) · review needed: A native PC port of Super Mario Odyssey 1.0.0 by static recompilation.
+- [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) · review needed: Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.
 - [sandbox-technologies/radius](https://github.com/sandbox-technologies/radius) · review needed: The super-app for work.
 - [ShipCite/aeo-skills](https://github.com/ShipCite/aeo-skills) · review needed: /shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it.
 - [SurfacePHP/surface](https://github.com/SurfacePHP/surface) · review needed: Framework-agnostic PHP SDK for desktop and mobile apps.
