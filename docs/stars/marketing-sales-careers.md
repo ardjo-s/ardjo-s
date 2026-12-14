@@ -33,7 +33,7 @@
 - [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2): Automate the process of making money online.
 - [getcargohq/lurka](https://github.com/getcargohq/lurka): Find buyers engaged with your posts.
 - [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app): 📨 The ultimate agentic social media scheduling tool 🤖.
-- [Illyism/seo-skills](https://github.com/Illyism/seo-skills): 30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex &amp; AI agents: technical SEO roasts, Ahrefs &amp; DataForSEO SERP workflows, first-hand proof KBs, backlinks &amp; GEO.
+- [Illyism/seo-skills](https://github.com/Illyism/seo-skills): 32 free AI SEO skills for Claude Code, Cursor, Codex &amp; Antigravity: technical &amp; on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO &amp; backlinks.
 - [Infinite-Labs-AI/infinite-skills](https://github.com/Infinite-Labs-AI/infinite-skills): Installable Codex skills for goal-setting and marketing operator work.
 - [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill): Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer.
 - [joeyism/linkedin_scraper](https://github.com/joeyism/linkedin_scraper): A library that scrapes Linkedin for user data.
