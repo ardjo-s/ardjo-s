@@ -37439,6 +37439,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxMjg0OTk3Nw==",
+      "name": "recastnavigation/recastnavigation",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "description": "Industry-standard navigation-mesh toolset for games",
+      "category": "category_23",
+      "purpose": "Industry-standard navigation-mesh toolset for games",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Industry-standard navigation-mesh toolset for games",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/recastnavigation/recastnavigation",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk0MDM0NTY1OA==",
       "name": "recharts/recharts",
       "url": "https://github.com/recharts/recharts",

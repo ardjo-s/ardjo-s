@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**170 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**171 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -133,6 +133,7 @@
 - [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen): Infinite Photorealistic Worlds using Procedural Generation.
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
+- [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation): Industry-standard navigation-mesh toolset for games.
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp): Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
 - [RodZill4/material-maker](https://github.com/RodZill4/material-maker): A procedural textures authoring and 3D model painting tool based on the Godot game engine.
