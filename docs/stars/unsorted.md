@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,13 +37,14 @@
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) · review needed: ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
 - [iii-hq/iii](https://github.com/iii-hq/iii) · review needed: Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [inikolax/remiqora](https://github.com/inikolax/remiqora) · review needed: Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.
+- [inspicado/skills](https://github.com/inspicado/skills) · review needed: Agent skills for product design research with the Inspicado MCP.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu) · review needed: A real-time WebGPU film following a humpback from open water to a coral reef.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d) · review needed: Starred repository.
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring) · review needed: Great designers don't respond to generic outreach.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) · review needed: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
 - [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots) · review needed: Convert Nintendo Switch screenshots with friendly.
 - [lovisdotio/falsprite](https://github.com/lovisdotio/falsprite) · review needed: Generate animated sprite sheets from a text prompt.
-- [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit) · review needed: Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 564 Lean 4 proofs, DE/FR/IT contradictions).
+- [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit) · review needed: Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions).
 - [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) · review needed: Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) · review needed: LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
 - [nathsou/nx](https://github.com/nathsou/nx) · review needed: Static recompilation of Metroid Dread and ACNH to native macOS.
