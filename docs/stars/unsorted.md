@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) · review needed: Winkfold avatar studio and SVG avatar library.
 - [afizs/docnano](https://github.com/afizs/docnano) · review needed: A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude) · review needed: AI image generation skill for Claude Code - Creative Director powered by Gemini.
+- [allenai/RobotDLSS](https://github.com/allenai/RobotDLSS) · review needed: RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code).
 - [Anionex/banana-slides](https://github.com/Anionex/banana-slides) · review needed: 一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&amp;智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️.
 - [anomalyco/baku](https://github.com/anomalyco/baku) · review needed: Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python).
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
@@ -45,6 +46,7 @@
 - [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) · review needed: Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) · review needed: LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
 - [nathsou/nx](https://github.com/nathsou/nx) · review needed: Static recompilation of Metroid Dread and ACNH to native macOS.
+- [OskarGroth/superspace](https://github.com/OskarGroth/superspace) · review needed: The space for superintelligence — an open-source, local-first workspace for Claude Code, Codex, and Antigravity.
 - [posts-design/mcp](https://github.com/posts-design/mcp) · review needed: Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
 - [posts-design/skills](https://github.com/posts-design/skills) · review needed: Free skills for making launch content, for Claude Code, Codex and other agents.
 - [RenanGreca/Switch-Screenshots](https://github.com/RenanGreca/Switch-Screenshots) · review needed: Script to organize Nintendo Switch screenshots by game title instead of date.
