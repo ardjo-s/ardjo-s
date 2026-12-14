@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**10 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**11 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.
 - [fernikolic/read](https://github.com/fernikolic/read) · review needed: A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email.
+- [google/ax](https://github.com/google/ax) · review needed: Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) · review needed: ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring) · review needed: Great designers don't respond to generic outreach.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) · review needed: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
