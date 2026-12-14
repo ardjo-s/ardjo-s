@@ -9508,7 +9508,7 @@
       "id": "R_kgDOTt1R7g",
       "name": "criptogus/HermesOffice",
       "url": "https://github.com/criptogus/HermesOffice",
-      "description": "Free, open-source AI Office suite (Word, Excel, PowerPoint, PDF, Markdown) — macOS build, one-click install",
+      "description": "Your files. Your AI. One open-source office suite. Edit DOCX, XLSX, PPTX, PDF and Markdown locally. Review AI edits as diffs in Docs. Bring your own model. TypeScript, Electron + Rust.",
       "category": "category_19",
       "purpose": "Suite bureautique ouverte avec édition IA de documents, feuilles de calcul et présentations.",
       "keywords": [
@@ -9532,7 +9532,13 @@
       "evidence_quote": "**The world's first full-featured open-source AI Office suite.**",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Free, open-source AI Office suite (Word, Excel, PowerPoint, PDF, Markdown) — macOS build, one-click install"
+        },
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "R_kgDOTYuMrw",

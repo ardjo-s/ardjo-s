@@ -35,7 +35,7 @@
 - [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os): Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
 - [convos-chat/convos](https://github.com/convos-chat/convos): Convos :busts_in_silhouette: is the simplest way to use IRC in your browser.
 - [crabtalk/cydonia](https://github.com/crabtalk/cydonia): Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents.
-- [criptogus/HermesOffice](https://github.com/criptogus/HermesOffice): Free, open-source AI Office suite (Word, Excel, PowerPoint, PDF, Markdown) — macOS build, one-click install.
+- [criptogus/HermesOffice](https://github.com/criptogus/HermesOffice): Your files.
 - [croffasia/itsaplan](https://github.com/croffasia/itsaplan): ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane.
 - [davidmyersdev/octo](https://github.com/davidmyersdev/octo): A local-first knowledge management app.
 - [Devlaner/devlane](https://github.com/Devlaner/devlane): Open-source Jira, Linear, Monday, ClickUp and Plane alternative.
