@@ -2,12 +2,14 @@
 
 > Public stars not yet classified in catalog.json.
 
-**25 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**27 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [128-Computer/studio](https://github.com/128-Computer/studio) · review needed: The 128.computer studio: write music as Strudel code with your agent.
+- [afizs/docnano](https://github.com/afizs/docnano) · review needed: A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic) · review needed: Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
