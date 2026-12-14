@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**41 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**42 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -49,3 +49,4 @@
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Local UI to run and train LLMs and diffusion models.
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.
 - [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm): Algorithm powering the For You feed on X.
+- [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA): INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.

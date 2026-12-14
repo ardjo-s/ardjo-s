@@ -2,12 +2,13 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**47 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**50 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [128-Computer/studio](https://github.com/128-Computer/studio): The 128.computer studio: write music as Strudel code with your agent.
 - [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5): The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.
 - [anomalyco/hex](https://github.com/anomalyco/hex): Local voice dictation for mac, windows and linux.
 - [barronlroth/localwhisper](https://github.com/barronlroth/localwhisper): Private, self-hosted Wispr Flow-style iOS dictation keyboard backed by local NVIDIA Parakeet MLX on Apple Silicon over Tailscale — with zero app-switching.
@@ -18,7 +19,9 @@
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech): SOTA Open Source TTS.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
+- [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot): ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
 - [hummingbird-player/hummingbird](https://github.com/hummingbird-player/hummingbird): [mirror] Modern music player written in Rust using GPUI with a focus on design and performance.
+- [inikolax/remiqora](https://github.com/inikolax/remiqora): Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.
 - [InterfazeAI/insanely-fast-whisper-api](https://github.com/InterfazeAI/insanely-fast-whisper-api): An API to transcribe audio with OpenAI's Whisper Large v3!.
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox): The open-source AI voice studio.
 - [jyoutir/thinkur](https://github.com/jyoutir/thinkur): Dictation &amp; Meeting recording MacOS app.

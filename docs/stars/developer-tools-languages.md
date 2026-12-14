@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**113 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -98,6 +98,7 @@
 - [ratatui/ratatui-website](https://github.com/ratatui/ratatui-website): Ratatui Website/Documentation.
 - [remorses/holocron](https://github.com/remorses/holocron): Open source drop-in replacement for Mintlify as a Vite plugin.
 - [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
+- [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before.
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].

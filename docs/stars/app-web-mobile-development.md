@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -90,6 +90,7 @@
 - [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron): Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
 - [sitepins/sitepins](https://github.com/sitepins/sitepins): The open-source Git-based headless CMS you've been looking for.
 - [supabase/supabase](https://github.com/supabase/supabase): The Postgres development platform.
+- [SurfacePHP/surface](https://github.com/SurfacePHP/surface): Framework-agnostic PHP SDK for desktop and mobile apps.
 - [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app): The best way to start a full-stack, typesafe Next.js app.
 - [TanStack/redact](https://github.com/TanStack/redact): An alternative logical projection of React with 100% API compliancy but simpler implementation resulting in smaller bundle size and better performance.
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri): Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
@@ -100,6 +101,7 @@
 - [tulir/whatsmeow](https://github.com/tulir/whatsmeow): Go library for the WhatsApp web multidevice API.
 - [tw93/Pake](https://github.com/tw93/Pake): Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill): SwiftUI agent skill for Claude Code, Codex, and other AI tools.
+- [utopyin/effect-gpui](https://github.com/utopyin/effect-gpui): A native GPUI Shell renderer for Effect UI and Effect Atom.
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render): The Generative UI framework.
 - [vercel/examples](https://github.com/vercel/examples): Enjoy our curated collection of examples and solutions.
 - [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios): A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects.

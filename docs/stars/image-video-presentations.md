@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**156 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [3b1b/manim](https://github.com/3b1b/manim): Animation engine for explanatory math videos.
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx): The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.
 - [agentnativeinc/v2](https://github.com/agentnativeinc/v2): Version control for video projects made with coding agents.
+- [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude): AI image generation skill for Claude Code - Creative Director powered by Gemini.
 - [AhmedAburady/imagine-cli](https://github.com/AhmedAburady/imagine-cli): One CLI.
 - [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra): A hardware-accelerated video editor built on Rust, Tauri v2, and React 19.
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design): Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent.
@@ -18,18 +19,23 @@
 - [amr3k/tayf](https://github.com/amr3k/tayf): Desktop Lottie files viewer application.
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI): Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo).
 - [Anil-matcha/open-genjutsu](https://github.com/Anil-matcha/open-genjutsu): Local-first AI video recasting with draft review, explicit HD approval, and source-audio restoration.
+- [Anionex/banana-slides](https://github.com/Anionex/banana-slides): 一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&amp;智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️.
 - [annnguyentt/anatomy-reveal-skill](https://github.com/annnguyentt/anatomy-reveal-skill): Starred repository.
 - [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video): 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine.
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui): Stable Diffusion web UI.
 - [averygan/reclip](https://github.com/averygan/reclip): Download videos from almost any website.
 - [barefootford/buttercut](https://github.com/barefootford/buttercut): Edit Video with Claude Code.
 - [benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill): Use when making MiniMax H3 video prompts from media + ideas.
+- [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
+- [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
 - [browser-use/video-use](https://github.com/browser-use/video-use): Edit videos with coding agents.
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap): Open source Loom alternative.
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design): Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi.
 - [cclank/lanshu-create-ai-presenter-video](https://github.com/cclank/lanshu-create-ai-presenter-video): Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.
+- [chawlaaditya/NanoBananaASO](https://github.com/chawlaaditya/NanoBananaASO): Nano Banana App Store Screenshot Skill.
 - [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers): My Python scripts to make high-quality figures for publications in top AI conferences and journals.
 - [ChetasLua/moss-keeper](https://github.com/ChetasLua/moss-keeper): The Moss Keeper — a one-file HTML anime short made with Fable 5.5.
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy): Open-source, AI-native screen recorder.
 - [co-r-e/rollberry](https://github.com/co-r-e/rollberry): Starred repository.
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
 - [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content): Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook &amp; Instagram on autopilot — from idea → script → video → scheduled posts.
@@ -41,15 +47,19 @@
 - [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills): Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop): A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.
+- [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli): gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.
 - [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo): Make videos on the computer you already own.
 - [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet): Scarlet is an AI video editor for macOS and Windows.
 - [full-aigc-plugins/artcraft-plugin](https://github.com/full-aigc-plugins/artcraft-plugin): Orchestrate VectorCraft, PhotoCraft, EffectCraft, and FilmCraft projects from one brief.
+- [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF): Edit PDF files with Nano Banana.
+- [gemini-cli-extensions/nanobanana](https://github.com/gemini-cli-extensions/nanobanana): Starred repository.
 - [grinich/replay](https://github.com/grinich/replay): A beautiful offline video queue for macOS.
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image.
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [heyderekj/dinky](https://github.com/heyderekj/dinky): Dinky makes files smaller.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes): Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.
 - [heygen-com/hyperframes-launch-video](https://github.com/heygen-com/hyperframes-launch-video): Starred repository.
+- [HisMax/RedInk](https://github.com/HisMax/RedInk): Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images.".
 - [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio): Free, open-source AI film studio that runs on your own PC.
 - [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals): A tool to generate normal maps from any sprite and animated sprite sheet.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit): Clone any viral video with AI agents.
@@ -64,10 +74,13 @@
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
 - [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
+- [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots): Convert Nintendo Switch screenshots with friendly.
+- [lovisdotio/falsprite](https://github.com/lovisdotio/falsprite): Generate animated sprite sheets from a text prompt.
 - [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram): Python building blocks for dense architecture diagrams that check their own layout.
 - [mainframecomputer/mainframe-plugins](https://github.com/mainframecomputer/mainframe-plugins): Starred repository.
 - [Makio64/threejs-cinematic-world-zoom](https://github.com/Makio64/threejs-cinematic-world-zoom): A cinematic zoom on places in the world.
 - [ManimCommunity/manim](https://github.com/ManimCommunity/manim): A community-maintained Python framework for creating mathematical animations.
+- [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax): Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing.
 - [mattdesl/gifenc](https://github.com/mattdesl/gifenc): fast GIF encoding.
 - [michaelshimeles/rec-rs](https://github.com/michaelshimeles/rec-rs): Fast macOS screen and camera recorder in Rust, an OBS alternative reverse engineered (clean-room) from OBS Studio.
 - [mickadesign/metadata-gen](https://github.com/mickadesign/metadata-gen): Zero-install CLI to generate OG metadata images and favicon sets from your project's existing assets and config.
@@ -100,6 +113,7 @@
 - [peylnog/ContinuousSR](https://github.com/peylnog/ContinuousSR): Official Code for “Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling” ICLR 2026.
 - [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images): A curated collection of fun and creative examples generated with Nano Banana &amp; Nano Banana Pro🍌, Gemini-2.5-flash-image based model.
 - [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios): [TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model.
+- [posts-design/mcp](https://github.com/posts-design/mcp): Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
 - [prajvis/creative-plugins](https://github.com/prajvis/creative-plugins): Creative Work Plugins.
 - [presenton/presenton](https://github.com/presenton/presenton): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative).
 - [qhy991/Scientific-Figure-Design](https://github.com/qhy991/Scientific-Figure-Design): Starred repository.
@@ -116,10 +130,12 @@
 - [robinebers/noisy-video-generator](https://github.com/robinebers/noisy-video-generator) · archived: GPU-accelerated procedural video generator.
 - [rough-stuff/rough](https://github.com/rough-stuff/rough): Create graphics with a hand-drawn, sketchy, appearance.
 - [scenario-labs/skills](https://github.com/scenario-labs/skills): Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+- [seezatnap/nano-banana-infinimap](https://github.com/seezatnap/nano-banana-infinimap): Starred repository.
 - [shadcn-labs/framecn](https://github.com/shadcn-labs/framecn): Beautiful video components, built on Editframe.
 - [shadcn-labs/ogimagecn](https://github.com/shadcn-labs/ogimagecn): Beautiful Open Graph image components, built on Satori.
 - [shadcn-labs/snapcn](https://github.com/shadcn-labs/snapcn): A shadcn registry of Remotion components for product demo videos.
 - [ShivaBhattacharjee/Tokokino](https://github.com/ShivaBhattacharjee/Tokokino): Browser-based screenshot &amp; video beautifier — backgrounds, device frames, shadows, text and annotations, exported on-device as PNG, WebP, or MP4.
+- [smixs/visual-skills](https://github.com/smixs/visual-skills): AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.
 - [sozercan/kaset](https://github.com/sozercan/kaset): 📼 The missing YouTube and YouTube Music macOS app.
 - [storytold/artcraft](https://github.com/storytold/artcraft): ArtCraft is an intentional crafting engine for artists, designers, and filmmakers.
 - [storytold/photocraft](https://github.com/storytold/photocraft): PhotoCraft: An open-source photo editor written from scratch in pure Rust.
@@ -140,6 +156,7 @@
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly): Create polished demo videos without editing skills.
 - [wevm/ondine](https://github.com/wevm/ondine): Fast and simple diagrams.
 - [WordPress/openverse](https://github.com/WordPress/openverse): Openverse is a search engine for openly-licensed media.
+- [wquguru/shisei](https://github.com/wquguru/shisei): 💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko.
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN): Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
 - [ybouane/flashraw](https://github.com/ybouane/flashraw): Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management.
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them.

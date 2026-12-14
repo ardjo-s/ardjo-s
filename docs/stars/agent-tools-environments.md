@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -16,6 +16,7 @@
 - [alibaba/page-agent](https://github.com/alibaba/page-agent): JavaScript in-page GUI agent.
 - [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript): A confined JavaScript runtime for programs that call schema-described tools.
 - [antopilo/Loom](https://github.com/antopilo/Loom): A customizable organic harness.
+- [aralroca/gui-agent](https://github.com/aralroca/gui-agent): GUI agent using WebMCP polyfill.
 - [ArcadeAI/arcade-mcp](https://github.com/ArcadeAI/arcade-mcp): MCP Server Framework and Tool Development library for building custom capabilities into agents.
 - [BetterWright/betterwright](https://github.com/BetterWright/betterwright): A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving.
 - [Blueemi/codex-eu-patcher](https://github.com/Blueemi/codex-eu-patcher) · archived: Starred repository.

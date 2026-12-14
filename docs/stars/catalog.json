@@ -464,6 +464,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWRF5Gg",
+      "name": "128-Computer/studio",
+      "url": "https://github.com/128-Computer/studio",
+      "description": "The 128.computer studio: write music as Strudel code with your agent. GPL-3.0.",
+      "category": "category_09",
+      "purpose": "The 128.computer studio: write music as Strudel code with your agent",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The 128.computer studio: write music as Strudel code with your agent. GPL-3.0.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/128-Computer/studio",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVyjcxA",
       "name": "1337isnot1337/solved-conjectures",
       "url": "https://github.com/1337isnot1337/solved-conjectures",
@@ -1287,6 +1306,29 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWI2QsQ",
+      "name": "AdityaKodez/winkfold",
+      "url": "https://github.com/AdityaKodez/winkfold",
+      "description": "Winkfold avatar studio and SVG avatar library",
+      "category": "category_11",
+      "purpose": "Winkfold avatar studio and SVG avatar library",
+      "keywords": [
+        "avatars",
+        "nextjs",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Winkfold Animated, interactive, deterministic SVG avatars for React, React Server Components, Web Components, and the web — built as a modern, zero-dependency replacement for .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AdityaKodez/winkfold/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVeWHNA",
       "name": "AdityaUmale/rea-brand",
       "url": "https://github.com/AdityaUmale/rea-brand",
@@ -1377,6 +1419,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWQ90NQ",
+      "name": "afizs/docnano",
+      "url": "https://github.com/afizs/docnano",
+      "description": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.",
+      "category": "category_17",
+      "purpose": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/afizs/docnano",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOU0rHNQ",
@@ -1736,6 +1797,25 @@
       "evidence_url": "https://github.com/agnogad/ohmyrust",
       "evidence_read_at": "2026-12-06",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47654290054",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDORmSkNA",
+      "name": "AgriciDaniel/banana-claude",
+      "url": "https://github.com/AgriciDaniel/banana-claude",
+      "description": "AI image generation skill for Claude Code - Creative Director powered by Gemini",
+      "category": "category_10",
+      "purpose": "AI image generation skill for Claude Code - Creative Director powered by Gemini",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AI image generation skill for Claude Code - Creative Director powered by Gemini",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AgriciDaniel/banana-claude",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -2724,6 +2804,25 @@
       }
     },
     {
+      "id": "R_kgDOVvkTpA",
+      "name": "allenai/RobotDLSS",
+      "url": "https://github.com/allenai/RobotDLSS",
+      "description": "RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code)",
+      "category": "category_07",
+      "purpose": "RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/allenai/RobotDLSS",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk0MTU5Mjc0NA==",
       "name": "AllThingsSmitty/css-protips",
       "url": "https://github.com/AllThingsSmitty/css-protips",
@@ -3088,6 +3187,25 @@
       }
     },
     {
+      "id": "R_kgDOQfZYbw",
+      "name": "Anionex/banana-slides",
+      "url": "https://github.com/Anionex/banana-slides",
+      "description": "一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️",
+      "category": "category_10",
+      "purpose": "一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Anionex/banana-slides",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUlK4vg",
       "name": "anishfn/shapeshift",
       "url": "https://github.com/anishfn/shapeshift",
@@ -3153,6 +3271,25 @@
       "evidence_url": "https://github.com/annnguyentt/anatomy-reveal-skill/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
       "classification_source": "jev:2026-11-15"
+    },
+    {
+      "id": "R_kgDOWLplcw",
+      "name": "anomalyco/baku",
+      "url": "https://github.com/anomalyco/baku",
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "category": "category_23",
+      "purpose": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anomalyco/baku",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWQMImA",
@@ -4054,6 +4191,25 @@
       }
     },
     {
+      "id": "R_kgDOTFSFCQ",
+      "name": "aralroca/gui-agent",
+      "url": "https://github.com/aralroca/gui-agent",
+      "description": "GUI agent using WebMCP polyfill. Control web interfaces with natural language",
+      "category": "category_04",
+      "purpose": "GUI agent using WebMCP polyfill",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "GUI agent using WebMCP polyfill. Control web interfaces with natural language",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aralroca/gui-agent",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOKLGJLg",
       "name": "aras-p/UnityGaussianSplatting",
       "url": "https://github.com/aras-p/UnityGaussianSplatting",
@@ -4380,6 +4536,25 @@
       "evidence_url": "https://github.com/ArthurBrussee/brush",
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWEqfrg",
+      "name": "ArtificialAnalysis/Tokedex",
+      "url": "https://github.com/ArtificialAnalysis/Tokedex",
+      "description": "Open-source router and token management gateway",
+      "category": "category_07",
+      "purpose": "Open-source router and token management gateway",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source router and token management gateway",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ArtificialAnalysis/Tokedex",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -5830,6 +6005,53 @@
       "fork": false
     },
     {
+      "id": "R_kgDOQ6_3og",
+      "name": "BIT-DataLab/Edit-Banana",
+      "url": "https://github.com/BIT-DataLab/Edit-Banana",
+      "description": "Edit Banana: A framework for converting statistical formats into editable.",
+      "category": "category_10",
+      "purpose": "Edit Banana: A framework for converting statistical formats into editable",
+      "keywords": [
+        "ai",
+        "data",
+        "figure",
+        "llm",
+        "nanobanana",
+        "open-source",
+        "python",
+        "pythonprogramming"
+      ],
+      "review_required": false,
+      "evidence_quote": "🍌 Edit Banana 中文 | English Universal Content Re-Editor: Make the Uneditable, Editable Break free from static formats.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/BIT-DataLab/Edit-Banana/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOO3L3cg",
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "category": "category_18",
+      "purpose": "Autonomous Hacking Agent for Red Team",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Autonomous Hacking Agent for Red Team",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/BitterSecurity/Decepticon",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQ81V_w",
       "name": "bklit/bklit-ui",
       "url": "https://github.com/bklit/bklit-ui",
@@ -5960,6 +6182,25 @@
       "evidence_url": "https://github.com/blender/blender",
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOU0CLfQ",
+      "name": "blendi-remade/dioramas",
+      "url": "https://github.com/blendi-remade/dioramas",
+      "description": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites.",
+      "category": "category_23",
+      "purpose": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/blendi-remade/dioramas",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -6184,6 +6425,25 @@
       "evidence_url": "https://github.com/bolshchikov/js-must-watch",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
+    },
+    {
+      "id": "R_kgDOSopGbA",
+      "name": "boona13/image-extender",
+      "url": "https://github.com/boona13/image-extender",
+      "description": "Seamlessly extend any image in any direction with AI. Open-source web app powered by Gemini via OpenRouter, with Poisson-blended seams and best-of-3 variant picker.",
+      "category": "category_10",
+      "purpose": "Seamlessly extend any image in any direction with AI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Seamlessly extend any image in any direction with AI. Open-source web app powered by Gemini via OpenRouter, with Poisson-blended seams and best-of-3 variant picker.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/boona13/image-extender",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSYUvrg",
@@ -7616,6 +7876,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOR0RGKg",
+      "name": "chawlaaditya/NanoBananaASO",
+      "url": "https://github.com/chawlaaditya/NanoBananaASO",
+      "description": "Nano Banana App Store Screenshot Skill",
+      "category": "category_10",
+      "purpose": "Nano Banana App Store Screenshot Skill",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Nano Banana App Store Screenshot Skill",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/chawlaaditya/NanoBananaASO",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
@@ -8124,6 +8403,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOV3vhqQ",
+      "name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "category": "category_10",
+      "purpose": "Open-source, AI-native screen recorder",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/clipy-recorder/clipy",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORV6yrg",
@@ -9636,6 +9934,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUA0DmQ",
+      "name": "CTRLZer0/Mosaic",
+      "url": "https://github.com/CTRLZer0/Mosaic",
+      "description": "Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.",
+      "category": "category_15",
+      "purpose": "Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/CTRLZer0/Mosaic",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVvQD_A",
       "name": "cullenwebber/wprs",
       "url": "https://github.com/cullenwebber/wprs",
@@ -10372,6 +10689,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOTe8mrA",
+      "name": "DavidSunok/CLEAR-LeWM",
+      "url": "https://github.com/DavidSunok/CLEAR-LeWM",
+      "description": "An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols.",
+      "category": "category_08",
+      "purpose": "An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/DavidSunok/CLEAR-LeWM",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOPGh7XA",
@@ -12278,6 +12614,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWKlTVA",
+      "name": "egeozin/open-scenes",
+      "url": "https://github.com/egeozin/open-scenes",
+      "description": "One image. Alive forever. Turn a single image into a calibrated, physically simulated, relightable 60 fps WebGPU world.",
+      "category": "category_23",
+      "purpose": "One image",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "One image. Alive forever. Turn a single image into a calibrated, physically simulated, relightable 60 fps WebGPU world.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/egeozin/open-scenes",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORnUjiw",
       "name": "Egonex-AI/Understand-Anything",
       "url": "https://github.com/Egonex-AI/Understand-Anything",
@@ -13147,6 +13502,25 @@
       "evidence_url": "https://github.com/erkamyaman/capacitor-foldable",
       "evidence_read_at": "2026-11-23",
       "classification_source": "jev:2026-11-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOV7N2Wg",
+      "name": "erkamyaman/rea-games",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "category": "category_23",
+      "purpose": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/erkamyaman/rea-games",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -14370,6 +14744,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWEfTTw",
+      "name": "fernikolic/read",
+      "url": "https://github.com/fernikolic/read",
+      "description": "A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email. Firebase + React.",
+      "category": "category_19",
+      "purpose": "A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email. Firebase + React.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/fernikolic/read",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxNjE0NDEw",
       "name": "FFmpeg/FFmpeg",
       "url": "https://github.com/FFmpeg/FFmpeg",
@@ -14401,6 +14794,25 @@
       "evidence_url": "https://github.com/FFmpeg/FFmpeg/blob/master/README.md",
       "evidence_read_at": "2026-11-15",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43705077650"
+    },
+    {
+      "id": "R_kgDOSYyvBQ",
+      "name": "ffroliva/gflow-cli",
+      "url": "https://github.com/ffroliva/gflow-cli",
+      "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+      "category": "category_10",
+      "purpose": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ffroliva/gflow-cli",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOPYl8cQ",
@@ -14833,6 +15245,31 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzMDk4MjA5Nzg=",
+      "name": "fmartingr/switch-games-json",
+      "url": "https://github.com/fmartingr/switch-games-json",
+      "description": "List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots",
+      "category": "category_23",
+      "purpose": "List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": true,
+      "evidence_quote": "# Switch Games JSON :warning: **NOTICE:** This repository has been archived an read-only because now there's a better method to get the Switch game screenshots with folder names.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": true,
+      "fork": false,
+      "evidence_url": "https://github.com/fmartingr/switch-games-json/blob/master/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_23",
+        "category_12"
+      ]
     },
     {
       "id": "R_kgDOO_Rxbw",
@@ -15687,6 +16124,48 @@
           "classification_confidence": "high"
         }
       }
+    },
+    {
+      "id": "R_kgDOQe8Gcg",
+      "name": "gavrielc/Nano-PDF",
+      "url": "https://github.com/gavrielc/Nano-PDF",
+      "description": "Edit PDF files with Nano Banana",
+      "category": "category_10",
+      "purpose": "Edit PDF files with Nano Banana",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Nano PDF Editor A CLI tool to edit PDF slides using natural language prompts, powered by Google's **Gemini 3 Pro Image** (\"Nano Banana\") model.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gavrielc/Nano-PDF/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOPzRuGw",
+      "name": "gemini-cli-extensions/nanobanana",
+      "url": "https://github.com/gemini-cli-extensions/nanobanana",
+      "description": "",
+      "category": "category_10",
+      "purpose": "Auto-classified as Image, Video & Presentations.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "> [!NOTE] > Nano Banana 2 ( ) is now the default model (v1.0.11+)!",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gemini-cli-extensions/nanobanana/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUOIEeg",
@@ -16942,6 +17421,25 @@
           ]
         }
       }
+    },
+    {
+      "id": "R_kgDOR1BXBQ",
+      "name": "google/ax",
+      "url": "https://github.com/google/ax",
+      "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+      "category": "category_02",
+      "purpose": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/google/ax",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOIp7dzQ",
@@ -18536,6 +19034,25 @@
       }
     },
     {
+      "id": "R_kgDOQco80Q",
+      "name": "HisMax/RedInk",
+      "url": "https://github.com/HisMax/RedInk",
+      "description": "Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, \"One Sentence, One Image: Generate Xiaohongshu Text and Images.\"",
+      "category": "category_10",
+      "purpose": "Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, \"One Sentence, One Image: Generate Xiaohongshu Text and Images.\"",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, \"One Sentence, One Image: Generate Xiaohongshu Text and Images.\"",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/HisMax/RedInk",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPo96cQ",
       "name": "hjunhuh/awesome-rust",
       "url": "https://github.com/hjunhuh/awesome-rust",
@@ -18761,6 +19278,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDORtJLfQ",
+      "name": "Huckrick/SoundBot",
+      "url": "https://github.com/Huckrick/SoundBot",
+      "description": "ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.",
+      "category": "category_09",
+      "purpose": "ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Huckrick/SoundBot",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDONrWRhg",
@@ -19412,6 +19948,38 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDONlFhxQ",
+      "name": "iii-hq/iii",
+      "url": "https://github.com/iii-hq/iii",
+      "description": "Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.",
+      "category": "category_02",
+      "purpose": "Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever",
+      "keywords": [
+        "agents",
+        "ai",
+        "api",
+        "backend",
+        "developer-tools",
+        "engine",
+        "genai",
+        "javascript",
+        "primitives",
+        "python",
+        "rust",
+        "typescript"
+      ],
+      "review_required": false,
+      "evidence_quote": "**More application.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/iii-hq/iii/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk3NjgzODAxNw==",
       "name": "iina/iina",
       "url": "https://github.com/iina/iina",
@@ -19670,6 +20238,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUeyMrQ",
+      "name": "inikolax/remiqora",
+      "url": "https://github.com/inikolax/remiqora",
+      "description": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.",
+      "category": "category_09",
+      "purpose": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/inikolax/remiqora",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWBzhMg",
       "name": "inkspireadi/fabric-kit",
       "url": "https://github.com/inkspireadi/fabric-kit",
@@ -19768,6 +20355,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWKJbEw",
+      "name": "inspicado/skills",
+      "url": "https://github.com/inspicado/skills",
+      "description": "Agent skills for product design research with the Inspicado MCP",
+      "category": "category_03",
+      "purpose": "Agent skills for product design research with the Inspicado MCP",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skills for product design research with the Inspicado MCP",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/inspicado/skills",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOMlmv4w",
@@ -20214,6 +20820,25 @@
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "3f9489e871006f0349fa476591c57a6d90e91541b9b48d5a913eba2cf64f79bd",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+    },
+    {
+      "id": "R_kgDOWR-TVA",
+      "name": "ivanfioravanti/open-water-webgpu",
+      "url": "https://github.com/ivanfioravanti/open-water-webgpu",
+      "description": "A real-time WebGPU film following a humpback from open water to a coral reef.",
+      "category": "category_23",
+      "purpose": "A real-time WebGPU film following a humpback from open water to a coral reef",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A real-time WebGPU film following a humpback from open water to a coral reef.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ivanfioravanti/open-water-webgpu",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOM0VvvQ",
@@ -22348,6 +22973,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOUoE8Gg",
+      "name": "KevinXu02/aha-3d",
+      "url": "https://github.com/KevinXu02/aha-3d",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# AHA-3D Turn an ordinary room video or set of photos into an **editable 3D Blender scene** — complete with refined furniture geometry, photo-textured materials, fitted lighting, and an optional standalone interactive web viewer.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/KevinXu02/aha-3d/blob/1.0/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2NjA0MzQwNA==",
       "name": "KeyboardKit/KeyboardKit",
       "url": "https://github.com/KeyboardKit/KeyboardKit",
@@ -23040,6 +23686,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDORl2KhQ",
+      "name": "kylezantos/soleio-design-hiring",
+      "url": "https://github.com/kylezantos/soleio-design-hiring",
+      "description": "Great designers don't respond to generic outreach. Soleio's hiring playbook, turned into an agent skill for sourcing talent or getting found.",
+      "category": "category_03",
+      "purpose": "Great designers don't respond to generic outreach",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Great designers don't respond to generic outreach. Soleio's hiring playbook, turned into an agent skill for sourcing talent or getting found.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kylezantos/soleio-design-hiring",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWCcbKg",
@@ -23815,6 +24480,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWEDUzw",
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "category": "category_25",
+      "purpose": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/LewisOrton/tailremote",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSJyVYw",
       "name": "Lex-Inc/roughdraft",
       "url": "https://github.com/Lex-Inc/roughdraft",
@@ -24241,6 +24925,25 @@
       }
     },
     {
+      "id": "R_kgDOHTaSDA",
+      "name": "liopoos/SwitchShots",
+      "url": "https://github.com/liopoos/SwitchShots",
+      "description": "Convert Nintendo Switch screenshots with friendly.",
+      "category": "category_10",
+      "purpose": "Convert Nintendo Switch screenshots with friendly",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Convert Nintendo Switch screenshots with friendly.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/liopoos/SwitchShots",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONhjwzw",
       "name": "liquidslr/system-design-notes",
       "url": "https://github.com/liquidslr/system-design-notes",
@@ -24572,6 +25275,25 @@
       "evidence_url": "https://github.com/lovisdotio/cloud-lab",
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDORZ3uDA",
+      "name": "lovisdotio/falsprite",
+      "url": "https://github.com/lovisdotio/falsprite",
+      "description": "  Generate animated sprite sheets from a text prompt. Powered by Nano-banana-2, BRIA & OpenRouter on fal.ai, one API key.",
+      "category": "category_10",
+      "purpose": "Generate animated sprite sheets from a text prompt",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Generate animated sprite sheets from a text prompt. Powered by Nano-banana-2, BRIA & OpenRouter on fal.ai, one API key.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/lovisdotio/falsprite",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -25271,6 +25993,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWN_IMQ",
+      "name": "mancap314/swiss-law-audit",
+      "url": "https://github.com/mancap314/swiss-law-audit",
+      "description": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions)",
+      "category": "category_21",
+      "purpose": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mancap314/swiss-law-audit",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOT6Xirg",
       "name": "mandgie/minne",
       "url": "https://github.com/mandgie/minne",
@@ -25328,6 +26069,25 @@
       "evidence_url": "https://github.com/ManimCommunity/manim/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
       "classification_source": "jev:2026-11-15"
+    },
+    {
+      "id": "R_kgDOWNIUTw",
+      "name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "category": "category_10",
+      "purpose": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORQ8P6g",
@@ -27508,6 +28268,25 @@
       }
     },
     {
+      "id": "R_kgDOWM1PLA",
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "category": "category_23",
+      "purpose": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Misakago/langcore-live2d-studio",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSaO8Uw",
       "name": "mishushakov/expo-vibe",
       "url": "https://github.com/mishushakov/expo-vibe",
@@ -29128,6 +29907,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVXLj_g",
+      "name": "nathsou/nx",
+      "url": "https://github.com/nathsou/nx",
+      "description": "Static recompilation of Metroid Dread and ACNH to native macOS",
+      "category": "category_23",
+      "purpose": "Static recompilation of Metroid Dread and ACNH to native macOS",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Static recompilation of Metroid Dread and ACNH to native macOS",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nathsou/nx",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxNzMyMjg0MzY=",
@@ -33075,6 +33873,25 @@
       }
     },
     {
+      "id": "R_kgDOWNBcIA",
+      "name": "OskarGroth/superspace",
+      "url": "https://github.com/OskarGroth/superspace",
+      "description": "The space for superintelligence — an open-source, local-first workspace for Claude Code, Codex, and Antigravity.",
+      "category": "category_02",
+      "purpose": "The space for superintelligence — an open-source, local-first workspace for Claude Code, Codex, and Antigravity",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The space for superintelligence — an open-source, local-first workspace for Claude Code, Codex, and Antigravity.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/OskarGroth/superspace",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORMI4oA",
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
@@ -35297,6 +36114,44 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVXTGog",
+      "name": "posts-design/mcp",
+      "url": "https://github.com/posts-design/mcp",
+      "description": "Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.",
+      "category": "category_10",
+      "purpose": "Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/posts-design/mcp",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWHCKVg",
+      "name": "posts-design/skills",
+      "url": "https://github.com/posts-design/skills",
+      "description": "Free skills for making launch content, for Claude Code, Codex and other agents. No account needed.",
+      "category": "category_03",
+      "purpose": "Free skills for making launch content, for Claude Code, Codex and other agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free skills for making launch content, for Claude Code, Codex and other agents. No account needed.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/posts-design/skills",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORV0Jog",
       "name": "poteto/noodle",
       "url": "https://github.com/poteto/noodle",
@@ -36926,6 +37781,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk5OTIzNzA1Mw==",
+      "name": "RenanGreca/Switch-Screenshots",
+      "url": "https://github.com/RenanGreca/Switch-Screenshots",
+      "description": "Script to organize Nintendo Switch screenshots by game title instead of date.",
+      "category": "category_25",
+      "purpose": "Script to organize Nintendo Switch screenshots by game title instead of date",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Script to organize Nintendo Switch screenshots by game title instead of date.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/RenanGreca/Switch-Screenshots",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVz3BDQ",
       "name": "replit/amuse",
       "url": "https://github.com/replit/amuse",
@@ -37050,6 +37924,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOVMk9fQ",
+      "name": "Revivedx/SavageWindRecomp",
+      "url": "https://github.com/Revivedx/SavageWindRecomp",
+      "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
+      "category": "category_23",
+      "purpose": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Revivedx/SavageWindRecomp",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOROP68g",
@@ -37766,6 +38659,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOV7a68w",
+      "name": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "category": "category_13",
+      "purpose": "Visual Studio Code, rebuilt in Rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Visual Studio Code, rebuilt in Rust",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rokartur/rscode",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORJfSng",
       "name": "romainsimon/paperasse",
       "url": "https://github.com/romainsimon/paperasse",
@@ -37938,6 +38850,25 @@
       }
     },
     {
+      "id": "R_kgDOWSD6gg",
+      "name": "rossark0/rossark-viral-scout",
+      "url": "https://github.com/rossark0/rossark-viral-scout",
+      "description": "Skill for your AI agent: finds TikTok accounts that promote one app and are going viral right now, and files their formats in an Obsidian vault.",
+      "category": "category_03",
+      "purpose": "Skill for your AI agent: finds TikTok accounts that promote one app and are going viral right now, and files their formats in an Obsidian vault",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Skill for your AI agent: finds TikTok accounts that promote one app and are going viral right now, and files their formats in an Obsidian vault.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rossark0/rossark-viral-scout",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk3NjM0MjI0Mg==",
       "name": "rough-stuff/rough",
       "url": "https://github.com/rough-stuff/rough",
@@ -38081,6 +39012,42 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVVnT2w",
+      "name": "rtmandreyev/construct",
+      "url": "https://github.com/rtmandreyev/construct",
+      "description": "Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.",
+      "category": "category_23",
+      "purpose": "Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print",
+      "keywords": [
+        "3d-printing",
+        "3d-visualization",
+        "agent-based-modeling",
+        "agent-skills",
+        "ai-agents",
+        "blender-addon",
+        "cad",
+        "claude-code",
+        "game-assets",
+        "gltf",
+        "godot",
+        "hologram",
+        "llm",
+        "mcp",
+        "netlogo",
+        "procedural-generation"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Construct **Give your agent the thing, not another picture of it.** Construct in Hermes Agent, in 90 seconds.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rtmandreyev/construct/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTZ4KAA",
@@ -38511,6 +39478,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVo6IzA",
+      "name": "rwwo8/OdysseyRecomp",
+      "url": "https://github.com/rwwo8/OdysseyRecomp",
+      "description": "A native PC port of Super Mario Odyssey 1.0.0 by static recompilation. Bring your own game: no game files included.",
+      "category": "category_23",
+      "purpose": "A native PC port of Super Mario Odyssey 1.0.0 by static recompilation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A native PC port of Super Mario Odyssey 1.0.0 by static recompilation. Bring your own game: no game files included.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rwwo8/OdysseyRecomp",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUg5S4A",
       "name": "ryana/jevify",
       "url": "https://github.com/ryana/jevify",
@@ -38712,6 +39698,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWRkx1A",
+      "name": "sahenjp/RustXNG",
+      "url": "https://github.com/sahenjp/RustXNG",
+      "description": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
+      "category": "category_17",
+      "purpose": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# RustXNG 日本語 · 한국어 Fast, self-hosted metasearch and web extraction infrastructure for humans and AI agents, written in Rust.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sahenjp/RustXNG/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWJy3pA",
       "name": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword",
@@ -38883,6 +39890,27 @@
       "evidence_url": "https://github.com/samzydd/Sakaniui",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWLBCZA",
+      "name": "sandbox-technologies/radius",
+      "url": "https://github.com/sandbox-technologies/radius",
+      "description": "The super-app for work.",
+      "category": "category_25",
+      "purpose": "The super-app for work",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "### Radius The super-app for work.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sandbox-technologies/radius/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVhHGTA",
@@ -39541,6 +40569,27 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOPrG-_g",
+      "name": "seezatnap/nano-banana-infinimap",
+      "url": "https://github.com/seezatnap/nano-banana-infinimap",
+      "description": "",
+      "category": "category_10",
+      "purpose": "Auto-classified as Image, Video & Presentations.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Nano Banana Infinimap An experimental AI-powered infinite map generator that creates seamless, neighbor-aware tiles on demand.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/seezatnap/nano-banana-infinimap/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSmXeHg",
@@ -40334,6 +41383,25 @@
       }
     },
     {
+      "id": "R_kgDOWRAHOA",
+      "name": "ShipCite/aeo-skills",
+      "url": "https://github.com/ShipCite/aeo-skills",
+      "description": "/shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it. Free, no API keys.",
+      "category": "category_03",
+      "purpose": "/shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "/shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it. Free, no API keys.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ShipCite/aeo-skills",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSLOzSw",
       "name": "ShivaBhattacharjee/Tokokino",
       "url": "https://github.com/ShivaBhattacharjee/Tokokino",
@@ -40916,6 +41984,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOSMuebA",
+      "name": "smixs/visual-skills",
+      "url": "https://github.com/smixs/visual-skills",
+      "description": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
+      "category": "category_10",
+      "purpose": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/smixs/visual-skills",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQrXKJQ",
@@ -42613,6 +43700,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWJonqg",
+      "name": "SurfacePHP/surface",
+      "url": "https://github.com/SurfacePHP/surface",
+      "description": "Framework-agnostic PHP SDK for desktop and mobile apps. Build native screens, package web apps or combine both.",
+      "category": "category_12",
+      "purpose": "Framework-agnostic PHP SDK for desktop and mobile apps",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Framework-agnostic PHP SDK for desktop and mobile apps. Build native screens, package web apps or combine both.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/SurfacePHP/surface",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVjBEHg",
       "name": "sushilk1991/phonedock",
       "url": "https://github.com/sushilk1991/phonedock",
@@ -42727,6 +43833,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOVlOMeA",
+      "name": "SwitchRECOMP-Dev/SwitchRECOMP",
+      "url": "https://github.com/SwitchRECOMP-Dev/SwitchRECOMP",
+      "description": "Static recompiler for Nintendo Switch games. Translates the game's ARM64 code to C once and compiles it to a native Windows or Linux program, with an OpenGL renderer and an optional Vulkan one. No games, keys or firmware included.",
+      "category": "category_23",
+      "purpose": "Static recompiler for Nintendo Switch games",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Static recompiler for Nintendo Switch games. Translates the game's ARM64 code to C once and compiles it to a native Windows or Linux program, with an OpenGL renderer and an optional Vulkan one. No games, keys or firmware included.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/SwitchRECOMP-Dev/SwitchRECOMP",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSksstg",
@@ -44062,6 +45187,27 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWR2nbA",
+      "name": "thita-ai/take-home-assignments",
+      "url": "https://github.com/thita-ai/take-home-assignments",
+      "description": "Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnable starters",
+      "category": "category_20",
+      "purpose": "Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnable starters",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Take-home assignments from tech companies What candidates report about the take-home assignments of 170 tech companies and startups, with a practice version for each one.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/thita-ai/take-home-assignments/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUernUQ",
@@ -45527,6 +46673,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWRpKrg",
+      "name": "utopyin/effect-gpui",
+      "url": "https://github.com/utopyin/effect-gpui",
+      "description": "A native GPUI Shell renderer for Effect UI and Effect Atom.",
+      "category": "category_12",
+      "purpose": "A native GPUI Shell renderer for Effect UI and Effect Atom",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A native GPUI Shell renderer for Effect UI and Effect Atom.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/utopyin/effect-gpui",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOKehMrA",
@@ -47877,6 +49042,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVbNH9g",
+      "name": "wquguru/shisei",
+      "url": "https://github.com/wquguru/shisei",
+      "description": "💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko",
+      "category": "category_10",
+      "purpose": "💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/wquguru/shisei",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWEgLcw",
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
@@ -48234,6 +49418,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWL-0Ag",
+      "name": "xikhar/playbanana3",
+      "url": "https://github.com/xikhar/playbanana3",
+      "description": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
+      "category": "category_23",
+      "purpose": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xikhar/playbanana3",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUt1Ecw",
       "name": "xikhar/spiderbench",
       "url": "https://github.com/xikhar/spiderbench",
@@ -48256,6 +49459,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWNoJLg",
+      "name": "xikhar/terrabanana",
+      "url": "https://github.com/xikhar/terrabanana",
+      "description": "Paint a layout, let Nano Banana 3 turn it into 3D terrain. Runs entirely in the browser.",
+      "category": "category_23",
+      "purpose": "Paint a layout, let Nano Banana 3 turn it into 3D terrain",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Paint a layout, let Nano Banana 3 turn it into 3D terrain. Runs entirely in the browser.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xikhar/terrabanana",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzODczMjY4OTA=",
@@ -48452,6 +49674,35 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWRFIGA",
+      "name": "yamz8/awesome-astra",
+      "url": "https://github.com/yamz8/awesome-astra",
+      "description": "A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.",
+      "category": "category_23",
+      "purpose": "A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra",
+      "keywords": [
+        "astra",
+        "awesome",
+        "awesome-list",
+        "gpt-6-3",
+        "openai"
+      ],
+      "review_required": true,
+      "evidence_quote": "# Awesome Astra A curated collection of things people build with **GPT-6.3 Astra**.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yamz8/awesome-astra/blob/main/README.md",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_13",
+        "category_23"
+      ]
     },
     {
       "id": "R_kgDOU5QEyQ",
@@ -49518,6 +50769,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOTmLyIA",
+      "name": "zju3dv/INTACT-JEPA",
+      "url": "https://github.com/zju3dv/INTACT-JEPA",
+      "description": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
+      "category": "category_06",
+      "purpose": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/zju3dv/INTACT-JEPA",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVNcOxA",

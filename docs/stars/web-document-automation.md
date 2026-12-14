@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**32 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [0xMassi/webclaw](https://github.com/0xMassi/webclaw): Fast, local-first web content extraction for LLMs.
 - [Ademking/MD-This-Page](https://github.com/Ademking/MD-This-Page): Convert any web page to clean, readable Markdown with just one click.
+- [afizs/docnano](https://github.com/afizs/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
 - [apify/agent-skills](https://github.com/apify/agent-skills): Collection of Apify agent skills.
 - [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR): Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
@@ -30,6 +31,7 @@
 - [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
+- [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG): Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn): Beautiful pdf components, built on Takumi and Forme.

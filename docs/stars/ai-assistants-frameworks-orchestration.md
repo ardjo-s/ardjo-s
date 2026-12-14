@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**115 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -49,8 +49,10 @@
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob): An easier way to use AI on your own computer.
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything): RSI-Anything: Unlocking Recursive Self-Improvement with World Models.
 - [google-research/harness2](https://github.com/google-research/harness2): Starred repository.
+- [google/ax](https://github.com/google/ax): Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext): a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task.
 - [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm): AutoSwarm: Unify All Your Agents.
+- [iii-hq/iii](https://github.com/iii-hq/iii): Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [jasonkneen/openclicky](https://github.com/jasonkneen/openclicky): openclicky -- the open source version of clicky.
 - [JessWeng18/out-of-context](https://github.com/JessWeng18/out-of-context): A short escape game that teaches you about LangChain's Deep Agents Harness.
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf): Before I go to bed, I tell my agents: good night, have fun.
@@ -84,6 +86,7 @@
 - [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): The all-in-one AI agent.
 - [oritera/Cairn](https://github.com/oritera/Cairn): Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
 - [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus): Own your AI.
+- [OskarGroth/superspace](https://github.com/OskarGroth/superspace): The space for superintelligence — an open-source, local-first workspace for Claude Code, Codex, and Antigravity.
 - [osolmaz/switch](https://github.com/osolmaz/switch): A framework for building decision-model harnesses for any kind of task.
 - [outsourc-e/clawsuite](https://github.com/outsourc-e/clawsuite): All-in-one command center for OpenClaw agents.
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip): The open-source app everyone uses to manage agents at work.

@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**65 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [kaolti/phantomat](https://github.com/kaolti/phantomat): Phantomat: a zoomable, infinite-canvas window manager for Hyprland.
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.
@@ -51,9 +52,11 @@
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
 - [ram-company/pool-cli](https://github.com/ram-company/pool-cli): Search your Mac's photos from the terminal, for you and your agents.
+- [RenanGreca/Switch-Screenshots](https://github.com/RenanGreca/Switch-Screenshots): Script to organize Nintendo Switch screenshots by game title instead of date.
 - [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): A native Mac app for making space and earning your tea.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk): An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
+- [sandbox-technologies/radius](https://github.com/sandbox-technologies/radius): The super-app for work.
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
 - [schollz/croc](https://github.com/schollz/croc): Easily and securely send things from one computer to another :crocodile: :package:.
 - [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd): Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI.

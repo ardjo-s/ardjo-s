@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@
 - [farhansrambiyan/openhoy](https://github.com/farhansrambiyan/openhoy): A menu bar messenger for macOS, powered by your own iMessage.
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog): Open-source, local-first AI notepad for private meetings.
 - [fayazara/Lotion](https://github.com/fayazara/Lotion): A local notes app.
+- [fernikolic/read](https://github.com/fernikolic/read): A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email.
 - [frappe/wiki](https://github.com/frappe/wiki): Free and Open Source Wiki built on top of Frappe.
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt): Private AI meeting notes that stay on your computer.
 - [FuJacob/cotabby](https://github.com/FuJacob/cotabby): Cotabby is local AI autocomplete for your entire Mac.
