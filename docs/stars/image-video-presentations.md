@@ -103,7 +103,7 @@
 - [op7418/Youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill): Starred repository.
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut): The open-source CapCut alternative.
 - [openfilm/openfilm](https://github.com/openfilm/openfilm): The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
-- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): World's first open-source, agentic video production system.
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): Create and edit videos with AI agents.
 - [opennookorg/screenshot-studio](https://github.com/opennookorg/screenshot-studio): A free, browser-based editor for creating stunning screenshots and visuals.
 - [openstory-so/openstory](https://github.com/openstory-so/openstory): Open-source AI-powered video sequence platform built with TanStack Start.
 - [Orva-Studio/beacon](https://github.com/Orva-Studio/beacon): Beacon by Orva: a macOS screen-recording editor with MCP server for AI agents.
