@@ -42,7 +42,7 @@
 - [kaolti/phantomat](https://github.com/kaolti/phantomat): Phantomat: a zoomable, infinite-canvas window manager for Hyprland.
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): The fastest browser remote desktop over Tailscale &amp; LAN.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.

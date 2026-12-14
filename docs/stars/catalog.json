@@ -24502,7 +24502,7 @@
       "id": "R_kgDOWEDUzw",
       "name": "LewisOrton/tailremote",
       "url": "https://github.com/LewisOrton/tailremote",
-      "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+      "description": "The fastest browser remote desktop over Tailscale & LAN",
       "category": "category_25",
       "purpose": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale",
       "keywords": [],
@@ -24515,7 +24515,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale."
+        },
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "R_kgDOSJyVYw",
