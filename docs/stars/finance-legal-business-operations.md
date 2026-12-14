@@ -25,7 +25,7 @@
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
 - [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit): Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions).
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
-- [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source document signature platform.
+- [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc): Open-source document signature platform.
 - [open-legal-products/mike](https://github.com/open-legal-products/mike): Open Source Legal AI Platform.
 - [paulklayvc/skills](https://github.com/paulklayvc/skills): Agent skills from a VC.
 - [polarsource/polar](https://github.com/polarsource/polar): Polar — A billing platform for the intelligence era.

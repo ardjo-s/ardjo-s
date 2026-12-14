@@ -31680,8 +31680,8 @@
     },
     {
       "id": "R_kgDOVGem1A",
-      "name": "NYLLON-SOFTWARE/ember",
-      "url": "https://github.com/NYLLON-SOFTWARE/ember",
+      "name": "nyllon-software/ember",
+      "url": "https://github.com/nyllon-software/ember",
       "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.",
       "category": "category_19",
       "purpose": "Déployer un chat d’équipe auto-hébergé sur Cloudflare.",
@@ -31699,13 +31699,13 @@
           "name": "NYLLON-SOFTWARE/ember-cloudflare",
           "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare"
         },
-        "date": "2026-12-08"
+        "date": "2026-12-14"
       }
     },
     {
       "id": "R_kgDORw9u5A",
-      "name": "NYLLON-SOFTWARE/SignuDoc",
-      "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+      "name": "nyllon-software/SignuDoc",
+      "url": "https://github.com/nyllon-software/SignuDoc",
       "description": "Open-source document signature platform. Not affiliated with DocuSign. ",
       "category": "category_21",
       "purpose": "Open-source document signature platform",
@@ -31719,7 +31719,14 @@
       "evidence_read_at": "2026-11-16",
       "classification_source": "jev:2026-11-16",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "NYLLON-SOFTWARE/SignuDoc",
+          "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
+        },
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "R_kgDOTfkhbw",
