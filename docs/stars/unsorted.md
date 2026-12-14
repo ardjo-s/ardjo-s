@@ -2,7 +2,7 @@
 
 > Public stars not yet classified in catalog.json.
 
-**22 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**25 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,12 +10,14 @@
 
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent) · review needed: GUI agent using WebMCP polyfill.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) · review needed: Autonomous Hacking Agent for Red Team.
+- [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic) · review needed: Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
 - [DavidSunok/CLEAR-LeWM](https://github.com/DavidSunok/CLEAR-LeWM) · review needed: An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) · review needed: Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame.
 - [fernikolic/read](https://github.com/fernikolic/read) · review needed: A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email.
 - [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.
 - [google/ax](https://github.com/google/ax) · review needed: Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot) · review needed: ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
+- [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d) · review needed: Starred repository.
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring) · review needed: Great designers don't respond to generic outreach.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) · review needed: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
 - [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots) · review needed: Convert Nintendo Switch screenshots with friendly.
@@ -27,6 +29,7 @@
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) · review needed: Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
 - [rokartur/rscode](https://github.com/rokartur/rscode) · review needed: Visual Studio Code, rebuilt in Rust.
 - [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp) · review needed: A native PC port of Super Mario Odyssey 1.0.0 by static recompilation.
+- [SurfacePHP/surface](https://github.com/SurfacePHP/surface) · review needed: Framework-agnostic PHP SDK for desktop and mobile apps.
 - [SwitchRECOMP-Dev/SwitchRECOMP](https://github.com/SwitchRECOMP-Dev/SwitchRECOMP) · review needed: Static recompiler for Nintendo Switch games.
 - [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) · review needed: Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnable starters.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA) · review needed: INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
