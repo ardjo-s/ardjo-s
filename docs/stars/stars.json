@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2058,
+  "repository_count": 2059,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":105},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":112},
@@ -13,7 +13,7 @@
     {"id":"category_08","name":"AI Evaluation & Observability","slug":"ai-evaluation-observability","count":53},
     {"id":"category_26","name":"AI Engineering & Learning","slug":"ai-engineering-learning","count":35},
     {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":47},
-    {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":138},
+    {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":139},
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":200},
     {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":154},
     {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":99},
@@ -1385,6 +1385,7 @@
     {"id":"R_kgDOO_yqIA","name":"OpenCut-app/OpenCut","url":"https://github.com/OpenCut-app/OpenCut","description":"The open-source CapCut alternative","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Éditeur vidéo ouvert en réécriture avec architecture à plugins et noyau Rust.","keywords":["vidéo","editor","oss","videoeditor"]},
     {"id":"R_kgDOOpEY6A","name":"opendataloader-project/opendataloader-pdf","url":"https://github.com/opendataloader-project/opendataloader-pdf","description":"PDF Parser for AI-ready data. Open-source.","category":"Web & Document Automation","category_id":"category_17","archived":false,"fork":false,"purpose":"Extraction PDF structurée et automatisation de l’accessibilité et du balisage.","keywords":["conversion","PDF","Markdown","retrouver des informations","automatiser","données","json","markdown","pdf","ai","document-parsing","html","pdf-converter","tables"]},
     {"id":"R_kgDOQaVjxQ","name":"OpenDCAI/OpenWorldLib","url":"https://github.com/OpenDCAI/OpenWorldLib","description":"Unified Codebase for Advanced World Models.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Unified Codebase for Advanced World Models","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOU7Ja-g","name":"openfilm/openfilm","url":"https://github.com/openfilm/openfilm","description":"The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Transformer un agent codeur en agent vidéo avec éditeur HTML.","keywords":["ai-video","claude-code","codex","coding-agents","html","motion-graphics","video-agent","video-editor"]},
     {"id":"R_kgDOSpqjmQ","name":"opengeos/GeoLibre","url":"https://github.com/opengeos/GeoLibre","description":"A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Plateforme SIG pour visualiser et analyser des données géospatiales dans plusieurs environnements.","keywords":["notes","navigateur","données","analyse","local","hébergement","science","data-science","geospatial","maplibre","maplibre-gl-js","tauri-app","duckdb","geolibre","gis"]},
     {"id":"R_kgDOVJGvlQ","name":"opengeos/terrio","url":"https://github.com/opengeos/terrio","description":"Pure-Rust geospatial raster and vector data I/O","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Bibliothèque Rust d’entrée-sortie, conversion et reprojection de données géospatiales.","keywords":["conversion","données","geospatial","gis","rust","rust-lang"]},
     {"id":"R_kgDOLfkiww","name":"OpenHands/OpenHands","url":"https://github.com/OpenHands/OpenHands","description":"🙌 OpenHands: AI-Driven Development","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Piloter des agents de codage et automatisations depuis un centre développeur auto-hébergé.","keywords":["coder","agents","pilotage","automatiser","modèles IA","agent","artificial-intelligence","llm","chatgpt","claude-ai","cli","developer-tools","gpt"]},
