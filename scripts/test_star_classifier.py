@@ -744,9 +744,36 @@ class StarJevGateTest(unittest.TestCase):
         self.assertIn('Published with low confidence (needs review): 0', body)
 
     def test_jev_agreement_accepts_matching_top1(self):
-        first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+        # Keep the protocol case independent of the catalog being reclassified.
+        # The README makes round 2 prefer a different category from round 1.
+        labels = (
+            ('notes', 'Knowledge & Productivity',
+             'public notes bookmarks calendar search documents personal knowledge',
+             'starred documentation notes archive folders lookup index search faq resources'),
+            ('tools', 'Developer Tools & Languages',
+             'toolchain compiler build package release testing automation pipeline python',
+             'hello world guide introduction sample starter tutorial lesson quickstart'),
         )
+        self.held = {
+            'categories': [
+                {'id': cid, 'name': name, 'slug': name.lower().replace(' ', '-'),
+                 'description': description, 'definition': description}
+                for cid, name, description, _ in labels
+            ],
+            'repositories': [
+                {'id': f'fixture-{cid}', 'name': f'fixture/{cid}', 'category': cid,
+                 'description': document, 'purpose': document}
+                for cid, _, _, document in labels
+            ],
+        }
+        index = classify.CatalogIndex(self.held)
+        first = classify.classify_repo(
+            index, 'owner/generic', classify.metadata_features(GENERIC_FEATURES),
+        )
+        enriched = classify.classify_repo(index, 'owner/generic', GENERIC_FEATURES)
+        self.assertEqual(first['category'], 'notes')
+        self.assertEqual(enriched['category'], 'tools')
+        self.assertTrue(first['review_required'])
         calls = []
 
         def fake(payload, api_key, **kwargs):
@@ -756,7 +783,9 @@ class StarJevGateTest(unittest.TestCase):
         decisions, records = self._classify(jev_request=fake)
         self.assertEqual(len(calls), 2)
         self.assertEqual(set(calls[0]['questions']), {'category'})
-        self.assertEqual(len(calls[0]['questions']['category']['criteria']), 26)
+        self.assertEqual(set(calls[0]['questions']['category']['criteria']), {
+            category['name'] for category in self.held['categories']
+        })
         self.assertEqual(set(calls[1]['questions']), {'confident'})
         self.assertEqual(calls[1]['state']['chosen_category'], first['category_name'])
         decision = decisions[0]
