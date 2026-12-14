@@ -15527,7 +15527,7 @@
       "id": "R_kgDOTDo3lw",
       "name": "gamedev-skills/awesome-gamedev-agent-skills",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-      "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
+      "description": "Make a game with AI from a single prompt. Game Loop helps your coding agent choose an engine, build, playtest and improve your game. Explore 82 game development skills for 12 engines, with a router for Codex, Claude Code, Cursor and more.",
       "category": "category_23",
       "purpose": "Outiller les agents pour développer des jeux dans différents moteurs.",
       "keywords": [
@@ -15554,7 +15554,7 @@
         "previous": {
           "description": "77 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-14"
       }
     },
     {
