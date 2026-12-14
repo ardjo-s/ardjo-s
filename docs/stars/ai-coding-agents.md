@@ -21,7 +21,7 @@
 - [cline/cline](https://github.com/cline/cline): Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 - [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex): The one and only agent harness for complex codebases.
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent): OmO: Just type "mass ulw" keyword with your prompt.
-- [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): The free coding agent.
+- [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant.
 - [coleam00/Archon](https://github.com/coleam00/Archon): The first open-source harness builder for AI coding.
 - [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public): Collaborator is a place to create with agents.
 - [convex/chef](https://github.com/convex/chef): The only AI app builder that knows backend.
