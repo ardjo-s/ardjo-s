@@ -30,7 +30,7 @@
 - [heyderekj/slinky](https://github.com/heyderekj/slinky): Slinky keeps secrets out of files.
 - [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app): Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc.
 - [Infisical/agent-vault](https://github.com/Infisical/agent-vault): A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
-- [JamesANZ/JevPromptShield](https://github.com/JamesANZ/JevPromptShield): Learn solidity with examples.
+- [JamesANZ/learn-solidity-with-examples](https://github.com/JamesANZ/learn-solidity-with-examples): Learn solidity with examples.
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist): 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026.
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive): Protect your SSH keys with your Mac's Secure Enclave.
 - [megadose/holehe](https://github.com/megadose/holehe): holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
