@@ -4540,6 +4540,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOQl5NmQ",
+      "name": "ArtificialAnalysis/Stirrup",
+      "url": "https://github.com/ArtificialAnalysis/Stirrup",
+      "description": "The lightweight framework for building agents",
+      "category": "category_02",
+      "purpose": "The lightweight framework for building agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The lightweight framework for building agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ArtificialAnalysis/Stirrup",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWEqfrg",
       "name": "ArtificialAnalysis/Tokedex",
       "url": "https://github.com/ArtificialAnalysis/Tokedex",

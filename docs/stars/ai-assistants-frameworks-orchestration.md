@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**115 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**116 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [andrewyng/openworker](https://github.com/andrewyng/openworker): Starred repository.
 - [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent): Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.
 - [aronprins/paperclip-desktop](https://github.com/aronprins/paperclip-desktop): Paperclip Desktop is an unofficial Electron wrapper around Paperclip.
+- [ArtificialAnalysis/Stirrup](https://github.com/ArtificialAnalysis/Stirrup): The lightweight framework for building agents.
 - [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io): 💬 Typebot is a powerful chatbot builder that you can self-host.
 - [BasedHardware/omi](https://github.com/BasedHardware/omi): AI that sees your screen, listens to your conversations and tells you what to do.
 - [botseverywhere-ai/BotsEverywhere](https://github.com/botseverywhere-ai/BotsEverywhere): The open source team management tool for bots.
