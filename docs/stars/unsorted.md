@@ -26,7 +26,7 @@
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring) · review needed: Great designers don't respond to generic outreach.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) · review needed: 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
 - [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots) · review needed: Convert Nintendo Switch screenshots with friendly.
-- [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit) · review needed: Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 558 Lean 4 proofs, DE/FR/IT contradictions).
+- [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit) · review needed: Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 562 Lean 4 proofs, DE/FR/IT contradictions).
 - [nathsou/nx](https://github.com/nathsou/nx) · review needed: Static recompilation of Metroid Dread and ACNH to native macOS.
 - [posts-design/mcp](https://github.com/posts-design/mcp) · review needed: Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
 - [posts-design/skills](https://github.com/posts-design/skills) · review needed: Free skills for making launch content, for Claude Code, Codex and other agents.
