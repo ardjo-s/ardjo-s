@@ -21,7 +21,7 @@ Unknown stars enter **Unsorted / to classify**. An empty inventory fails without
 
 `--check` verifies the generated pages against the committed `stars.json` membership and catalog. It detects duplicate entries, inconsistent counts, stale generated files, and broken category links. It does not fetch current GitHub membership. Run the live refresh before claiming the export is current.
 
-The sync workflow requests a run every ten minutes. GitHub can delay schedules. Both star workflows use Celesto Micro. An unchanged export produces no commit. The sync concurrency group serializes writes from sync runs on `main`.
+The sync workflow requests a run every ten minutes. GitHub can delay schedules. Both star workflows use Celesto Micro. An unchanged export produces no commit. The sync concurrency group serializes writes from sync runs on `main`. If another workflow moves `main` during the export, the job rebases and retries the push.
 
 Use `--offline` only to preview the full catalog without GitHub access. It includes historical records and stored catalog metadata, so its output is not a current public-star inventory.
 
