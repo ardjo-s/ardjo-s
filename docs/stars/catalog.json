@@ -25317,6 +25317,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWQJJPw",
+      "name": "lovisdotio/living-trees",
+      "url": "https://github.com/lovisdotio/living-trees",
+      "description": "Interactive WebGL study of wind, branch bending and leaf contact across four tree species.",
+      "category": "category_23",
+      "purpose": "Interactive WebGL study of wind, branch bending and leaf contact across four tree species",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Interactive WebGL study of wind, branch bending and leaf contact across four tree species.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/lovisdotio/living-trees",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVbTWXw",
       "name": "lovisdotio/video-to-game",
       "url": "https://github.com/lovisdotio/video-to-game",
