@@ -21088,7 +21088,7 @@
       "id": "R_kgDOV5iU9g",
       "name": "jakubkrehel/outtrue",
       "url": "https://github.com/jakubkrehel/outtrue",
-      "description": "A set of Oxlint rules that keep your design system clean and agent-ready.",
+      "description": "A set of lint rules that ensure your agents build great interfaces.",
       "category": "category_14",
       "purpose": "A set of Oxlint rules that keep your design system clean and agent-ready",
       "keywords": [],
@@ -21101,7 +21101,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A set of Oxlint rules that keep your design system clean and agent-ready."
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDOVoeCKw",
