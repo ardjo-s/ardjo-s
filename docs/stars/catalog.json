@@ -2551,6 +2551,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxNDQwNzE0MjU=",
+      "name": "Alexays/Waybar",
+      "url": "https://github.com/Alexays/Waybar",
+      "description": "Highly customizable Wayland bar for Sway and Wlroots based compositors. :v: :tada:",
+      "category": "category_25",
+      "purpose": "Highly customizable Wayland bar for Sway and Wlroots based compositors",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Highly customizable Wayland bar for Sway and Wlroots based compositors. :v: :tada:",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Alexays/Waybar",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVGhMOg",
       "name": "alexburlis/glassyui",
       "url": "https://github.com/alexburlis/glassyui",
@@ -16330,6 +16349,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOL5s3zQ",
+      "name": "GeorgeKiritsis/Dotfiles",
+      "url": "https://github.com/GeorgeKiritsis/Dotfiles",
+      "description": "Personal development environment configuration settings for software development in MacOs.",
+      "category": "category_13",
+      "purpose": "Personal development environment configuration settings for software development in MacOs",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Personal development environment configuration settings for software development in MacOs.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/GeorgeKiritsis/Dotfiles",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPYl4Jg",
       "name": "gepa-ai/gepa",
       "url": "https://github.com/gepa-ai/gepa",
@@ -22056,6 +22094,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOSGPyiQ",
+      "name": "josejuanqm/docky",
+      "url": "https://github.com/josejuanqm/docky",
+      "description": "Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quieter, smarter, and native-feeling, with a configurable layout, widgets, a fullscreen Launchpad, a live window switcher, custom icons, and scripted actions.",
+      "category": "category_25",
+      "purpose": "Docky is a Dock replacement for macOS that elegantly replaces the system one",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quieter, smarter, and native-feeling, with a configurable layout, widgets, a fullscreen Launchpad, a live window switcher, custom icons, and scripted actions.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/josejuanqm/docky",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWQqnSA",
