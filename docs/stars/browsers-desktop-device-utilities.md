@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [847850277/postman-gpui](https://github.com/847850277/postman-gpui): postman-gpui.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
+- [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
 - [asadm/mechpad](https://github.com/asadm/mechpad): Simulate mechanical keyboard sounds through your MacBook's Force Touch trackpad (no speakers).
@@ -38,6 +39,7 @@
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.
+- [josejuanqm/docky](https://github.com/josejuanqm/docky): Docky is a Dock replacement for macOS that elegantly replaces the system one.
 - [justrach/nanolight](https://github.com/justrach/nanolight): A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X.
 - [kaolti/phantomat](https://github.com/kaolti/phantomat): Phantomat: a zoomable, infinite-canvas window manager for Hyprland.
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
