@@ -27,7 +27,7 @@
 - [google/anneal](https://github.com/google/anneal): Formal verification for Rust programs in Lean 4.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines): Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
 - [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet): Typecheck your skills.
-- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of lint rules that ensure your agents build great interfaces.
+- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of lint rules that ensure your agents build better interfaces.
 - [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) · fork: Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
 - [leostera/lintbook](https://github.com/leostera/lintbook): :book: a fast, reproducible, flexible multi-language linter for the ai age.
 - [mattzcarey/everystate](https://github.com/mattzcarey/everystate): lightning fast, formal verification engine.
