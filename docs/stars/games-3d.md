@@ -62,7 +62,6 @@
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game development agent skills for Claude Code, Codex, Cursor and more.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
-- [GaussianDiT/GaussianDiT](https://github.com/GaussianDiT/GaussianDiT): Starred repository.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
 - [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes): Agent skill and toolkit for reconstructing Gaussian splats as editable Blender Geometry Nodes meshes and Shader Node materials.
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies): 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
@@ -75,6 +74,7 @@
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
+- [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Starred repository.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
