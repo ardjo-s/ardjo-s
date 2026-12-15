@@ -22058,6 +22058,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWQqnSA",
+      "name": "joshkim456/visi",
+      "url": "https://github.com/joshkim456/visi",
+      "description": "A face for your agent. A React component with real-time expressions and gestures.",
+      "category": "category_11",
+      "purpose": "A face for your agent",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A face for your agent. A React component with real-time expressions and gestures.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/joshkim456/visi",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORAMZPg",
       "name": "joshpuckett/dialkit",
       "url": "https://github.com/joshpuckett/dialkit",
