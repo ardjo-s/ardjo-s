@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**156 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**157 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -145,6 +145,7 @@
 - [thenextnewthing/design-guide-youtube-shorts](https://github.com/thenextnewthing/design-guide-youtube-shorts): Codex skill for designing high-performing YouTube Shorts thumbnails for The Next New Thing.
 - [TheOrcDev/orcanva](https://github.com/TheOrcDev/orcanva): Orcanva is a free, open-source Canva alternative for YouTube thumbnails and social images.
 - [TheOrcDev/videorc](https://github.com/TheOrcDev/videorc): Open-source multistream studio and screen recorder for Mac: go live on 6+ platforms free, record in 4K, publish with AI.
+- [timsoret/deckard-ffmpeg](https://github.com/timsoret/deckard-ffmpeg): Performance-optimized, strictly LGPL-2.1+ fork of FFmpeg built for instant cold open, fast 4K AV1 scrubbing, and 8K ProRes playback.
 - [UfukNode/Noustiny](https://github.com/UfukNode/Noustiny): An agent native video creation pipeline that runs on top of Hermes Agent.
 - [upscayl/upscayl](https://github.com/upscayl/upscayl): 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
 - [vecyang1/colab-plugin-minimax-h3-studio](https://github.com/vecyang1/colab-plugin-minimax-h3-studio): Colab Playground plugin (api = 1): MiniMax H3 30s seamless &amp; multi-shot batch video studio (:8189), ComfyUI (:8188), and cloud GPU 2K/4K upscaling (FlashVSR v1.1 / SeedVR2).
