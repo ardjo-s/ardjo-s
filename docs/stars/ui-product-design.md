@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**201 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**202 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -100,6 +100,7 @@
 - [jamesrochabrun/Easel](https://github.com/jamesrochabrun/Easel): Easel is a Codex and Claude macOS workspace for AI-assisted product design and frontend iteration.
 - [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation): A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
 - [joe-bell/cva](https://github.com/joe-bell/cva): Class Variance Authority.
+- [joshkim456/visi](https://github.com/joshkim456/visi): A face for your agent.
 - [joshpuckett/dialkit](https://github.com/joshpuckett/dialkit): A library to help you dial in interface parameters of any kind.
 - [juliangarnier/anime](https://github.com/juliangarnier/anime): JavaScript animation engine.
 - [justinwetch/HIGAgentSkills](https://github.com/justinwetch/HIGAgentSkills): Apple Human Interface Guidelines for Agents.
