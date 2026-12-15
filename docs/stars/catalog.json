@@ -19352,6 +19352,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxOTU0Mjc2OA==",
+      "name": "holoviz/holoviews",
+      "url": "https://github.com/holoviz/holoviews",
+      "description": "With Holoviews, your data visualizes itself.",
+      "category": "category_16",
+      "purpose": "With Holoviews, your data visualizes itself",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "With Holoviews, your data visualizes itself.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/holoviz/holoviews",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOREnDwA",
       "name": "homeassistant-ai/skills",
       "url": "https://github.com/homeassistant-ai/skills",
