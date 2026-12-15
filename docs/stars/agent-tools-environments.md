@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**93 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -95,6 +95,7 @@
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser): Browser automation CLI for AI agents.
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop): Computer use CLI for AI agents.
 - [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge): Run T3 Code agents on cloud VMs.
+- [wangrongding/SuperHive](https://github.com/wangrongding/SuperHive): An open-source shared workspace for humans and AI coding agents.
 - [webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp): 🤖 WebMCP.
 - [withoneai/cli](https://github.com/withoneai/cli): Every app, from the terminal.
 - [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP): This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities.
