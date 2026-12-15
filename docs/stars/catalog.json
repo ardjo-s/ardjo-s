@@ -26040,7 +26040,7 @@
       "id": "R_kgDOWN_IMQ",
       "name": "mancap314/swiss-law-audit",
       "url": "https://github.com/mancap314/swiss-law-audit",
-      "description": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions)",
+      "description": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 572 Lean 4 proofs, DE/FR/IT contradictions)",
       "category": "category_21",
       "purpose": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions)",
       "keywords": [],
@@ -26053,7 +26053,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 568 Lean 4 proofs, DE/FR/IT contradictions)"
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDOT6Xirg",
