@@ -1,4 +1,5 @@
 """Native list synchronization preserves stars, private items and unrelated lists."""
+from datetime import datetime, timedelta, timezone
 import importlib.util
 import os
 import subprocess
@@ -53,6 +54,52 @@ class NativeListsTest(unittest.TestCase):
             with patch.object(native, 'graphql') as api, self.assertRaises(ValueError):
                 native.reconcile(self.catalog, live, [self.managed], apply=True)
             api.assert_not_called()
+
+    def test_timestamped_pages_exclude_private_stars(self):
+        response = subprocess.CompletedProcess(['gh'], 0, stdout=(
+            '[[{"starred_at":"2026-12-15T10:00:00Z","repo":{"private":false,"node_id":"live"}}],'
+            '[{"repo":{"private":true,"node_id":"private"}}]]'))
+        with patch.object(native.subprocess, 'run', return_value=response) as run:
+            self.assertEqual(native.live_public_stars(), {'live': datetime(2026, 12, 15, 10, tzinfo=timezone.utc)})
+            self.assertIn('Accept: application/vnd.github.star+json', run.call_args.args[0])
+
+    def test_only_recent_unknown_stars_can_wait_for_next_export(self):
+        now = datetime.now(timezone.utc)
+        recent = {'live': now, 'new': now - timedelta(minutes=5)}
+        with patch.object(native, 'inventory', return_value=[]), patch.object(native, 'graphql') as api, \
+                patch.object(native, 'live_public_stars') as read:
+            read.return_value = recent
+            self.assertEqual(native.synchronize(self.catalog, True, defer_recent=True), 0)
+            with self.assertRaises(ValueError):
+                native.synchronize(self.catalog, True)
+            for stars in ({}, {**recent, 'old': now - timedelta(minutes=46)}):
+                read.return_value = stars
+                with self.assertRaises(ValueError):
+                    native.synchronize(self.catalog, True, defer_recent=True)
+            api.assert_not_called()
+
+    def test_retry_recomputes_after_removal_and_fails_on_repeated_drift(self):
+        now = datetime.now(timezone.utc)
+        before, after = {'live': now, 'removed': now}, {'live': now}
+        for final in (after, before):
+            with patch.object(native, 'live_public_stars', side_effect=[before, after, after, final]), \
+                    patch.object(native, 'inventory', side_effect=[[1], [2], [3], [4]]), \
+                    patch.object(native, 'reconcile', return_value={'list_edits': 0, 'membership_updates': 0}) as sync:
+                if final == after:
+                    self.assertEqual(native.synchronize(self.catalog, True), 0)
+                    sync.assert_called_with(self.catalog, {'live'}, [4])
+                else:
+                    with self.assertRaisesRegex(ValueError, 'both'):
+                        native.synchronize(self.catalog, True)
+                self.assertEqual(sync.call_args_list[1].args, (self.catalog, {'live'}, [3], True, False))
+
+    def test_new_star_during_apply_defers_before_second_write(self):
+        now = datetime.now(timezone.utc)
+        changed = {'live': now, 'new': now}
+        with patch.object(native, 'live_public_stars', side_effect=[{'live': now}, changed, changed]), \
+                patch.object(native, 'inventory', return_value=[]), patch.object(native, 'reconcile', return_value={}) as sync:
+            self.assertEqual(native.synchronize(self.catalog, True, defer_recent=True), 0)
+            sync.assert_called_once()
 
     def test_legacy_adoption_is_explicit_and_never_adopts_private_lists(self):
         category = {**self.category, 'id': 'category_02', 'slug': 'ai-assistants-frameworks-orchestration'}

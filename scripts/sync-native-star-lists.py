@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reconcile public native GitHub lists with the reviewed catalog via gh."""
 import argparse
+from datetime import datetime, timedelta, timezone
 import importlib.util
 import json
 import os
@@ -83,10 +84,12 @@ def inventory(account, *, exclude_items_for=()):
 
 def live_public_stars():
     result = subprocess.run(
-        ['gh', 'api', '--paginate', '--slurp', 'user/starred?per_page=100'],
+        ['gh', 'api', '--paginate', '--slurp', '-H', 'Accept: application/vnd.github.star+json',
+         'user/starred?per_page=100'],
         text=True, capture_output=True, check=True,
     )
-    return {repo['node_id'] for page in json.loads(result.stdout) for repo in page if not repo['private']}
+    return {star['repo']['node_id']: datetime.fromisoformat(star['starred_at'].replace('Z', '+00:00'))
+            for page in json.loads(result.stdout) for star in page if not star['repo']['private']}
 
 
 def assignments(catalog, live):
@@ -183,6 +186,8 @@ def main():
     parser.add_argument('--catalog', type=Path, default=Path('docs/stars/catalog.json'))
     parser.add_argument('--apply', action='store_true', help='Apply differences; default only checks')
     parser.add_argument('--adopt-legacy', action='store_true', help='Rename the pre-migration lists, preserving their IDs')
+    parser.add_argument('--defer-recent', action='store_true',
+                        help='Allow the next export cycle to classify stars younger than 45 minutes')
     args = parser.parse_args()
     catalog = json.loads(args.catalog.read_text())
     spec = importlib.util.spec_from_file_location('stars', Path(__file__).with_name('sync-github-stars.py'))
@@ -193,17 +198,39 @@ def main():
         writer = graphql('query{viewer{login}}', token=os.environ['GH_LISTS_TOKEN'])['viewer']['login']
         if writer.casefold() != catalog['account'].casefold():
             raise ValueError('GH_LISTS_TOKEN must belong to the catalog owner')
-    lists = inventory(catalog['account'])
-    live = live_public_stars()
-    result = reconcile(catalog, live, lists, args.apply, args.adopt_legacy)
-    print(json.dumps(result, sort_keys=True), flush=True)
-    if args.apply:
-        after = inventory(catalog['account'])
-        if live_public_stars() != live:
-            raise ValueError('Stars changed during synchronization; run again to verify the new inventory')
-        result = reconcile(catalog, live, after)
+    if args.defer_recent and not args.apply:
+        parser.error('--defer-recent requires --apply')
+    return synchronize(catalog, args.apply, args.adopt_legacy, args.defer_recent)
+
+
+def synchronize(catalog, apply, adopt_legacy=False, defer_recent=False):
+    known = {repo['id'] for repo in catalog['repositories']}
+    for attempt in range(2):
+        lists = inventory(catalog['account'])
+        stars = live_public_stars()
+        live = set(stars)
+        missing = live - known
+        now = datetime.now(timezone.utc)
+        if apply and defer_recent and missing and all(
+                now - timedelta(minutes=45) < stars[key] <= now for key in missing):
+            print(f'::warning::{len(missing)} recent public stars await classification. '
+                  'Native list sync deferred to the next export cycle.', flush=True)
+            return 0
+        result = reconcile(catalog, live, lists, apply, adopt_legacy)
         print(json.dumps(result, sort_keys=True), flush=True)
-    return int(bool(result['list_edits'] or result['membership_updates']))
+        if apply:
+            after = inventory(catalog['account'])
+            verified = set(live_public_stars())
+            if not verified:
+                raise ValueError('Empty public star inventory during verification')
+            if verified != live:
+                if attempt:
+                    raise ValueError('Stars changed during both synchronization attempts')
+                print('Stars changed during synchronization. Recalculating from fresh inventories.', flush=True)
+                continue
+            result = reconcile(catalog, live, after)
+            print(json.dumps(result, sort_keys=True), flush=True)
+        return int(bool(result['list_edits'] or result['membership_updates']))
 
 
 if __name__ == '__main__':
