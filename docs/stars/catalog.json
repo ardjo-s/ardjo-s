@@ -28235,7 +28235,7 @@
       "id": "R_kgDOR9KbuA",
       "name": "milind-soni/tiptour-macos",
       "url": "https://github.com/milind-soni/tiptour-macos",
-      "description": "An open-source alternative to Skydive for macOS. Control your Mac with your voice. For an open-source alternative to Grok Bot, visit https://mausbot.com.",
+      "description": "An open-source alternative to Skydive for macOS. Control your Mac with your voice. Download for Mac: https://github.com/milind-soni/tiptour-releases/releases/latest/download/TipTour.dmg · For an open-source alternative to Grok Bot, visit https://mausbot.com.",
       "category": "category_04",
       "purpose": "Commander des actions macOS par texte ou conversation sur le contenu de l’écran.",
       "keywords": [
