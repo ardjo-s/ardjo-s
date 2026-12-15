@@ -16964,7 +16964,7 @@
       "id": "R_kgDOVDx1rw",
       "name": "goat-si/goat",
       "url": "https://github.com/goat-si/goat",
-      "description": "GOAT: one control surface for Claude Code, Codex, Cursor and more, across your machines. Fork of T3 Code.",
+      "description": "Run Claude Code, Codex, Cursor and other AI agents across your computers from one desktop or mobile app.",
       "category": "category_01",
       "purpose": "Centre de contrôle pour agents de code répartis sur les machines possédées par l’utilisateur.",
       "keywords": [
@@ -16986,7 +16986,13 @@
       "evidence_quote": "GOAT runs the coding agents you already use, such as Claude Code, Codex and Cursor, on the machines you own: your laptop, a desktop at home, an SSH server or a cloud machine. You steer all of them from one plac",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "GOAT: one control surface for Claude Code, Codex, Cursor and more, across your machines. Fork of T3 Code."
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxNTYzNDk4MQ==",

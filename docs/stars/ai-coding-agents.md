@@ -40,7 +40,7 @@
 - [generalaction/emdash](https://github.com/generalaction/emdash): Emdash Classic is the open-source desktop app for running coding agents in parallel.
 - [get-bb/bb](https://github.com/get-bb/bb): The agent IDE that builds itself.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo): Orchestrate multiple coding agents from desktop and mobile.
-- [goat-si/goat](https://github.com/goat-si/goat): GOAT: one control surface for Claude Code, Codex, Cursor and more, across your machines.
+- [goat-si/goat](https://github.com/goat-si/goat): Run Claude Code, Codex, Cursor and other AI agents across your computers from one desktop or mobile app.
 - [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent): Talk to your agent mid-task: every request is a git branch, an ontology decides what to redo and how to merge.
 - [gragland/codex-imessage-handoff](https://github.com/gragland/codex-imessage-handoff): Work from iMessage baby.
 - [gsd-build/gsd-2](https://github.com/gsd-build/gsd-2) · archived: A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture.
