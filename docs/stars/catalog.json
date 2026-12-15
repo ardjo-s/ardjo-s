@@ -28749,7 +28749,7 @@
       "id": "R_kgDORtIxKw",
       "name": "mnfst/awesome-free-llm-apis",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "description": "List of Permanent Free LLM API  (API Keys)",
+      "description": "List of Permanent Free LLM APIs  (API Keys)",
       "category": "category_07",
       "purpose": "Recenser des API LLM gratuites permanentes.",
       "keywords": [],
@@ -28760,7 +28760,13 @@
       "fork": false,
       "evidence_url": "https://github.com/mnfst/awesome-free-llm-apis",
       "evidence_read_at": "2026-11-15",
-      "classification_source": "human:2026-11-15"
+      "classification_source": "human:2026-11-15",
+      "metadata_refresh": {
+        "previous": {
+          "description": "List of Permanent Free LLM API  (API Keys)"
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDOTePLYA",
