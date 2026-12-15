@@ -7435,7 +7435,7 @@
       "id": "R_kgDORFGHaA",
       "name": "callstack/agent-device",
       "url": "https://github.com/callstack/agent-device",
-      "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+      "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
       "category": "category_04",
       "purpose": "CLI, MCP et API pour piloter et inspecter applications sur appareils et simulateurs.",
       "keywords": [
@@ -7458,7 +7458,13 @@
       "evidence_quote": "**Open source device layer for AI coding agents.** Let coding agents control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud, through a CLI, built-in MCP server, or typed No",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud."
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDOOr4uZw",
