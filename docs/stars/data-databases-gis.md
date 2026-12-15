@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**50 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**51 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -24,6 +24,7 @@
 - [gnurio/tufte-vdqi-plugin](https://github.com/gnurio/tufte-vdqi-plugin): Give your AI agents the skill of visualizing data the way Edward Tufte intended.
 - [HelixDB/helix-db](https://github.com/HelixDB/helix-db): HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.
 - [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry): Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of.
+- [holoviz/holoviews](https://github.com/holoviz/holoviews): With Holoviews, your data visualizes itself.
 - [hydra-db/hydradb](https://github.com/hydra-db/hydradb): HydraDB - fast graph database on object storage.
 - [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap): Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data.
 - [jitsucom/jitsu](https://github.com/jitsucom/jitsu): Jitsu is an open-source Segment alternative.
