@@ -2049,6 +2049,25 @@
       }
     },
     {
+      "id": "R_kgDOVN9H0A",
+      "name": "aicodeking/pandacode",
+      "url": "https://github.com/aicodeking/pandacode",
+      "description": "PandaCode: a calm desktop workspace for coding agents",
+      "category": "category_04",
+      "purpose": "PandaCode: a calm desktop workspace for coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "PandaCode: a calm desktop workspace for coding agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aicodeking/pandacode",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWNyuCg",
       "name": "aidenybai/fast-justify",
       "url": "https://github.com/aidenybai/fast-justify",
