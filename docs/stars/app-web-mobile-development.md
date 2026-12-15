@@ -12,7 +12,7 @@
 - [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify): Fast paragraph justification for the web.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune): OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
-- [anshpay/simbox](https://github.com/anshpay/simbox): Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+- [anshpay/simbox](https://github.com/anshpay/simbox): Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 - [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills): A builder, not just a researcher.
 - [appwrite/appwrite](https://github.com/appwrite/appwrite): The open-source cloud for agents &amp; devs.
 - [artembobkin/ImmersiveMap](https://github.com/artembobkin/ImmersiveMap): Native Swift 6 + Metal map rendering engine for SwiftUI.
