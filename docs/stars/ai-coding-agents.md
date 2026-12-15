@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**105 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**106 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -104,6 +104,7 @@
 - [thruwire/foreman](https://github.com/thruwire/foreman): An agent supervisor and software factory foreman powered by decision models.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): runs anywhere.
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code): An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
+- [vaportown/vapor](https://github.com/vaportown/vapor): Send coding agents a task from your menu bar, and keep working when a subscription hits its limit.
 - [vinhnx/VTCode](https://github.com/vinhnx/VTCode): VT Code is an open-source agent harness.
 - [warpdotdev/oz-agent-action](https://github.com/warpdotdev/oz-agent-action): Use the Oz coding agent in GitHub Actions.
 - [warpdotdev/warp](https://github.com/warpdotdev/warp): Warp is an agentic development environment, born out of the terminal.
