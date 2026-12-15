@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,067 public repositories across 26 categories.**
+**2,069 public repositories across 26 categories plus 2 unsorted.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -46,3 +46,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 15 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 65 · Browsers, desktop utilities, file transfers and device tools.
+
+## Unsorted
+
+- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.
