@@ -52,7 +52,7 @@
 - [microsoft/CUAWright](https://github.com/microsoft/CUAWright): A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks.
 - [microsoft/fara](https://github.com/microsoft/fara): Fara1.5 – A family of frontier computer use agent models.
 - [milind-soni/axstream](https://github.com/milind-soni/axstream): A streaming action language for computer-use agents.
-- [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos): Open-Source fast local computer use.
+- [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos): An open-source alternative to Skydive for macOS.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers): Model Context Protocol Reference Servers.
 - [monid-ai/monid](https://github.com/monid-ai/monid): Monid - OpenRouter for agent tools.
 - [mvanhorn/agent-tincan](https://github.com/mvanhorn/agent-tincan): Let your AI agents ask each other for help, over Tailscale.

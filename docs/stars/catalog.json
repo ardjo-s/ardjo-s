@@ -28235,7 +28235,7 @@
       "id": "R_kgDOR9KbuA",
       "name": "milind-soni/tiptour-macos",
       "url": "https://github.com/milind-soni/tiptour-macos",
-      "description": "Open-Source fast local computer use",
+      "description": "An open-source alternative to Skydive for macOS. Control your Mac with your voice. For an open-source alternative to Grok Bot, visit https://mausbot.com.",
       "category": "category_04",
       "purpose": "Commander des actions macOS par texte ou conversation sur le contenu de l’écran.",
       "keywords": [
@@ -28249,7 +28249,13 @@
       "evidence_quote": "Type a click-based task. JEV chooses from locally detected controls",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-Source fast local computer use"
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDOPVgPFQ",
