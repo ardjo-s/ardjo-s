@@ -7955,7 +7955,7 @@
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "category_07",
       "purpose": "Passerelle IA auto-hébergeable réunissant fournisseurs, routage, quotas et compression.",
       "keywords": [
@@ -7983,7 +7983,7 @@
         "previous": {
           "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors"
         },
-        "date": "2026-12-14"
+        "date": "2026-12-15"
       }
     },
     {
@@ -16040,7 +16040,7 @@
       "id": "R_kgDOTDo3lw",
       "name": "gamedev-skills/awesome-gamedev-agent-skills",
       "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-      "description": "Make a game with AI from a single prompt. Game Loop helps your coding agent choose an engine, build, playtest and improve your game. Explore 82 game development skills for 12 engines, with a router for Codex, Claude Code, Cursor and more.",
+      "description": "Make games with your AI coding agent. 82 game development skills for 12 engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game: your agent picks an engine, builds it and refines it through playtests. Works with Claude Code, Codex, Cursor and more.",
       "category": "category_23",
       "purpose": "Outiller les agents pour développer des jeux dans différents moteurs.",
       "keywords": [
@@ -16067,7 +16067,7 @@
         "previous": {
           "description": "77 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills (the format Anthropic launched as Claude Skills), with a router that loads the right skill for your engine and task. Runs in Claude Code, Cursor, Kiro, Codex, Copilot, Gemini CLI and more."
         },
-        "date": "2026-12-14"
+        "date": "2026-12-15"
       }
     },
     {
