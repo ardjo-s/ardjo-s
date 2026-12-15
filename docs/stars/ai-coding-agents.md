@@ -72,7 +72,7 @@
 - [multica-ai/multica](https://github.com/multica-ai/multica): The team workspace for coding agents.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig): Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 - [open-inspect/background-agents](https://github.com/open-inspect/background-agents): An open-source background agents coding system.
-- [openai/codex](https://github.com/openai/codex): Lightweight coding agent that runs in your terminal.
+- [openai/codex](https://github.com/openai/codex): Coding agent that runs in your terminal.
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc): Use Codex from Claude Code to review code or delegate tasks.
 - [openai/symphony](https://github.com/openai/symphony): Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands): 🙌 OpenHands: AI-Driven Development.

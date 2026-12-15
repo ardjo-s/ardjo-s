@@ -33,7 +33,6 @@
 - [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks): Manually curated collection of resources for frontend web developers.
 - [dzhng/jevgrep](https://github.com/dzhng/jevgrep): Find code by asking what it does.
 - [earendil-works/djs](https://github.com/earendil-works/djs): Starred repository.
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Graphs that teach &gt; graphs that impress.
 - [ericdrowell/brometal](https://github.com/ericdrowell/brometal): BroMetal is an LLVM-inspired compiler that transforms TypeScript into highly optimized GPU shaders for WebGPU.
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): Rewrite your app in Rust, piece by piece, checked against the original at every step.
 - [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog): The architecture catalog for your engineering teams and AI agents.
@@ -62,6 +61,7 @@
 - [jxnl/dots](https://github.com/jxnl/dots): Starred repository.
 - [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute): Strange, semi-interactive, voice-narrated lessons for learning Effect.
 - [kitlangton/stack](https://github.com/kitlangton/stack): Starred repository.
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach &gt; graphs that impress.
 - [Kristories/awesome-guidelines](https://github.com/Kristories/awesome-guidelines): Programming style, best practices, and coding conventions.
 - [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes): git push no-mistakes.
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache): Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more.

@@ -12715,50 +12715,6 @@
       "classification_confidence": "high"
     },
     {
-      "id": "R_kgDORnUjiw",
-      "name": "Egonex-AI/Understand-Anything",
-      "url": "https://github.com/Egonex-AI/Understand-Anything",
-      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "category": "category_13",
-      "purpose": "Plugin d’analyse multiagent du code avec graphe de connaissances et tableau interactif.",
-      "keywords": [
-        "notes",
-        "mémoire",
-        "retrouver des informations",
-        "agents",
-        "pilotage",
-        "sessions",
-        "analyse",
-        "modèles IA",
-        "claude-code",
-        "claude-skills",
-        "understandcode",
-        "codex",
-        "codex-skills",
-        "knowledge-graph",
-        "opencode-skills",
-        "antigravity-skills"
-      ],
-      "review_required": false,
-      "evidence_quote": "Understand Anything is a [Claude Code Plugin](https://code.claude.com/docs/en/plugins-reference#plugins-reference) that analyzes your project with a multi-agent pipeline, builds a knowledge graph of every file,",
-      "evidence_status": "read",
-      "archived": false,
-      "fork": false,
-      "classification_review": {
-        "date": "2026-12-04",
-        "reviewer": "Codex gpt-6.2-sol, checked by Codex gpt-6-astra",
-        "category": "category_13",
-        "confidence": "high",
-        "rationale": "The plugin analyzes a project and builds an explorable map of its files, functions, classes and relationships for codebase understanding.",
-        "evidence_url": "https://github.com/Egonex-AI/Understand-Anything/blob/b232f356446295e4eaa05b9b285e08ce5cd5e8a0/README.md",
-        "evidence_sha256": "0df07ff4dd191bbc1a50d86daa28f4e190c44aed725ef6d5999634fdfa632952",
-        "previous": {
-          "category": "category_03",
-          "review_required": true
-        }
-      }
-    },
-    {
       "id": "R_kgDOSIuQBw",
       "name": "Einsia/OpenChronicle",
       "url": "https://github.com/Einsia/OpenChronicle",
@@ -23328,6 +23284,57 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDORnUjiw",
+      "name": "KnowifyLab/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "category": "category_13",
+      "purpose": "Plugin d’analyse multiagent du code avec graphe de connaissances et tableau interactif.",
+      "keywords": [
+        "notes",
+        "mémoire",
+        "retrouver des informations",
+        "agents",
+        "pilotage",
+        "sessions",
+        "analyse",
+        "modèles IA",
+        "claude-code",
+        "claude-skills",
+        "understandcode",
+        "codex",
+        "codex-skills",
+        "knowledge-graph",
+        "opencode-skills",
+        "antigravity-skills"
+      ],
+      "review_required": false,
+      "evidence_quote": "Understand Anything is a [Claude Code Plugin](https://code.claude.com/docs/en/plugins-reference#plugins-reference) that analyzes your project with a multi-agent pipeline, builds a knowledge graph of every file,",
+      "evidence_status": "read",
+      "archived": false,
+      "fork": false,
+      "classification_review": {
+        "date": "2026-12-04",
+        "reviewer": "Codex gpt-6.2-sol, checked by Codex gpt-6-astra",
+        "category": "category_13",
+        "confidence": "high",
+        "rationale": "The plugin analyzes a project and builds an explorable map of its files, functions, classes and relationships for codebase understanding.",
+        "evidence_url": "https://github.com/Egonex-AI/Understand-Anything/blob/b232f356446295e4eaa05b9b285e08ce5cd5e8a0/README.md",
+        "evidence_sha256": "0df07ff4dd191bbc1a50d86daa28f4e190c44aed725ef6d5999634fdfa632952",
+        "previous": {
+          "category": "category_03",
+          "review_required": true
+        }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "name": "Egonex-AI/Understand-Anything",
+          "url": "https://github.com/Egonex-AI/Understand-Anything"
+        },
+        "date": "2026-12-15"
+      }
+    },
+    {
       "id": "R_kgDOQ2MNCA",
       "name": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
@@ -32810,7 +32817,7 @@
       "id": "R_kgDOOYsS4Q",
       "name": "openai/codex",
       "url": "https://github.com/openai/codex",
-      "description": "Lightweight coding agent that runs in your terminal",
+      "description": "Coding agent that runs in your terminal",
       "category": "category_01",
       "purpose": "Utiliser un agent de codage depuis le terminal.",
       "keywords": [
@@ -32821,7 +32828,13 @@
       "evidence_quote": "is a coding agent from OpenAI that runs locally on your computer.",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Lightweight coding agent that runs in your terminal"
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDOR05pig",
