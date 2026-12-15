@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**116 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**117 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -54,6 +54,7 @@
 - [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext): a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task.
 - [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm): AutoSwarm: Unify All Your Agents.
 - [iii-hq/iii](https://github.com/iii-hq/iii): Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
+- [instrument-org/instrument](https://github.com/instrument-org/instrument): The best AI workspace for everyday work.
 - [jasonkneen/openclicky](https://github.com/jasonkneen/openclicky): openclicky -- the open source version of clicky.
 - [JessWeng18/out-of-context](https://github.com/JessWeng18/out-of-context): A short escape game that teaches you about LangChain's Deep Agents Harness.
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf): Before I go to bed, I tell my agents: good night, have fun.
