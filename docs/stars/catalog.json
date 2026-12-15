@@ -26187,7 +26187,7 @@
       "id": "R_kgDOWNIUTw",
       "name": "maobao-ai/banana3-25d-parallax",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
       "category": "category_10",
       "purpose": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing",
       "keywords": [],
@@ -26200,7 +26200,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+        },
+        "date": "2026-12-15"
+      }
     },
     {
       "id": "R_kgDORQ8P6g",
