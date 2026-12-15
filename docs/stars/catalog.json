@@ -16183,6 +16183,27 @@
       }
     },
     {
+      "id": "R_kgDOWB8ZIA",
+      "name": "GaussianDiT/GaussianDiT",
+      "url": "https://github.com/GaussianDiT/GaussianDiT",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion Runyi Yang 1 , Mengjiao Ma 1 , Letian Shi 1 , Deheng Zhang 1 , Kanzhi Wu 2 , Lei Sun 1 , Luc Van Gool 1 , Ajad Chhatkuli 1, , Danda Pani Paudel 1, 1 INSAIT, Institute for Computer Science, Artificial Intelligence and Technology 2 vivo Mobile Communication Co., Ltd.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/GaussianDiT/GaussianDiT/blob/main/README.md",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQe8Gcg",
       "name": "gavrielc/Nano-PDF",
       "url": "https://github.com/gavrielc/Nano-PDF",
