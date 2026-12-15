@@ -26080,6 +26080,25 @@
       }
     },
     {
+      "id": "R_kgDOWEBwdw",
+      "name": "Makisuo/bark",
+      "url": "https://github.com/Makisuo/bark",
+      "description": "An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI",
+      "category": "category_25",
+      "purpose": "An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Makisuo/bark",
+      "evidence_read_at": "2026-12-15",
+      "classification_source": "jev:2026-12-15",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORDHQWA",
       "name": "manaflow-ai/cmux",
       "url": "https://github.com/manaflow-ai/cmux",
