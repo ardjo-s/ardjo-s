@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**143 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -30,6 +30,7 @@
 - [cabinetai/cabinet](https://github.com/cabinetai/cabinet): AI-first knowledge base and startup OS.
 - [calcom/cal.diy](https://github.com/calcom/cal.diy): Scheduling infrastructure for absolutely everyone.
 - [callumalpass/tasknotes](https://github.com/callumalpass/tasknotes): Task and time-tracking management with calendar integration for Obsidian.
+- [cameronapak/dotflowy](https://github.com/cameronapak/dotflowy): Clear your mind.
 - [campsite/campsite](https://github.com/campsite/campsite): The Campsite monorepo.
 - [carbogninalberto/kuayle](https://github.com/carbogninalberto/kuayle): ⚡ Open-source alternative to Linear: issues, cycles, projects &amp; real-time collaboration.
 - [Cloeille/maman-books](https://github.com/Cloeille/maman-books): Starred repository.
