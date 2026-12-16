@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**203 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**206 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [cradiy/rovar](https://github.com/cradiy/rovar): A Figma-like desktop design editor built with Rust and GPUI.
 - [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS): A simple but powerful tweening / animation library for Javascript.
 - [damien-schneider/retouche](https://github.com/damien-schneider/retouche): Starred repository.
+- [danielwh2/cuelume](https://github.com/danielwh2/cuelume): Cuelume is a curated sound palette, not an audio engine.
 - [danilo-znamerovszkij/draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font): Turn a photo of your handwriting into a real font (TTF/WOFF/WOFF2) - free, open source, no uploads.
 - [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui): A library of creative canvas components.
 - [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits): The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences.
@@ -157,6 +158,7 @@
 - [plannotator/effective-html](https://github.com/plannotator/effective-html): Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
+- [productdevbook/hamur](https://github.com/productdevbook/hamur): Headless UI components and a full-stack web framework for Bun.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui): A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs.
 - [raycanvas-ai/paneloui](https://github.com/raycanvas-ai/paneloui): React components, charts and dashboard pages built on Vercel's UI SDK, made for AI agents to operate.
@@ -179,6 +181,7 @@
 - [shadcn-labs/mcpcn](https://github.com/shadcn-labs/mcpcn): shadcn/ui, but for building ChatGPT/Claude/MCP apps.
 - [shadcn-labs/mdxcn](https://github.com/shadcn-labs/mdxcn): mdxcn is a free, open-source set of callouts, steps, terminals, charts, and timelines for mdx.
 - [shadcn-labs/shadcn-cssinjs](https://github.com/shadcn-labs/shadcn-cssinjs): CSS-in-JS port of shadcn/ui, built on StyleX.
+- [shadcn-labs/shadcn-effect](https://github.com/shadcn-labs/shadcn-effect): shadcn/ui, but for Effect.
 - [shadcn-labs/shadercn](https://github.com/shadcn-labs/shadercn): Beautiful shader components, built on vgpu and TypeGPU.
 - [shadcn-labs/startercn](https://github.com/shadcn-labs/startercn): A shadcn/ui registry template with built-in landing page, docs, AI agent ready, and baked-in web haptics, audio, and animations.
 - [shadcn-labs/termcn](https://github.com/shadcn-labs/termcn): Beautiful terminal UI components, built on Ink and OpenTUI.

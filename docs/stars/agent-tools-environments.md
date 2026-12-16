@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**98 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -44,6 +44,7 @@
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura): The headless browser for AI agents and web scraping.
 - [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter): HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/.
+- [hridaya423/phonedriver](https://github.com/hridaya423/phonedriver): MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones.
 - [jasonkneen/agent-simulator](https://github.com/jasonkneen/agent-simulator): An iOS simulator in a browser you can inspect.
 - [jasonkneen/n3code](https://github.com/jasonkneen/n3code) · fork: The best way to control Claude Code, Codex and more from any computer or phone.
 - [khadgi-sujan/retune](https://github.com/khadgi-sujan/retune): The visual layer for vibe coding.

@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [adewale/skill-eval-harness](https://github.com/adewale/skill-eval-harness): Agent Skill evaluation harness for paired variants, trace artifacts, and runner adapters.
 - [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills): Skills that guide AI coding agents to help you build product-specific AI evals.
 - [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix): AI Observability &amp; Evaluation.
+- [asdspal/relatetrace](https://github.com/asdspal/relatetrace): Starred repository.
 - [Blueemi/swiftusage](https://github.com/Blueemi/swiftusage): Coding agent usage, limits and costs, in your menu bar.
 - [ccusage/ccusage](https://github.com/ccusage/ccusage): npx ccusage.
 - [comet-ml/opik](https://github.com/comet-ml/opik): Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.

@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [andrewyng/context-hub](https://github.com/andrewyng/context-hub): Starred repository.
 - [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki): Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents.
 - [Artistsyn/cortex_suite](https://github.com/Artistsyn/cortex_suite): Local MCP servers that give coding agents a reliable project memory.
+- [asdspal/reposhard](https://github.com/asdspal/reposhard): RepoShard: one git repository becomes three Relate single-file graph stores queried by coding agents over MCP.
 - [asimons81/hermes-dreaming](https://github.com/asimons81/hermes-dreaming): Staged self-improvement engine for Hermes-style memory, skill, and fact updates with explicit review and apply/discard gates.
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon): The cross-harness, self-improving memory layer for AI agents.
 - [busabase/busabase](https://github.com/busabase/busabase): Open-source database &amp; workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter.
