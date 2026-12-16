@@ -10372,6 +10372,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOU_xUfg",
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "category": "category_19",
+      "purpose": "A fast, native Microsoft Teams chat client",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A fast, native Microsoft Teams chat client.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/danieldaeschle/rusty-teams",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORN9h9g",
       "name": "danielealbano/android-remote-control-mcp",
       "url": "https://github.com/danielealbano/android-remote-control-mcp",
@@ -26634,6 +26653,25 @@
       "evidence_url": "https://github.com/ManimCommunity/manim/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
       "classification_source": "jev:2026-11-15"
+    },
+    {
+      "id": "R_kgDOWAXD-A",
+      "name": "Manina-AI/manina",
+      "url": "https://github.com/Manina-AI/manina",
+      "description": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.",
+      "category": "category_04",
+      "purpose": "AI phone use that just works",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Manina-AI/manina",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49805557380",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWNIUTw",
