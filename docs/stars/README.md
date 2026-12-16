@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,150 public repositories across 26 categories plus 2 unsorted.**
+**2,150 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -16,7 +16,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🧠 AI Models & Training](ai-models-training.md) · 44 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 60 · Inference runtimes, model servers, API gateways and request routing.
 - [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 56 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
-- [📚 AI Engineering & Learning](ai-engineering-learning.md) · 36 · AI application SDKs, structured outputs, examples and engineering courses.
+- [📚 AI Engineering & Learning](ai-engineering-learning.md) · 38 · AI application SDKs, structured outputs, examples and engineering courses.
 
 ## Creative Tools & Interfaces
 
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 17 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 70 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.

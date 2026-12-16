@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig): ⚙️🦀 Build modular and scalable LLM Applications in Rust.
 - [21st-dev/21st-sdk-examples](https://github.com/21st-dev/21st-sdk-examples): 21st sdk - cookbook.
+- [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust): Anthropic's client library for the Claude API (public beta).
 - [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks): A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 - [anthropics/courses](https://github.com/anthropics/courses) · archived: Anthropic's educational courses.
 - [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps): A collection of projects showcasing RAG, agents, workflows, and other AI use cases.
@@ -19,6 +20,7 @@
 - [cs329z/assignment1-harness](https://github.com/cs329z/assignment1-harness): CS 329Z Assignment 1: Building an Agent Harness (starter).
 - [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe): 💻  Vibe Coding 101｜Your First Course For AI Product Builders.
 - [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration): Integrate the DeepSeek API into popular software.
+- [dimichgh/anthropic-sdk-rust](https://github.com/dimichgh/anthropic-sdk-rust): Unoffical Anthropic SDK for Rust.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli): An (experimental) CLI for the Gemini API.
 - [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai): Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform.
 - [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book): Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai.
