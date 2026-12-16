@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -21,6 +21,7 @@
 - [ARahim3/DigUp](https://github.com/ARahim3/DigUp): Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code.
 - [ardjo-s/ardjo-s](https://github.com/ardjo-s/ardjo-s): Starred repository.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): A list of Free Software network services and web applications which can be hosted on your own servers.
+- [basecamp/once-campfire](https://github.com/basecamp/once-campfire): Super simple group chat, without a subscription.
 - [benoror/obsidianos_work](https://github.com/benoror/obsidianos_work): ObsidianOS - Work Vault.
 - [better-vault/better-vault](https://github.com/better-vault/better-vault): Open-source NotebookLM alternative.
 - [bholmesdev/hubble.md](https://github.com/bholmesdev/hubble.md): The best notepad for you and your agents.
