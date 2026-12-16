@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**175 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**176 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@
 - [Auburn/FastNoise2](https://github.com/Auburn/FastNoise2): Modular node graph based noise generation library using SIMD, C++17 and templates.
 - [autonomousvision/gaussian-opacity-fields](https://github.com/autonomousvision/gaussian-opacity-fields): [SIGGRAPH Asia'24 &amp; TOG] Gaussian Opacity Fields: Efficient Adaptive Surface Reconstruction in Unbounded Scenes.
 - [Awesome3DGS/3D-Gaussian-Splatting-Papers](https://github.com/Awesome3DGS/3D-Gaussian-Splatting-Papers): 3D高斯论文，持续更新，欢迎交流讨论。.
+- [azakhary/humanoit](https://github.com/azakhary/humanoit): Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js): Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
 - [blendi-remade/dioramas](https://github.com/blendi-remade/dioramas): A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal).
