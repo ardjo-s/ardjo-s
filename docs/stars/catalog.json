@@ -6629,6 +6629,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWUDYjg",
+      "name": "BOT-HARI-01/opendive",
+      "url": "https://github.com/BOT-HARI-01/opendive",
+      "description": "Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.",
+      "category": "category_04",
+      "purpose": "Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/BOT-HARI-01/opendive",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSp9zow",
       "name": "botiverse/raft-design",
       "url": "https://github.com/botiverse/raft-design",
@@ -7663,6 +7682,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWUXA_Q",
+      "name": "carbongotfound/altitude",
+      "url": "https://github.com/carbongotfound/altitude",
+      "description": "Open-source, local-first computer-use assistant for macOS. It sees your screen and clicks and types for you. Works with Claude Code, Codex, Ollama, LM Studio and any API.",
+      "category": "category_10",
+      "purpose": "Open-source, local-first computer-use assistant for macOS",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source, local-first computer-use assistant for macOS. It sees your screen and clicks and types for you. Works with Claude Code, Codex, Ollama, LM Studio and any API.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/carbongotfound/altitude",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49756644470",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOR50T8g",
@@ -13780,6 +13818,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWTwu0g",
+      "name": "EschatiaLabs/localdive",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
+      "category": "category_04",
+      "purpose": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/EschatiaLabs/localdive",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSIatDw",
@@ -21685,6 +21742,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWVAfKA",
+      "name": "jdavies69/ceramic-releases",
+      "url": "https://github.com/jdavies69/ceramic-releases",
+      "description": "Ceramic for macOS · downloads and software updates",
+      "category": "category_25",
+      "purpose": "Ceramic for macOS · downloads and software updates",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Ceramic for macOS · downloads and software updates",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jdavies69/ceramic-releases",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVt62pw",
       "name": "JDhruv14/glyphform",
       "url": "https://github.com/JDhruv14/glyphform",
@@ -22660,6 +22736,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWT3o9Q",
+      "name": "justrach/firelang",
+      "url": "https://github.com/justrach/firelang",
+      "description": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents build on each other’s optimizations.",
+      "category": "category_13",
+      "purpose": "A programming language for AI agents, built to evolve",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents build on each other’s optimizations.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/justrach/firelang",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVfniiw",
@@ -26597,6 +26692,25 @@
       "classification_source": "human:2026-11-15"
     },
     {
+      "id": "R_kgDOVVFDgw",
+      "name": "markhunter123/AI-engineering",
+      "url": "https://github.com/markhunter123/AI-engineering",
+      "description": "Bilingual (en/zh) AI Engineering from Scratch curriculum",
+      "category": "category_26",
+      "purpose": "Bilingual (en/zh) AI Engineering from Scratch curriculum",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Bilingual (en/zh) AI Engineering from Scratch curriculum",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/markhunter123/AI-engineering",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOMCvTzA",
       "name": "marmelab/atomic-crm",
       "url": "https://github.com/marmelab/atomic-crm",
@@ -28048,6 +28162,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOVxeWWg",
+      "name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "category": "category_03",
+      "purpose": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/microsoft/FreeHand",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOJxbR3A",
@@ -30157,6 +30290,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWTxtew",
+      "name": "nafisfaysal/OpenSkydive",
+      "url": "https://github.com/nafisfaysal/OpenSkydive",
+      "description": "An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, or Gemini",
+      "category": "category_04",
+      "purpose": "An open-source alternative to OpenAI Skydive for macOS",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, or Gemini",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nafisfaysal/OpenSkydive",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVv70gw",
@@ -36596,6 +36748,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWMMscA",
+      "name": "PostHog/tastelab",
+      "url": "https://github.com/PostHog/tastelab",
+      "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+      "category": "category_11",
+      "purpose": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/PostHog/tastelab",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVXTGog",
       "name": "posts-design/mcp",
       "url": "https://github.com/posts-design/mcp",
@@ -40192,6 +40363,25 @@
       "evidence_url": "https://github.com/s1dashu/quiet-md",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWToFSg",
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "category": "category_04",
+      "purpose": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/saadkamal/opensky",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUlHPLQ",
@@ -48697,6 +48887,25 @@
       "evidence_url": "https://github.com/Vulkan1125/flowlist",
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWTsu2g",
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "category": "category_02",
+      "purpose": "The #1 open-source alternative to OpenAI Skydive",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/walidboulanouar/freefall",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**117 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**118 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -119,6 +119,7 @@
 - [vercel-labs/steve](https://github.com/vercel-labs/steve): Self-hosted eve poc.
 - [vercel/chatbot](https://github.com/vercel/chatbot): A full-featured, hackable Next.js AI chatbot built by Vercel.
 - [vercel/eve](https://github.com/vercel/eve): The Open Framework for Building Agents.
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall): The #1 open-source alternative to OpenAI Skydive.
 - [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch): A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
 - [whirlchat/whirl](https://github.com/whirlchat/whirl): The AI chat app that sweats the details.
 - [xark-argo/argo](https://github.com/xark-argo/argo): ARGO is an open-source AI Agent platform that brings Local Manus to your desktop.
