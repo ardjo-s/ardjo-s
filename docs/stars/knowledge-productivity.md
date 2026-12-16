@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -38,6 +38,7 @@
 - [crabtalk/cydonia](https://github.com/crabtalk/cydonia): Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents.
 - [criptogus/HermesOffice](https://github.com/criptogus/HermesOffice): Your files.
 - [croffasia/itsaplan](https://github.com/croffasia/itsaplan): ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane.
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): A fast, native Microsoft Teams chat client.
 - [davidmyersdev/octo](https://github.com/davidmyersdev/octo): A local-first knowledge management app.
 - [Devlaner/devlane](https://github.com/Devlaner/devlane): Open-source Jira, Linear, Monday, ClickUp and Plane alternative.
 - [DivePADI/InboxZeroTokens](https://github.com/DivePADI/InboxZeroTokens): Your AI agents stop paying to check empty inboxes.
