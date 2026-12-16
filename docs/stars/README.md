@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,085 public repositories across 26 categories plus 2 unsorted.**
+**2,085 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -15,12 +15,12 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 56 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 42 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 60 · Inference runtimes, model servers, API gateways and request routing.
-- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 54 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
+- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 55 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
 - [📚 AI Engineering & Learning](ai-engineering-learning.md) · 35 · AI application SDKs, structured outputs, examples and engineering courses.
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 50 · Speech, dictation, transcription, audio processing and music.
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 51 · Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 159 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 202 · UI components, design systems, typography, prototyping and product design.
 - [🎮 Games & 3D](games-3d.md) · 175 · Games, rendering, geometry, avatars and interactive 3D worlds.
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 16 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 68 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.

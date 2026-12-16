@@ -12099,6 +12099,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWDpcMA",
+      "name": "doop-design/design-evals",
+      "url": "https://github.com/doop-design/design-evals",
+      "description": "Evals for visual design quality: web UI and marketing assets",
+      "category": "category_08",
+      "purpose": "Evals for visual design quality: web UI and marketing assets",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# design-evals Design evals help you check whether LLMs follow your design, brand, and other guidelines.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/doop-design/design-evals/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUAuvsA",
       "name": "doop-design/doop",
       "url": "https://github.com/doop-design/doop",
@@ -37072,6 +37093,25 @@
       "evidence_url": "https://github.com/qhy991/Scientific-Figure-Design/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
+    },
+    {
+      "id": "R_kgDOWUAv5A",
+      "name": "qiao/openpiano",
+      "url": "https://github.com/qiao/openpiano",
+      "description": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
+      "category": "category_09",
+      "purpose": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/qiao/openpiano",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOKC2TNA",
