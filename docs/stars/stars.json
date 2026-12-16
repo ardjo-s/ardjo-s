@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2082,
+  "repository_count": 2083,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":106},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":117},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":25},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":16},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":68}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":68},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -138,6 +139,7 @@
     {"id":"R_kgDOVvkTpA","name":"allenai/RobotDLSS","url":"https://github.com/allenai/RobotDLSS","description":"RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code)","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code)","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnk0MTU5Mjc0NA==","name":"AllThingsSmitty/css-protips","url":"https://github.com/AllThingsSmitty/css-protips","description":"A collection of tips to help take your CSS skills pro. 🕹 ","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Conseils pratiques CSS pour améliorer styles et cohérence entre navigateurs.","keywords":["coder","navigateur","css","css3","css-tricks","awesome-list","flexbox","accessibility","best-practices","cheatsheet"]},
     {"id":"R_kgDOUe15Qw","name":"aloksivastava1025-prog/cue-foundations","url":"https://github.com/aloksivastava1025-prog/cue-foundations","description":"Open-source foundational components with code and  AI prompts — from Cue's curated library","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Réutiliser des composants d’interface et les prompts qui les ont conçus.","keywords":["composants","components","design","prompts"]},
+    {"id":"R_kgDORcUg0w","name":"AlpacaLabsLLC/skills-for-architects","url":"https://github.com/AlpacaLabsLLC/skills-for-architects","description":"Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOUcdplA","name":"alvaroinckot/identity-engineering-roadmap","url":"https://github.com/alvaroinckot/identity-engineering-roadmap","description":"A roadmap.sh-style map of identity engineering in the AI era","category":"Security, Privacy & Identity","category_id":"category_18","archived":false,"fork":false,"purpose":"A roadmap.sh-style map of identity engineering in the AI era","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQb0M5g","name":"amariichi/VideoDepthViewer3D","url":"https://github.com/amariichi/VideoDepthViewer3D","description":"Real-time 3D video player powered by Depth Anything 3. Stream MP4s to WebXR/VR with metric depth estimation.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Transformer les vidéos en vues 3D interactives avec estimation de profondeur et WebXR.","keywords":["vidéo","conversion","3D"]},
     {"id":"R_kgDOUotZ9A","name":"amirmushichge/unreal-home-wizard","url":"https://github.com/amirmushichge/unreal-home-wizard","description":"Turn room and home photographs into reviewable, walkable Unreal Engine projects with Codex.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Workflow Codex reconstruisant des espaces photographiés en projets Unreal explorables.","keywords":["image","automatiser","jeux","travail","architecture","codex","digital-twin","photogrammetry","unreal-engine"]},
