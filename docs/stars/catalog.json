@@ -15846,6 +15846,25 @@
       }
     },
     {
+      "id": "R_kgDOWQOvag",
+      "name": "flowith-ai/awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "category": "category_03",
+      "purpose": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49866512821",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzMDk4MjA5Nzg=",
       "name": "fmartingr/switch-games-json",
       "url": "https://github.com/fmartingr/switch-games-json",
