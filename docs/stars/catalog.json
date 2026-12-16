@@ -47255,7 +47255,7 @@
       "id": "R_kgDOKznBOA",
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "category": "category_06",
       "purpose": "Application locale et outils pour entraîner et exécuter modèles de langage et diffusion.",
       "keywords": [
@@ -47297,7 +47297,7 @@
         "previous": {
           "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
         },
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     },
     {
