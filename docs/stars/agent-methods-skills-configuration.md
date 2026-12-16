@@ -2,12 +2,13 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**138 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [0xBreadguy/onefold](https://github.com/0xBreadguy/onefold): One preferences and identity layer for every AI harness.
 - [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent): Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills): Production-grade engineering skills for AI coding agents.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system.

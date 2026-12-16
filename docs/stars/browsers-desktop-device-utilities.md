@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -39,6 +39,7 @@
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
 - [jdavies69/ceramic-releases](https://github.com/jdavies69/ceramic-releases): Ceramic for macOS · downloads and software updates.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
+- [jonasleupe/fixate-reader](https://github.com/jonasleupe/fixate-reader): Bionic-style reading for Chrome, Dia, Arc and Safari: keep the site's style or switch to a clean reader view.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.
 - [josejuanqm/docky](https://github.com/josejuanqm/docky): Docky is a Dock replacement for macOS that elegantly replaces the system one.
 - [justrach/nanolight](https://github.com/justrach/nanolight): A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X.

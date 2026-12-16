@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**161 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -46,6 +46,7 @@
 - [dqev/rustorizer](https://github.com/dqev/rustorizer): Rust based PNG to SVG Vectorizer.
 - [dtinth/superwhite](https://github.com/dtinth/superwhite): display a very bright white color on HDR-enabled displays.
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
+- [enonforetsam/lukis-community](https://github.com/enonforetsam/lukis-community): An open-source design editor built with Rust and WebAssembly.
 - [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills): Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop): A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.

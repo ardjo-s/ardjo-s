@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**143 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -82,6 +82,7 @@
 - [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow): The automatic work journal/time tracker.
 - [jnv/lists](https://github.com/jnv/lists): The definitive list of lists (of lists) curated on GitHub and elsewhere.
 - [joelbqz/writer-computer](https://github.com/joelbqz/writer-computer): Local-first desktop markdown editor.
+- [jonasleupe/fixate](https://github.com/jonasleupe/fixate): Bionic-style reader for iOS: share extension, Safari extension and read-aloud.
 - [kanwas-ai/kanwas](https://github.com/kanwas-ai/kanwas): Kanwas — Shared context board for teams and agents.
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep): A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search.
 - [kiloforgeai/codenamejo](https://github.com/kiloforgeai/codenamejo): A hands-free voice assistant for your inbox and tools.
