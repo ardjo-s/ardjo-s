@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**42 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,6 +20,7 @@
 - [eloialonso/diamond](https://github.com/eloialonso/diamond): DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model.
 - [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): A straightforward method for training your LLM, from downloading data to generating text.
 - [Gen-Verse/JEPA-Anything](https://github.com/Gen-Verse/JEPA-Anything): JEPA-Anything: Learning Predictive Models across Different Worlds.
+- [geohot0199/JEPA](https://github.com/geohot0199/JEPA): Here is it what you need.
 - [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills): Skills for the Gemma and model/agent interactions.
 - [google-research/timesfm](https://github.com/google-research/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
