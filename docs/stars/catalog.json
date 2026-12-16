@@ -26254,6 +26254,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWF1y8w",
+      "name": "magicx-ai/intent-1-openui-starter",
+      "url": "https://github.com/magicx-ai/intent-1-openui-starter",
+      "description": "Starter chat box where Intent-1 decides what to ask next and a model draws each question as an OpenUI picker. Clone and run locally.",
+      "category": "category_12",
+      "purpose": "Starter chat box where Intent-1 decides what to ask next and a model draws each question as an OpenUI picker",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Starter chat box where Intent-1 decides what to ask next and a model draws each question as an OpenUI picker. Clone and run locally.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/magicx-ai/intent-1-openui-starter",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOe-Hbg",
       "name": "maillab/cloud-mail",
       "url": "https://github.com/maillab/cloud-mail",
