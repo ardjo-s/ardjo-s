@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -138,6 +138,7 @@
 - [tractorjuice/arc-kit](https://github.com/tractorjuice/arc-kit): Enterprise architecture governance for Claude Code and other AI coding assistants.
 - [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills): A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code.
 - [typesafe-ai/skills](https://github.com/typesafe-ai/skills): Agent skills for building with TypeSafe's System One API.
+- [uditgoenka/ubench](https://github.com/uditgoenka/ubench): Four agent skills for Claude Code and Codex: plan, build, bug-hunt and restructure code with measured proof, explicit state machines and a checked architecture.
 - [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes): Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build.
 - [vercel-labs/skills](https://github.com/vercel-labs/skills): The open agent skills tool - npx skills.
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill): Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.

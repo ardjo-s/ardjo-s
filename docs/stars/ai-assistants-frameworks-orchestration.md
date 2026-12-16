@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**120 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**121 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -65,6 +65,7 @@
 - [langchain-samples/Persistent-Agent](https://github.com/langchain-samples/Persistent-Agent): Persistent Agent is a proactive, always-on, goal-oriented agent.
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow): Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 - [langgenius/dify](https://github.com/langgenius/dify): Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace.
+- [livekit/agents](https://github.com/livekit/agents): A framework for building realtime voice AI agents 🤖🎙️📹.
 - [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent): Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption.
 - [manikv12/OpenAssist](https://github.com/manikv12/OpenAssist): OpenAssist is a voice-first personal AI assistant for macOS and iPhone.
 - [mastra-ai/mastra](https://github.com/mastra-ai/mastra): Mastra is the modern TypeScript framework for AI-powered applications and agents.

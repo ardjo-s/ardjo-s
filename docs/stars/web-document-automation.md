@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
 - [apify/agent-skills](https://github.com/apify/agent-skills): Collection of Apify agent skills.
 - [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR): Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
+- [browserbase/stagehand](https://github.com/browserbase/stagehand): The SDK to extract data and interact with any site on the web.
 - [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser): Stealth Chromium that passes every bot detection test.
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev.
 - [datalab-to/chandra](https://github.com/datalab-to/chandra): OCR model that handles complex tables, forms, handwriting with full layout.
@@ -36,6 +37,7 @@
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn): Beautiful pdf components, built on Takumi and Forme.
 - [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit): 🖍️ Convert anything to markdown.
+- [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern): Automate browser based workflows with AI.
 - [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR): An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.
 - [steipete/summarize](https://github.com/steipete/summarize): Point at any URL/YouTube/Podcast or file.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents.
