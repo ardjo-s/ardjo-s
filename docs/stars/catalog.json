@@ -7608,6 +7608,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOTBLJdQ",
+      "name": "cameronapak/dotflowy",
+      "url": "https://github.com/cameronapak/dotflowy",
+      "description": "Clear your mind. One bullet at a time. An outliner for notes, tasks, and ideas. Open-Source Workflowy alternative. ",
+      "category": "category_19",
+      "purpose": "Clear your mind",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Clear your mind. One bullet at a time. An outliner for notes, tasks, and ideas. Open-Source Workflowy alternative.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/cameronapak/dotflowy",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONZ4SQw",
       "name": "campsite/campsite",
       "url": "https://github.com/campsite/campsite",
