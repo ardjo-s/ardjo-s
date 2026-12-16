@@ -9813,6 +9813,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVRcdHA",
+      "name": "coollabsio/owlee",
+      "url": "https://github.com/coollabsio/owlee",
+      "description": "The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog, grown into one self-hosted monitoring app.",
+      "category": "category_15",
+      "purpose": "The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog, grown into one self-hosted monitoring app",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog, grown into one self-hosted monitoring app.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/coollabsio/owlee",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOJxJfAQ",
       "name": "CopilotKit/CopilotKit",
       "url": "https://github.com/CopilotKit/CopilotKit",
@@ -16765,6 +16784,27 @@
       "archived": false,
       "fork": false,
       "evidence_url": "https://github.com/geohot0199/JEPA",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWUnvDw",
+      "name": "geohot0199/JEPA-2.0",
+      "url": "https://github.com/geohot0199/JEPA-2.0",
+      "description": "",
+      "category": "category_06",
+      "purpose": "Auto-classified as AI Models & Training.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Advancing the Success–Latency Frontier for Latent World Models Goal-directed proposals and direct terminal predictions for low-latency visual planning.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/geohot0199/JEPA-2.0/blob/main/README.md",
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 1,
@@ -46667,6 +46707,27 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWPHvjg",
+      "name": "tinyhumansai/problems-of-life",
+      "url": "https://github.com/tinyhumansai/problems-of-life",
+      "description": "Solve any problem in life. Vibe code a cure for cancer or find a breakthroughs in black holes. ",
+      "category": "category_22",
+      "purpose": "Solve any problem in life",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Problems of Life ### Solve Problems of Life.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/tinyhumansai/problems-of-life/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORZsJNQ",

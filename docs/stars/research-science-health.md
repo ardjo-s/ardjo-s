@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**25 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**26 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,4 +32,5 @@
 - [ryanbr/noop](https://github.com/ryanbr/noop) · fork: Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
+- [tinyhumansai/problems-of-life](https://github.com/tinyhumansai/problems-of-life): Solve any problem in life.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.
