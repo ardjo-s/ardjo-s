@@ -49943,6 +49943,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWVaHjg",
+      "name": "voyager-so/physika",
+      "url": "https://github.com/voyager-so/physika",
+      "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "category": "category_23",
+      "purpose": "Physics engine for AI agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/voyager-so/physika",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49932327408",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVkho6Q",
       "name": "voyager-so/vork",
       "url": "https://github.com/voyager-so/vork",
