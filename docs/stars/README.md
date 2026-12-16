@@ -2,15 +2,15 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,127 public repositories across 26 categories plus 6 unsorted.**
+**2,127 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
 ## AI & Agents
 
-- [🤖 AI Coding Agents](ai-coding-agents.md) · 106 · AI agents whose primary job is building and maintaining software.
+- [🤖 AI Coding Agents](ai-coding-agents.md) · 107 · AI agents whose primary job is building and maintaining software.
 - [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 120 · General-purpose AI assistants, agent frameworks and orchestration platforms.
-- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 137 · Reusable agent methods, instructions, skills, prompts and configuration.
+- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 138 · Reusable agent methods, instructions, skills, prompts and configuration.
 - [🔌 Agent Tools & Environments](agent-tools-environments.md) · 99 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 57 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 43 · Model architectures, machine learning, datasets, fine-tuning and training.
@@ -20,7 +20,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 52 · Speech, dictation, transcription, audio processing and music.
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 54 · Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 161 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 206 · UI components, design systems, typography, prototyping and product design.
 - [🎮 Games & 3D](games-3d.md) · 175 · Games, rendering, geometry, avatars and interactive 3D worlds.
@@ -29,7 +29,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 107 · Web, backend, native and mobile frameworks for building applications.
 - [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 116 · Languages, editors, terminals, Git tools and general developer resources.
-- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 40 · Software testing, debugging, code review and technical quality checks.
+- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 41 · Software testing, debugging, code review and technical quality checks.
 - [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 60 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 52 · Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 34 · Web extraction, scraping, OCR, document conversion and automation.
@@ -38,7 +38,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Knowledge, Research & Business
 
 - [🗂 Knowledge & Productivity](knowledge-productivity.md) · 143 · Notes, writing, reading, tasks, calendars and collaboration.
-- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 57 · Marketing, SEO, sales, customer relationships, recruiting and careers.
+- [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 58 · Marketing, SEO, sales, customer relationships, recruiting and careers.
 - [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 38 · Finance, payments, legal work and business operations.
 - [🔬 Research, Science & Health](research-science-health.md) · 25 · Research, source discovery, science, health and fitness.
 
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 17 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 69 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 6 · Public stars not yet classified in catalog.json.

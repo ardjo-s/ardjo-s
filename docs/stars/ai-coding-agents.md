@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**106 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**107 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,6 +26,7 @@
 - [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public): Collaborator is a place to create with agents.
 - [convex/chef](https://github.com/convex/chef): The only AI app builder that knows backend.
 - [cyberpapiii/chipotlai-max](https://github.com/cyberpapiii/chipotlai-max): The AI coding agent that runs on stolen Chipotle compute 🌯 Fork of OpenCode with Pepper AI as default model.
+- [dario-codes/dario](https://github.com/dario-codes/dario): Drop-in Claude Code CLI in Rust.
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype): Towards a More Autonomous Agent System.
 - [Deepusleepy/t3-tots](https://github.com/Deepusleepy/t3-tots): Grok Bot companion for T3 Code.
 - [diggerhq/opencomputer](https://github.com/diggerhq/opencomputer): An open-source, faster Devin alternative.

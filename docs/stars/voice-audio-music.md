@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,8 +31,10 @@
 - [Lesur-ai/transkryptor](https://github.com/Lesur-ai/transkryptor): Transkryptor est une application web sophistiquée conçue pour faciliter la transcription de fichiers audio Apple M4A, l'analyse des transcriptions, et la génération de synthèses.
 - [librosa/librosa](https://github.com/librosa/librosa): Python library for audio and music analysis.
 - [lucataco/superkeet](https://github.com/lucataco/superkeet): macOS app for voice-to-text.
+- [ludwieapp/releases](https://github.com/ludwieapp/releases): Downloads of ludwie: https://ludwie.com.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX): WhisperX:  Automatic Speech Recognition with Word-level Timestamps (&amp; Diarization).
 - [matthartman/ghost-pepper](https://github.com/matthartman/ghost-pepper): 100% private on-device voice models for speech-to-text and meeting transcription on macOS.
+- [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic): A cross-platform music app using YouTube Music for backend.
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice): Open-Source Frontier Voice AI.
 - [native-bond-lab/Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction): Full-duplex voice for coding agents: talk to Claude Code and DeepSeek Harness out loud.
 - [noahdevkagan/meetmouse](https://github.com/noahdevkagan/meetmouse): MeetMouse — a private macOS meeting coach with on-device transcription and local AI.
