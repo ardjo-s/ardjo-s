@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -130,6 +130,7 @@
 - [soleio/luck](https://github.com/soleio/luck): A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework.
 - [spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins): Starred repository.
 - [standardagents/spec](https://github.com/standardagents/spec): Standard Agent Specification — an open-source standard for creating portable, composable, domain-specific agents.
+- [superloglabs/superlog](https://github.com/superloglabs/superlog): Open-source observability tool that uses AI agents to self-heal your software.
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill): Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack): The agent skills I use every day.
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli): Make Every Team AI Native.

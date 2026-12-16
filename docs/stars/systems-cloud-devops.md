@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -58,6 +58,7 @@
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
 - [sisyphuslabs/dori-releases](https://github.com/sisyphuslabs/dori-releases): dori.bot desktop releases and signed update feeds (published by dori-web's release-desktop.yml; no code here).
 - [stateright/stateright](https://github.com/stateright/stateright): A model checker for implementing distributed systems.
+- [superloglabs/photon](https://github.com/superloglabs/photon): Superlog Photon 1.0: a small open-weights model that finds anomalies in logs on one CPU core.
 - [tailscale/tailcat](https://github.com/tailscale/tailcat): like netcat, but over Tailscale's data plane, without Tailscale's control plane.
 - [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os): Taku OS: An Android system built for agents.
 - [telemt/telemt](https://github.com/telemt/telemt): MTProxy for Telegram on Rust + Tokio.
