@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**159 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**160 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -30,6 +30,7 @@
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
 - [browser-use/video-use](https://github.com/browser-use/video-use): Edit videos with coding agents.
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap): Open source Loom alternative.
+- [carbongotfound/altitude](https://github.com/carbongotfound/altitude): Open-source, local-first computer-use assistant for macOS.
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design): Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi.
 - [cclank/lanshu-create-ai-presenter-video](https://github.com/cclank/lanshu-create-ai-presenter-video): Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.
 - [chawlaaditya/NanoBananaASO](https://github.com/chawlaaditya/NanoBananaASO): Nano Banana App Store Screenshot Skill.

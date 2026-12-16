@@ -30,27 +30,27 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-2,099 public repositories · 26 categories · 11 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+2,099 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
 | Category | Repos | Focus |
 | --- | ---: | --- |
 | [🤖 AI Coding Agents](docs/stars/ai-coding-agents.md) | 106 | AI agents whose primary job is building and maintaining software. |
-| [🕸 AI Assistants, Frameworks & Orchestration](docs/stars/ai-assistants-frameworks-orchestration.md) | 117 | General-purpose AI assistants, agent frameworks and orchestration platforms. |
-| [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 135 | Reusable agent methods, instructions, skills, prompts and configuration. |
-| [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 93 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
+| [🕸 AI Assistants, Frameworks & Orchestration](docs/stars/ai-assistants-frameworks-orchestration.md) | 118 | General-purpose AI assistants, agent frameworks and orchestration platforms. |
+| [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 136 | Reusable agent methods, instructions, skills, prompts and configuration. |
+| [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 97 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
 | [💭 AI Memory, Context & RAG](docs/stars/ai-memory-context-rag.md) | 56 | Memory, context management, semantic retrieval and RAG for AI systems. |
 | [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 42 | Model architectures, machine learning, datasets, fine-tuning and training. |
 | [⚡ AI Inference & Gateways](docs/stars/ai-inference-gateways.md) | 60 | Inference runtimes, model servers, API gateways and request routing. |
 | [📏 AI Evaluation & Observability](docs/stars/ai-evaluation-observability.md) | 55 | AI evaluations, traces, diagnostics, token usage, costs and quotas. |
-| [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 35 | AI application SDKs, structured outputs, examples and engineering courses. |
+| [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 36 | AI application SDKs, structured outputs, examples and engineering courses. |
 | [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 51 | Speech, dictation, transcription, audio processing and music. |
-| [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 159 | Image and video creation, capture, editing, animation and presentations. |
-| [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 202 | UI components, design systems, typography, prototyping and product design. |
+| [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 160 | Image and video creation, capture, editing, animation and presentations. |
+| [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 203 | UI components, design systems, typography, prototyping and product design. |
 | [🎮 Games & 3D](docs/stars/games-3d.md) | 175 | Games, rendering, geometry, avatars and interactive 3D worlds. |
 | [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 104 | Web, backend, native and mobile frameworks for building applications. |
-| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 114 | Languages, editors, terminals, Git tools and general developer resources. |
+| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 115 | Languages, editors, terminals, Git tools and general developer resources. |
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 40 | Software testing, debugging, code review and technical quality checks. |
 | [🚀 Systems, Cloud & DevOps](docs/stars/systems-cloud-devops.md) | 60 | Operating systems, networking, deployment, cloud infrastructure and DevOps. |
 | [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 51 | Databases, data pipelines, analytics, visualization and geospatial tools. |
@@ -61,6 +61,5 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [💼 Finance, Legal & Business Operations](docs/stars/finance-legal-business-operations.md) | 38 | Finance, payments, legal work and business operations. |
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 25 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 16 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
-| [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 68 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 11 | Public stars not yet classified in catalog.json. |
+| [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 69 | Browsers, desktop utilities, file transfers and device tools. |
 <!-- starred-repos-end -->

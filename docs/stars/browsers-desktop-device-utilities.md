@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [iliyami/MacSai](https://github.com/iliyami/MacSai): Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner.
 - [itsthecsguy/omarchy-makase](https://github.com/itsthecsguy/omarchy-makase): Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it.
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
+- [jdavies69/ceramic-releases](https://github.com/jdavies69/ceramic-releases): Ceramic for macOS · downloads and software updates.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.
 - [josejuanqm/docky](https://github.com/josejuanqm/docky): Docky is a Dock replacement for macOS that elegantly replaces the system one.

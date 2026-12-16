@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**114 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**115 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -59,6 +59,7 @@
 - [jj-vcs/jj](https://github.com/jj-vcs/jj): A Git-compatible VCS that is both simple and powerful.
 - [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts): REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program.
 - [jpmorganchase/python-training](https://github.com/jpmorganchase/python-training): Python training for business analysts and traders.
+- [justrach/firelang](https://github.com/justrach/firelang): A programming language for AI agents, built to evolve.
 - [jxnl/dots](https://github.com/jxnl/dots): Starred repository.
 - [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute): Strange, semi-interactive, voice-narrated lessons for learning Effect.
 - [kitlangton/stack](https://github.com/kitlangton/stack): Starred repository.
