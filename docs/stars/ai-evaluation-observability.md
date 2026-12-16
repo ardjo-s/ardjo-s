@@ -54,7 +54,7 @@
 - [steipete/CodexBar](https://github.com/steipete/CodexBar): Show usage stats for OpenAI Codex and Claude Code, without having to login.
 - [stevibe/BenchLocal](https://github.com/stevibe/BenchLocal): Test LLMs on real tasks.
 - [sylearn/AIUsage](https://github.com/sylearn/AIUsage): One dashboard to manage all your AI subscriptions — track quotas, costs, accounts, Claude Code proxy, and Codex proxy in one place.
-- [ThiloReintjes/tinybar](https://github.com/ThiloReintjes/tinybar): A lighter, from-scratch alternative to CodexBar: Claude, Codex, Gemini, Cursor, OpenCode Go and Copilot limits, token history and API-equivalent cost.
+- [ThiloReintjes/tinybar](https://github.com/ThiloReintjes/tinybar): A lighter, from-scratch alternative to CodexBar.
 - [tinybirdco/llm-performance-tracker](https://github.com/tinybirdco/llm-performance-tracker): Starred repository.
 - [traceloop/openllmetry](https://github.com/traceloop/openllmetry): Open-source observability for your GenAI or LLM application, based on OpenTelemetry.
 - [truera/trulens](https://github.com/truera/trulens): Evaluation and Tracking for LLM Experiments and AI Agents.

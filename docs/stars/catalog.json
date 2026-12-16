@@ -45968,7 +45968,7 @@
       "id": "R_kgDOU1Ap6A",
       "name": "ThiloReintjes/tinybar",
       "url": "https://github.com/ThiloReintjes/tinybar",
-      "description": "A lighter, from-scratch alternative to CodexBar: Claude, Codex, Gemini, Cursor, OpenCode Go and Copilot limits, token history and API-equivalent cost. No WebKit, read-only logins.",
+      "description": "A lighter, from-scratch alternative to CodexBar",
       "category": "category_08",
       "purpose": "Afficher les limites, tokens et coûts des abonnements IA dans macOS.",
       "keywords": [
@@ -45985,7 +45985,13 @@
       "evidence_url": "https://github.com/ThiloReintjes/tinybar/blob/main/README.md",
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "d19f6ef0b3687f8f86d01af7ac4acebbceb214f15c08b6b5e257684001ec8933",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A lighter, from-scratch alternative to CodexBar: Claude, Codex, Gemini, Cursor, OpenCode Go and Copilot limits, token history and API-equivalent cost. No WebKit, read-only logins."
+        },
+        "date": "2026-12-16"
+      }
     },
     {
       "id": "R_kgDOI7ntfg",
