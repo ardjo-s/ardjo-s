@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2143,
+  "repository_count": 2145,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":108},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":122},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":26},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":17},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":70}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":70},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":2}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1865,6 +1866,8 @@
     {"id":"R_kgDOWJ-TRw","name":"superdesigndev/openclay","url":"https://github.com/superdesigndev/openclay","description":"OpenSource Clay alternative, built on top of EveryApp & Treg.to","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"OpenSource Clay alternative, built on top of EveryApp & Treg.to","keywords":["cloudflare-workers","everyapp","TypeScript"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOTZW35A","name":"superdesigndev/treg","url":"https://github.com/superdesigndev/treg","description":"OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"Passerelle d’outils multifornisseur donnant aux agents un accès unifié aux API.","keywords":["agents","automatiser","inférence","sécurité","dsh-plugin","api-keys","cli","credentials","developer-tools","mcp","proxy"]},
     {"id":"R_kgDOKqY6Jw","name":"superlinked/sie","url":"https://github.com/superlinked/sie","description":"Open-source inference server and production cluster for all the models your agent needs.","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Open-source inference server and production cluster for all the models your agent needs","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOWEUMZw","name":"superloglabs/photon","url":"https://github.com/superloglabs/photon","description":"Superlog Photon 1.0: a small open-weights model that finds anomalies in logs on one CPU core","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOSvRvZg","name":"superloglabs/superlog","url":"https://github.com/superloglabs/superlog","description":"Open-source observability tool that uses AI agents to self-heal your software","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOLY4afw","name":"supermemoryai/supermemory","url":"https://github.com/supermemoryai/supermemory","description":"Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Extraire des faits et maintenir contexte et profils entre conversations IA.","keywords":["mémoire","agents","jeux","cloudflare-pages","cloudflare-workers","drizzle-orm","tailwindcss","typescript","cloudflare-kv","postgres","remix"]},
     {"id":"R_kgDOQX8qIw","name":"supertone-oss-archive/supertonic","url":"https://github.com/supertone-oss-archive/supertonic","description":"Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.","category":"Voice, Audio & Music","category_id":"category_09","archived":true,"fork":false,"purpose":"Synthétiser localement la parole multilingue via ONNX.","keywords":["synthèse vocale","local","cpp","csharp","go","ios","java","lightweight","nodejs","on-device"]},
     {"id":"R_kgDOT6zczQ","name":"Surajmaurya1/easyui","url":"https://github.com/Surajmaurya1/easyui","description":"","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Composants React tactiles et micro-animés installables comme code source via shadcn.","keywords":["vidéo","design","copier","component-library","developer-tools","framer-motion","nextjs","open-source","react","react-components","shadcn-ui"]},
