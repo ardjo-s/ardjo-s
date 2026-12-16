@@ -20336,6 +20336,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOV_x0jA",
+      "name": "hungryfoolishwork/mosaic",
+      "url": "https://github.com/hungryfoolishwork/mosaic",
+      "description": "",
+      "category": "category_25",
+      "purpose": "Auto-classified as Browsers, Desktop & Device Utilities.",
+      "keywords": [
+        "Swift"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Mosaic Mosaic is a Mac and iPhone app for working in folders.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/hungryfoolishwork/mosaic/blob/master/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONq-FTA",
       "name": "hunvreus/basecoat",
       "url": "https://github.com/hunvreus/basecoat",
