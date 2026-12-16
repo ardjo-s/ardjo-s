@@ -3431,13 +3431,19 @@
       "review_required": false,
       "evidence_quote": "OpenCode (Rune) OpenCode Desktop, rewritten from scratch in Rust on Rune .",
       "evidence_status": "readme_read_excerpt",
-      "archived": false,
+      "archived": true,
       "fork": false,
       "evidence_url": "https://github.com/anomalyco/opencode-rune/blob/dev/README.md",
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "archived": false
+        },
+        "date": "2026-12-16"
+      }
     },
     {
       "id": "R_kgDOVtrk4w",

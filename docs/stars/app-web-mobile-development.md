@@ -10,7 +10,7 @@
 
 - [47ng/nuqs](https://github.com/47ng/nuqs): Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
 - [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify): Fast paragraph justification for the web.
-- [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune): OpenCode (Rune) desktop client and embeddable Rune session crates.
+- [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) · archived: OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
 - [anshpay/simbox](https://github.com/anshpay/simbox): Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 - [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills): A builder, not just a researcher.
