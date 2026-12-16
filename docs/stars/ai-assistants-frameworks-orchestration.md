@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**119 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**120 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -104,6 +104,7 @@
 - [rome-os/rome](https://github.com/rome-os/rome): A compounding agent OS for recursive agents.
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat): Your agent team, in one group chat.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo): 🌊 The original agent harness.
+- [sarthakguptadev/AppuBot](https://github.com/sarthakguptadev/AppuBot): AppuBot: open source Grok Bot alternative.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1.
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT): AutoGPT gives you a team of AI experts for research, content, sales, and operations.
 - [simstudioai/sim](https://github.com/simstudioai/sim): Translate company workflows into background agents.

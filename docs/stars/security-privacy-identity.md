@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -56,6 +56,7 @@
 - [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak): Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP.
 - [sai2fast/zword](https://github.com/sai2fast/zword): The reverse engineering engine built for AI agents.
 - [soxoj/maigret](https://github.com/soxoj/maigret): 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
+- [starc007/dotsafe](https://github.com/starc007/dotsafe): Local-first, zero-knowledge secret manager for developers.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection.
 - [usestrix/strix](https://github.com/usestrix/strix): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.

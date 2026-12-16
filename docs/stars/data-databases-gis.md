@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**51 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [artembobkin/ImmersiveMapWeb](https://github.com/artembobkin/ImmersiveMapWeb): ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly.
 - [ashayas/icloud-s3](https://github.com/ashayas/icloud-s3): An S3-compatible object store backed by iCloud Shared Photo Albums.
+- [bddicken/rostgres](https://github.com/bddicken/rostgres): PostgreSQL 19, ported to Rust in place.
 - [BennettSchwartz/GithubCommitsLeaderboard](https://github.com/BennettSchwartz/GithubCommitsLeaderboard): A public leaderboard tracking all-time commit contributions across GitHub.
 - [cartesiancs/map3d](https://github.com/cartesiancs/map3d): 🗺️ Generate City 3D map with R3F.
 - [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse): ClickHouse® is a real-time analytics database management system.

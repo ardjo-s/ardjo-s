@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**104 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**107 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,11 +10,13 @@
 
 - [47ng/nuqs](https://github.com/47ng/nuqs): Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
 - [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify): Fast paragraph justification for the web.
+- [anolilab/lunora](https://github.com/anolilab/lunora): Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) · archived: OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
 - [anshpay/simbox](https://github.com/anshpay/simbox): Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 - [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills): A builder, not just a researcher.
 - [appwrite/appwrite](https://github.com/appwrite/appwrite): The open-source cloud for agents &amp; devs.
+- [arkorlab/upwind](https://github.com/arkorlab/upwind): Open-source Next.js Adapter for natively self-hosting Next.js on Cloudflare, with highest compatibility in the industry.
 - [artembobkin/ImmersiveMap](https://github.com/artembobkin/ImmersiveMap): Native Swift 6 + Metal map rendering engine for SwiftUI.
 - [BandarLabs/Cobalt](https://github.com/BandarLabs/Cobalt): SDK &amp; apps for your Kobo eInk reader.
 - [basecamp/once-campfire-rust](https://github.com/basecamp/once-campfire-rust): ONCE Campfire in Rust: one binary, the Rails app's data, 19–44× faster.
@@ -69,6 +71,7 @@
 - [matrix-org/matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk): Matrix Client-Server SDK for Rust.
 - [mattrobenolt/appify](https://github.com/mattrobenolt/appify): Turn TUI apps into real macOS applications.
 - [mddanishyusuf/kurz](https://github.com/mddanishyusuf/kurz): Starred repository.
+- [middleapi/orpc](https://github.com/middleapi/orpc): Typesafe APIs Made Simple 🪄.
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills): Starred repository.
 - [mintlify/starter](https://github.com/mintlify/starter): The starter kit for your mintlify project.
 - [MobAI-App/simslim](https://github.com/MobAI-App/simslim): Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need.

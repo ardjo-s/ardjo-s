@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**115 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**116 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus): GitNexus: The Zero-Server Code Intelligence Engine.
 - [adithya-s-k/GitVizz](https://github.com/adithya-s-k/GitVizz): Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
+- [Aniket-508/effectpress](https://github.com/Aniket-508/effectpress): The beautiful &amp; flexible Effect docs framework.
 - [anomalyco/blood](https://github.com/anomalyco/blood): A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
 - [astral-sh/uv](https://github.com/astral-sh/uv): An extremely fast Python package and project manager, written in Rust.
 - [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks, libraries and software.
