@@ -2921,6 +2921,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
     },
     {
+      "id": "R_kgDORcUg0w",
+      "name": "AlpacaLabsLLC/skills-for-architects",
+      "url": "https://github.com/AlpacaLabsLLC/skills-for-architects",
+      "description": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go.",
+      "category": "category_03",
+      "purpose": "Claude Code skills for architecture, real estate, and workplace strategy",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AlpacaLabsLLC/skills-for-architects",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUcdplA",
       "name": "alvaroinckot/identity-engineering-roadmap",
       "url": "https://github.com/alvaroinckot/identity-engineering-roadmap",
