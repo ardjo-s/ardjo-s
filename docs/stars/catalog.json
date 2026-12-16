@@ -40651,7 +40651,7 @@
       "id": "R_kgDORUefZA",
       "name": "Runeicons/runeicons",
       "url": "https://github.com/Runeicons/runeicons",
-      "description": "Open-source icon library: 900+ icons in five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and npm packages ",
+      "description": "Open-source icon library: 350+ icons in 900+ variants across five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and packages for React, Vue, Svelte, Astro, React Native, Flutter, Figma, VS Code and MCP.",
       "category": "category_11",
       "purpose": "Open-source icon library: 900+ icons in five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and npm packages",
       "keywords": [],
@@ -40664,7 +40664,13 @@
       "evidence_read_at": "2026-11-22",
       "classification_source": "jev:2026-11-22",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source icon library: 900+ icons in five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and npm packages "
+        },
+        "date": "2026-12-16"
+      }
     },
     {
       "id": "R_kgDOSA-8Yw",
