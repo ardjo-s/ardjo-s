@@ -15,7 +15,7 @@
     {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":54},
     {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":162},
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":206},
-    {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":176},
+    {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":177},
     {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":107},
     {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":117},
     {"id":"category_14","name":"Testing, Debugging & Code Quality","slug":"testing-debugging-code-quality","count":41},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":26},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":17},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -2068,7 +2067,7 @@
     {"id":"R_kgDORA0Gfg","name":"VoltAgent/awesome-openclaw-skills","url":"https://github.com/VoltAgent/awesome-openclaw-skills","description":"The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Découvrir et installer des skills OpenClaw pour services et tâches variées.","keywords":["agents","travail","agent-skills","awesome-list","clawdbot","clawdbot-skill","clawd","clawdhub","moltbot","moltbot-skills"]},
     {"id":"R_kgDOVX8oQA","name":"vora-aryan/Prestige-UI","url":"https://github.com/vora-aryan/Prestige-UI","description":"Animated React components and blocks for Tailwind CSS and Motion. Install with the shadcn CLI.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Assembler des composants React animés avec Tailwind CSS et Motion.","keywords":["composants","components","React","animation"]},
     {"id":"R_kgDOS4xLOw","name":"vorssaint/vorssaint-utils","url":"https://github.com/vorssaint/vorssaint-utils","description":"Free and open-source macOS menu bar toolkit.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Boîte à outils Mac : fenêtres, presse-papiers, audio, surveillance système et désinstallation.","keywords":["musique","design","pilotage","local","alt-tab","app-uninstaller","appkit","finder","free","keep-awake","mac-os","menu-bar"]},
-    {"id":"R_kgDOWVaHjg","name":"voyager-so/physika","url":"https://github.com/voyager-so/physika","description":"Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOWVaHjg","name":"voyager-so/physika","url":"https://github.com/voyager-so/physika","description":"Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Physics engine for AI agents","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOVkho6Q","name":"voyager-so/vork","url":"https://github.com/voyager-so/vork","description":"3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"3D, VFX and motion graphics engine for AI agents","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkyMTcwMDY5OQ==","name":"vsouza/awesome-ios","url":"https://github.com/vsouza/awesome-ios","description":"A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects ","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Découvrir bibliothèques, architectures et outils de l’écosystème iOS.","keywords":["travail","awesome","swift-library","swift-extensions","swift-framework","ios-animation","ios","swift-language","apple-swift"]},
     {"id":"MDEwOlJlcG9zaXRvcnkxMzcwNzg0ODc=","name":"vuejs/core","url":"https://github.com/vuejs/core","description":"🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Construire des interfaces web avec le framework Vue.js."},
