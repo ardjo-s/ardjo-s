@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -61,6 +61,7 @@
 - [twentyhq/twenty](https://github.com/twentyhq/twenty): The open alternative to Salesforce, designed for AI.
 - [unkeyed/byname](https://github.com/unkeyed/byname): AEO / GEO / visibility platform that you self host and get the answers you need about your product.
 - [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory): AI Agent Skills built for Founders who hate Marketing.
+- [VecterAI/reacher-x](https://github.com/VecterAI/reacher-x): An open-source Go-To-Market stack for everyone.
 - [warmbly/warmbly](https://github.com/warmbly/warmbly): The largest open-source B2B cold outreach and email warmup service.
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.
 - [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo): Starred repository.
