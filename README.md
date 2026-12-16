@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-2,082 public repositories · 26 categories · 1 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+2,082 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -60,7 +60,6 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [📈 Marketing, Sales & Careers](docs/stars/marketing-sales-careers.md) | 57 | Marketing, SEO, sales, customer relationships, recruiting and careers. |
 | [💼 Finance, Legal & Business Operations](docs/stars/finance-legal-business-operations.md) | 38 | Finance, payments, legal work and business operations. |
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 25 | Research, source discovery, science, health and fitness. |
-| [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 15 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
+| [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 16 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 68 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 1 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

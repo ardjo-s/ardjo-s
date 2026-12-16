@@ -15230,6 +15230,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVmKckw",
+      "name": "flatlogic/cadground",
+      "url": "https://github.com/flatlogic/cadground",
+      "description": "Open-source 3D agent harness for real-world scans. Give AI agents a virtual drone and tools to inspect, measure, and reconstruct editable CAD.",
+      "category": "category_24",
+      "purpose": "Open-source 3D agent harness for real-world scans",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source 3D agent harness for real-world scans. Give AI agents a virtual drone and tools to inspect, measure, and reconstruct editable CAD.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/flatlogic/cadground",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOJnHa3g",
       "name": "floneum/kalosm",
       "url": "https://github.com/floneum/kalosm",

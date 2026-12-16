@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**15 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**16 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos): Dimensional is the agentic operating system for physical space.
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
+- [flatlogic/cadground](https://github.com/flatlogic/cadground): Open-source 3D agent harness for real-world scans.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
 - [hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2): FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry.
 - [homeassistant-ai/skills](https://github.com/homeassistant-ai/skills): Home Assistant skills for agents.
