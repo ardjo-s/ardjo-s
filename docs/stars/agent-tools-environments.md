@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -88,6 +88,7 @@
 - [scaleapi/agentenv-framework](https://github.com/scaleapi/agentenv-framework): Creating realistic RL environments requires collaboration between researchers, engineers, and domain experts across many dimensions: artifacts, environments tools, dynamism of the environment, reproducibility, and more.
 - [shhivv/arc-cua](https://github.com/shhivv/arc-cua): Superfast action layer for computer-use agents, on MacOS.
 - [showlab/ShowUI-Aloha](https://github.com/showlab/ShowUI-Aloha): Human-taught Computer-use Agent Designed for Real Windows and MacOS Desktops.
+- [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S): Agent S: the state-of-the-art open source computer use agents.
 - [smol-machines/smolvm](https://github.com/smol-machines/smolvm): An embeddable, portable, branchable virtual machine to safely run Agents locally.
 - [software-mansion/argent](https://github.com/software-mansion/argent): AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps.
 - [superdesigndev/treg](https://github.com/superdesigndev/treg): OpenRouter for agent tools.

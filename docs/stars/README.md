@@ -2,16 +2,16 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,140 public repositories across 26 categories plus 5 unsorted.**
+**2,140 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
 ## AI & Agents
 
 - [🤖 AI Coding Agents](ai-coding-agents.md) · 108 · AI agents whose primary job is building and maintaining software.
-- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 120 · General-purpose AI assistants, agent frameworks and orchestration platforms.
-- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 139 · Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 99 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
+- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 121 · General-purpose AI assistants, agent frameworks and orchestration platforms.
+- [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 140 · Reusable agent methods, instructions, skills, prompts and configuration.
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 100 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 57 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 44 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 60 · Inference runtimes, model servers, API gateways and request routing.
@@ -32,7 +32,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 41 · Software testing, debugging, code review and technical quality checks.
 - [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 61 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 52 · Databases, data pipelines, analytics, visualization and geospatial tools.
-- [⚙️ Web & Document Automation](web-document-automation.md) · 34 · Web extraction, scraping, OCR, document conversion and automation.
+- [⚙️ Web & Document Automation](web-document-automation.md) · 36 · Web extraction, scraping, OCR, document conversion and automation.
 - [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 55 · Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 17 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 70 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 5 · Public stars not yet classified in catalog.json.
