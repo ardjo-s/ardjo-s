@@ -81,7 +81,7 @@
 - [JDhruv14/glyphform](https://github.com/JDhruv14/glyphform): Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
-- [ketansingrole/KChess-V2](https://github.com/ketansingrole/KChess-V2): Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train.
+- [ketansingrole/KChess](https://github.com/ketansingrole/KChess): Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.
