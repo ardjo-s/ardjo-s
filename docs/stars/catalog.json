@@ -3689,6 +3689,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43705077650"
     },
     {
+      "id": "R_kgDOV-wXVg",
+      "name": "anthropics/anthropic-sdk-rust",
+      "url": "https://github.com/anthropics/anthropic-sdk-rust",
+      "description": "Anthropic's client library for the Claude API (public beta)",
+      "category": "category_26",
+      "purpose": "Anthropic's client library for the Claude API (public beta)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Anthropic's client library for the Claude API (public beta)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anthropics/anthropic-sdk-rust",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDON91aYw",
       "name": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
@@ -11902,6 +11921,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOO5z35g",
+      "name": "dimichgh/anthropic-sdk-rust",
+      "url": "https://github.com/dimichgh/anthropic-sdk-rust",
+      "description": "Unoffical Anthropic SDK for Rust",
+      "category": "category_26",
+      "purpose": "Unoffical Anthropic SDK for Rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Unoffical Anthropic SDK for Rust",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/dimichgh/anthropic-sdk-rust",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQ3mo5A",
