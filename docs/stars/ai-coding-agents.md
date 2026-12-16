@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -96,6 +96,7 @@
 - [ryanrhughes/t3code-wow](https://github.com/ryanrhughes/t3code-wow): Watch and run your T3 Code agent threads inside World of Warcraft: Forever.
 - [savannahfeder/agentbox](https://github.com/savannahfeder/agentbox): A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree.
 - [sergical/forkT](https://github.com/sergical/forkT) · fork: forkT is an independent fork of T3 Code for coordinating project work across coding agents.
+- [shujanshaikh/autopr](https://github.com/shujanshaikh/autopr): Starred repository.
 - [snarktank/antfarm](https://github.com/snarktank/antfarm): Build your agent team in OpenClaw with one command.
 - [snarktank/compound-product](https://github.com/snarktank/compound-product): A self-improving product system that reads reports, identifies priorities, and autonomously implements fixes.
 - [snarktank/ralph](https://github.com/snarktank/ralph): Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.
