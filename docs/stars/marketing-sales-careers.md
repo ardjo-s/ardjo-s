@@ -16,7 +16,7 @@
 - [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide): Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026.
 - [appeeky/ua-skills](https://github.com/appeeky/ua-skills): Agent skills for mobile app paid growth powered by real-time data with APPEEKY MCP.
 - [brainstormity/LightPost](https://github.com/brainstormity/LightPost): A lightweight system to automate posting to all of your socials from one dashboard.
-- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops): Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker.
+- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops): Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies.
 - [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills): Starred repository.
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot): Open-source live-chat, email support, omni-channel desk.
 - [cogsend/cogsend](https://github.com/cogsend/cogsend): Self-hosted social media scheduler.
