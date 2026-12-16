@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**143 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -61,6 +61,7 @@
 - [finna/Finn-loop](https://github.com/finna/Finn-loop): The Finn-loop: a 3-skill AI software factory for Claude Code — spec, build, review.
 - [finna/project-manager-skill](https://github.com/finna/project-manager-skill): A self-contained project management skill for ChatGPT: milestones, implementation coordination, exact-build QA, and project records.
 - [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec): Spec-driven development (SDD) for AI coding assistants.
+- [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra): 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources.
 - [Forward-Future/loopy](https://github.com/Forward-Future/loopy): A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.
 - [Forward-Future/relay](https://github.com/Forward-Future/relay): A public skill for routing work through planning -&gt; execution -&gt; review, optimizing cost and efficiency.
 - [foxytanuki/pstack-opencodex](https://github.com/foxytanuki/pstack-opencodex): An independent pstack adaptation for Codex through opencodex, with reproducible builds and delegation diagnostics.
