@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**121 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**122 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -87,6 +87,7 @@
 - [openclaw/openclaw](https://github.com/openclaw/openclaw): The AI that really does things.
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
 - [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): The all-in-one AI agent.
+- [openwaka/openwaka](https://github.com/openwaka/openwaka): Open Source AI employee: Not a chatbot.
 - [openwizdev/OpenWiz](https://github.com/openwizdev/OpenWiz): OpenWiz: the open source kernel for agent factories.
 - [oritera/Cairn](https://github.com/oritera/Cairn): Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
 - [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus): Own your AI.
