@@ -11699,6 +11699,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
     },
     {
+      "id": "R_kgDOWVNh2g",
+      "name": "deonmenezes/hinge-skillAll",
+      "url": "https://github.com/deonmenezes/hinge-skillAll",
+      "description": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
+      "category": "category_03",
+      "purpose": "A Hinge writing skill for Claude Code and Codex",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/deonmenezes/hinge-skillAll",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWDxscg",
       "name": "deqwreew-oss/haruko-waits",
       "url": "https://github.com/deqwreew-oss/haruko-waits",
@@ -13780,6 +13799,31 @@
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 1,
       "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOSTOLpw",
+      "name": "Enso-Team/enso-cli",
+      "url": "https://github.com/Enso-Team/enso-cli",
+      "description": "",
+      "category": "category_03",
+      "purpose": "Auto-classified as Agent Methods, Skills & Configuration.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": true,
+      "evidence_quote": "# Enso CLI Local CLI for the Enso app.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Enso-Team/enso-cli/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49860194336",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_01",
+        "category_03"
+      ]
     },
     {
       "id": "R_kgDOIWVEMQ",

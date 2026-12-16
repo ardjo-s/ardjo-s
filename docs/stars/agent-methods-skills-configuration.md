@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**143 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,11 +47,13 @@
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor): Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
 - [davidondrej/skills](https://github.com/davidondrej/skills): access to david ondrej's personal agent skills.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.
+- [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll): A Hinge writing skill for Claude Code and Codex.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer): STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [dontriskit/awesome-ai-software-engineering](https://github.com/dontriskit/awesome-ai-software-engineering): Starred repository.
 - [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5): ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents.
 - [educlopez/ui-craft](https://github.com/educlopez/ui-craft): Design engineering system for AI coding agents — ship UI with craft-level quality.
+- [Enso-Team/enso-cli](https://github.com/Enso-Team/enso-cli) · review needed · low confidence: Starred repository.
 - [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack): pstack for Claude Code and Codex, tracking Cursor pstack upstream.
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more.
 - [f/prompts.chat](https://github.com/f/prompts.chat): f.k.a.
