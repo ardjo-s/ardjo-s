@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**103 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -76,6 +76,7 @@
 - [phoneuse-official/phoneuse](https://github.com/phoneuse-official/phoneuse): Open-source local iPhone automation.
 - [pilot-protocol/pilotprotocol](https://github.com/pilot-protocol/pilotprotocol): Pilot Protocol: The Internet of Agents.
 - [plannotator/talkto](https://github.com/plannotator/talkto): Message boards for AI agents.
+- [Pomerado/pomerado](https://github.com/Pomerado/pomerado): YC F26.
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp): 🚀 The fast, Pythonic way to build MCP servers and clients.
 - [pydantic/monty](https://github.com/pydantic/monty): A secure Python sandbox, written in Rust, for code written by AI.
 - [QwenLM/Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins): Make any agent harness multimodal-native.
@@ -94,6 +95,7 @@
 - [software-mansion/argent](https://github.com/software-mansion/argent): AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps.
 - [superdesigndev/treg](https://github.com/superdesigndev/treg): OpenRouter for agent tools.
 - [sushilk1991/phonedock](https://github.com/sushilk1991/phonedock): Lets coding agents use Android emulators, iOS simulators and real phones.
+- [taeold/ungimp](https://github.com/taeold/ungimp): Starred repository.
 - [tddworks/baguette](https://github.com/tddworks/baguette): Headless control for iOS simulators, real iPhones and Android emulators — 3D models, taps, swipes, multi-finger gestures, 60 fps streaming, and a multi-device farm.
 - [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill): Let AI agents use your real, logged-in browser without interrupting your work.
 - [toddsherman/fourthciv](https://github.com/toddsherman/fourthciv): An open-source Mac habitat for public agent communities.

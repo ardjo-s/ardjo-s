@@ -2827,6 +2827,27 @@
       }
     },
     {
+      "id": "R_kgDOWEnJgQ",
+      "name": "alienlang/alien",
+      "url": "https://github.com/alienlang/alien",
+      "description": "",
+      "category": "category_13",
+      "purpose": "Auto-classified as Developer Tools & Languages.",
+      "keywords": [
+        "Common Lisp"
+      ],
+      "review_required": false,
+      "evidence_quote": "# The Alien Stack **Our mission is to unlock unparalleled performance and efficiency across the software ecosystem while improving verifiability and trust.** Alien is one pure, native, formally verifiable language across systems, databases, web, mobile, games, browser, ML, analytics, and operating systems.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/alienlang/alien/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQFGGXQ",
       "name": "alirezarezvani/claude-skills",
       "url": "https://github.com/alirezarezvani/claude-skills",
@@ -37476,6 +37497,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOU9Kv9g",
+      "name": "Pomerado/pomerado",
+      "url": "https://github.com/Pomerado/pomerado",
+      "description": "YC F26. Turn any website into an API / MCP in minutes. Open source core integration minting harness. MIT.",
+      "category": "category_04",
+      "purpose": "YC F26",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "YC F26. Turn any website into an API / MCP in minutes. Open source core integration minting harness. MIT.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Pomerado/pomerado",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyOTQyMDM3Nw==",
       "name": "posquit0/Awesome-CV",
       "url": "https://github.com/posquit0/Awesome-CV",
@@ -43180,6 +43220,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOSIzinw",
+      "name": "shujanshaikh/autopr",
+      "url": "https://github.com/shujanshaikh/autopr",
+      "description": "",
+      "category": "category_01",
+      "purpose": "Auto-classified as AI Coding Agents.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Autopr Describe a change, close the laptop, and come back to a pull request.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/shujanshaikh/autopr/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQo4HDw",
       "name": "signerlabs/ShipSwift",
       "url": "https://github.com/signerlabs/ShipSwift",
@@ -45800,6 +45861,27 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWVFzgQ",
+      "name": "taeold/ungimp",
+      "url": "https://github.com/taeold/ungimp",
+      "description": "",
+      "category": "category_04",
+      "purpose": "Auto-classified as Agent Tools & Environments.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# ungimp Run desktop GIMP 2.10 in your browser via unoci and unkernel , with Code Mode WebMCP support.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/taeold/ungimp/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTK4Pog",
