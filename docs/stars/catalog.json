@@ -5540,6 +5540,46 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOPeYs_w",
+      "name": "basecamp/once-campfire",
+      "url": "https://github.com/basecamp/once-campfire",
+      "description": "Super simple group chat, without a subscription",
+      "category": "category_19",
+      "purpose": "Super simple group chat, without a subscription",
+      "keywords": [
+        "Ruby"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Campfire Campfire is a web-based chat application.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/basecamp/once-campfire/blob/main/README.md",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOUtbWYA",
+      "name": "basecamp/once-campfire-rust",
+      "url": "https://github.com/basecamp/once-campfire-rust",
+      "description": "ONCE Campfire in Rust: one binary, the Rails app's data, 19–44× faster",
+      "category": "category_12",
+      "purpose": "ONCE Campfire in Rust: one binary, the Rails app's data, 19–44× faster",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "ONCE Campfire in Rust: one binary, the Rails app's data, 19–44× faster",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/basecamp/once-campfire-rust",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLkKqyg",
       "name": "BasedHardware/omi",
       "url": "https://github.com/BasedHardware/omi",

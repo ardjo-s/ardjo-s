@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**102 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**103 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [appwrite/appwrite](https://github.com/appwrite/appwrite): The open-source cloud for agents &amp; devs.
 - [artembobkin/ImmersiveMap](https://github.com/artembobkin/ImmersiveMap): Native Swift 6 + Metal map rendering engine for SwiftUI.
 - [BandarLabs/Cobalt](https://github.com/BandarLabs/Cobalt): SDK &amp; apps for your Kobo eInk reader.
+- [basecamp/once-campfire-rust](https://github.com/basecamp/once-campfire-rust): ONCE Campfire in Rust: one binary, the Rails app's data, 19–44× faster.
 - [bendc/frontend-guidelines](https://github.com/bendc/frontend-guidelines): Some HTML, CSS and JS best practices.
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun): Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
 - [Budibase/budibase](https://github.com/Budibase/budibase): AI agents, automations and apps that run your operations.
