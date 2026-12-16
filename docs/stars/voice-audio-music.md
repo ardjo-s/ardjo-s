@@ -33,7 +33,7 @@
 - [m-bain/whisperX](https://github.com/m-bain/whisperX): WhisperX:  Automatic Speech Recognition with Word-level Timestamps (&amp; Diarization).
 - [matthartman/ghost-pepper](https://github.com/matthartman/ghost-pepper): 100% private on-device voice models for speech-to-text and meeting transcription on macOS.
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice): Open-Source Frontier Voice AI.
-- [native-bond-lab/Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction): System-One-controlled full-duplex voice interaction: turn-taking as plain-language decisions judged by Jev.
+- [native-bond-lab/Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction): Full-duplex voice for coding agents: talk to Claude Code and DeepSeek Harness out loud.
 - [noahdevkagan/meetmouse](https://github.com/noahdevkagan/meetmouse): MeetMouse — a private macOS meeting coach with on-device transcription and local AI.
 - [NVIDIA-AI-Blueprints/pdf-to-podcast](https://github.com/NVIDIA-AI-Blueprints/pdf-to-podcast): Transform PDFs into AI podcasts for engaging on-the-go audio content.
 - [obra/winpepper](https://github.com/obra/winpepper): Windows-native local dictation.

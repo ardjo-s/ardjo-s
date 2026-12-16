@@ -30328,7 +30328,7 @@
       "id": "R_kgDOVpJoWg",
       "name": "native-bond-lab/Jev-Interaction",
       "url": "https://github.com/native-bond-lab/Jev-Interaction",
-      "description": "System-One-controlled full-duplex voice interaction: turn-taking as plain-language decisions judged by Jev.",
+      "description": "Full-duplex voice for coding agents: talk to Claude Code and DeepSeek Harness out loud. A cascade with turn-taking as plain-language decisions judged by Jev.",
       "category": "category_09",
       "purpose": "System-One-controlled full-duplex voice interaction: turn-taking as plain-language decisions judged by Jev",
       "keywords": [
@@ -30349,7 +30349,13 @@
       "fork": false,
       "evidence_url": "https://github.com/native-bond-lab/Jev-Interaction/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
-      "classification_source": "jev:2026-11-15"
+      "classification_source": "jev:2026-11-15",
+      "metadata_refresh": {
+        "previous": {
+          "description": "System-One-controlled full-duplex voice interaction: turn-taking as plain-language decisions judged by Jev."
+        },
+        "date": "2026-12-16"
+      }
     },
     {
       "id": "R_kgDOHG8utw",
