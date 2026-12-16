@@ -23433,7 +23433,7 @@
       "id": "R_kgDORtvGJg",
       "name": "ketansingrole/KChess",
       "url": "https://github.com/ketansingrole/KChess",
-      "description": "Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train. For macOS, Windows and Linux.",
+      "description": "Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train. Written in Rust.",
       "category": "category_23",
       "purpose": "Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train",
       "keywords": [],
@@ -23450,7 +23450,8 @@
       "metadata_refresh": {
         "previous": {
           "name": "ketansingrole/KChess-V2",
-          "url": "https://github.com/ketansingrole/KChess-V2"
+          "url": "https://github.com/ketansingrole/KChess-V2",
+          "description": "Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train. For macOS, Windows and Linux."
         },
         "date": "2026-12-16"
       }
