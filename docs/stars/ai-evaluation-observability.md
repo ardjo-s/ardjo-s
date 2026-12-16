@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -19,6 +19,7 @@
 - [cs329z/assignment2-evals](https://github.com/cs329z/assignment2-evals): CS 329Z Assignment 2: Building an Evaluation Task (starter).
 - [datacurve-ai/deep-swe](https://github.com/datacurve-ai/deep-swe): Measuring frontier coding agents on original, long-horizon engineering tasks.
 - [DavidSunok/CLEAR-LeWM](https://github.com/DavidSunok/CLEAR-LeWM): An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols.
+- [doop-design/design-evals](https://github.com/doop-design/design-evals): Evals for visual design quality: web UI and marketing assets.
 - [dosu-ai/seshi](https://github.com/dosu-ai/seshi): Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions.
 - [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Understand Your Agents.
 - [Entelligence-AI/agentplay](https://github.com/Entelligence-AI/agentplay): Replay your coding agent sessions as a map and a timeline.
