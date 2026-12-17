@@ -32834,7 +32834,7 @@
       "id": "R_kgDOVBXolQ",
       "name": "NVIDIA-Omniverse/usd-brep",
       "url": "https://github.com/NVIDIA-Omniverse/usd-brep",
-      "description": "USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) solid modeling",
+      "description": "USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling",
       "category": "category_24",
       "purpose": "Bibliothèque C++ et Python de solides BRep et surfaces NURBS dans OpenUSD.",
       "keywords": [
@@ -32844,7 +32844,13 @@
       "evidence_quote": "Solid modeling for [OpenUSD](https://openusd.org/). USD BRep creates and edits",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) solid modeling"
+        },
+        "date": "2026-12-17"
+      }
     },
     {
       "id": "R_kgDOSOTJTw",
