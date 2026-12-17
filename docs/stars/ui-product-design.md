@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**206 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**207 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -67,6 +67,7 @@
 - [enesozturk/dimensional-drawing](https://github.com/enesozturk/dimensional-drawing): Create Apple style dimensional drawings of UI components.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything): Your app looks AI-generated.
 - [ExpoKit/ExpoKit](https://github.com/ExpoKit/ExpoKit): Copy-paste UI components, screens and charts for Expo.
+- [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss): Origami Open Source Software repository.
 - [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill): A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide): A guide on how to use the Figma MCP server.
 - [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx): Thirty-one ordinary UI controls that react like anime.

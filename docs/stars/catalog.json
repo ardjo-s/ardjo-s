@@ -14950,6 +14950,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWWVaTw",
+      "name": "facebookincubator/origami-oss",
+      "url": "https://github.com/facebookincubator/origami-oss",
+      "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+      "category": "category_11",
+      "purpose": "Origami Open Source Software repository",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/facebookincubator/origami-oss",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORvVgvA",
       "name": "facebookresearch/tribev2",
       "url": "https://github.com/facebookresearch/tribev2",
@@ -42944,6 +42963,25 @@
       }
     },
     {
+      "id": "R_kgDOQM0_hQ",
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "category": "category_03",
+      "purpose": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPD3GSw",
       "name": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
@@ -52563,6 +52601,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOVFUrSQ",
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "category": "category_23",
+      "purpose": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Zaneris/passenger",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50159594423",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORt6qKA",
