@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-2,167 public repositories · 26 categories · 1 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+2,167 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -41,7 +41,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 144 | Reusable agent methods, instructions, skills, prompts and configuration. |
 | [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 105 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
 | [💭 AI Memory, Context & RAG](docs/stars/ai-memory-context-rag.md) | 57 | Memory, context management, semantic retrieval and RAG for AI systems. |
-| [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 44 | Model architectures, machine learning, datasets, fine-tuning and training. |
+| [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 45 | Model architectures, machine learning, datasets, fine-tuning and training. |
 | [⚡ AI Inference & Gateways](docs/stars/ai-inference-gateways.md) | 60 | Inference runtimes, model servers, API gateways and request routing. |
 | [📏 AI Evaluation & Observability](docs/stars/ai-evaluation-observability.md) | 56 | AI evaluations, traces, diagnostics, token usage, costs and quotas. |
 | [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 38 | AI application SDKs, structured outputs, examples and engineering courses. |
@@ -62,5 +62,4 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 27 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 17 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 71 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 1 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

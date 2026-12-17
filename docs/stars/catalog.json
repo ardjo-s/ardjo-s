@@ -2399,6 +2399,25 @@
       "classification_source": "human:2026-11-15"
     },
     {
+      "id": "R_kgDOWGGowQ",
+      "name": "alansong1322/OpenVGL",
+      "url": "https://github.com/alansong1322/OpenVGL",
+      "description": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "category": "category_06",
+      "purpose": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/alansong1322/OpenVGL",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTWjISg",
       "name": "alattanzio/Box3DUnreal",
       "url": "https://github.com/alattanzio/Box3DUnreal",
