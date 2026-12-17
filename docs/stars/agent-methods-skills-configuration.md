@@ -42,7 +42,7 @@
 - [cursor/cookbook](https://github.com/cursor/cookbook): Starred repository.
 - [cursor/plugins](https://github.com/cursor/plugins): Cursor plugin specification and official plugins.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
-- [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking): Agent skill: turn four pixel art views into fake-3D sprites you can spin.
+- [danielwh2/ply2d](https://github.com/danielwh2/ply2d): ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.
 - [DannyMac180/skills](https://github.com/DannyMac180/skills): AI agent skills created by me: Dan McAteer.
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor): Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
 - [davidondrej/skills](https://github.com/davidondrej/skills): access to david ondrej's personal agent skills.

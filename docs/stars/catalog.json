@@ -10772,9 +10772,9 @@
     },
     {
       "id": "R_kgDOV1o7jg",
-      "name": "danielwh2/sprite-stacking",
-      "url": "https://github.com/danielwh2/sprite-stacking",
-      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "name": "danielwh2/ply2d",
+      "url": "https://github.com/danielwh2/ply2d",
+      "description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
       "category": "category_03",
       "purpose": "Agent skill: turn four pixel art views into fake-3D sprites you can spin",
       "keywords": [],
@@ -10787,7 +10787,15 @@
       "evidence_read_at": "2026-12-07",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47737560079",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "danielwh2/sprite-stacking",
+          "url": "https://github.com/danielwh2/sprite-stacking",
+          "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
+        },
+        "date": "2026-12-17"
+      }
     },
     {
       "id": "R_kgDOIxniHA",
