@@ -9428,7 +9428,7 @@
       "id": "R_kgDOVBiftw",
       "name": "codepawl/crucible",
       "url": "https://github.com/codepawl/crucible",
-      "description": "3D engine that AI agents drive",
+      "description": "Open engine for 3D and 2D video that agents drive",
       "category": "category_23",
       "purpose": "3D engine that AI agents drive",
       "keywords": [],
@@ -9441,7 +9441,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "3D engine that AI agents drive"
+        },
+        "date": "2026-12-17"
+      }
     },
     {
       "id": "R_kgDOOIOa7A",

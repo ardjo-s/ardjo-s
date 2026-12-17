@@ -39,7 +39,7 @@
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo): Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
 - [chingswy/unrender](https://github.com/chingswy/unrender): Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles.
 - [city-super/Scaffold-GS](https://github.com/city-super/Scaffold-GS): [CVPR 2024 Highlight] Scaffold-GS: Structured 3D Gaussians for View-Adaptive Rendering.
-- [codepawl/crucible](https://github.com/codepawl/crucible): 3D engine that AI agents drive.
+- [codepawl/crucible](https://github.com/codepawl/crucible): Open engine for 3D and 2D video that agents drive.
 - [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity): Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf and other IDEs.
 - [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp): MCP server for interfacing with Godot game engine.
 - [colyseus/colyseus](https://github.com/colyseus/colyseus): ⚔ Multiplayer Framework for Node.js.
