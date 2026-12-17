@@ -21192,7 +21192,7 @@
       "id": "R_kgDOWB8ZIA",
       "name": "insait-institute/GaussianDiT",
       "url": "https://github.com/insait-institute/GaussianDiT",
-      "description": "",
+      "description": "Use DiT to generated 3DGS indoor scenes.",
       "category": "category_23",
       "purpose": "Auto-classified as Games & 3D.",
       "keywords": [
@@ -21211,9 +21211,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "GaussianDiT/GaussianDiT",
-          "url": "https://github.com/GaussianDiT/GaussianDiT"
+          "url": "https://github.com/GaussianDiT/GaussianDiT",
+          "description": ""
         },
-        "date": "2026-12-15"
+        "date": "2026-12-17"
       }
     },
     {

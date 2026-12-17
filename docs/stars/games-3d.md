@@ -75,7 +75,7 @@
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
-- [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Starred repository.
+- [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
