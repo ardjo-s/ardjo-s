@@ -52802,6 +52802,48 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDORzZLPg",
+      "name": "zlab-princeton-internal/figure-guide",
+      "url": "https://github.com/zlab-princeton-internal/figure-guide",
+      "description": "",
+      "category": "category_10",
+      "purpose": "Auto-classified as Image, Video & Presentations.",
+      "keywords": [],
+      "review_required": true,
+      "evidence_quote": "中文版 # Figure & Table Guide By Zhuang Liu .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/zlab-princeton-internal/figure-guide/blob/main/README.md",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50034870541",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_10",
+        "category_11"
+      ]
+    },
+    {
+      "id": "R_kgDOR6nzFg",
+      "name": "zlab-princeton-internal/writing-guide",
+      "url": "https://github.com/zlab-princeton-internal/writing-guide",
+      "description": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "category": "category_22",
+      "purpose": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/zlab-princeton-internal/writing-guide",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVNcOxA",
       "name": "zlwaterfield/cue",
       "url": "https://github.com/zlwaterfield/cue",
