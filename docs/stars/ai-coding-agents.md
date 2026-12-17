@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -86,6 +86,7 @@
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
 - [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents): A playful way to manage your AI workforce.
 - [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent): A self-improving RLM agent for coding workflows and long-running autonomous tasks.
+- [proxysoul/Empryo](https://github.com/proxysoul/Empryo): AI coding harness for desktop, terminal and CI.
 - [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog): Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions.
 - [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code): An open-source AI coding agent that lives in your terminal.
 - [react-native-vibe-code/react-native-vibe-code-sdk](https://github.com/react-native-vibe-code/react-native-vibe-code-sdk): The React Native Vibe Code SDK lets you build text to mobile &amp; web apps in seconds.
