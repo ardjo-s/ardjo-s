@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [Aider-AI/aider](https://github.com/Aider-AI/aider): aider is AI pair programming in your terminal.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode): The open source coding agent.
 - [anthropics/claude-code](https://github.com/anthropics/claude-code): Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+- [Ataraxy-Labs/opensessions](https://github.com/Ataraxy-Labs/opensessions): tmux sidebar for coding agents — Amp, Claude Code, Codex, OpenCode.
 - [axeldelafosse/loop](https://github.com/axeldelafosse/loop): Dead-simple Bun CLI that runs Codex and Claude Code in a loop.
 - [bastani-inc/atomic](https://github.com/bastani-inc/atomic): The verifiable coding agent runtime.
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi): ⌥ Coding agent with the IDE wired in.

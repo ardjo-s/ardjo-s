@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**117 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**119 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -16,6 +16,8 @@
 - [Aniket-508/effectpress](https://github.com/Aniket-508/effectpress): The beautiful &amp; flexible Effect docs framework.
 - [anomalyco/blood](https://github.com/anomalyco/blood): A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
 - [astral-sh/uv](https://github.com/astral-sh/uv): An extremely fast Python package and project manager, written in Rust.
+- [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem): Semantic version control =&gt; entity-level diffs, blame, and impact analysis on top of git.
+- [Ataraxy-Labs/weave](https://github.com/Ataraxy-Labs/weave): Entity-level git merge driver.
 - [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks, libraries and software.
 - [awslabs/codekb](https://github.com/awslabs/codekb): Code understanding across every repository, for people and agents.
 - [bolshchikov/js-must-watch](https://github.com/bolshchikov/js-must-watch): Must-watch videos about javascript.

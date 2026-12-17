@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**41 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**42 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [antithesishq/bombadil](https://github.com/antithesishq/bombadil): Property-based testing for web and terminal UIs.
 - [astral-sh/ruff](https://github.com/astral-sh/ruff): An extremely fast Python linter and code formatter, written in Rust.
 - [astral-sh/ty](https://github.com/astral-sh/ty): An extremely fast Python type checker and language server, written in Rust.
+- [Ataraxy-Labs/inspect](https://github.com/Ataraxy-Labs/inspect): Entity-level code review.
 - [brandonmcconnell/geld](https://github.com/brandonmcconnell/geld): Browser extension to hide tests when reviewing PRs on Github.
 - [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent): The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification.
 - [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop): Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
