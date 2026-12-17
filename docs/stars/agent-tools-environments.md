@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**103 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**104 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -101,6 +101,7 @@
 - [toddsherman/fourthciv](https://github.com/toddsherman/fourthciv): An open-source Mac habitat for public agent communities.
 - [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids): Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume, and durable multi-agent workflows.
 - [trycua/cua](https://github.com/trycua/cua): Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+- [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive): 🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit.
 - [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor): The missing integration layer for AI agents.
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser): Browser automation CLI for AI agents.
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop): Computer use CLI for AI agents.
