@@ -9,6 +9,7 @@
 ## Stars
 
 - [847850277/postman-gpui](https://github.com/847850277/postman-gpui): postman-gpui.
+- [9ced176/ceramic-releases](https://github.com/9ced176/ceramic-releases): Ceramic for macOS · downloads and software updates.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
 - [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
@@ -38,7 +39,6 @@
 - [iliyami/MacSai](https://github.com/iliyami/MacSai): Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner.
 - [itsthecsguy/omarchy-makase](https://github.com/itsthecsguy/omarchy-makase): Makase for Omarchy: type what you want changed on your desktop, and a small local model changes it.
 - [jal-co/jalco-drop](https://github.com/jal-co/jalco-drop): A self-hosted file transfer interface for people and agents.
-- [jdavies69/ceramic-releases](https://github.com/jdavies69/ceramic-releases): Ceramic for macOS · downloads and software updates.
 - [jithin-sabu/purge-app](https://github.com/jithin-sabu/purge-app): Free up your Mac.
 - [jonasleupe/fixate-reader](https://github.com/jonasleupe/fixate-reader): Bionic-style reading for Chrome, Dia, Arc and Safari: keep the site's style or switch to a clean reader view.
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice): Powerful menu bar manager for macOS.

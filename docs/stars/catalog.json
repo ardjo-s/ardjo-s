@@ -866,6 +866,32 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWVAfKA",
+      "name": "9ced176/ceramic-releases",
+      "url": "https://github.com/9ced176/ceramic-releases",
+      "description": "Ceramic for macOS · downloads and software updates",
+      "category": "category_25",
+      "purpose": "Ceramic for macOS · downloads and software updates",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Ceramic for macOS · downloads and software updates",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jdavies69/ceramic-releases",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "jev:2026-12-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "jdavies69/ceramic-releases",
+          "url": "https://github.com/jdavies69/ceramic-releases"
+        },
+        "date": "2026-12-17"
+      }
+    },
+    {
       "id": "R_kgDOVRi-IQ",
       "name": "A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme",
       "url": "https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme",
@@ -22335,25 +22361,6 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
-    },
-    {
-      "id": "R_kgDOWVAfKA",
-      "name": "jdavies69/ceramic-releases",
-      "url": "https://github.com/jdavies69/ceramic-releases",
-      "description": "Ceramic for macOS · downloads and software updates",
-      "category": "category_25",
-      "purpose": "Ceramic for macOS · downloads and software updates",
-      "keywords": [],
-      "review_required": false,
-      "evidence_quote": "Ceramic for macOS · downloads and software updates",
-      "evidence_status": "description_only",
-      "archived": false,
-      "fork": false,
-      "evidence_url": "https://github.com/jdavies69/ceramic-releases",
-      "evidence_read_at": "2026-12-16",
-      "classification_source": "jev:2026-12-16",
-      "classification_rounds": 1,
-      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVt62pw",
