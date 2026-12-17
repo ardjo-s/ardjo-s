@@ -41328,7 +41328,7 @@
       "id": "R_kgDOVfGaKA",
       "name": "s1dashu/quiet-md",
       "url": "https://github.com/s1dashu/quiet-md",
-      "description": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
+      "description": "Quiet — a fast, beautiful, local-first notes app, made for the AI era. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "category": "category_19",
       "purpose": "Écrire des notes locales natives avec Rust et GPUI.",
       "keywords": [],
@@ -41339,7 +41339,13 @@
       "fork": false,
       "evidence_url": "https://github.com/s1dashu/quiet-md",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed."
+        },
+        "date": "2026-12-17"
+      }
     },
     {
       "id": "R_kgDOWToFSg",

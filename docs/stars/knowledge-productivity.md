@@ -126,7 +126,7 @@
 - [robinebers/augenblick](https://github.com/robinebers/augenblick) · archived: An ADHD-friendly note-taking app where your notes disappear—on purpose.
 - [Rohithgilla12/open-mind](https://github.com/Rohithgilla12/open-mind): Starred repository.
 - [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives): Awesome list of open-source startup alternatives to well-known SaaS products 🚀.
-- [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md): Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux.
+- [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md): Quiet — a fast, beautiful, local-first notes app, made for the AI era.
 - [schmayterling/hibi](https://github.com/schmayterling/hibi): the one app for everything you write.
 - [scopeclient/scope](https://github.com/scopeclient/scope): discord client for power users.
 - [Shpigford/clearly](https://github.com/Shpigford/clearly): Markdown editor for Mac, iOS and iPadOS.
