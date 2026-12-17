@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
 - [fikrikarim/volocal](https://github.com/fikrikarim/volocal): Fully local voice AI for iOS.
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech): SOTA Open Source TTS.
+- [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio): Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot): ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
@@ -58,6 +59,7 @@
 - [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac): Local speech-to-text for macOS  on-device AI, fully private, optional cloud.
 - [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): Starred repository.
 - [vleerapp/vleer](https://github.com/vleerapp/vleer): Music, but without the subscription.
+- [wrong-nebula/glide](https://github.com/wrong-nebula/glide): Fast, local-first native Swift 6 macOS voice &amp; desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror.
 - [xikhar/persona](https://github.com/xikhar/persona): Bringing real-time voice to life.
 - [ygivenx/freeWispr](https://github.com/ygivenx/freeWispr): Free, local, privacy-first dictation for macOS — like Wispr but open source.
 - [zachlatta/freeflow](https://github.com/zachlatta/freeflow): Free &amp; fast alternative to Wispr Flow.
