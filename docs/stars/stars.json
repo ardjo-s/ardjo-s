@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2165,
+  "repository_count": 2166,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":109},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":123},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":27},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":17},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -947,6 +948,7 @@
     {"id":"R_kgDOSK9bpQ","name":"jasonkneen/openclicky","url":"https://github.com/jasonkneen/openclicky","description":"openclicky -- the open source version of clicky","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Compagnon macOS avec aide vocale, contexte d’écran et travail agentique local.","keywords":["voix","mémoire","local"]},
     {"id":"R_kgDOVuxoug","name":"jasonkneen/r3code","url":"https://github.com/jasonkneen/r3code","description":"A rust-based implementation of T3-Code","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"A rust-based implementation of T3-Code","keywords":["TypeScript"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOQzZ1mg","name":"jasonkneen/stacks","url":"https://github.com/jasonkneen/stacks","description":"Stacks -- an infinite imaginative canvas","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Canevas infini de notes, images et organisation créative assisté par IA.","keywords":["image","notes"]},
+    {"id":"R_kgDOWVASmA","name":"jasonzh0/blocked-by-theo","url":"https://github.com/jasonzh0/blocked-by-theo","description":"Read-only X block check, live wall and personalized share cards built with Cloudflare Workers and D1.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"MDEwOlJlcG9zaXRvcnk2MzUzOTA1NQ==","name":"jaywcjlove/awesome-mac","url":"https://github.com/jaywcjlove/awesome-mac","description":" This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Recenser des logiciels macOS par catégorie."},
     {"id":"MDEwOlJlcG9zaXRvcnk5MzI5MTY4MQ==","name":"jbee37142/Interview_Question_for_Beginner","url":"https://github.com/jbee37142/Interview_Question_for_Beginner","description":":boy: :girl: Technical-Interview guidelines written for those who started studying programming. I wish you all the best. :space_invader:","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Guider les débutants pour les entretiens techniques."},
     {"id":"R_kgDORmDA6Q","name":"JCodesMore/ai-website-cloner-template","url":"https://github.com/JCodesMore/ai-website-cloner-template","description":"Clone any website with one command using AI coding agents","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Modèle de workflow recréant un site web en application Next.js depuis son URL.","keywords":["design","copier","coder","agents","automatiser","modèles IA","ai","ai-agents","ai-tools","automation","boilerplate","claude","claude-code","clone"]},
