@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**145 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -125,6 +125,7 @@
 - [sermakarevich/sddw](https://github.com/sermakarevich/sddw): Spec Driven Development Workflow.
 - [shadcn-labs/agentcn](https://github.com/shadcn-labs/agentcn): shadcn/ui, but for building agents.
 - [shadcn/improve](https://github.com/shadcn/improve): Use your most capable model to audit your codebase and write plans for cheaper models to execute.
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice): from vibe coding to agentic engineering - practice makes claude perfect.
 - [ShipCite/aeo-skills](https://github.com/ShipCite/aeo-skills): /shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it.
 - [Shpigford/chops](https://github.com/Shpigford/chops): Your AI agent skills, finally organized.
 - [sisyphuslabs/dori-superagent](https://github.com/sisyphuslabs/dori-superagent): A proactive multi-session coding-agent harness on herdr + omo: one lead, a duty loop, many lanes, a gated merge.
