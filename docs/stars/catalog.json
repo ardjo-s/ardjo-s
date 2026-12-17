@@ -35097,6 +35097,25 @@
       }
     },
     {
+      "id": "R_kgDOWVwNPQ",
+      "name": "OpenSkyDrive/openskydrive",
+      "url": "https://github.com/OpenSkyDrive/openskydrive",
+      "description": "The #1 open source version of SkyDive : A voice assistant that shares your Mac: it sees your screen, talks, uses the mouse and keyboard, and draws on screen. Open source, written in Rust.",
+      "category": "category_02",
+      "purpose": "The #1 open source version of SkyDive : A voice assistant that shares your Mac: it sees your screen, talks, uses the mouse and keyboard, and draws on screen",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The #1 open source version of SkyDive : A voice assistant that shares your Mac: it sees your screen, talks, uses the mouse and keyboard, and draws on screen. Open source, written in Rust.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/OpenSkyDrive/openskydrive",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPljVzA",
       "name": "openstory-so/openstory",
       "url": "https://github.com/openstory-so/openstory",
