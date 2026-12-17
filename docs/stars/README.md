@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,171 public repositories across 26 categories.**
+**2,170 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -32,7 +32,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 41 · Software testing, debugging, code review and technical quality checks.
 - [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 62 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 52 · Databases, data pipelines, analytics, visualization and geospatial tools.
-- [⚙️ Web & Document Automation](web-document-automation.md) · 36 · Web extraction, scraping, OCR, document conversion and automation.
+- [⚙️ Web & Document Automation](web-document-automation.md) · 35 · Web extraction, scraping, OCR, document conversion and automation.
 - [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 55 · Authentication, identity, secrets, privacy and security assessment.
 
 ## Knowledge, Research & Business

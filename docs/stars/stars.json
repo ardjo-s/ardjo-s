@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2171,
+  "repository_count": 2170,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":110},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":123},
@@ -21,7 +21,7 @@
     {"id":"category_14","name":"Testing, Debugging & Code Quality","slug":"testing-debugging-code-quality","count":41},
     {"id":"category_15","name":"Systems, Cloud & DevOps","slug":"systems-cloud-devops","count":62},
     {"id":"category_16","name":"Data, Databases & GIS","slug":"data-databases-gis","count":52},
-    {"id":"category_17","name":"Web & Document Automation","slug":"web-document-automation","count":36},
+    {"id":"category_17","name":"Web & Document Automation","slug":"web-document-automation","count":35},
     {"id":"category_18","name":"Security, Privacy & Identity","slug":"security-privacy-identity","count":55},
     {"id":"category_19","name":"Knowledge & Productivity","slug":"knowledge-productivity","count":144},
     {"id":"category_20","name":"Marketing, Sales & Careers","slug":"marketing-sales-careers","count":58},
@@ -1718,7 +1718,6 @@
     {"id":"R_kgDOVfGaKA","name":"s1dashu/quiet-md","url":"https://github.com/s1dashu/quiet-md","description":"Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Écrire des notes locales natives avec Rust et GPUI."},
     {"id":"R_kgDOWToFSg","name":"saadkamal/opensky","url":"https://github.com/saadkamal/opensky","description":"The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOUlHPLQ","name":"Saffsanity/sill","url":"https://github.com/Saffsanity/sill","description":"Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Affiche et contrôle une fenêtre Mac depuis iPhone ou iPad avec saisie tactile et Pencil.","keywords":["local","apple-pencil","hevc","ios","ipad","ipados","iphone","iphone-duo","macos"]},
-    {"id":"R_kgDOWRkx1A","name":"sahenjp/RustXNG","url":"https://github.com/sahenjp/RustXNG","description":"Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.","category":"Web & Document Automation","category_id":"category_17","archived":false,"fork":false,"purpose":"Self-hosted metasearch and grounding engine for AI agents, based on SearXNG","keywords":["Rust"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOWJy3pA","name":"sai2fast/zword","url":"https://github.com/sai2fast/zword","description":"The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.","category":"Security, Privacy & Identity","category_id":"category_18","archived":false,"fork":false,"purpose":"The reverse engineering engine built for AI agents","keywords":["Rust"],"classification_confidence":"high","classification_rounds":3},
     {"id":"R_kgDOTs-KLA","name":"saleh2001k/react-native-nitro-theme-transition","url":"https://github.com/saleh2001k/react-native-nitro-theme-transition","description":"Native theme transitions for React Native with Nitro Modules","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Transitions natives de changement de thème React Native accélérées GPU.","keywords":["GPU"]},
     {"id":"R_kgDOVGvJUg","name":"Sam1983Aing/casa-serra","url":"https://github.com/Sam1983Aing/casa-serra","description":"A flat floor plan that becomes a house as you scroll. Work in progress.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Explorer une maison 3D dont le plan se transforme au défilement.","keywords":["maison","house","3D","scroll"]},

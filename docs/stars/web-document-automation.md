@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,7 +32,6 @@
 - [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
-- [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG): Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn): Beautiful pdf components, built on Takumi and Forme.
