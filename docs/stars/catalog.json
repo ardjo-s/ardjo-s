@@ -41347,7 +41347,7 @@
       "id": "R_kgDOVfGaKA",
       "name": "s1dashu/quiet-md",
       "url": "https://github.com/s1dashu/quiet-md",
-      "description": "Quiet — a fast, beautiful, local-first notes app, made for the AI era. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "category": "category_19",
       "purpose": "Écrire des notes locales natives avec Rust et GPUI.",
       "keywords": [],
