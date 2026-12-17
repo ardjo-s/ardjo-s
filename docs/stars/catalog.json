@@ -48040,6 +48040,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOS49S_A",
+      "name": "turing-machines/berry",
+      "url": "https://github.com/turing-machines/berry",
+      "description": "execution runtime for AI agents - built from first principles. Immutable history, enforced permissions and safe crash recovery.",
+      "category": "category_04",
+      "purpose": "execution runtime for AI agents - built from first principles",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "execution runtime for AI agents - built from first principles. Immutable history, enforced permissions and safe crash recovery.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/turing-machines/berry",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOIN1WiA",
       "name": "tw93/Pake",
       "url": "https://github.com/tw93/Pake",
@@ -51617,6 +51636,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWLgXmQ",
+      "name": "xkqin/SpatialRT",
+      "url": "https://github.com/xkqin/SpatialRT",
+      "description": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "category": "category_23",
+      "purpose": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xkqin/SpatialRT",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQY_A4Q",

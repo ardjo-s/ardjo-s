@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**177 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**178 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -179,6 +179,7 @@
 - [xikhar/playbanana3](https://github.com/xikhar/playbanana3): Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene.
 - [xikhar/spiderbench](https://github.com/xikhar/spiderbench): Anyone can make games.
 - [xikhar/terrabanana](https://github.com/xikhar/terrabanana): Paint a layout, let Nano Banana 3 turn it into 3D terrain.
+- [xkqin/SpatialRT](https://github.com/xkqin/SpatialRT): SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation.
 - [xy-gao/DA3-blender](https://github.com/xy-gao/DA3-blender): Blender addon for Depth-Anything-3 3D reconstruction.
 - [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed · low confidence: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.
