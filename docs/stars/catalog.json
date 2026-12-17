@@ -22332,6 +22332,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWVASmA",
+      "name": "jasonzh0/blocked-by-theo",
+      "url": "https://github.com/jasonzh0/blocked-by-theo",
+      "description": "Read-only X block check, live wall and personalized share cards built with Cloudflare Workers and D1.",
+      "category": "category_12",
+      "purpose": "Read-only X block check, live wall and personalized share cards built with Cloudflare Workers and D1",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Read-only X block check, live wall and personalized share cards built with Cloudflare Workers and D1.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jasonzh0/blocked-by-theo",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2MzUzOTA1NQ==",
       "name": "jaywcjlove/awesome-mac",
       "url": "https://github.com/jaywcjlove/awesome-mac",
