@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2157,
+  "repository_count": 2159,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":109},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":122},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":26},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":17},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":2}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -2184,6 +2185,8 @@
     {"id":"R_kgDOVOu43A","name":"zilvestro/grammai","url":"https://github.com/zilvestro/grammai","description":"AI writing assistance. Free & open source. Offline English and German grammar checks, with rewrites and translation through your own AI.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Assistant rédactionnel Chromium corrigeant le texte directement dans les éditeurs.","keywords":["agents","navigateur","local","chrome-extension","grammar-checker","writing-assistant"]},
     {"id":"R_kgDOObdbiw","name":"ZiYang-xie/WorldGen","url":"https://github.com/ZiYang-xie/WorldGen","description":"🌍 WorldGen - Generate Any 3D Scene in Seconds","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Génère des scènes 3D à partir de texte ou d’images.","keywords":["image","3D","3d-generation","3d-reconstruction","generative-ai","scene-generation","worldgen","worldmodel","graphics","image-to-3d"]},
     {"id":"R_kgDOTmLyIA","name":"zju3dv/INTACT-JEPA","url":"https://github.com/zju3dv/INTACT-JEPA","description":"INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDORzZLPg","name":"zlab-princeton-internal/figure-guide","url":"https://github.com/zlab-princeton-internal/figure-guide","description":"","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOR6nzFg","name":"zlab-princeton-internal/writing-guide","url":"https://github.com/zlab-princeton-internal/writing-guide","description":"Paper writing guide for Zhuang Liu Lab @ Princeton University","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOVNcOxA","name":"zlwaterfield/cue","url":"https://github.com/zlwaterfield/cue","description":"Daily notes and to-dos for Mac and iOS. Fast, quiet and keyboard-first.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Daily notes and to-dos for Mac and iOS","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOMy3LMg","name":"zml/zml","url":"https://github.com/zml/zml","description":"Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Compiler des charges d’inférence vers différents accélérateurs avec une base commune.","keywords":["modèles IA","inférence","robotique","ai","bazel","hpc","inference","xla","zig"]},
     {"id":"MDEwOlJlcG9zaXRvcnk1Nzg1MTQ5Mg==","name":"Zylann/godot_voxel","url":"https://github.com/Zylann/godot_voxel","description":"Voxel module for Godot Engine","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Extension C++ Godot pour terrains volumiques modifiables en temps réel.","keywords":["jeux"]},
