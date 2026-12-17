@@ -63,7 +63,7 @@
 - [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os): Taku OS: An Android system built for agents.
 - [telemt/telemt](https://github.com/telemt/telemt): MTProxy for Telegram on Rust + Tokio.
 - [temporalio/temporal](https://github.com/temporalio/temporal): Temporal service.
-- [TerseAI/durable-actors](https://github.com/TerseAI/durable-actors): Open Source Alternative to Durable Objects.
+- [TerseAI/durable-actors](https://github.com/TerseAI/durable-actors): Stateful Serverless Functions.
 - [torvalds/linux](https://github.com/torvalds/linux): Linux kernel source tree.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre): The open-source agent for CI/CD reliability.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.

@@ -46554,7 +46554,7 @@
       "id": "R_kgDOUI3RCg",
       "name": "TerseAI/durable-actors",
       "url": "https://github.com/TerseAI/durable-actors",
-      "description": "Open Source Alternative to Durable Objects. Build multiplayer AI + complex agent coordination systems.",
+      "description": "Stateful Serverless Functions. Build multiplayer AI + complex agent coordination systems.",
       "category": "category_15",
       "purpose": "Acteurs durables ouverts pour applications temps réel et coordination complexe d’agents.",
       "keywords": [
@@ -46585,6 +46585,12 @@
         "previous": {
           "category": "category_02"
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open Source Alternative to Durable Objects. Build multiplayer AI + complex agent coordination systems."
+        },
+        "date": "2026-12-17"
       }
     },
     {
