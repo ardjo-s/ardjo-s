@@ -20164,7 +20164,7 @@
       "id": "R_kgDOWF4iZQ",
       "name": "hridaya423/kelvin",
       "url": "https://github.com/hridaya423/kelvin",
-      "description": "KiCad, reimagined in Rust: 7x faster on KiCad's own boards, one window, and 650 MCP tools so AI agents design PCBs with you",
+      "description": "Open-source PCB editor in Rust for KiCad 10 projects, with a 3D viewer, autorouting and AI agents via MCP",
       "category": "category_24",
       "purpose": "KiCad, reimagined in Rust: 7x faster on KiCad's own boards, one window, and 650 MCP tools so AI agents design PCBs with you",
       "keywords": [],
@@ -20177,7 +20177,13 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "KiCad, reimagined in Rust: 7x faster on KiCad's own boards, one window, and 650 MCP tools so AI agents design PCBs with you"
+        },
+        "date": "2026-12-17"
+      }
     },
     {
       "id": "R_kgDOVnBWkA",
