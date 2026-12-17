@@ -2,13 +2,14 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**44 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**45 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [AbdelStark/awesome-jepa](https://github.com/AbdelStark/awesome-jepa): Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning.
+- [alansong1322/OpenVGL](https://github.com/alansong1322/OpenVGL): OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning.
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev): An open-source database of AI models.
 - [apple/coreai-models](https://github.com/apple/coreai-models): Model export recipes, Python primitives, and Swift runtime utilities for on-device AI.
 - [bharathgs/Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list): A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.
