@@ -3,7 +3,7 @@
   "account": "ardjo-s",
   "repository_count": 2168,
   "categories": [
-    {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":109},
+    {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":110},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":123},
     {"id":"category_03","name":"Agent Methods, Skills & Configuration","slug":"agent-methods-skills-configuration","count":144},
     {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":105},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":27},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":17},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1583,7 +1582,7 @@
     {"id":"R_kgDOVg_3lg","name":"productdevbook/hamur","url":"https://github.com/productdevbook/hamur","description":"Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Headless UI components and a full-stack web framework for Bun","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOVu128Q","name":"progrium/keepsync","url":"https://github.com/progrium/keepsync","description":"syncthing and perkeep had a baby","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"syncthing and perkeep had a baby","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOJcj3uQ","name":"promptfoo/promptfoo","url":"https://github.com/promptfoo/promptfoo","description":"Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.","category":"AI Evaluation & Observability","category_id":"category_08","archived":false,"fork":false,"purpose":"Évaluer et comparer les applications LLM et tester leurs vulnérabilités.","keywords":["retrouver des informations","agents","automatiser","modèles IA","sécurité","tests","llm","prompt-engineering","prompts","llmops","prompt-testing","testing","rag","evaluation"]},
-    {"id":"R_kgDORb7naQ","name":"proxysoul/Empryo","url":"https://github.com/proxysoul/Empryo","description":"AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDORb7naQ","name":"proxysoul/Empryo","url":"https://github.com/proxysoul/Empryo","description":"AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"AI coding harness for desktop, terminal and CI","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOUVS-yA","name":"puang59/nuza","url":"https://github.com/puang59/nuza","description":"a lightning-fast, privacy-first, and fully open-source alternative to obsidian","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Prendre des notes locales dans une alternative ouverte à Obsidian."},
     {"id":"MDEwOlJlcG9zaXRvcnk1NDM0Njc5OQ==","name":"public-apis/public-apis","url":"https://github.com/public-apis/public-apis","description":"A collective list of free APIs","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Répertoire communautaire d’API publiques utilisables dans des produits.","keywords":["coder","données","données publiques","api","public-apis","free","apis","list","development","software","public"]},
     {"id":"R_kgDOPY6B3g","name":"pullfrog/pullfrog","url":"https://github.com/pullfrog/pullfrog","description":"Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions","keywords":["TypeScript"],"classification_confidence":"high","classification_rounds":2},

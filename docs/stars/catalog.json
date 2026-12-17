@@ -38082,6 +38082,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDORb7naQ",
+      "name": "proxysoul/Empryo",
+      "url": "https://github.com/proxysoul/Empryo",
+      "description": "AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com",
+      "category": "category_01",
+      "purpose": "AI coding harness for desktop, terminal and CI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/proxysoul/Empryo",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUVS-yA",
       "name": "puang59/nuza",
       "url": "https://github.com/puang59/nuza",
