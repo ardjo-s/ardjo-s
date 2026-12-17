@@ -25307,6 +25307,25 @@
       }
     },
     {
+      "id": "R_kgDOUxXGPw",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "category": "category_10",
+      "purpose": "Cinematic launch films and motion design from code, directed by your coding agent",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Leonxlnx/cinetic",
+      "evidence_read_at": "2026-12-17",
+      "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVKgi0A",
       "name": "Leonxlnx/earshot",
       "url": "https://github.com/Leonxlnx/earshot",

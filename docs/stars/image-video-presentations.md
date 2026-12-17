@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**163 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -77,6 +77,7 @@
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it.
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic): Cinematic launch films and motion design from code, directed by your coding agent.
 - [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
 - [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots): Convert Nintendo Switch screenshots with friendly.
 - [lovisdotio/falsprite](https://github.com/lovisdotio/falsprite): Generate animated sprite sheets from a text prompt.
