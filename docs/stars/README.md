@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,159 public repositories across 26 categories plus 2 unsorted.**
+**2,159 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -21,7 +21,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Creative Tools & Interfaces
 
 - [🎙️ Voice, Audio & Music](voice-audio-music.md) · 54 · Speech, dictation, transcription, audio processing and music.
-- [🎬 Image, Video & Presentations](image-video-presentations.md) · 163 · Image and video creation, capture, editing, animation and presentations.
+- [🎬 Image, Video & Presentations](image-video-presentations.md) · 164 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 206 · UI components, design systems, typography, prototyping and product design.
 - [🎮 Games & 3D](games-3d.md) · 177 · Games, rendering, geometry, avatars and interactive 3D worlds.
 
@@ -40,13 +40,9 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🗂 Knowledge & Productivity](knowledge-productivity.md) · 144 · Notes, writing, reading, tasks, calendars and collaboration.
 - [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 58 · Marketing, SEO, sales, customer relationships, recruiting and careers.
 - [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 38 · Finance, payments, legal work and business operations.
-- [🔬 Research, Science & Health](research-science-health.md) · 26 · Research, source discovery, science, health and fitness.
+- [🔬 Research, Science & Health](research-science-health.md) · 27 · Research, source discovery, science, health and fitness.
 
 ## Hardware & Devices
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 17 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 71 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.
