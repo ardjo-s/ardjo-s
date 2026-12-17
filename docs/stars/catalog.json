@@ -8477,7 +8477,7 @@
       "id": "R_kgDOV3fxAQ",
       "name": "chobitsX/githalo",
       "url": "https://github.com/chobitsX/githalo",
-      "description": "A fast, native desktop Git client built with Rust and GPUI. Multi-repo grouped sync dashboard, async nested repo discovery, drag-and-drop import, interactive rebase, 3-way merge conflict resolver, side-by-side word diff, shelf, and Git worktrees.",
+      "description": "A fast, open-source Git client built with Rust & GPUI. Automatic nested repository discovery, multi-repo workspaces, cross-repository search, and visual diffs. Windows, macOS & Linux.",
       "category": "category_13",
       "purpose": "A fast, native desktop Git client built with Rust and GPUI",
       "keywords": [],
@@ -8490,7 +8490,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A fast, native desktop Git client built with Rust and GPUI. Multi-repo grouped sync dashboard, async nested repo discovery, drag-and-drop import, interactive rebase, 3-way merge conflict resolver, side-by-side word diff, shelf, and Git worktrees."
+        },
+        "date": "2026-12-17"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyODcyMzY1OQ==",
