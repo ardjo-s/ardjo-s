@@ -75,7 +75,7 @@
 - [inline-chat/inline](https://github.com/inline-chat/inline): Inline is the chat app you always wanted.
 - [ionutdecebal/rsvpnano](https://github.com/ionutdecebal/rsvpnano): Starred repository.
 - [ItsssssJack/SlopMonster](https://github.com/ItsssssJack/SlopMonster): Turn AI-written copy into copy a human would ship.
-- [iwe-org/iwe](https://github.com/iwe-org/iwe): Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents.
+- [iwe-org/iwe](https://github.com/iwe-org/iwe): Markdown knowledge graph — persistent memory for your AI agents.
 - [jasonkneen/codefolio](https://github.com/jasonkneen/codefolio): Starred repository.
 - [jasonkneen/stacks](https://github.com/jasonkneen/stacks): Stacks -- an infinite imaginative canvas.
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac):  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
