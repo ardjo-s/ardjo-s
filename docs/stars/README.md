@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,232 public repositories across 26 categories plus 2 unsorted.**
+**2,232 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -14,7 +14,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🔌 Agent Tools & Environments](agent-tools-environments.md) · 108 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 57 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 45 · Model architectures, machine learning, datasets, fine-tuning and training.
-- [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 60 · Inference runtimes, model servers, API gateways and request routing.
+- [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 61 · Inference runtimes, model servers, API gateways and request routing.
 - [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 56 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
 - [📚 AI Engineering & Learning](ai-engineering-learning.md) · 38 · AI application SDKs, structured outputs, examples and engineering courses.
 
@@ -28,7 +28,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Development, Infrastructure & Data
 
 - [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 110 · Web, backend, native and mobile frameworks for building applications.
-- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 126 · Languages, editors, terminals, Git tools and general developer resources.
+- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 127 · Languages, editors, terminals, Git tools and general developer resources.
 - [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 42 · Software testing, debugging, code review and technical quality checks.
 - [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 62 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 71 · Databases, data pipelines, analytics, visualization and geospatial tools.
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 25 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 72 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.
