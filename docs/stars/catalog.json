@@ -8536,6 +8536,25 @@
       }
     },
     {
+      "id": "R_kgDOWOJtdQ",
+      "name": "checkfu/kira",
+      "url": "https://github.com/checkfu/kira",
+      "description": "The last software for small teams optimizing for agents",
+      "category": "category_01",
+      "purpose": "The last software for small teams optimizing for agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The last software for small teams optimizing for agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/checkfu/kira",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOhcXYw",
       "name": "ChenLiu-1996/figures4papers",
       "url": "https://github.com/ChenLiu-1996/figures4papers",

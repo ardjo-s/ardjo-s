@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [bastani-inc/atomic](https://github.com/bastani-inc/atomic): The verifiable coding agent runtime.
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi): ⌥ Coding agent with the IDE wired in.
 - [cathrynlavery/codex-build](https://github.com/cathrynlavery/codex-build): Orchestrator drives, Codex codes — execute an approved plan one task at a time with a test gate before every commit and exactly one PR at the end.
+- [checkfu/kira](https://github.com/checkfu/kira): The last software for small teams optimizing for agents.
 - [Cjbuilds/Codex-Orchestration](https://github.com/Cjbuilds/Codex-Orchestration): Bring any model to Codex, assign them any role, use them in /goal or any workflow.
 - [cline/cline](https://github.com/cline/cline): Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 - [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex): The one and only agent harness for complex codebases.
