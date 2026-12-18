@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [microsoft/markitdown](https://github.com/microsoft/markitdown): Python tool for converting files and office documents to Markdown.
 - [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
+- [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
