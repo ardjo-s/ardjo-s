@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@
 - [Haven-Organization/matrix-appservice-nostr](https://github.com/Haven-Organization/matrix-appservice-nostr): Turns your matrix server into a nostr relay and bridge.
 - [hunvreus/pagescms](https://github.com/hunvreus/pagescms): Give your team an editor for the content and media you already have in Git.
 - [hyperium/hyper](https://github.com/hyperium/hyper): An HTTP library for Rust.
+- [IanCadle/gelatin-native](https://github.com/IanCadle/gelatin-native): Native Rust + wgpu + embedded V8 desktop and mobile runtime (Vulkan, Direct3D 12, Metal, Android, iOS) for Gelatin.
 - [InsForge/InsForge](https://github.com/InsForge/InsForge): The all-in-one, open-source backend platform for agentic coding.
 - [instantdb/instant](https://github.com/instantdb/instant): Instant is the best backend for AI-coded apps.
 - [ion-design/ditto.site](https://github.com/ion-design/ditto.site): Starred repository.

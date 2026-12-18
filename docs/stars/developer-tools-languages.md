@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**123 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**125 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks): Manually curated collection of resources for frontend web developers.
 - [dzhng/jevgrep](https://github.com/dzhng/jevgrep): Find code by asking what it does.
 - [earendil-works/djs](https://github.com/earendil-works/djs): Starred repository.
+- [eclipse-sumo/sumo](https://github.com/eclipse-sumo/sumo) · review needed · low confidence: Eclipse SUMO is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks.
 - [ericdrowell/brometal](https://github.com/ericdrowell/brometal): BroMetal is an LLVM-inspired compiler that transforms TypeScript into highly optimized GPU shaders for WebGPU.
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): Rewrite your app in Rust, piece by piece, checked against the original at every step.
 - [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog): The architecture catalog for your engineering teams and AI agents.
@@ -88,6 +89,7 @@
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust): Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config.
 - [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything, Reimagine everything.
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners): A list of awesome beginners-friendly projects.
+- [networkx/networkx](https://github.com/networkx/networkx) · review needed · low confidence: Network Analysis in Python.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
 - [nubjs/nub](https://github.com/nubjs/nub): The fast all-in-one Node.js toolkit.
