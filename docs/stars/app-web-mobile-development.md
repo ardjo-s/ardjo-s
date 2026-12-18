@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [frappe/frappe](https://github.com/frappe/frappe): Low code web framework for real world applications, in Python and Javascript.
 - [gabimoncha/openui-exact](https://github.com/gabimoncha/openui-exact): Starred repository.
 - [gokapso/agent-skills](https://github.com/gokapso/agent-skills): Kapso agent skills for WhatsApp.
+- [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco): Multi-Joint dynamics with Contact.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src): Keep your coding agent up to date with the latest web best practices.
 - [Haven-Organization/matrix-appservice-nostr](https://github.com/Haven-Organization/matrix-appservice-nostr): Turns your matrix server into a nostr relay and bridge.
 - [hunvreus/pagescms](https://github.com/hunvreus/pagescms): Give your team an editor for the content and media you already have in Git.

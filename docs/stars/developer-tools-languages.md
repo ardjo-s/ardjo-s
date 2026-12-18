@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**119 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**120 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -90,6 +90,7 @@
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
 - [nubjs/nub](https://github.com/nubjs/nub): The fast all-in-one Node.js toolkit.
 - [nyakang/nyaterm](https://github.com/nyakang/nyaterm): A modern remote terminal workspace.
+- [OpenModelica/OpenModelica](https://github.com/OpenModelica/OpenModelica): OpenModelica is an open-source Modelica-based modeling and simulation environment intended for industrial and academic usage.
 - [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!.
 - [oven-sh/bun](https://github.com/oven-sh/bun): Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.
 - [oxc-project/tsrs](https://github.com/oxc-project/tsrs): Rust port of the TypeScript 7 type checker.
