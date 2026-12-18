@@ -3951,6 +3951,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWXTwag",
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "category": "category_13",
+      "purpose": "Auto-classified as Developer Tools & Languages.",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Rattle Research preview.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anthropics/rattle/blob/main/README.md",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOP0wfhg",
       "name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
