@@ -21445,7 +21445,7 @@
       "id": "R_kgDOWGIZHQ",
       "name": "igorsyrbu/openboard",
       "url": "https://github.com/igorsyrbu/openboard",
-      "description": "A native macOS project management tool",
+      "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
       "category": "category_19",
       "purpose": "A native macOS project management tool",
       "keywords": [],
@@ -21458,7 +21458,13 @@
       "evidence_read_at": "2026-12-05",
       "classification_source": "jev:2026-12-05",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A native macOS project management tool"
+        },
+        "date": "2026-12-18"
+      }
     },
     {
       "id": "R_kgDONlFhxQ",

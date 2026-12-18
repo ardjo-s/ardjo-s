@@ -70,7 +70,7 @@
 - [hieunc229/mailflare-macos](https://github.com/hieunc229/mailflare-macos): Email client for macOS.
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): DeepTutor: Lifelong Personalized Tutoring.
 - [iad1tya/Kiku](https://github.com/iad1tya/Kiku): Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases in Rust + GPUI.
-- [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard): A native macOS project management tool.
+- [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard): A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook): Offline knowledge AI, maps and videos for survival and rebuilding.
 - [inline-chat/inline](https://github.com/inline-chat/inline): Inline is the chat app you always wanted.
 - [ionutdecebal/rsvpnano](https://github.com/ionutdecebal/rsvpnano): Starred repository.
