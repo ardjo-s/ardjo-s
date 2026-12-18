@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**179 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**180 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [ctrl-cheeb-del/pokeheartgold](https://github.com/ctrl-cheeb-del/pokeheartgold): Full decompilation of Pokémon HeartGold and SoulSilver.
 - [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs): Image-driven 3D scene generation system.
 - [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits): Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
+- [dimforge/rapier](https://github.com/dimforge/rapier): 2D and 3D physics engines focused on performance.
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat): 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.

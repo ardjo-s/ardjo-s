@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**27 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**28 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
 - [ryanbr/noop](https://github.com/ryanbr/noop) · fork: Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
+- [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl): Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [tinyhumansai/problems-of-life](https://github.com/tinyhumansai/problems-of-life): Solve any problem in life.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.

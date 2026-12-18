@@ -2,26 +2,34 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**17 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**25 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
+- [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
 - [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos): Dimensional is the agentic operating system for physical space.
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
 - [flatlogic/cadground](https://github.com/flatlogic/cadground): Open-source 3D agent harness for real-world scans.
+- [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world): Simulation platform for general-purpose robotics &amp; embodied AI learning.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
+- [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground): An open-source library for sim and real robot demos curated by the MuJoCo team.
 - [hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2): FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry.
 - [homeassistant-ai/skills](https://github.com/homeassistant-ai/skills): Home Assistant skills for agents.
 - [hridaya423/kelvin](https://github.com/hridaya423/kelvin): PCB design, built around you.
+- [huggingface/lerobot](https://github.com/huggingface/lerobot): 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning.
+- [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab): Unified framework for robot learning with multi-physics/renderer support.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling.
 - [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos): NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
 - [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo): NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
+- [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
+- [RobotLocomotion/drake](https://github.com/RobotLocomotion/drake): Model-based design and verification for robotics.
 - [ruvnet/RuView](https://github.com/ruvnet/RuView): π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - [simpsoka/zigzag](https://github.com/simpsoka/zigzag): Free, open-source embroidery software for Mac and Windows.
+- [stack-of-tasks/pinocchio](https://github.com/stack-of-tasks/pinocchio): A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives.
 - [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi): 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources.
