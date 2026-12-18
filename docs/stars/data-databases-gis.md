@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [artembobkin/ImmersiveMapWeb](https://github.com/artembobkin/ImmersiveMapWeb): ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly.
 - [ashayas/icloud-s3](https://github.com/ashayas/icloud-s3): An S3-compatible object store backed by iCloud Shared Photo Albums.
+- [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com): ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
 - [bddicken/rostgres](https://github.com/bddicken/rostgres): PostgreSQL 19, ported to Rust in place.
 - [BennettSchwartz/GithubCommitsLeaderboard](https://github.com/BennettSchwartz/GithubCommitsLeaderboard): A public leaderboard tracking all-time commit contributions across GitHub.
 - [cartesiancs/map3d](https://github.com/cartesiancs/map3d): 🗺️ Generate City 3D map with R3F.
@@ -53,6 +54,7 @@
 - [qdrant/qdrant](https://github.com/qdrant/qdrant): Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI.
 - [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare): A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 - [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings.
+- [SaeedKhan36/liverow](https://github.com/SaeedKhan36/liverow): Keep every screen in sync with your database.
 - [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve): Fast and lightweight DB Client made in Rust and GPUI.
 - [shivamanupadi/traks](https://github.com/shivamanupadi/traks): Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes.
 - [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis): 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference &amp; communities, news, massive open online course, some amazing map sites, and more.
