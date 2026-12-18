@@ -9586,7 +9586,7 @@
       "id": "R_kgDOVBiftw",
       "name": "codepawl/crucible",
       "url": "https://github.com/codepawl/crucible",
-      "description": "Open 3D engine for the web. Run it locally like three.js, or let AI agents drive it over MCP to make 3D and 2D video.",
+      "description": "An open optimized 3D engine you run in your own pages, with an MCP server so AI agents can build scenes.",
       "category": "category_23",
       "purpose": "3D engine that AI agents drive",
       "keywords": [],
