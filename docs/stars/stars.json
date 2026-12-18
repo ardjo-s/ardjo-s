@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2188,
+  "repository_count": 2189,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":111},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":123},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":25},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -379,6 +380,7 @@
     {"id":"MDEwOlJlcG9zaXRvcnkyMDIyOTE4NTk=","name":"chatwoot/chatwoot","url":"https://github.com/chatwoot/chatwoot","description":"Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Plateforme auto-hébergeable de support client multicanal, alternative à Intercom et Zendesk.","keywords":["image","design","hébergement","marketing","travail","vuejs","intercom","zendesk","rails","sass","actioncable","opensource"]},
     {"id":"R_kgDOR0RGKg","name":"chawlaaditya/NanoBananaASO","url":"https://github.com/chawlaaditya/NanoBananaASO","description":"Nano Banana App Store Screenshot Skill","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Nano Banana App Store Screenshot Skill","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDORPf6yg","name":"cheaper-inference/OmniRoute","url":"https://github.com/cheaper-inference/OmniRoute","description":"~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Passerelle IA auto-hébergeable réunissant fournisseurs, routage, quotas et compression.","keywords":["coder","agents","automatiser","modèles IA","inférence","local","a2a","ai-agents","ai-gateway","anthropic","claude","claude-code","cline","codex"]},
+    {"id":"R_kgDOWOJtdQ","name":"checkfu/kira","url":"https://github.com/checkfu/kira","description":"The last software for small teams optimizing for agents","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOOhcXYw","name":"ChenLiu-1996/figures4papers","url":"https://github.com/ChenLiu-1996/figures4papers","description":"My Python scripts to make high-quality figures for publications in top AI conferences and journals.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Produire des figures de publication scientifique."},
     {"id":"R_kgDOVf2lQg","name":"ChetasLua/moss-keeper","url":"https://github.com/ChetasLua/moss-keeper","description":"The Moss Keeper — a one-file HTML anime short made with Fable 5.5","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"The Moss Keeper — a one-file HTML anime short made with Fable 5.5","keywords":["HTML"]},
     {"id":"R_kgDOWI9XEw","name":"chingswy/unrender","url":"https://github.com/chingswy/unrender","description":"Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles","classification_confidence":"high","classification_rounds":1},
