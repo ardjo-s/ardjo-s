@@ -20435,7 +20435,7 @@
       "id": "R_kgDOWF4iZQ",
       "name": "hridaya423/kelvin",
       "url": "https://github.com/hridaya423/kelvin",
-      "description": "PCB design, built around you. An open-source editor for KiCad 10 projects with linked schematic, board and 3D views in one window. Built in Rust.",
+      "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
       "category": "category_24",
       "purpose": "KiCad, reimagined in Rust: 7x faster on KiCad's own boards, one window, and 650 MCP tools so AI agents design PCBs with you",
       "keywords": [],
@@ -20453,7 +20453,7 @@
         "previous": {
           "description": "KiCad, reimagined in Rust: 7x faster on KiCad's own boards, one window, and 650 MCP tools so AI agents design PCBs with you"
         },
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     },
     {

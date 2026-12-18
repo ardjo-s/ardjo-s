@@ -19,7 +19,7 @@
 - [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground): An open-source library for sim and real robot demos curated by the MuJoCo team.
 - [hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2): FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry.
 - [homeassistant-ai/skills](https://github.com/homeassistant-ai/skills): Home Assistant skills for agents.
-- [hridaya423/kelvin](https://github.com/hridaya423/kelvin): PCB design, built around you.
+- [hridaya423/kelvin](https://github.com/hridaya423/kelvin): PCB design, reimagined.
 - [huggingface/lerobot](https://github.com/huggingface/lerobot): 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning.
 - [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab): Unified framework for robot learning with multi-physics/renderer support.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
