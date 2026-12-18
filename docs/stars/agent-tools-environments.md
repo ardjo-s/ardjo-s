@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**107 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -71,6 +71,7 @@
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference.
 - [openai/mcp-extensions](https://github.com/openai/mcp-extensions): Build plugins that feel like native, first-class features of ChatGPT.
 - [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools.
+- [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge): SkyBridge: Bridging Any Computer-Use Agent to Skydive.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach): Give your AI agent eyes to see the entire internet.
 - [perplexityai/SPACE](https://github.com/perplexityai/SPACE): Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
 - [phone-harness/mcp](https://github.com/phone-harness/mcp): Connect AI agents to real iPhones and Androids.
