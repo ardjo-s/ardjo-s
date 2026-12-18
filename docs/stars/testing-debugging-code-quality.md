@@ -11,7 +11,7 @@
 - [0xff-ai/ael](https://github.com/0xff-ai/ael): An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.
 - [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills): Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
 - [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust): AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
-- [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts): Formally verify TypeScript code with TLA+.
+- [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts): Formally verified TypeScript.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review): Secure, fast, efficient, battle-tested at Alibaba's scale.
 - [anomalyco/tear](https://github.com/anomalyco/tear): Deterministic simulation and model-based testing.
 - [antithesishq/bombadil](https://github.com/antithesishq/bombadil): Property-based testing for web and terminal UIs.

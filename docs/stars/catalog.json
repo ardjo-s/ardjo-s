@@ -2135,7 +2135,7 @@
       "id": "R_kgDOVXpdtg",
       "name": "aidenybai/tla-ts",
       "url": "https://github.com/aidenybai/tla-ts",
-      "description": "Formally verify TypeScript code with TLA+",
+      "description": "Formally verified TypeScript",
       "category": "category_14",
       "purpose": "Interpréter et vérifier des spécifications TLA+ en TypeScript.",
       "keywords": [
@@ -2155,7 +2155,7 @@
         "previous": {
           "description": "A TLA+ interpreter and model checker in TypeScript"
         },
-        "date": "2026-12-04"
+        "date": "2026-12-18"
       }
     },
     {
