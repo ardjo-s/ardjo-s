@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
 - [asadm/mechpad](https://github.com/asadm/mechpad): Simulate mechanical keyboard sounds through your MacBook's Force Touch trackpad (no speakers).
 - [aspauldingcode/macwmfx](https://github.com/aspauldingcode/macwmfx): mac window manager effects.
+- [bgub/frostlight](https://github.com/bgub/frostlight): Screen sharing from macOS to Wayland.
 - [blitzreels/blitzclean](https://github.com/blitzreels/blitzclean): Native macOS menu-bar monitor for CPU, memory, and disk, with reviewed cleanup for caches, builds, simulators, and AI agents.
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens): Remote desktop for Mac, iPhone and iPad.
 - [claration/feather](https://github.com/claration/feather): Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.

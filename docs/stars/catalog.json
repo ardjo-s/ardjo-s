@@ -6327,6 +6327,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWWTD6g",
+      "name": "bgub/frostlight",
+      "url": "https://github.com/bgub/frostlight",
+      "description": "Screen sharing from macOS to Wayland... including per-window",
+      "category": "category_25",
+      "purpose": "Screen sharing from macOS to Wayland",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Screen sharing from macOS to Wayland... including per-window",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/bgub/frostlight",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk4MzU3OTE2Nw==",
       "name": "bharathgs/Awesome-pytorch-list",
       "url": "https://github.com/bharathgs/Awesome-pytorch-list",
