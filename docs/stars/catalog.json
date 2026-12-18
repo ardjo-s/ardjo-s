@@ -4805,7 +4805,7 @@
       "id": "R_kgDOWEqfrg",
       "name": "ArtificialAnalysis/Tokedex",
       "url": "https://github.com/ArtificialAnalysis/Tokedex",
-      "description": "Open-source router and token management gateway",
+      "description": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
       "category": "category_07",
       "purpose": "Open-source router and token management gateway",
       "keywords": [],
@@ -4818,7 +4818,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source router and token management gateway"
+        },
+        "date": "2026-12-18"
+      }
     },
     {
       "id": "R_kgDOTtSkPQ",

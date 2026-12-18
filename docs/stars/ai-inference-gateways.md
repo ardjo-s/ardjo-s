@@ -14,7 +14,7 @@
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm): Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
 - [allenai/RobotDLSS](https://github.com/allenai/RobotDLSS): RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code).
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
-- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source router and token management gateway.
+- [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
 - [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
