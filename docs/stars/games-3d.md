@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**180 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**184 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -71,11 +71,14 @@
 - [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills): Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2.
 - [gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender): Turn a reference video, image or idea into an editable procedural Blender node system: a coding-agent skill with a tested Geometry/Shader/compositor node-group library.
 - [gokayfem/video-to-physics](https://github.com/gokayfem/video-to-physics): Turn a reference video, image or idea into a verified physics reconstruction in Blender: measure the clip, solve and benchmark the real physics, verify it independently, render it in the same scene.
+- [google/GNM](https://github.com/google/GNM): An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
+- [IanCadle/Gelatin](https://github.com/IanCadle/Gelatin): Zero-dependency WebGPU, WebGL 2, Software &amp; WASM 3D engine for developers and AI agents.
+- [IanCadle/gelatin-ultra-water-native](https://github.com/IanCadle/gelatin-ultra-water-native): 100% procedural WebGPU ocean, volcanic coast, river, and waterfall showcase built on Gelatin (@gelatin/engine) - zero GLBs, 15 scenes, 210-527 FPS on RTX 3060.
 - [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
@@ -134,6 +137,7 @@
 - [playcanvas/supersplat](https://github.com/playcanvas/supersplat): 3D Gaussian Splat Editor.
 - [pmndrs/drei](https://github.com/pmndrs/drei): 🥉 useful helpers for react-three-fiber.
 - [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing): 📬  Postprocessing for react-three-fiber.
+- [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber): 🇨🇭 A React renderer for Three.js.
 - [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier): 🤺 Rapier physics in React.
 - [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen): Infinite Photorealistic Worlds using Procedural Generation.
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
