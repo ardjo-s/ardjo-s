@@ -14479,7 +14479,7 @@
       "id": "R_kgDOWTwu0g",
       "name": "EschatiaLabs/localdive",
       "url": "https://github.com/EschatiaLabs/localdive",
-      "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.",
+      "description": "The fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop.",
       "category": "category_04",
       "purpose": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine",
       "keywords": [],
@@ -14492,7 +14492,13 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker."
+        },
+        "date": "2026-12-18"
+      }
     },
     {
       "id": "R_kgDOSIatDw",
