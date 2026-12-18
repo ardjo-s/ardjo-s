@@ -38734,7 +38734,7 @@
       "id": "R_kgDOPB-92Q",
       "name": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "description": "An open-source AI coding agent that lives in your terminal.",
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "category": "category_01",
       "purpose": "Coder dans le terminal avec un agent IA.",
       "keywords": [],
@@ -38745,7 +38745,13 @@
       "fork": false,
       "evidence_url": "https://github.com/QwenLM/qwen-code",
       "evidence_read_at": "2026-11-15",
-      "classification_source": "human:2026-11-15"
+      "classification_source": "human:2026-11-15",
+      "metadata_refresh": {
+        "previous": {
+          "description": "An open-source AI coding agent that lives in your terminal."
+        },
+        "date": "2026-12-18"
+      }
     },
     {
       "id": "R_kgDOTm9-Lw",

@@ -90,7 +90,7 @@
 - [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent): A self-improving RLM agent for coding workflows and long-running autonomous tasks.
 - [proxysoul/Empryo](https://github.com/proxysoul/Empryo): AI coding harness for desktop, terminal and CI.
 - [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog): Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions.
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code): An open-source AI coding agent that lives in your terminal.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code): Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK.
 - [react-native-vibe-code/react-native-vibe-code-sdk](https://github.com/react-native-vibe-code/react-native-vibe-code-sdk): The React Native Vibe Code SDK lets you build text to mobile &amp; web apps in seconds.
 - [realfishsam/agent-notch](https://github.com/realfishsam/agent-notch): The open-source alternative to vibe-island.
 - [rohit3a/t3code](https://github.com/rohit3a/t3code) · fork: R3 Code: an unofficial fork of T3 Code with Bots.
