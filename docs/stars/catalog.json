@@ -35640,7 +35640,7 @@
       "id": "R_kgDOWVwNPQ",
       "name": "OpenSkyDrive/openskydrive",
       "url": "https://github.com/OpenSkyDrive/openskydrive",
-      "description": "The #1 open source version of SkyDive : A voice assistant that shares your Mac: it sees your screen, talks, uses the mouse and keyboard, and draws on screen. Open source, written in Rust.",
+      "description": "The fastest, lightest open-source version of SkyDive: a Rust assistant that shares your Mac with any model and any STT/TTS, taking action in under a second from listening.",
       "category": "category_02",
       "purpose": "The #1 open source version of SkyDive : A voice assistant that shares your Mac: it sees your screen, talks, uses the mouse and keyboard, and draws on screen",
       "keywords": [],
@@ -35653,7 +35653,13 @@
       "evidence_read_at": "2026-12-17",
       "classification_source": "jev:2026-12-17",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "The #1 open source version of SkyDive : A voice assistant that shares your Mac: it sees your screen, talks, uses the mouse and keyboard, and draws on screen. Open source, written in Rust."
+        },
+        "date": "2026-12-18"
+      }
     },
     {
       "id": "R_kgDOPljVzA",
