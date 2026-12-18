@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**126 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -89,6 +89,7 @@
 - [mohi-devhub/antivibe](https://github.com/mohi-devhub/antivibe): Learn what AI writes, not just accept it.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust): Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config.
 - [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything, Reimagine everything.
+- [morphic-lang/criterion.rs](https://github.com/morphic-lang/criterion.rs) · fork: Statistics-driven benchmarking library for Rust.
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners): A list of awesome beginners-friendly projects.
 - [networkx/networkx](https://github.com/networkx/networkx) · review needed · low confidence: Network Analysis in Python.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.

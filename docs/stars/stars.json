@@ -9,7 +9,7 @@
     {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":108},
     {"id":"category_05","name":"AI Memory, Context & RAG","slug":"ai-memory-context-rag","count":57},
     {"id":"category_06","name":"AI Models & Training","slug":"ai-models-training","count":45},
-    {"id":"category_07","name":"AI Inference & Gateways","slug":"ai-inference-gateways","count":60},
+    {"id":"category_07","name":"AI Inference & Gateways","slug":"ai-inference-gateways","count":61},
     {"id":"category_08","name":"AI Evaluation & Observability","slug":"ai-evaluation-observability","count":56},
     {"id":"category_26","name":"AI Engineering & Learning","slug":"ai-engineering-learning","count":38},
     {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":56},
@@ -17,7 +17,7 @@
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":207},
     {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":184},
     {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":110},
-    {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":126},
+    {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":127},
     {"id":"category_14","name":"Testing, Debugging & Code Quality","slug":"testing-debugging-code-quality","count":42},
     {"id":"category_15","name":"Systems, Cloud & DevOps","slug":"systems-cloud-devops","count":62},
     {"id":"category_16","name":"Data, Databases & GIS","slug":"data-databases-gis","count":71},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":25},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":72},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":2}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":72}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1315,8 +1314,8 @@
     {"id":"R_kgDOVUPmBg","name":"morganlinton/BeautifulRust","url":"https://github.com/morganlinton/BeautifulRust","description":"Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Skills et configuration de lints pour écrire, réviser et porter du Rust idiomatique.","keywords":["coder","agents","tests","claude-code","claude-plugin","claude-skills","coding-agent","rust","style-guide","agent-skills","clippy"]},
     {"id":"R_kgDOVCnBgg","name":"morluto/awesome-reverse-engineering","url":"https://github.com/morluto/awesome-reverse-engineering","description":"Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.","category":"Security, Privacy & Identity","category_id":"category_18","archived":false,"fork":false,"purpose":"Sélection d’outils et ressources de rétro-ingénierie pour binaires, applications et firmwares.","keywords":["automatiser","analyse","sécurité","tests","apprentissage","awesome-list","binary-analysis","ghidra","malware-analysis","mcp","reverse-engineering","awesome","ctf"]},
     {"id":"R_kgDOSB6hVQ","name":"morluto/rea","url":"https://github.com/morluto/rea","description":"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Outils agentiques de rétro-ingénierie du comportement d’applications jusqu’aux binaires natifs.","keywords":["agents","automatiser","local","sécurité","cli","mcp","agent-skills","dsh-plugin","claude-code","rea","touhou","android"]},
-    {"id":"MDEwOlJlcG9zaXRvcnkyNzU3MTQ2ODQ=","name":"morphic-lang/criterion.rs","url":"https://github.com/morphic-lang/criterion.rs","description":"Statistics-driven benchmarking library for Rust","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":true},
-    {"id":"MDEwOlJlcG9zaXRvcnkyNzM0Mjk3NjI=","name":"morphic-lang/morphic","url":"https://github.com/morphic-lang/morphic","description":"Pure functional programming with whole-program mutability inference","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"MDEwOlJlcG9zaXRvcnkyNzU3MTQ2ODQ=","name":"morphic-lang/criterion.rs","url":"https://github.com/morphic-lang/criterion.rs","description":"Statistics-driven benchmarking library for Rust","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":true,"purpose":"Statistics-driven benchmarking library for Rust","classification_confidence":"high","classification_rounds":1},
+    {"id":"MDEwOlJlcG9zaXRvcnkyNzM0Mjk3NjI=","name":"morphic-lang/morphic","url":"https://github.com/morphic-lang/morphic","description":"Pure functional programming with whole-program mutability inference","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Pure functional programming with whole-program mutability inference","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOHw0mqg","name":"motion-canvas/motion-canvas","url":"https://github.com/motion-canvas/motion-canvas","description":"Visualize Your Ideas With Code","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Visualize Your Ideas With Code","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOTkxN2Q","name":"motiondivision/ai-kit","url":"https://github.com/motiondivision/ai-kit","description":"A Cursor plugin for Motion","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"A Cursor plugin for Motion","keywords":["JavaScript"]},
     {"id":"MDEwOlJlcG9zaXRvcnkxNTc4NDY4NzY=","name":"motiondivision/motion","url":"https://github.com/motiondivision/motion","description":"A modern animation library for React and JavaScript","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"A modern animation library for React and JavaScript","classification_confidence":"high","classification_rounds":1},
