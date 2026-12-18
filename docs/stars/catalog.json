@@ -19790,6 +19790,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOSeeoxg",
+      "name": "Helvesec/rmux",
+      "url": "https://github.com/Helvesec/rmux",
+      "description": "Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code. Native on Linux, macOS, and Windows.",
+      "category": "category_13",
+      "purpose": "Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code. Native on Linux, macOS, and Windows.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Helvesec/rmux",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzMTE2ODU3OA==",
       "name": "hemanth/functional-programming-jargon",
       "url": "https://github.com/hemanth/functional-programming-jargon",
@@ -24849,6 +24868,37 @@
       "fork": false
     },
     {
+      "id": "R_kgDOPLO_3A",
+      "name": "krishnassh/gophertube",
+      "url": "https://github.com/krishnassh/gophertube",
+      "description": "A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.",
+      "category": "category_10",
+      "purpose": "A modern terminal user interface for searching and watching YouTube videos using mpv and chafa",
+      "keywords": [
+        "chafa",
+        "go",
+        "golang",
+        "terminal-based",
+        "terminal-ui",
+        "youtube",
+        "youtube-dl"
+      ],
+      "review_required": true,
+      "evidence_quote": "# GopherTube A simple terminal YouTube client for searching and watching videos using yt-dlp and mpv .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/krishnassh/gophertube/blob/main/README.md",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50330290036",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_10",
+        "category_11"
+      ]
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk5NzA1NDk3NQ==",
       "name": "Kristories/awesome-guidelines",
       "url": "https://github.com/Kristories/awesome-guidelines",
@@ -28767,6 +28817,25 @@
       "evidence_url": "https://github.com/meshapplied/goethe",
       "evidence_read_at": "2026-11-17",
       "classification_source": "jev:2026-11-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWRkL2g",
+      "name": "messense/cargo-portable",
+      "url": "https://github.com/messense/cargo-portable",
+      "description": "Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.",
+      "category": "category_13",
+      "purpose": "Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/messense/cargo-portable",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -35307,6 +35376,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOSlie6Q",
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "category": "category_18",
+      "purpose": "The #1 Open Source Pentest Harness",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The #1 Open Source Pentest Harness",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openhackai/OpenHack",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50330290036",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOLfkiww",

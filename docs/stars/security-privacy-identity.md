@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [offense-research/compound-security-plugin](https://github.com/offense-research/compound-security-plugin): Security workflows for coding agents.
 - [openai/codex-security](https://github.com/openai/codex-security): OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities.
 - [openai/privacy-filter](https://github.com/openai/privacy-filter): OpenAI Privacy Filter.
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack): The #1 Open Source Pentest Harness.
 - [perplexityai/bumblebee](https://github.com/perplexityai/bumblebee): Read-only developer endpoint scanner for on-disk package, extension, and developer-tool metadata, built to check exposure to known software supply-chain compromises.
 - [perplexityai/numbat](https://github.com/perplexityai/numbat): Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction.
 - [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy): Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.

@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**120 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**122 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,6 +53,7 @@
 - [google/rust-skills](https://github.com/google/rust-skills): Starred repository.
 - [harshkedia177/axon](https://github.com/harshkedia177/axon): Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.
 - [haydenbleasel/blume](https://github.com/haydenbleasel/blume): The open-source docs framework for humans and agents.
+- [Helvesec/rmux](https://github.com/Helvesec/rmux): Universal Rust multiplexer with a typed SDK — drive any CLI or TUI app from code.
 - [hemanth/functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon): Jargon from the functional programming world in simple terms!.
 - [heynickc/awesome-ddd](https://github.com/heynickc/awesome-ddd): A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
 - [hjunhuh/awesome-rust](https://github.com/hjunhuh/awesome-rust) · fork: A curated list of Rust code and resources.
@@ -80,6 +81,7 @@
 - [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift): A collaborative list of awesome Swift libraries and resources.
 - [mattt/plonge](https://github.com/mattt/plonge): Clean up after mise en place: find and safely delete developer caches.
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk): Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows.
+- [messense/cargo-portable](https://github.com/messense/cargo-portable): Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): A comprehensive list of books on Software Architecture.
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript): TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 - [mohi-devhub/antivibe](https://github.com/mohi-devhub/antivibe): Learn what AI writes, not just accept it.
