@@ -9580,7 +9580,7 @@
       "id": "R_kgDOVBiftw",
       "name": "codepawl/crucible",
       "url": "https://github.com/codepawl/crucible",
-      "description": "Open engine for 3D and 2D video that agents drive",
+      "description": "Open 3D engine for the web. Run it locally like three.js, or let AI agents drive it over MCP to make 3D and 2D video.",
       "category": "category_23",
       "purpose": "3D engine that AI agents drive",
       "keywords": [],
@@ -9598,7 +9598,7 @@
         "previous": {
           "description": "3D engine that AI agents drive"
         },
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     },
     {
