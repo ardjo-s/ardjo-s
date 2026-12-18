@@ -5280,6 +5280,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWVWgQA",
+      "name": "Atharvsinh-codez/REA-Web",
+      "url": "https://github.com/Atharvsinh-codez/REA-Web",
+      "description": "reverse engineer any website",
+      "category": "category_03",
+      "purpose": "reverse engineer any website",
+      "keywords": [
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# REA-Website **Reverse engineer any website.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Atharvsinh-codez/REA-Web/blob/main/README.md",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk1NDM3NjIyMA==",
       "name": "AtsushiSakai/PythonRobotics",
       "url": "https://github.com/AtsushiSakai/PythonRobotics",
@@ -29898,6 +29919,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOU0kGoQ",
+      "name": "mingo023/zoes",
+      "url": "https://github.com/mingo023/zoes",
+      "description": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
+      "category": "category_02",
+      "purpose": "Mission control for your coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mingo023/zoes",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORwlKEQ",
