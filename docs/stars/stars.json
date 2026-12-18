@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2192,
+  "repository_count": 2193,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":112},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":125},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":25},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":71},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -285,6 +286,7 @@
     {"id":"R_kgDORdJWRA","name":"bergside/typeui","url":"https://github.com/bergside/typeui","description":"Build better UI with AI","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Plateforme de ressources et skills orientés conception d’interfaces avec IA.","keywords":["design","Markdown","agents","CAO","agent-skills","cli","skills","terminal","ui","ai","ai-tools"]},
     {"id":"R_kgDOVU0w-w","name":"better-vault/better-vault","url":"https://github.com/better-vault/better-vault","description":"Open-source NotebookLM alternative. Chat with your sources with citations, and turn them into reports, flashcards, quizzes, mind maps and slide decks, with your own OpenAI, Anthropic or Gemini key or local Ollama / LM Studio models. Local-first, no account.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Open-source NotebookLM alternative","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOTXRh_Q","name":"BetterWright/betterwright","url":"https://github.com/BetterWright/betterwright","description":"A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. ","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"Donner aux agents un navigateur Playwright persistant avec politiques de sécurité.","keywords":["agents","navigateur","sécurité"]},
+    {"id":"R_kgDOWWTD6g","name":"bgub/frostlight","url":"https://github.com/bgub/frostlight","description":"Screen sharing from macOS to Wayland... including per-window","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"MDEwOlJlcG9zaXRvcnk4MzU3OTE2Nw==","name":"bharathgs/Awesome-pytorch-list","url":"https://github.com/bharathgs/Awesome-pytorch-list","description":"A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Recenser modèles, implémentations et tutoriels PyTorch."},
     {"id":"R_kgDORSV6_g","name":"bholmesdev/hubble.md","url":"https://github.com/bholmesdev/hubble.md","description":"The best notepad for you and your agents","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Écrire et organiser des notes Markdown partagées avec ses agents.","keywords":["notes","notepad","Markdown","connaissances"]},
     {"id":"R_kgDOSyM_AA","name":"bidyut10/opensourceui","url":"https://github.com/bidyut10/opensourceui","description":"Opensource UI: Free, open-source, and production-ready components for React and Next.js. Powered by TypeScript, Tailwind CSS, and lucide icons","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Composants React et Next.js copiables avec TypeScript et Tailwind.","keywords":["design","ui-components","ui-design","ui-library"]},
