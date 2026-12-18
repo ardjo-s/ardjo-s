@@ -29124,6 +29124,27 @@
       ]
     },
     {
+      "id": "R_kgDOUFjvIA",
+      "name": "microsoft/Agensh",
+      "url": "https://github.com/microsoft/Agensh",
+      "description": "Multiagent Intelligence at Scale",
+      "category": "category_02",
+      "purpose": "Multiagent Intelligence at Scale",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Agensh: A Decentralized, Scalable Multiagent Harness ### News 🎉 **2026-12-15:** We release **Agensh 1.5** with its blog post .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/microsoft/Agensh/blob/main/README.md",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORc2-Kw",
       "name": "microsoft/agent-governance-toolkit",
       "url": "https://github.com/microsoft/agent-governance-toolkit",
