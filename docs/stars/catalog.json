@@ -22107,7 +22107,7 @@
       "id": "R_kgDORlqpNQ",
       "name": "jakubkrehel/make-interfaces-feel-better",
       "url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
-      "description": "An agent skill that helps make your interface feel better.",
+      "description": "An agent skill that helps make your interfaces feel better.",
       "category": "category_11",
       "purpose": "Skill de finition des interfaces : animations, typographie, alignement et interactions.",
       "keywords": [
@@ -22118,7 +22118,13 @@
       "evidence_quote": "An agent skill focused on the small details that make interfaces feel better.",
       "evidence_status": "read",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "An agent skill that helps make your interface feel better."
+        },
+        "date": "2026-12-18"
+      }
     },
     {
       "id": "R_kgDOV5iU9g",

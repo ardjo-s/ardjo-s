@@ -98,7 +98,7 @@
 - [Jakubantalik/thinking-orbs](https://github.com/Jakubantalik/thinking-orbs): Dotted thought-orb loading indicators for AI &amp; agent UIs, 9 tuned types, two sizes, auto dark/light.
 - [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev): UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
 - [jakubkrehel/loading](https://github.com/jakubkrehel/loading): A lightweight library full of beautiful loading indicators for React.
-- [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better): An agent skill that helps make your interface feel better.
+- [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better): An agent skill that helps make your interfaces feel better.
 - [jamesrochabrun/Easel](https://github.com/jamesrochabrun/Easel): Easel is a Codex and Claude macOS workspace for AI-assisted product design and frontend iteration.
 - [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation): A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.
 - [joe-bell/cva](https://github.com/joe-bell/cva): Class Variance Authority.
