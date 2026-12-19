@@ -6956,7 +6956,7 @@
       "id": "R_kgDOWY8TsA",
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "description": "",
+      "description": "A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender.",
       "category": "category_23",
       "purpose": "Auto-classified as Games & 3D.",
       "keywords": [
@@ -6971,7 +6971,13 @@
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": ""
+        },
+        "date": "2026-12-19"
+      }
     },
     {
       "id": "R_kgDOULYwkQ",
