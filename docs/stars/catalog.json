@@ -13668,7 +13668,7 @@
       "id": "R_kgDOV2sUSw",
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "category": "category_14",
       "purpose": "Don't rewrite it in Rust",
       "keywords": [],
@@ -13698,7 +13698,7 @@
         "previous": {
           "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
         },
-        "date": "2026-12-13"
+        "date": "2026-12-19"
       }
     },
     {

@@ -21,7 +21,7 @@
 - [brandonmcconnell/geld](https://github.com/brandonmcconnell/geld): Browser extension to hide tests when reviewing PRs on Github.
 - [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent): The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification.
 - [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop): Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything): Fix the 5% that's slow.
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything): Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost.
 - [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check): Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jetpack Compose apps.
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger): A native, user-mode, multi-process, graphical debugger.
 - [EveryInc/riffrec](https://github.com/EveryInc/riffrec): Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.
