@@ -14,12 +14,6 @@ permissions:
   contents: write
   pull-requests: write
 
-concurrency:
-  group: classify-github-stars
-  # Do not cancel a job that may be mid squash-merge. PR validate of the sync
-  # workflow also emits workflow_run; those jobs are skipped by the `if` below.
-  cancel-in-progress: false
-
 jobs:
   classify:
     if: >
@@ -29,6 +23,10 @@ jobs:
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event != 'pull_request' &&
        github.event.workflow_run.head_branch == 'main')
+    # Both workflows replace memberships on the same GitHub account.
+    concurrency:
+      group: sync-github-stars-main
+      cancel-in-progress: false
     runs-on: [self-hosted, celesto-micro]
     timeout-minutes: 20
     steps:
@@ -191,3 +189,12 @@ jobs:
           PY
           gh pr merge "${pr}" --squash --match-head-commit "${sha}"
           echo "Squash-merged rolling PR #${pr} at ${sha}"
+
+      - name: Sync native GitHub Star Lists after merge
+        if: github.ref == 'refs/heads/main' && steps.classify.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_STARS_TOKEN || github.token }}
+        run: |
+          git fetch origin main
+          git checkout --detach FETCH_HEAD
+          python3 scripts/sync-github-lists.py --apply --allow-missing-scope
