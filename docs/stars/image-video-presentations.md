@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**172 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**188 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,8 @@
 - [AhmedAburady/imagine-cli](https://github.com/AhmedAburady/imagine-cli): One CLI.
 - [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra): A hardware-accelerated video editor built on Rust, Tauri v2, and React 19.
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design): Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent.
+- [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion): 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
+- [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen): Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases.
 - [amirmushichge/video-states-website](https://github.com/amirmushichge/video-states-website): Build a cinematic click-driven video website: LTX footage, image/video prompts, coding-agent build spec, workflow and seam-safe playback guide.
 - [amr3k/tayf](https://github.com/amr3k/tayf): Desktop Lottie files viewer application.
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI): Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo).
@@ -42,11 +44,14 @@
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
 - [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content): Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook &amp; Instagram on autopilot — from idea → script → video → scheduled posts.
 - [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW): A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
+- [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) · fork: A fast AI Video Generator for the GPU Poor.
 - [different-ai/trail](https://github.com/different-ai/trail): Short-term screen memory for your agent.
 - [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes): programmatic video rendering framework that is actually fast.
 - [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video): Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost.
+- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director): AI Agent Skill (Claude Code, Codex &amp; more): Turn any script into animated stickman videos for faceless YouTube, Shorts &amp; TikTok.
 - [dqev/rustorizer](https://github.com/dqev/rustorizer): Rust based PNG to SVG Vectorizer.
 - [dtinth/superwhite](https://github.com/dtinth/superwhite): display a very bright white color on HDR-enabled displays.
+- [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic): Open-source AI video style cloning for 2D animation.
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
 - [enonforetsam/lukis-community](https://github.com/enonforetsam/lukis-community): An open-source design editor built with Rust and WebAssembly.
 - [facebookresearch/co-tracker](https://github.com/facebookresearch/co-tracker): CoTracker is a model for tracking any point (pixel) on a video.
@@ -61,6 +66,7 @@
 - [gemini-cli-extensions/nanobanana](https://github.com/gemini-cli-extensions/nanobanana): Starred repository.
 - [gokayfem/the-invisible-planet](https://github.com/gokayfem/the-invisible-planet): A five-minute film drawn in Metal shaders from ocean acoustics, bird radar, satellite measurements and atmospheric pressure data.
 - [grinich/replay](https://github.com/grinich/replay): A beautiful offline video queue for macOS.
+- [guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff): Official implementation of AnimateDiff.
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image.
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [heyderekj/dinky](https://github.com/heyderekj/dinky): Dinky makes files smaller.
@@ -69,6 +75,7 @@
 - [HisMax/RedInk](https://github.com/HisMax/RedInk): Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images.".
 - [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio): [CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis.
 - [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio): Free, open-source AI film studio that runs on your own PC.
+- [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora): Open-Sora: Democratizing Efficient Video Production for All.
 - [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals): A tool to generate normal maps from any sprite and animated sprite sheet.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit): Clone any viral video with AI agents.
 - [ideogram-oss/ideogram4](https://github.com/ideogram-oss/ideogram4): Ideogram 4: Open image model at the forefront of design.
@@ -80,11 +87,15 @@
 - [JuneYaooo/rea-toon](https://github.com/JuneYaooo/rea-toon): AI 拆解学习短剧：为什么火、剧本怎么写、每一镜怎么拍 | Break down any short drama with AI: why it works, the script, every shot.
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it.
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
+- [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper): Starred repository.
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) · review needed · low confidence: A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic): Cinematic launch films and motion design from code, directed by your coding agent.
 - [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
+- [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2): Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.
+- [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video): Official repository for LTX-Video.
 - [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots): Convert Nintendo Switch screenshots with friendly.
+- [lllyasviel/FramePack](https://github.com/lllyasviel/FramePack): Lets make video diffusion practical!.
 - [lovisdotio/falsprite](https://github.com/lovisdotio/falsprite): Generate animated sprite sheets from a text prompt.
 - [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram): Python building blocks for dense architecture diagrams that check their own layout.
 - [mainframecomputer/mainframe-plugins](https://github.com/mainframecomputer/mainframe-plugins): Starred repository.
@@ -152,6 +163,7 @@
 - [storytold/artcraft](https://github.com/storytold/artcraft): ArtCraft is an intentional crafting engine for artists, designers, and filmmakers.
 - [storytold/photocraft](https://github.com/storytold/photocraft): PhotoCraft: An open-source photo editor written from scratch in pure Rust.
 - [tacyan/AffinityMCP](https://github.com/tacyan/AffinityMCP): Starred repository.
+- [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo): HunyuanVideo: A Systematic Framework For Large Video Generation Model.
 - [Tencent-Hunyuan/HunyuanWorld-Voyager](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager): Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.
 - [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding): Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
 - [thenextnewthing/design-guide-youtube-shorts](https://github.com/thenextnewthing/design-guide-youtube-shorts): Codex skill for designing high-performing YouTube Shorts thumbnails for The Next New Thing.
@@ -165,7 +177,10 @@
 - [veedstudio/open-edit](https://github.com/veedstudio/open-edit): Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.
 - [vegidio/open-photo-ai](https://github.com/vegidio/open-photo-ai): An open source alternative to the popular photo AI editor.
 - [vercel/satori](https://github.com/vercel/satori): Enlightened library to convert HTML and CSS to SVG.
+- [vincentsch/explainroo](https://github.com/vincentsch/explainroo): Explainer videos and product demos made by your AI agent.
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft): AI video skill for Claude Code &amp; Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench &amp; JianYing (CapCut CN) export.
+- [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1): Wan: Open and Advanced Large-Scale Video Generative Models.
+- [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2): Wan: Open and Advanced Large-Scale Video Generative Models.
 - [wassgha/rescript](https://github.com/wassgha/rescript): 🎬 Open source, transcript-based video/audio editor that lives in the browser.
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly): Create polished demo videos without editing skills.
 - [wevm/ondine](https://github.com/wevm/ondine): Fast and simple diagrams.
@@ -177,6 +192,7 @@
 - [yoheinakajima/graphcon-deck](https://github.com/yoheinakajima/graphcon-deck): Starred repository.
 - [yossdotpro/removerized](https://github.com/yossdotpro/removerized): AI Image Toolkit that runs fully in your browser — free, private, and offline-first.
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts): 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages.
+- [zai-org/CogVideo](https://github.com/zai-org/CogVideo): text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023).
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本.
 - [zhoy0409-debug/polish-sci-figures](https://github.com/zhoy0409-debug/polish-sci-figures): Scientific figure toolkit and Figure Studio: editable templates, local statistics, multi-panel editing and SVG/PNG/TIFF export, with skills for Codex and Claude.
 - [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) · review needed · low confidence: Starred repository.
