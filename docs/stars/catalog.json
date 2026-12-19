@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "AI security for code, LLMs and dependencies. CLI, web console and CI integrations.",
+      "description": "Open-source testing, prompt optimization and security for code, AI applications and agents.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
