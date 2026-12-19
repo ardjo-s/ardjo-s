@@ -55128,6 +55128,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOVhNZ-w",
+      "name": "zksecurity/leap",
+      "url": "https://github.com/zksecurity/leap",
+      "description": "The Lean toolchain that moves at agent speed",
+      "category": "category_13",
+      "purpose": "The Lean toolchain that moves at agent speed",
+      "keywords": [
+        "Lean"
+      ],
+      "review_required": false,
+      "evidence_quote": "# leap Leap is a **fast, experimental Lean 4 toolchain** written from scratch in Rust.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/zksecurity/leap/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORzZLPg",
       "name": "zlab-princeton-internal/figure-guide",
       "url": "https://github.com/zlab-princeton-internal/figure-guide",
