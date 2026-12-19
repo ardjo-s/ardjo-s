@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**147 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -90,6 +90,7 @@
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring): Great designers don't respond to generic outreach.
 - [Learnmore-smart/software-craft-glossary](https://github.com/Learnmore-smart/software-craft-glossary): A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy): Anti-laziness skill for AI agents.
+- [lirantal/oss-factory](https://github.com/lirantal/oss-factory): OSS Maintainer Factory.
 - [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt): A collection of GPT system prompts and various prompt injection/leaking knowledge.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Skills for Real Engineers.
 - [maxrave-dev/kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns): Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentation.
