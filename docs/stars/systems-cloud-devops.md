@@ -8,7 +8,7 @@
 
 ## Stars
 
-- [aglose/apksim](https://github.com/aglose/apksim) · review needed · low confidence: Run Android APKs on macOS without an emulator.
+- [aglose/apksim](https://github.com/aglose/apksim) · review needed · low confidence: Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.
 - [ai-infra-curriculum/ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning): AI Infrastructure Engineer Learning Track - Production ML infrastructure curriculum (2-4 years experience).
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy): Infrastructure as Effects.
 - [alchemy-run/alchemy-async](https://github.com/alchemy-run/alchemy-async): Infrastructure as TypeScript.

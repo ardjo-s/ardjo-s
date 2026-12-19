@@ -1805,7 +1805,7 @@
       "id": "R_kgDOVha7QQ",
       "name": "aglose/apksim",
       "url": "https://github.com/aglose/apksim",
-      "description": "Run Android APKs on macOS without an emulator",
+      "description": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
       "category": "category_15",
       "purpose": "Run Android APKs on macOS without an emulator",
       "keywords": [
@@ -1824,7 +1824,13 @@
       "review_candidates": [
         "category_04",
         "category_15"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "Run Android APKs on macOS without an emulator"
+        },
+        "date": "2026-12-19"
+      }
     },
     {
       "id": "R_kgDOWISngQ",
