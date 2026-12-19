@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,6 +25,7 @@
 - [Budibase/budibase](https://github.com/Budibase/budibase): AI agents, automations and apps that run your operations.
 - [buildzaku/zaku](https://github.com/buildzaku/zaku): Zaku is a native Rust, local-first, open-source API client engineered for speed and productivity.
 - [convex/convex-backend](https://github.com/convex/convex-backend): The open-source reactive database for app developers.
+- [Crowd-Volt/frostline](https://github.com/Crowd-Volt/frostline): The iOS simulator built for headless agents running on arm linux.
 - [cullenwebber/wprs](https://github.com/cullenwebber/wprs): WPRS: a standalone native Rust CMS compiled into a single binary.
 - [daveebbelaar/bama](https://github.com/daveebbelaar/bama): BAMA: Build Any Mac App.
 - [DioxusLabs/awesome-dioxus](https://github.com/DioxusLabs/awesome-dioxus): An awesome list of Dioxus-related content and resources.
