@@ -6953,6 +6953,27 @@
       }
     },
     {
+      "id": "R_kgDOWY8TsA",
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# bob A 3D modeling, lighting and rendering engine for AI agents, written in Rattle.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Bndrwe/bob/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOULYwkQ",
       "name": "BoardUI/boardui",
       "url": "https://github.com/BoardUI/boardui",
@@ -15662,6 +15683,25 @@
       "evidence_url": "https://github.com/fatihaydost/brand-identity-skill",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWZasFQ",
+      "name": "fatihuzuntas/rattle-anything",
+      "url": "https://github.com/fatihuzuntas/rattle-anything",
+      "description": "Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic.",
+      "category": "category_14",
+      "purpose": "Port code to Rattle, compare it against the original, then prove its contracts",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Port code to Rattle, compare it against the original, then prove its contracts. Unofficial; not affiliated with Anthropic.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/fatihuzuntas/rattle-anything",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOU1g4Hg",
@@ -26938,6 +26978,27 @@
           "category": "category_19"
         }
       }
+    },
+    {
+      "id": "R_kgDOWXhCPg",
+      "name": "lirantal/oss-factory",
+      "url": "https://github.com/lirantal/oss-factory",
+      "description": "OSS Maintainer Factory ",
+      "category": "category_03",
+      "purpose": "OSS Maintainer Factory",
+      "keywords": [
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OSS Software Factory This repository is the canonical design and rebuild record for the maintainer automations used on Paperlens.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/lirantal/oss-factory/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxMjM2MzE0MTg=",
@@ -40252,6 +40313,33 @@
           "category": "category_25"
         }
       }
+    },
+    {
+      "id": "R_kgDOWY3m4A",
+      "name": "RealtimeAgents/awesome-skydive-agents",
+      "url": "https://github.com/RealtimeAgents/awesome-skydive-agents",
+      "description": "A curated list of open-source Skydive agents.",
+      "category": "category_02",
+      "purpose": "A curated list of open-source Skydive agents",
+      "keywords": [
+        "awesome",
+        "awesome-list",
+        "computer-use",
+        "realtime-agents",
+        "skydive",
+        "skydive-agents",
+        "voice-agent"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Awesome Skydive Agents - News - Start Here - Community - Projects - Design Patterns ## News - **[2026-12-17]** Freefall 0.3.0 adds optional full-duplex Live voice.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/RealtimeAgents/awesome-skydive-agents/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVMdAHw",

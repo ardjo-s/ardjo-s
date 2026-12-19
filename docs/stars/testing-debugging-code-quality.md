@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**42 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,6 +25,7 @@
 - [enmerasoftware/ai-design-check](https://github.com/enmerasoftware/ai-design-check): Design rules and a zero-dependency checker for interfaces built with AI coding agents, on the web and in SwiftUI and Jetpack Compose apps.
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger): A native, user-mode, multi-process, graphical debugger.
 - [EveryInc/riffrec](https://github.com/EveryInc/riffrec): Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.
+- [fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything): Port code to Rattle, compare it against the original, then prove its contracts.
 - [github/pr-artifacts-getting-started](https://github.com/github/pr-artifacts-getting-started): Getting started with PR artifacts: a task-board demo, a Markdown assessment, and an interactive visual diff.
 - [google/anneal](https://github.com/google/anneal): Formal verification for Rust programs in Lean 4.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines): Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
