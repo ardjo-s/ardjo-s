@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2300,
+  "repository_count": 2301,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":126},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":26},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -444,6 +445,7 @@
     {"id":"R_kgDOQ8Zv7w","name":"colbymchenry/codegraph","url":"https://github.com/colbymchenry/codegraph","description":"Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Indexer le code en graphe sémantique local pour fournir du contexte aux agents.","keywords":["notes","mémoire","retrouver des informations","agents","local"]},
     {"id":"R_kgDON2FEhg","name":"coleam00/Archon","url":"https://github.com/coleam00/Archon","description":"The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Construit des processus de développement agentique répétables à partir de workflows YAML.","keywords":["coder","agents","automatiser","jeux","ai","automation","bun","claude","cli","coding-assistant","developer-tools","typescript"]},
     {"id":"R_kgDORncwyg","name":"collabs-inc/collab-public","url":"https://github.com/collabs-inc/collab-public","description":"Collaborator is a place to create with agents.","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Organiser terminaux, contexte et applications d’agents sur un canevas de développement.","keywords":["mémoire","coder","agents","ai","claude-code","codex-cli","ide","terminal"]},
+    {"id":"R_kgDOWT3e_g","name":"colonelpanic8/freefall","url":"https://github.com/colonelpanic8/freefall","description":"Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"MDEwOlJlcG9zaXRvcnk0NjY4NDYzMg==","name":"colyseus/colyseus","url":"https://github.com/colyseus/colyseus","description":"⚔ Multiplayer Framework for Node.js","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Développer des jeux multijoueurs à serveur autoritaire avec Node.js.","keywords":["jeux","colyseus","multiplayer","realtime-games","websockets","nodejs","turn-based","networking","game-server"]},
     {"id":"R_kgDOJhWgDg","name":"comet-ml/opik","url":"https://github.com/comet-ml/opik","description":"Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.","category":"AI Evaluation & Observability","category_id":"category_08","archived":false,"fork":false,"purpose":"Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOIygeJg","name":"Comfy-Org/ComfyUI","url":"https://github.com/Comfy-Org/ComfyUI","description":"The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Moteur créatif à graphe de nœuds pour images, vidéos, 3D et audio.","keywords":["musique","vidéo","image","design","modèles IA","inférence","local","jeux","3D","stable-diffusion","pytorch","ai","python","comfy","comfyui"]},
