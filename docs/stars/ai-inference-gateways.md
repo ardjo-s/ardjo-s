@@ -25,7 +25,7 @@
 - [decolua/9router](https://github.com/decolua/9router): Unlimited FREE AI coding.
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer): DeepInfer: High-performance, large-scale inference framework for DeepSeek models.
 - [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe): Starred repository.
-- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model): Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务、Windows/macOS 桌面端、扩展市场与本地工坊，统一 OpenAI 兼容接口、多账号池、智能路由、用量统计和自更新。Local AI gateway for DeepSeek Harness, standalone service, desktop app and extension marketplace.
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model): 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择.
 - [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs): Fast, flexible LLM inference.
 - [exo-explore/exo](https://github.com/exo-explore/exo): Run frontier AI locally.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models.
