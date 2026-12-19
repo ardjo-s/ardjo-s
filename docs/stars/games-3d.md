@@ -33,7 +33,7 @@
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
 - [blendi-remade/dioramas](https://github.com/blendi-remade/dioramas): A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal).
 - [blendi-remade/fal-3d-unreal](https://github.com/blendi-remade/fal-3d-unreal): Starred repository.
-- [Bndrwe/bob](https://github.com/Bndrwe/bob): 3D modeling, lighting and path-tracing engine built for AI agents.
+- [Bndrwe/bob](https://github.com/Bndrwe/bob): 3D modeling, lighting and path tracing for AI agents.
 - [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD): An AI agent skill for interior LiDAR scans.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows.
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3): Depth Anything 3.
