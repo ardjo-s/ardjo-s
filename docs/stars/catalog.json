@@ -6355,6 +6355,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWVgAiQ",
+      "name": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "96% success 48/50 sequential stacks 15 s cycle time 240 cards/hour Card stacking on a real two-arm workcell, 50 cards in a row (video at 20×).",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVU0w-w",
       "name": "better-vault/better-vault",
       "url": "https://github.com/better-vault/better-vault",
