@@ -28,7 +28,7 @@
 - [awesome-busabase/awsome-busabase](https://github.com/awesome-busabase/awsome-busabase): A curated list of plugins, adapters, and integrations for Busabase.
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin): A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd): A skill to stop your coding agent from burying the answer.
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator): The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator): The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [benjitaylor/skills](https://github.com/benjitaylor/skills): Skills for AI coding agents.
 - [blader/humanizer](https://github.com/blader/humanizer): Agent skill that removes signs of AI-generated writing from text.
 - [blakeandersonw/ai-app-playbook](https://github.com/blakeandersonw/ai-app-playbook): How to build useful, profitable apps in 2026.
