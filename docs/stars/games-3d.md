@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**190 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**196 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,7 @@
 - [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot): A curated list of free/libre plugins, scripts and add-ons for Godot.
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo): Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
 - [chingswy/unrender](https://github.com/chingswy/unrender): Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles.
+- [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp): EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects and more.
 - [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp): Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).
 - [city-super/Scaffold-GS](https://github.com/city-super/Scaffold-GS): [CVPR 2024 Highlight] Scaffold-GS: Structured 3D Gaussians for View-Adaptive Rendering.
 - [codepawl/crucible](https://github.com/codepawl/crucible): An open optimized 3D engine you run in your own pages, with an MCP server so AI agents can build scenes.
@@ -110,6 +111,7 @@
 - [martin226/vibe-draw](https://github.com/martin226/vibe-draw): 🎨 Turn your roughest sketches into stunning 3D worlds by vibe drawing.
 - [maximeraafat/BlenderNeRF](https://github.com/maximeraafat/BlenderNeRF): Easy NeRF synthetic dataset creation within Blender.
 - [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead): Talking Head (3D): A JavaScript class for real-time lip-sync using full-body 3D avatars.
+- [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2): Native and Compact Structured Latents for 3D Generation.
 - [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and interactive Three.js demos.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio): LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
 - [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app): AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting.
@@ -135,16 +137,19 @@
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
 - [patch-gg/anymove](https://github.com/patch-gg/anymove): Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
+- [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia): LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility.
 - [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas): A curated list of awesome PlayCanvas assets, resources, and more.
 - [playcanvas/create-playcanvas](https://github.com/playcanvas/create-playcanvas): Quickly scaffold a PlayCanvas project.
 - [playcanvas/engine](https://github.com/playcanvas/engine): Open-source web graphics engine built on WebGPU and WebGL2.
 - [playcanvas/splat-transform](https://github.com/playcanvas/splat-transform): CLI tool and library for 3D Gaussian splat processing and conversion.
 - [playcanvas/supersplat](https://github.com/playcanvas/supersplat): 3D Gaussian Splat Editor.
 - [pmndrs/drei](https://github.com/pmndrs/drei): 🥉 useful helpers for react-three-fiber.
+- [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing): A post processing library for three.js.
 - [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing): 📬  Postprocessing for react-three-fiber.
 - [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber): 🇨🇭 A React renderer for Three.js.
 - [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier): 🤺 Rapier physics in React.
 - [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen): Infinite Photorealistic Worlds using Procedural Generation.
+- [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender): A 10 second 8K film of Manhattan, built entirely with code in Blender.
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
 - [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation): Industry-standard navigation-mesh toolset for games.
@@ -174,6 +179,7 @@
 - [Tencent-Hunyuan/HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0): HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds.
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
 - [thecuvii/solaris](https://github.com/thecuvii/solaris): Starred repository.
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything): Film a place on your phone, get it back in Blender at real size.
 - [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D): A high performance, editable terrain system for Godot 4.
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp): Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer.
 - [VAST-AI-Research/TriplaneGaussian](https://github.com/VAST-AI-Research/TriplaneGaussian): TriplaneGaussian: A new hybrid representation for single-view 3D reconstruction.

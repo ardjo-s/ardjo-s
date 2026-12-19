@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**51 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [OpenDCAI/OpenWorldLib](https://github.com/OpenDCAI/OpenWorldLib): Unified Codebase for Advanced World Models.
 - [OpenMOSS/Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM): A curated collection of papers, explainers, and resources on World Action Models for embodied AI.
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) · archived: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more.
+- [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan): This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project.
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer): Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization.
 - [QwenLM/Qwen](https://github.com/QwenLM/Qwen): The official repo of Qwen (通义千问) chat &amp; pretrained large language model proposed by Alibaba Cloud.
 - [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL): Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
@@ -54,6 +55,7 @@
 - [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world): Advancing Open-source World Models.
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn): scikit-learn: machine learning in Python.
 - [sous-labs/songe](https://github.com/sous-labs/songe): A training engine for your local model, using your idle compute.
+- [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models): Generative Models by Stability AI.
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics): Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Run and train LLMs and diffusion models locally.
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.

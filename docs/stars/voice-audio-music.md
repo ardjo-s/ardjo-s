@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -48,6 +48,7 @@
 - [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat): Open Source framework for voice agents, multimodal apps, and realtime AI.
 - [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio): Neural building blocks for speaker diarization: speech activity detection, speaker change detection, overlapped speech detection, speaker embedding.
 - [qiao/openpiano](https://github.com/qiao/openpiano): WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control.
+- [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox): SoTA open-source TTS.
 - [Robinnnnn/yt-guitar-tabs](https://github.com/Robinnnnn/yt-guitar-tabs): Synchronized guitar tablature from solo YouTube performances, with visual fingering checks and playable exports.
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
 - [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper): macOS dictation app.
@@ -57,6 +58,7 @@
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) · archived: Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.
 - [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet): Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement.
 - [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper): Faster Whisper transcription with CTranslate2.
+- [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js): A Web Audio framework for making interactive music in the browser.
 - [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac): Local speech-to-text for macOS  on-device AI, fully private, optional cloud.
 - [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): Starred repository.
 - [vleerapp/vleer](https://github.com/vleerapp/vleer): Music, but without the subscription.
