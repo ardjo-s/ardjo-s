@@ -12099,6 +12099,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOMJFHjQ",
+      "name": "DepthAnything/Depth-Anything-V2",
+      "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+      "description": "[NeurIPS 2024] Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation",
+      "category": "category_06",
+      "purpose": "[NeurIPS 2024] Depth Anything V2",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[NeurIPS 2024] Depth Anything V2. A More Capable Foundation Model for Monocular Depth Estimation",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/DepthAnything/Depth-Anything-V2",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWDxscg",
       "name": "deqwreew-oss/haruko-waits",
       "url": "https://github.com/deqwreew-oss/haruko-waits",
@@ -20471,6 +20490,25 @@
       "evidence_read_at": "2026-11-15"
     },
     {
+      "id": "R_kgDONaLDzA",
+      "name": "hkchengrex/MMAudio",
+      "url": "https://github.com/hkchengrex/MMAudio",
+      "description": "[CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis",
+      "category": "category_10",
+      "purpose": "[CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/hkchengrex/MMAudio",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50430546827",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLxl24w",
       "name": "hku-mars/FAST-LIVO2",
       "url": "https://github.com/hku-mars/FAST-LIVO2",
@@ -25192,6 +25230,25 @@
         "category_10",
         "category_11"
       ]
+    },
+    {
+      "id": "R_kgDOWZD_cQ",
+      "name": "kristoferlund/windowz",
+      "url": "https://github.com/kristoferlund/windowz",
+      "description": "Zero to desktop. Six apps and a window manager in 8,455 bytes of hand-written WebAssembly.",
+      "category": "category_25",
+      "purpose": "Zero to desktop",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Zero to desktop. Six apps and a window manager in 8,455 bytes of hand-written WebAssembly.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kristoferlund/windowz",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk5NzA1NDk3NQ==",
@@ -45671,6 +45728,25 @@
           "classification_confidence": "high"
         }
       }
+    },
+    {
+      "id": "R_kgDOOvT2Nw",
+      "name": "sparkjsdev/spark",
+      "url": "https://github.com/sparkjsdev/spark",
+      "description": ":sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js",
+      "category": "category_23",
+      "purpose": ":sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": ":sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sparkjsdev/spark",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50430546827",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOJ4etkw",
