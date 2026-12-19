@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**207 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**208 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -76,6 +76,7 @@
 - [frappe/datatable](https://github.com/frappe/datatable): The Missing Javascript Datatable for the Web.
 - [frappe/frappe-ui](https://github.com/frappe/frappe-ui): The all-in-one toolkit for modern frontends.
 - [frappe/gantt](https://github.com/frappe/gantt): Open Source Javascript Gantt.
+- [github/replica](https://github.com/github/replica): Interactive prototyping tools for your team.
 - [gnurio/refactoring-ui-plugin](https://github.com/gnurio/refactoring-ui-plugin): 10 applied skills for Claude Code and Cursor that turn the principles of Refactoring UI into structured AI-assisted design reviews | not affiliated, big fan, get their book here:.
 - [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools): The best design tools and plugins for everything 👉.
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md): A format specification for describing a visual identity to coding agents.
