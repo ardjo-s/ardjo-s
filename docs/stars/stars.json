@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2299,
+  "repository_count": 2298,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":126},
     {"id":"category_03","name":"Agent Methods, Skills & Configuration","slug":"agent-methods-skills-configuration","count":153},
-    {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":109},
+    {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":108},
     {"id":"category_05","name":"AI Memory, Context & RAG","slug":"ai-memory-context-rag","count":57},
     {"id":"category_06","name":"AI Models & Training","slug":"ai-models-training","count":53},
     {"id":"category_07","name":"AI Inference & Gateways","slug":"ai-inference-gateways","count":63},
@@ -1762,7 +1762,6 @@
     {"id":"R_kgDOVljwJQ","name":"rjmahesh/ui-redline-walkthrough","url":"https://github.com/rjmahesh/ui-redline-walkthrough","description":"Claude skill: turn before/after UI screenshots into an animated redline walkthrough video (red ink marks, morphing UI, MP4 export)","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Produire une vidéo redline animée à partir de captures UI avant/après.","keywords":["animation","claude","claude-skill","design","redline","ui-design"]},
     {"id":"R_kgDOREB1Ow","name":"rjs/shaping-skills","url":"https://github.com/rjs/shaping-skills","description":"Skills I use with Claude for shaping","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":true,"fork":false,"purpose":"Structurer le cadrage produit et le breadboarding avec des LLM.","keywords":["modèles IA"]},
     {"id":"R_kgDONvrOeg","name":"rllm-org/rllm","url":"https://github.com/rllm-org/rllm","description":"Democratizing Reinforcement Learning for LLMs","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Entraîner des agents LLM par renforcement sur différents harness et backends.","keywords":["retrouver des informations","coder","agents","automatiser","entraînement","modèles IA","hébergement","apprentissage","agent-framework","agentic-workflow","distributed-training","llm-training","machine-learning","ml-infrastructure","ml-platform","reinforcement-learning"]},
-    {"id":"R_kgDOUR8MTA","name":"rlouf/ansi","url":"https://github.com/rlouf/ansi","description":"A place for agents to live.","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"A place for agents to live","keywords":["Rust"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOUd-wKA","name":"robbietilton/Compositor","url":"https://github.com/robbietilton/Compositor","description":"The Photoshop alternative for Mac","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Éditeur d’images Mac ouvert conçu comme alternative familière à Photoshop.","keywords":["image"]},
     {"id":"R_kgDOSDnhmQ","name":"Robbyant/lingbot-map","url":"https://github.com/Robbyant/lingbot-map","description":"[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction","keywords":["3d-reconstruction","3d-vision","computer-vision","multi-view-stereo","reconstruction","slam","Python"],"classification_confidence":"high","classification_rounds":3},
     {"id":"R_kgDORC62gQ","name":"Robbyant/lingbot-world","url":"https://github.com/Robbyant/lingbot-world","description":"Advancing Open-source World Models","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Simuler des mondes avec un modèle ouvert issu de la génération vidéo.","keywords":["vidéo","image","modèles IA","image-to-video","video-generation","world-models","lingbot-world","aigc"]},
