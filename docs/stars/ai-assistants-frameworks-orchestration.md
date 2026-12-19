@@ -72,7 +72,7 @@
 - [mattpocock/cookout](https://github.com/mattpocock/cookout): Starred repository.
 - [microsoft/Agensh](https://github.com/microsoft/Agensh): Multiagent Intelligence at Scale.
 - [microsoft/autogen](https://github.com/microsoft/autogen) · archived: A programming framework for agentic AI.
-- [mikesmullin/chat](https://github.com/mikesmullin/chat): Agentic chat UI in Rust, compiled to wasm — multi-agent conversations with a branching history, with the angela harness embedded in the same process.
+- [mikesmullin/chat](https://github.com/mikesmullin/chat): Agentic group chat with factory, embedded in single binary.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot): Open-source Grok Bot alternative with a virtual machine that bots can use.
 - [mingo023/zoes](https://github.com/mingo023/zoes): Mission control for your coding agents.
 - [nearai/ironclaw](https://github.com/nearai/ironclaw): IronClaw is an Agent OS focused on privacy, security and extensibility.
