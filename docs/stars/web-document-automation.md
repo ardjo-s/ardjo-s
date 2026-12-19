@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -19,6 +19,7 @@
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev.
 - [datalab-to/chandra](https://github.com/datalab-to/chandra): OCR model that handles complex tables, forms, handwriting with full layout.
 - [datalab-to/marker](https://github.com/datalab-to/marker): Convert PDF to markdown + JSON quickly with high accuracy.
+- [datalab-to/surya](https://github.com/datalab-to/surya): OCR, layout analysis, reading order, table recognition in 90+ languages.
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
@@ -29,6 +30,7 @@
 - [Kozea/WeasyPrint](https://github.com/Kozea/WeasyPrint): The awesome document factory.
 - [lawkitt/mdoc](https://github.com/lawkitt/mdoc): Local app that converts PDFs, scans and Word files to Markdown and replaces client names with aliases before you paste into ChatGPT or Claude.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown): Python tool for converting files and office documents to Markdown.
+- [mindee/doctr](https://github.com/mindee/doctr): docTR (Document Text Recognition) - a seamless, high-performing &amp; accessible library for OCR-related tasks powered by Deep Learning.
 - [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
 - [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.

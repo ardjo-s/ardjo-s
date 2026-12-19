@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**46 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**51 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,6 +20,8 @@
 - [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2): [NeurIPS 2024] Depth Anything V2.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers): Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
 - [eloialonso/diamond](https://github.com/eloialonso/diamond): DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model.
+- [facebookresearch/dinov3](https://github.com/facebookresearch/dinov3): Reference PyTorch implementation and models for DINOv3.
+- [facebookresearch/vggt](https://github.com/facebookresearch/vggt): [CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer.
 - [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): A straightforward method for training your LLM, from downloading data to generating text.
 - [Gen-Verse/JEPA-Anything](https://github.com/Gen-Verse/JEPA-Anything): JEPA-Anything: Learning Predictive Models across Different Worlds.
 - [geohot0199/JEPA](https://github.com/geohot0199/JEPA): Here is it what you need.
@@ -33,6 +35,7 @@
 - [knightnemo/Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models): A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.
 - [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV): AgentENV (AENV) is a distributed platform for running agent environments at scale.
 - [lightly-ai/lightly](https://github.com/lightly-ai/lightly): A python library for self-supervised learning and latent world models on images.
+- [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.
 - [maderix/ANE](https://github.com/maderix/ANE): Training neural networks on Apple Neural Engine via reverse-engineered private APIs.
 - [microsoft/Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic): Orchard-Agentic is a collection of open-source work on agentic modeling.
@@ -46,10 +49,12 @@
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) · archived: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more.
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer): Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization.
 - [QwenLM/Qwen](https://github.com/QwenLM/Qwen): The official repo of Qwen (通义千问) chat &amp; pretrained large language model proposed by Alibaba Cloud.
+- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL): Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
 - [rllm-org/rllm](https://github.com/rllm-org/rllm): Democratizing Reinforcement Learning for LLMs.
 - [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world): Advancing Open-source World Models.
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn): scikit-learn: machine learning in Python.
 - [sous-labs/songe](https://github.com/sous-labs/songe): A training engine for your local model, using your idle compute.
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics): Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Run and train LLMs and diffusion models locally.
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.
 - [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm): Algorithm powering the For You feed on X.
