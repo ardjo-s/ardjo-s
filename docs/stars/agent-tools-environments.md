@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -69,6 +69,7 @@
 - [newyorkcompute/chatgpt-x-plugin](https://github.com/newyorkcompute/chatgpt-x-plugin): DIY ChatGPT plugin for X via api.x.com/mcp — bookmarks, search, profiles.
 - [nhrbuilds/flashbrowse](https://github.com/nhrbuilds/flashbrowse): Token-compressed, AXTree-native headless browser controller and MCP server for AI agents.
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference.
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 - [openai/mcp-extensions](https://github.com/openai/mcp-extensions): Build plugins that feel like native, first-class features of ChatGPT.
 - [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools.
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge): SkyBridge: Bridging Any Computer-Use Agent to Skydive.
