@@ -89,7 +89,7 @@
 - [openclaw/openclaw](https://github.com/openclaw/openclaw): The AI that really does things.
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
 - [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): The all-in-one AI agent.
-- [OpenSkyDrive/openskydrive](https://github.com/OpenSkyDrive/openskydrive): The fastest, lightest open-source version of SkyDive: a Rust assistant that shares your Mac with any model and any STT/TTS, taking action in under a second from listening.
+- [OpenSkyDrive/openskydrive](https://github.com/OpenSkyDrive/openskydrive): The fastest, lightest open-source version of SkyDive: a Rust assistant that shares your Mac / Any model and All OSs, taking action in under a second from listening.
 - [openwaka/openwaka](https://github.com/openwaka/openwaka): Open Source AI employee: Not a chatbot.
 - [openwizdev/OpenWiz](https://github.com/openwizdev/OpenWiz): OpenWiz: the open source kernel for agent factories.
 - [oritera/Cairn](https://github.com/oritera/Cairn): Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
