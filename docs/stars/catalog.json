@@ -21313,7 +21313,7 @@
       "id": "R_kgDOWVeQQA",
       "name": "IanCadle/gelatin-ultra-water-native",
       "url": "https://github.com/IanCadle/gelatin-ultra-water-native",
-      "description": "100% procedural WebGPU ocean, volcanic coast, river, and waterfall showcase built on Gelatin (@gelatin/engine) - zero GLBs, 15 scenes, 210-527 FPS on RTX 3060",
+      "description": "Interactive WebGPU island built with Gelatin (@gelatin/engine) — 71-viewpoint flight, tidal cave, waterfalls, coral reef, drivable jet ski & spatial audio. Standalone HTML, zero GLBs, 193.52 FPS avg on RTX 3060 (1080p, 4× MSAA)",
       "category": "category_23",
       "purpose": "100% procedural WebGPU ocean, volcanic coast, river, and waterfall showcase built on Gelatin (@gelatin/engine) - zero GLBs, 15 scenes, 210-527 FPS on RTX 3060",
       "keywords": [],
@@ -21326,7 +21326,13 @@
       "evidence_read_at": "2026-12-18",
       "classification_source": "jev:2026-12-18",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "100% procedural WebGPU ocean, volcanic coast, river, and waterfall showcase built on Gelatin (@gelatin/engine) - zero GLBs, 15 scenes, 210-527 FPS on RTX 3060"
+        },
+        "date": "2026-12-19"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxMDExNTg4MA==",

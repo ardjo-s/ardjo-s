@@ -79,7 +79,7 @@
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
 - [IanCadle/Gelatin](https://github.com/IanCadle/Gelatin): Zero-dependency WebGPU, WebGL 2, Software &amp; WASM 3D engine for developers and AI agents.
-- [IanCadle/gelatin-ultra-water-native](https://github.com/IanCadle/gelatin-ultra-water-native): 100% procedural WebGPU ocean, volcanic coast, river, and waterfall showcase built on Gelatin (@gelatin/engine) - zero GLBs, 15 scenes, 210-527 FPS on RTX 3060.
+- [IanCadle/gelatin-ultra-water-native](https://github.com/IanCadle/gelatin-ultra-water-native): Interactive WebGPU island built with Gelatin (@gelatin/engine) — 71-viewpoint flight, tidal cave, waterfalls, coral reef, drivable jet ski &amp; spatial audio.
 - [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
