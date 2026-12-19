@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**113 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -36,6 +36,7 @@
 - [dominikmartn/harp](https://github.com/dominikmartn/harp): Run many Claude Code and Codex agents side by side, in one sidebar that tells you which one needs you.
 - [Emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex): Remote Control for Codex.
 - [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara): The best place to build with your AI sub.
+- [erkamyaman/rustify](https://github.com/erkamyaman/rustify): Pick a repo.
 - [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) · archived: A reliable coding agent for complex software engineering tasks.
 - [EveryInc/tend](https://github.com/EveryInc/tend): grow what you know.
 - [fabro-sh/fabro](https://github.com/fabro-sh/fabro): ⚒️ The open source dark software factory for expert engineers.

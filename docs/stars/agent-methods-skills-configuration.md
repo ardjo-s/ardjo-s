@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -131,6 +131,7 @@
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice): from vibe coding to agentic engineering - practice makes claude perfect.
 - [ShipCite/aeo-skills](https://github.com/ShipCite/aeo-skills): /shipcite for Claude Code: find out who ChatGPT, Claude and Perplexity recommend instead of you, fix it in your code, and measure it.
 - [Shpigford/chops](https://github.com/Shpigford/chops): Your AI agent skills, finally organized.
+- [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle): Cleans up after your coding agents like Claude Code and Codex.
 - [sisyphuslabs/dori-superagent](https://github.com/sisyphuslabs/dori-superagent): A proactive multi-session coding-agent harness on herdr + omo: one lead, a duty loop, many lanes, a gated merge.
 - [slavingia/skills](https://github.com/slavingia/skills): Based on The Minimalist Entrepreneur by Sahil Lavingia.
 - [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks): A simple task management system for managing AI dev agents.

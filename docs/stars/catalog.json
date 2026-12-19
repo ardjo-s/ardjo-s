@@ -14629,6 +14629,25 @@
       }
     },
     {
+      "id": "R_kgDOWXkv_A",
+      "name": "erkamyaman/rustify",
+      "url": "https://github.com/erkamyaman/rustify",
+      "description": "Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.",
+      "category": "category_01",
+      "purpose": "Pick a repo",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/erkamyaman/rustify",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOV3xjeA",
       "name": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
@@ -18049,6 +18068,25 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVLbQMA",
+      "name": "github/replica",
+      "url": "https://github.com/github/replica",
+      "description": "Interactive prototyping tools for your team.",
+      "category": "category_11",
+      "purpose": "Interactive prototyping tools for your team",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Interactive prototyping tools for your team.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/github/replica",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
@@ -44840,6 +44878,25 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWDU3Yw",
+      "name": "sidharthrajaram/walle",
+      "url": "https://github.com/sidharthrajaram/walle",
+      "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+      "category": "category_03",
+      "purpose": "Cleans up after your coding agents like Claude Code and Codex",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sidharthrajaram/walle",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50486226681",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
