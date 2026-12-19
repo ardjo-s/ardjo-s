@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -59,6 +59,7 @@
 - [soxoj/maigret](https://github.com/soxoj/maigret): 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
 - [starc007/dotsafe](https://github.com/starc007/dotsafe): Local-first, zero-knowledge secret manager for developers.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
+- [theoephraim/sshush](https://github.com/theoephraim/sshush): manage ssh keys behind biometric unlock (secure enclave) and smart session logic.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection.
 - [usestrix/strix](https://github.com/usestrix/strix): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec): Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents.
