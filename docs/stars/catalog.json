@@ -8756,6 +8756,25 @@
       }
     },
     {
+      "id": "R_kgDOOQXjAw",
+      "name": "chongdashu/unreal-mcp",
+      "url": "https://github.com/chongdashu/unreal-mcp",
+      "description": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
+      "category": "category_23",
+      "purpose": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/chongdashu/unreal-mcp",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50427459971",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyODcyMzY1OQ==",
       "name": "ChristosChristofidis/awesome-deep-learning",
       "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
@@ -36856,6 +36875,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWY7l4g",
+      "name": "PallavAg/mobile-dive",
+      "url": "https://github.com/PallavAg/mobile-dive",
+      "description": "Control your iPhone by voice with Skydive on your Mac. Native Swift apps for iOS and macOS.",
+      "category": "category_25",
+      "purpose": "Control your iPhone by voice with Skydive on your Mac",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Control your iPhone by voice with Skydive on your Mac. Native Swift apps for iOS and macOS.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/PallavAg/mobile-dive",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOR7t49Q",
