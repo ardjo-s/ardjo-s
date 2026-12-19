@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**45 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**46 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [Contrastive-LM/CLM](https://github.com/Contrastive-LM/CLM): Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.
 - [danijar/dreamerv3](https://github.com/danijar/dreamerv3): Mastering Diverse Domains through World Models.
 - [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3): Starred repository.
+- [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2): [NeurIPS 2024] Depth Anything V2.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers): Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
 - [eloialonso/diamond](https://github.com/eloialonso/diamond): DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model.
 - [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): A straightforward method for training your LLM, from downloading data to generating text.

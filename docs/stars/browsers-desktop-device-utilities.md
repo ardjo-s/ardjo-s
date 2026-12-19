@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**74 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [justrach/nanolight](https://github.com/justrach/nanolight): A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions with results in the panel, Grok and X.
 - [kaolti/phantomat](https://github.com/kaolti/phantomat): Phantomat: a zoomable, infinite-canvas window manager for Hyprland.
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
+- [kristoferlund/windowz](https://github.com/kristoferlund/windowz): Zero to desktop.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): The fastest remote desktop.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.

@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**185 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**186 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -158,6 +158,7 @@
 - [seedds/nxnative](https://github.com/seedds/nxnative): Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal).
 - [shinyobjectz/raea](https://github.com/shinyobjectz/raea): Render Anything Engine: tell your AI what to make.
 - [sloemo01/diorama](https://github.com/sloemo01/diorama): Playbook and Three.js code kit for detailed dioramas: classic pixel art, stroked toon or pixel + stroke; two intake gates for look and model sourcing; free orbit, palette snap and ink; animated toy-scale cast; per-entity frame QA.
+- [sparkjsdev/spark](https://github.com/sparkjsdev/spark): :sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js.
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk): Idol: a single image to 3D Gaussians.
 - [spla-tam/SplaTAM](https://github.com/spla-tam/SplaTAM): SplaTAM: Splat, Track &amp; Map 3D Gaussians for Dense RGB-D SLAM (CVPR 2024).
 - [sprmn24/hermes-game-forge](https://github.com/sprmn24/hermes-game-forge): Starred repository.
