@@ -10643,6 +10643,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
     },
     {
+      "id": "R_kgDOWXvmuA",
+      "name": "Crowd-Volt/frostline",
+      "url": "https://github.com/Crowd-Volt/frostline",
+      "description": "The iOS simulator built for headless agents running on arm linux",
+      "category": "category_12",
+      "purpose": "The iOS simulator built for headless agents running on arm linux",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The iOS simulator built for headless agents running on arm linux",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Crowd-Volt/frostline",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50418788775",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU06pAw",
       "name": "cs329z/assignment1-harness",
       "url": "https://github.com/cs329z/assignment1-harness",
