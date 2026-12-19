@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**44 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**45 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,3 +52,4 @@
 - [vercel-labs/dev3000](https://github.com/vercel-labs/dev3000): Captures your web app's complete development timeline - server logs, browser events, console messages, network requests, and automatic screenshots - in a unified, timestamped feed for AI debugging.
 - [vercel-labs/emulate](https://github.com/vercel-labs/emulate): API emulators for local dev, CI and sandboxes.
 - [whiskerrs/benchmarks](https://github.com/whiskerrs/benchmarks): The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone.
+- [yusuftayman/porism](https://github.com/yusuftayman/porism): Coding agents model your code's rules with TLA+ and Lean, then pin them to your own tests as known violations.

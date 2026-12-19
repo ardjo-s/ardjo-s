@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**145 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -39,6 +39,7 @@
 - [crabtalk/cydonia](https://github.com/crabtalk/cydonia): Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents.
 - [criptogus/HermesOffice](https://github.com/criptogus/HermesOffice): Your files.
 - [croffasia/itsaplan](https://github.com/croffasia/itsaplan): ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane.
+- [daedlock/hyperbox](https://github.com/daedlock/hyperbox): Hyper fast email client for the modern human, written in Rust.
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): A fast, native Microsoft Teams chat client.
 - [davidmyersdev/octo](https://github.com/davidmyersdev/octo): A local-first knowledge management app.
 - [Devlaner/devlane](https://github.com/Devlaner/devlane): Open-source Jira, Linear, Monday, ClickUp and Plane alternative.
