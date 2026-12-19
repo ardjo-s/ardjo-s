@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**128 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -135,3 +135,4 @@
 - [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course): A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.
 - [zed-industries/zed](https://github.com/zed-industries/zed): Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 - [ziglang/zig](https://github.com/ziglang/zig): Moved to Codeberg.
+- [zksecurity/leap](https://github.com/zksecurity/leap): The Lean toolchain that moves at agent speed.
