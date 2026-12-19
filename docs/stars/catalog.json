@@ -12328,25 +12328,6 @@
       "classification_confidence": "high"
     },
     {
-      "id": "R_kgDOVFZdOg",
-      "name": "derekross/omamobile",
-      "url": "https://github.com/derekross/omamobile",
-      "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
-      "category": "category_15",
-      "purpose": "Omamobile: an independent community project running Omarchy on phones",
-      "keywords": [],
-      "review_required": false,
-      "evidence_quote": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
-      "evidence_status": "description_only",
-      "archived": false,
-      "fork": false,
-      "evidence_url": "https://github.com/derekross/omamobile",
-      "evidence_read_at": "2026-12-04",
-      "classification_source": "jev:2026-12-04",
-      "classification_rounds": 1,
-      "classification_confidence": "high"
-    },
-    {
       "id": "R_kgDORYFOhA",
       "name": "DeusData/codebase-memory-mcp",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
@@ -35294,6 +35275,32 @@
         "previous": {
           "review_required": true
         }
+      }
+    },
+    {
+      "id": "R_kgDOVFZdOg",
+      "name": "omamobile/omamobile",
+      "url": "https://github.com/omamobile/omamobile",
+      "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
+      "category": "category_15",
+      "purpose": "Omamobile: an independent community project running Omarchy on phones",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/derekross/omamobile",
+      "evidence_read_at": "2026-12-04",
+      "classification_source": "jev:2026-12-04",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "derekross/omamobile",
+          "url": "https://github.com/derekross/omamobile"
+        },
+        "date": "2026-12-19"
       }
     },
     {

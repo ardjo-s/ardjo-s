@@ -24,7 +24,6 @@
 - [coollabsio/coolify](https://github.com/coollabsio/coolify): An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 - [coollabsio/owlee](https://github.com/coollabsio/owlee): The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog, grown into one self-hosted monitoring app.
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic): Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
-- [derekross/omamobile](https://github.com/derekross/omamobile): Omamobile: an independent community project running Omarchy on phones.
 - [devopness/devopness](https://github.com/devopness/devopness): Devopness: AI DevOps on your cloud.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems.
 - [googleapis/release-please](https://github.com/googleapis/release-please): generate release PRs based on the conventionalcommits.org spec.
@@ -44,6 +43,7 @@
 - [oblien/openship](https://github.com/oblien/openship): Self-hosted deployment platform.
 - [omacom/omarchy](https://github.com/omacom/omarchy): Beautiful, Modern &amp; Opinionated Linux.
 - [omacom/try-omarchy](https://github.com/omacom/try-omarchy): Run Omarchy on MacOS without any setup.
+- [omamobile/omamobile](https://github.com/omamobile/omamobile): Omamobile: an independent community project running Omarchy on phones.
 - [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
 - [Osmantic/ODS](https://github.com/Osmantic/ODS): Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
