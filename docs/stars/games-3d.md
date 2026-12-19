@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**188 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**190 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -61,6 +61,8 @@
 - [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin): Starred repository.
 - [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh): Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame.
+- [facebookresearch/map-anything](https://github.com/facebookresearch/map-anything): MapAnything: Universal Feed-Forward Metric 3D Reconstruction.
+- [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects): SAM 3D Objects.
 - [fastgs/FastGS](https://github.com/fastgs/FastGS): [CVPR 2026 Highlight, the CVPR Compute Gold Star] Offical code for "FastGS: Training 3D Gaussian Splatting in 100 Seconds".
 - [fedesanchez0/shader-lab](https://github.com/fedesanchez0/shader-lab): A playground for live Metal shaders on iPhone, iPad, iPhone Duo, Apple TV, Apple Vision Pro and Apple Watch.
 - [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed · low confidence: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.

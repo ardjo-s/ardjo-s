@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**168 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**172 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -28,6 +28,7 @@
 - [benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill): Use when making MiniMax H3 video prompts from media + ideas.
 - [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
+- [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect): :movie_camera: Python and OpenCV-based scene cut/transition detection program &amp; library.
 - [browser-use/video-use](https://github.com/browser-use/video-use): Edit videos with coding agents.
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap): Open source Loom alternative.
 - [carbongotfound/altitude](https://github.com/carbongotfound/altitude): Open-source, local-first computer-use assistant for macOS.
@@ -48,6 +49,7 @@
 - [dtinth/superwhite](https://github.com/dtinth/superwhite): display a very bright white color on HDR-enabled displays.
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
 - [enonforetsam/lukis-community](https://github.com/enonforetsam/lukis-community): An open-source design editor built with Rust and WebAssembly.
+- [facebookresearch/co-tracker](https://github.com/facebookresearch/co-tracker): CoTracker is a model for tracking any point (pixel) on a video.
 - [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills): Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop): A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.
@@ -110,6 +112,7 @@
 - [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill): AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
 - [op7418/Youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill): Starred repository.
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut): The open-source CapCut alternative.
+- [opencv/opencv](https://github.com/opencv/opencv) · review needed · low confidence: Open Source Computer Vision Library.
 - [openfilm/openfilm](https://github.com/openfilm/openfilm): The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): Create and edit videos with AI agents.
 - [opennookorg/screenshot-studio](https://github.com/opennookorg/screenshot-studio): A free, browser-based editor for creating stunning screenshots and visuals.
@@ -136,6 +139,7 @@
 - [rjmahesh/ui-redline-walkthrough](https://github.com/rjmahesh/ui-redline-walkthrough): Claude skill: turn before/after UI screenshots into an animated redline walkthrough video (red ink marks, morphing UI, MP4 export).
 - [robbietilton/Compositor](https://github.com/robbietilton/Compositor): The Photoshop alternative for Mac.
 - [robinebers/noisy-video-generator](https://github.com/robinebers/noisy-video-generator) · archived: GPU-accelerated procedural video generator.
+- [roboflow/supervision](https://github.com/roboflow/supervision): We write your reusable computer vision tools.
 - [rough-stuff/rough](https://github.com/rough-stuff/rough): Create graphics with a hand-drawn, sketchy, appearance.
 - [scenario-labs/skills](https://github.com/scenario-labs/skills): Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
 - [seezatnap/nano-banana-infinimap](https://github.com/seezatnap/nano-banana-infinimap): Starred repository.

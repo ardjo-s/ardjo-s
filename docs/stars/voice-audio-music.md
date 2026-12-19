@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -46,6 +46,7 @@
 - [PatterAI/Patter](https://github.com/PatterAI/Patter): Open-source voice-AI SDK.
 - [pipecat-ai/ios-little-voices](https://github.com/pipecat-ai/ios-little-voices): Starred repository.
 - [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat): Open Source framework for voice agents, multimodal apps, and realtime AI.
+- [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio): Neural building blocks for speaker diarization: speech activity detection, speaker change detection, overlapped speech detection, speaker embedding.
 - [qiao/openpiano](https://github.com/qiao/openpiano): WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control.
 - [Robinnnnn/yt-guitar-tabs](https://github.com/Robinnnnn/yt-guitar-tabs): Synchronized guitar tablature from solo YouTube performances, with visual fingering checks and playable exports.
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
