@@ -11052,6 +11052,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWAaSPg",
+      "name": "daedlock/hyperbox",
+      "url": "https://github.com/daedlock/hyperbox",
+      "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+      "category": "category_19",
+      "purpose": "Hyper fast email client for the modern human, written in Rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/daedlock/hyperbox",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50546750289",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOIoQaOg",
       "name": "dair-ai/Prompt-Engineering-Guide",
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
@@ -55072,6 +55091,25 @@
       "evidence_url": "https://github.com/YusufCeng1z/ding",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWYffOw",
+      "name": "yusuftayman/porism",
+      "url": "https://github.com/yusuftayman/porism",
+      "description": "Coding agents model your code's rules with TLA+ and Lean, then pin them to your own tests as known violations",
+      "category": "category_14",
+      "purpose": "Coding agents model your code's rules with TLA+ and Lean, then pin them to your own tests as known violations",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Coding agents model your code's rules with TLA+ and Lean, then pin them to your own tests as known violations",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yusuftayman/porism",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVrcYRA",
