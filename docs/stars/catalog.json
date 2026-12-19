@@ -37525,7 +37525,7 @@
       "id": "R_kgDOT4EyuQ",
       "name": "overment/limen",
       "url": "https://github.com/overment/limen",
-      "description": "A minimal one-human-many-agents harness built from files, git, and one CLI.",
+      "description": "Turn GitHub issues into reviewed PRs on your own machines with sandboxed Pi agents. Personal setup shared as a snapshot for inspiration.",
       "category": "category_01",
       "purpose": "Piloter plusieurs agents codeurs dans des worktrees Git isolés avec revue des résultats.",
       "keywords": [
@@ -37542,7 +37542,13 @@
       "evidence_url": "https://github.com/overment/limen/blob/main/README.md",
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "21cdd326e592d8833ac6a40642e93ecd68c8bf63369b0106a3e29c25b9858177",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A minimal one-human-many-agents harness built from files, git, and one CLI."
+        },
+        "date": "2026-12-19"
+      }
     },
     {
       "id": "R_kgDOU3W4CA",

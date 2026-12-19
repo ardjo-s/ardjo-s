@@ -82,7 +82,7 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands): 🙌 OpenHands: AI-Driven Development.
 - [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter): A coding agent for open models like Kimi K3.1 and GLM 5.3.
 - [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): Plan, run and supervise fleets of agents from task to merged PR.
-- [overment/limen](https://github.com/overment/limen): A minimal one-human-many-agents harness built from files, git, and one CLI.
+- [overment/limen](https://github.com/overment/limen): Turn GitHub issues into reviewed PRs on your own machines with sandboxed Pi agents.
 - [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev): Paradev is an open-source Codex App and Conductor alternative.
 - [ParthJadhav/codex-controller](https://github.com/ParthJadhav/codex-controller): Use a DualSense as a physical control surface for Codex on macOS.
 - [PeonPing/peon-ping](https://github.com/PeonPing/peon-ping): Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent.
