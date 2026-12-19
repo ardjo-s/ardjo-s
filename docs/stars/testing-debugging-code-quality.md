@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**44 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,7 @@
 - [openreplay/openreplay](https://github.com/openreplay/openreplay): Session replay, cobrowsing and product analytics you can self-host.
 - [pbakaus/agent-reviews](https://github.com/pbakaus/agent-reviews): Token efficient, automated Github review workflows and bug fixing.
 - [peteromallet/desloppify](https://github.com/peteromallet/desloppify): Agent harness to make your slop code well-engineered and beautiful.
+- [pmocz/noether](https://github.com/pmocz/noether) · review needed · low confidence: Automatically prove mathematical statements about your Python/JAX code in Lean.
 - [prassoai/macroscope-local](https://github.com/prassoai/macroscope-local): Macroscope CLI releases.
 - [pwa-today/pwa-check](https://github.com/pwa-today/pwa-check): Automated PWA health check tool to make sure your PWA looks, feels, and behaves like a real app.
 - [RevylAI/greenlight](https://github.com/RevylAI/greenlight): Pre-submission compliance scanner for the Apple App Store and Google Play.

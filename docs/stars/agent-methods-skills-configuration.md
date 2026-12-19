@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**151 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -71,6 +71,7 @@
 - [gepa-ai/gepa](https://github.com/gepa-ai/gepa): Optimize prompts, code, and more with AI-powered Reflective Optimization.
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [github/spec-kit](https://github.com/github/spec-kit): 💫 Toolkit to help you get started with SDD or any other process!.
+- [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit): PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model): Open-source plugin for designing and reviewing software with agents.
 - [google/skills](https://github.com/google/skills): Agent Skills for Google products and technologies.
 - [harryvondiesel-web/5-persona-advisory-board](https://github.com/harryvondiesel-web/5-persona-advisory-board): A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.
@@ -136,6 +137,7 @@
 - [slavingia/skills](https://github.com/slavingia/skills): Based on The Minimalist Entrepreneur by Sahil Lavingia.
 - [snarktank/ai-dev-tasks](https://github.com/snarktank/ai-dev-tasks): A simple task management system for managing AI dev agents.
 - [soleio/luck](https://github.com/soleio/luck): A skill for improving the luck of your AI stack and projects—developed from an applied theoretical framework.
+- [sorrycc/skills](https://github.com/sorrycc/skills): Starred repository.
 - [spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins): Starred repository.
 - [standardagents/spec](https://github.com/standardagents/spec): Standard Agent Specification — an open-source standard for creating portable, composable, domain-specific agents.
 - [superloglabs/superlog](https://github.com/superloglabs/superlog): Open-source observability tool that uses AI agents to self-heal your software.

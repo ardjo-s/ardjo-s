@@ -18115,6 +18115,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWMvu_Q",
+      "name": "githubnext/pdd-kit",
+      "url": "https://github.com/githubnext/pdd-kit",
+      "description": "PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
+      "category": "category_03",
+      "purpose": "PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/githubnext/pdd-kit",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50489012514",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMTkxOTAxODc=",
       "name": "gitleaks/gitleaks",
       "url": "https://github.com/gitleaks/gitleaks",
@@ -38841,6 +38860,36 @@
       "fork": false
     },
     {
+      "id": "R_kgDOTv0UHg",
+      "name": "pmocz/noether",
+      "url": "https://github.com/pmocz/noether",
+      "description": "Automatically prove mathematical statements about your Python/JAX code in Lean",
+      "category": "category_14",
+      "purpose": "Automatically prove mathematical statements about your Python/JAX code in Lean",
+      "keywords": [
+        "cicd",
+        "formal-verification",
+        "jax",
+        "lean4",
+        "proofs",
+        "Lean"
+      ],
+      "review_required": true,
+      "evidence_quote": "# noether **Prove mathematical properties of JAX code, through Lean 4 and Mathlib.** This is a prototype of the idea, by Philip Mocz (2026) and Claude Code.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/pmocz/noether/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50489012514",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_14",
+        "category_22"
+      ]
+    },
+    {
       "id": "R_kgDOI2D9Ww",
       "name": "polarsource/polar",
       "url": "https://github.com/polarsource/polar",
@@ -45732,6 +45781,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDORuDbyA",
+      "name": "sorrycc/skills",
+      "url": "https://github.com/sorrycc/skills",
+      "description": "",
+      "category": "category_03",
+      "purpose": "Auto-classified as Agent Methods, Skills & Configuration.",
+      "keywords": [
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Skills A collection of my custom agent skills, distributed as a Claude Code plugin marketplace.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sorrycc/skills/blob/master/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORsqs8w",
