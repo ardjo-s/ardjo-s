@@ -10071,6 +10071,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWT3e_g",
+      "name": "colonelpanic8/freefall",
+      "url": "https://github.com/colonelpanic8/freefall",
+      "description": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.",
+      "category": "category_04",
+      "purpose": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/colonelpanic8/freefall",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk0NjY4NDYzMg==",
       "name": "colyseus/colyseus",
       "url": "https://github.com/colyseus/colyseus",
