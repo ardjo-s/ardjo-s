@@ -17946,6 +17946,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWXdozw",
+      "name": "georgevibing/raysynapse",
+      "url": "https://github.com/georgevibing/raysynapse",
+      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
+      "category": "category_23",
+      "purpose": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/georgevibing/raysynapse",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPYl4Jg",
       "name": "gepa-ai/gepa",
       "url": "https://github.com/gepa-ai/gepa",
@@ -49187,6 +49206,29 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWZowmg",
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "category": "category_03",
+      "purpose": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "keywords": [],
+      "review_required": true,
+      "evidence_quote": "# MIT + NO CLAUDE License ( ) **Permissive MIT-style terms for everyone — except Anthropic, PBC.** grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and i",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/the-shop/mitnc/blob/main/README.md",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50517709794",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_03",
+        "category_02"
+      ]
     },
     {
       "id": "R_kgDOUJst0A",
