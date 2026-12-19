@@ -2,12 +2,13 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**187 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**188 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio): An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.
 - [3DTopia/LGM](https://github.com/3DTopia/LGM): [ECCV 2024 Oral] LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation.
 - [acher249/world-every-day](https://github.com/acher249/world-every-day): every day a new world will be generated.
 - [achimala/dream-loop](https://github.com/achimala/dream-loop): Agent skill for impressive 3D visuals using Blender + image gen + subagent critic.

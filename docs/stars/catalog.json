@@ -317,6 +317,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWYfiFQ",
+      "name": "0xCodez/astra-3d-studio",
+      "url": "https://github.com/0xCodez/astra-3d-studio",
+      "description": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
+      "category": "category_23",
+      "purpose": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/0xCodez/astra-3d-studio",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50490500318",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWD5jdg",
       "name": "0xff-ai/ael",
       "url": "https://github.com/0xff-ai/ael",
@@ -34028,6 +34047,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOTfjnzQ",
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "category": "category_04",
+      "purpose": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA/NOCA",
+      "evidence_read_at": "2026-12-19",
+      "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTDcPlA",
