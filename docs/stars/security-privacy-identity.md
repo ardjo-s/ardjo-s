@@ -27,7 +27,7 @@
 - [google/oss-fuzz](https://github.com/google/oss-fuzz): OSS-Fuzz - continuous fuzzing for open source software.
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover): A privacy-first app that strips AI watermarks from content you own.
 - [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking): A collection of various awesome lists for hackers, pentesters and security researchers.
-- [heycupola/relic](https://github.com/heycupola/relic): End-to-end encrypted secrets for developers and AI agents.
+- [heycupola/relic](https://github.com/heycupola/relic): End-to-end encrypted secret manager for developers and AI coding agents.
 - [heyderekj/slinky](https://github.com/heyderekj/slinky): Slinky keeps secrets out of files.
 - [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app): Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc.
 - [Infisical/agent-vault](https://github.com/Infisical/agent-vault): A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.

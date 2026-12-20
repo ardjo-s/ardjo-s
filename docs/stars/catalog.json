@@ -20951,7 +20951,7 @@
       "id": "R_kgDOP8Ud_w",
       "name": "heycupola/relic",
       "url": "https://github.com/heycupola/relic",
-      "description": "End-to-end encrypted secrets for developers and AI agents. Manage, share, and inject environment variables, sync to Vercel, Cloudflare, and more, and keep secrets out of AI prompts.",
+      "description": "End-to-end encrypted secret manager for developers and AI coding agents. Run tests via CLI or MCP without pasting your .env into chat.",
       "category": "category_18",
       "purpose": "Gérer et injecter des secrets chiffrés de bout en bout pour développeurs et agents.",
       "keywords": [
@@ -20972,7 +20972,13 @@
       "evidence_quote": "Relic is a CLI-first, end-to-end encrypted secret manager built for developers, teams, and AI coding workflows.",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "End-to-end encrypted secrets for developers and AI agents. Manage, share, and inject environment variables, sync to Vercel, Cloudflare, and more, and keep secrets out of AI prompts."
+        },
+        "date": "2026-12-20"
+      }
     },
     {
       "id": "R_kgDOSQcO5Q",
