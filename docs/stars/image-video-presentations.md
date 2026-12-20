@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**210 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**214 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -38,6 +38,7 @@
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
 - [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect): :movie_camera: Python and OpenCV-based scene cut/transition detection program &amp; library.
 - [browser-use/video-use](https://github.com/browser-use/video-use): Edit videos with coding agents.
+- [bytedance/LatentSync](https://github.com/bytedance/LatentSync): Taming Stable Diffusion for Lip Sync!.
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap): Open source Loom alternative.
 - [carbongotfound/altitude](https://github.com/carbongotfound/altitude): Open-source, local-first computer-use assistant for macOS.
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design): Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi.
@@ -88,6 +89,7 @@
 - [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals): A tool to generate normal maps from any sprite and animated sprite sheet.
 - [HVision-NKU/StoryDiffusion](https://github.com/HVision-NKU/StoryDiffusion): Accepted as [NeurIPS 2024] Spotlight Presentation Paper.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit): Clone any viral video with AI agents.
+- [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE): ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation.
 - [ideogram-oss/ideogram4](https://github.com/ideogram-oss/ideogram4): Ideogram 4: Open image model at the forefront of design.
 - [iina/iina](https://github.com/iina/iina): The modern video player for macOS.
 - [jal-co/shieldcn](https://github.com/jal-co/shieldcn): Beautiful README badges, inspired by shields.io and styled like shadcn/ui.
@@ -96,6 +98,7 @@
 - [JuneYaooo/capsule-cinema](https://github.com/JuneYaooo/capsule-cinema): 把视频做成模版，一次配方无限视频 · Turn videos into templates.
 - [JuneYaooo/rea-toon](https://github.com/JuneYaooo/rea-toon): AI 拆解学习短剧：为什么火、剧本怎么写、每一镜怎么拍 | Break down any short drama with AI: why it works, the script, every shot.
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it.
+- [k4yt3x/video2x](https://github.com/k4yt3x/video2x): A machine learning-based video super resolution and frame interpolation framework.
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
 - [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper): Starred repository.
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) · review needed · low confidence: A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.
@@ -119,6 +122,7 @@
 - [michaelshimeles/rec-rs](https://github.com/michaelshimeles/rec-rs): Fast macOS screen and camera recorder in Rust, an OBS alternative reverse engineered (clean-room) from OBS Studio.
 - [mickadesign/metadata-gen](https://github.com/mickadesign/metadata-gen): Zero-install CLI to generate OG metadata images and favicon sets from your project's existing assets and config.
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut): The swiss army knife of lossless video/audio editing.
+- [mltframework/shotcut](https://github.com/mltframework/shotcut): cross-platform (Qt), open-source (GPLv3) video editor.
 - [monocurl/monocurl](https://github.com/monocurl/monocurl): A programming language used to make math-based videos and slideshows.
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas): Visualize Your Ideas With Code.
 - [msurguy/watercolor-playground](https://github.com/msurguy/watercolor-playground): Realistic watercolor drawings.
