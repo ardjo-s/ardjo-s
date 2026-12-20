@@ -42467,7 +42467,7 @@
       "id": "R_kgDOWZ6V-A",
       "name": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "category": "category_13",
       "purpose": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle",
       "keywords": [
@@ -42490,7 +42490,13 @@
       "review_candidates": [
         "category_07",
         "category_13"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
+        },
+        "date": "2026-12-20"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk5NDQ3MzUxMw==",
