@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2307,
+  "repository_count": 2308,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":127},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":26},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1081,6 +1082,7 @@
     {"id":"R_kgDOMUNb0A","name":"katanemo/plano","url":"https://github.com/katanemo/plano","description":"Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so you stay focused on your agents core logic.","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Proxy agentique centralisant orchestration, routage de modèles, traces et garde-fous.","keywords":["agents","données","modèles IA","inférence","gateway","generative-ai","llm-inference","llms","prompt","proxy","proxy-server","llmops"]},
     {"id":"R_kgDOT8-gFg","name":"Kayforkind/reimagine-it","url":"https://github.com/Kayforkind/reimagine-it","description":"Kayforkind Content-Derived Design CLI. HTML in, standalone HTML out from the source's own nouns, dates, numbers, and colors. Not the reimagineit.ai interview SaaS.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Reconcevoir des pages HTML à partir de leur contenu sans perdre le sens.","keywords":["design","agents","automatiser","données","agent-skills","claude-code","cursor","data-visualization","html","infographic","svg"]},
     {"id":"R_kgDOOAecfQ","name":"keenthemes/reui","url":"https://github.com/keenthemes/reui","description":"Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Composer des interfaces shadcn avec des composants et tableaux de bord prêts à adapter.","keywords":["design","copier","pilotage","données","react","nextjs","radix-ui","typescript","tanstack","tailwind-css","base-ui","shadcn"]},
+    {"id":"R_kgDOWWDPCQ","name":"kenveroworks/benson","url":"https://github.com/kenveroworks/benson","description":"The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"MDEwOlJlcG9zaXRvcnkzMTI5MzQ5MzQ=","name":"kepano/obsidian-minimal-settings","url":"https://github.com/kepano/obsidian-minimal-settings","description":"Settings plugin to control colors and fonts in Minimal Theme","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Plugin Obsidian réglant couleurs et polices du thème Minimal.","keywords":["Markdown","notes","pilotage","obsidian-md","obsidian-theme","obsidian-plugin"]},
     {"id":"R_kgDORtvGJg","name":"ketansingrole/KChess","url":"https://github.com/ketansingrole/KChess","description":"Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train. Written in Rust.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Desktop chess app written in Rust: play Stockfish and Lichess, review games, solve puzzles and train","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOVAM3zw","name":"Kevin-Liu-01/Katagami","url":"https://github.com/Kevin-Liu-01/Katagami","description":"Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages. Aa⁠ Ω Ж ⁠Ա ⁠ა ⁠א ⁠ሀ ⁠ع अ⁠ অ⁠ த あ ⁠한 型紙","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages","classification_confidence":"high","classification_rounds":1},
