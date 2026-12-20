@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -87,6 +87,7 @@
 - [pablogdcr/react-native-data-detector](https://github.com/pablogdcr/react-native-data-detector): Cross-platform text data detection for React Native.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers.
 - [photon-hq/imessage-kit](https://github.com/photon-hq/imessage-kit) · archived: A type-safe, elegant iMessage SDK for macOS with zero dependencies.
+- [pmndrs/react-spring](https://github.com/pmndrs/react-spring): ✌️ A spring physics based React animation library.
 - [pmndrs/zustand](https://github.com/pmndrs/zustand): 🐻 Bear necessities for state management in React.
 - [RapidNative/reactnative-run](https://github.com/RapidNative/reactnative-run): Run React Native in your browser.
 - [remix-run/remix](https://github.com/remix-run/remix): The fully-stacked web framework.

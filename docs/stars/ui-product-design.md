@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**208 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**209 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -205,6 +205,7 @@
 - [tanvesh01/effect-swiftui](https://github.com/tanvesh01/effect-swiftui): Render Effect UI components in native SwiftUI apps on macOS and iOS.
 - [thesysdev/appless](https://github.com/thesysdev/appless): What if your phone had no apps.
 - [timhanlon/fluid-functionalism-foldkit](https://github.com/timhanlon/fluid-functionalism-foldkit): Effect UI components adapted from Fluid Functionalism.
+- [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles): tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website.
 - [tuan3w/linearapp_clone](https://github.com/tuan3w/linearapp_clone): A Linear App clone with React and Tailwind CSS.
 - [vansh-nagar/Pixel-Perfect](https://github.com/vansh-nagar/Pixel-Perfect): Pixel Perfect UI is a precision-crafted UI library built for developers and designers who care about details.
 - [vercel-labs/ui](https://github.com/vercel-labs/ui): A library of behaviors for agents to build and drive the next generation of user interfaces.
