@@ -20045,6 +20045,25 @@
       }
     },
     {
+      "id": "R_kgDORec43Q",
+      "name": "greensock/gsap-skills",
+      "url": "https://github.com/greensock/gsap-skills",
+      "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+      "category": "category_03",
+      "purpose": "Official AI skills for GSAP",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/greensock/gsap-skills",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOROPBHw",
       "name": "greyhaven-ai/autocontext",
       "url": "https://github.com/greyhaven-ai/autocontext",
