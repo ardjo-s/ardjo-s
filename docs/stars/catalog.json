@@ -22349,6 +22349,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWJALdQ",
+      "name": "Inception3D/AMoMo",
+      "url": "https://github.com/Inception3D/AMoMo",
+      "description": "AMoMo: The Future as a Query for World Motion Models",
+      "category": "category_06",
+      "purpose": "AMoMo: The Future as a Query for World Motion Models",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "AMoMo: The Future as a Query for World Motion Models",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Inception3D/AMoMo",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVQNsMQ",
       "name": "indexable-inc/blaze",
       "url": "https://github.com/indexable-inc/blaze",
@@ -34556,6 +34575,25 @@
         },
         "date": "2026-12-17"
       }
+    },
+    {
+      "id": "R_kgDOU4ZFhg",
+      "name": "NVIDIA-RTX/Whitepapers",
+      "url": "https://github.com/NVIDIA-RTX/Whitepapers",
+      "description": "The location for longer form whitepapers and other interesting documentation.",
+      "category": "category_23",
+      "purpose": "The location for longer form whitepapers and other interesting documentation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "# Technical Whitepapers Technical whitepapers exploring real-time graphics, GPU computing, and AI, with practical guidance on NVIDIA RTX technologies.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA-RTX/Whitepapers/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSOTJTw",

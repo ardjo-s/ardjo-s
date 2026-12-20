@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**198 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**199 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -135,6 +135,7 @@
 - [nv-tlabs/3dgrut](https://github.com/nv-tlabs/3dgrut): Ray tracing and hybrid rasterization of Gaussian particles.
 - [nv-tlabs/Difix3D](https://github.com/nv-tlabs/Difix3D): [CVPR 2025 Oral &amp; Best Paper Finalist] Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models.
 - [nv-tlabs/lyra](https://github.com/nv-tlabs/lyra): Project Lyra: Open Generative 3D World Models.
+- [NVIDIA-RTX/Whitepapers](https://github.com/NVIDIA-RTX/Whitepapers): The location for longer form whitepapers and other interesting documentation.
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
