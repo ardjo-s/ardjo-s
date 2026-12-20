@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**129 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**132 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,6 +20,7 @@
 - [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem): Semantic version control =&gt; entity-level diffs, blame, and impact analysis on top of git.
 - [Ataraxy-Labs/weave](https://github.com/Ataraxy-Labs/weave): Entity-level git merge driver.
 - [avelino/awesome-go](https://github.com/avelino/awesome-go): A curated list of awesome Go frameworks, libraries and software.
+- [avias8/rpui](https://github.com/avias8/rpui): A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language.
 - [awslabs/codekb](https://github.com/awslabs/codekb): Code understanding across every repository, for people and agents.
 - [bolshchikov/js-must-watch](https://github.com/bolshchikov/js-must-watch): Must-watch videos about javascript.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow): Paste any GitHub URL → interactive architecture map.
@@ -59,6 +60,7 @@
 - [hemanth/functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon): Jargon from the functional programming world in simple terms!.
 - [heynickc/awesome-ddd](https://github.com/heynickc/awesome-ddd): A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
 - [hjunhuh/awesome-rust](https://github.com/hjunhuh/awesome-rust) · fork: A curated list of Rust code and resources.
+- [hound-search/hound](https://github.com/hound-search/hound): Lightning fast code searching made easy.
 - [indexable-inc/blaze](https://github.com/indexable-inc/blaze): Incremental rust builds up to 92x faster than cargo/rustc.
 - [jbee37142/Interview_Question_for_Beginner](https://github.com/jbee37142/Interview_Question_for_Beginner): :boy: :girl: Technical-Interview guidelines written for those who started studying programming.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington): A build cache for Rust.
@@ -112,6 +114,7 @@
 - [ratatui/ratatui-website](https://github.com/ratatui/ratatui-website): Ratatui Website/Documentation.
 - [remorses/holocron](https://github.com/remorses/holocron): Open source drop-in replacement for Mintlify as a Vite plugin.
 - [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before.

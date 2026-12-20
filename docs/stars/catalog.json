@@ -3163,6 +3163,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWZGQjA",
+      "name": "Amir-BK/FangEngine",
+      "url": "https://github.com/Amir-BK/FangEngine",
+      "description": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example",
+      "category": "category_23",
+      "purpose": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Amir-BK/FangEngine",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUotZ9A",
       "name": "amirmushichge/unreal-home-wizard",
       "url": "https://github.com/amirmushichge/unreal-home-wizard",
@@ -5603,6 +5622,27 @@
       }
     },
     {
+      "id": "R_kgDOWZn2cw",
+      "name": "avias8/rpui",
+      "url": "https://github.com/avias8/rpui",
+      "description": "A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language",
+      "category": "category_13",
+      "purpose": "A GPUI-style UI toolkit written from the ground up in Rattle, Anthropic's verified systems language",
+      "keywords": [
+        "Shell"
+      ],
+      "review_required": false,
+      "evidence_quote": "# RPUI **A GPUI-style UI toolkit written from the ground up in Rattle .** Anthropic released Rattle on December 18, 2026.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/avias8/rpui/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUQyjCA",
       "name": "awesome-busabase/awsome-busabase",
       "url": "https://github.com/awesome-busabase/awsome-busabase",
@@ -7052,6 +7092,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWY-rPA",
+      "name": "Bndrwe/andrewframes",
+      "url": "https://github.com/Bndrwe/andrewframes",
+      "description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.",
+      "category": "category_10",
+      "purpose": "HyperFrames rewritten in 100% Rattle",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Bndrwe/andrewframes",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWY8TsA",
@@ -11082,6 +11141,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk5NDMxNDk=",
+      "name": "d3/d3",
+      "url": "https://github.com/d3/d3",
+      "description": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
+      "category": "category_16",
+      "purpose": "Bring data to life with SVG, Canvas and HTML",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/d3/d3",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOM_t66Q",
       "name": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
@@ -11976,6 +12054,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWaAfsw",
+      "name": "DecapodLabs/memoria",
+      "url": "https://github.com/DecapodLabs/memoria",
+      "description": "memoria... memoria... memoria... (come as you are)",
+      "category": "category_05",
+      "purpose": "memoria",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "Memoria Your knowledge database.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/DecapodLabs/memoria/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQzxPKw",
@@ -13067,6 +13166,25 @@
       "evidence_url": "https://github.com/DominikScholz/open-bot-avatar",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxOTU3NzEzNg==",
+      "name": "domlysz/BlenderGIS",
+      "url": "https://github.com/domlysz/BlenderGIS",
+      "description": "Blender addons to make the bridge between Blender and geographic data",
+      "category": "category_23",
+      "purpose": "Blender addons to make the bridge between Blender and geographic data",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Blender addons to make the bridge between Blender and geographic data",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/domlysz/BlenderGIS",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50606510452",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOROahWg",
@@ -21320,6 +21438,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyODkzMDUxMg==",
+      "name": "hound-search/hound",
+      "url": "https://github.com/hound-search/hound",
+      "description": "Lightning fast code searching made easy",
+      "category": "category_13",
+      "purpose": "Lightning fast code searching made easy",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Lightning fast code searching made easy",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/hound-search/hound",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLVA3Hg",
       "name": "hpcaitech/Open-Sora",
       "url": "https://github.com/hpcaitech/Open-Sora",
@@ -22397,6 +22534,27 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWZjXlQ",
+      "name": "IndyWH/music-box-tracker",
+      "url": "https://github.com/IndyWH/music-box-tracker",
+      "description": "",
+      "category": "category_09",
+      "purpose": "Auto-classified as Voice, Audio & Music.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Music Box Music Box is a 4-channel tracker for Linux, in the style of the Amiga.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/IndyWH/music-box-tracker/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORF4hKw",
@@ -25405,6 +25563,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxMjMzNDUzNDQ=",
+      "name": "keplergl/kepler.gl",
+      "url": "https://github.com/keplergl/kepler.gl",
+      "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
+      "category": "category_16",
+      "purpose": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/keplergl/kepler.gl",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORtvGJg",
       "name": "ketansingrole/KChess",
       "url": "https://github.com/ketansingrole/KChess",
@@ -26746,6 +26923,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk5MzExMzU=",
+      "name": "Leaflet/Leaflet",
+      "url": "https://github.com/Leaflet/Leaflet",
+      "description": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+      "category": "category_16",
+      "purpose": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Leaflet/Leaflet",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWGGshg",
@@ -29012,6 +29208,25 @@
       "evidence_url": "https://github.com/maplibre/martin",
       "evidence_read_at": "2026-12-18",
       "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzNDQ4MDI2MDM=",
+      "name": "marceloprates/prettymaps",
+      "url": "https://github.com/marceloprates/prettymaps",
+      "description": "Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely",
+      "category": "category_16",
+      "purpose": "Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/marceloprates/prettymaps",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -33086,6 +33301,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=",
+      "name": "NASA-AMMOS/3DTilesRendererJS",
+      "url": "https://github.com/NASA-AMMOS/3DTilesRendererJS",
+      "description": "Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f",
+      "category": "category_23",
+      "purpose": "Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NASA-AMMOS/3DTilesRendererJS",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUAt_Bw",
       "name": "nateherkai/scroll-craft",
       "url": "https://github.com/nateherkai/scroll-craft",
@@ -34878,6 +35112,25 @@
       "evidence_url": "https://github.com/NVIDIAGameWorks/kaolin",
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzMjM5NjE5",
+      "name": "nvkelso/natural-earth-vector",
+      "url": "https://github.com/nvkelso/natural-earth-vector",
+      "description": "A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data.",
+      "category": "category_16",
+      "purpose": "A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nvkelso/natural-earth-vector",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -36925,6 +37178,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk0NzIzMjQ4",
+      "name": "openlayers/openlayers",
+      "url": "https://github.com/openlayers/openlayers",
+      "description": "OpenLayers",
+      "category": "category_16",
+      "purpose": "OpenLayers",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "OpenLayers",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openlayers/openlayers",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzNDk5MzQ4MQ==",
       "name": "OpenModelica/OpenModelica",
       "url": "https://github.com/OpenModelica/OpenModelica",
@@ -37292,6 +37564,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOQ2BAbg",
+      "name": "originalankur/maptoposter",
+      "url": "https://github.com/originalankur/maptoposter",
+      "description": "Transform your favorite cities into beautiful, minimalist designs. MapToPoster lets you create and export visually striking map posters with code.",
+      "category": "category_10",
+      "purpose": "Transform your favorite cities into beautiful, minimalist designs",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Transform your favorite cities into beautiful, minimalist designs. MapToPoster lets you create and export visually striking map posters with code.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/originalankur/maptoposter",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSGggOA",
@@ -42173,6 +42464,35 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWZ6V-A",
+      "name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "category": "category_13",
+      "purpose": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle",
+      "keywords": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative",
+        "HTML"
+      ],
+      "review_required": true,
+      "evidence_quote": "# ◢ OpenTick **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle .** The whole terminal UI is **120 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/RitOnchain/opentick/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50606510452",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_07",
+        "category_13"
+      ]
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk5NDQ3MzUxMw==",
       "name": "ritz078/transform",
       "url": "https://github.com/ritz078/transform",
@@ -43991,6 +44311,25 @@
       "evidence_url": "https://github.com/SamG-Coder/BlenderCLI",
       "evidence_read_at": "2026-12-13",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49098712125",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWZCarQ",
+      "name": "SamG-Coder/RattleSnake",
+      "url": "https://github.com/SamG-Coder/RattleSnake",
+      "description": "Native Win64 software rendering engine written in Rattle",
+      "category": "category_23",
+      "purpose": "Native Win64 software rendering engine written in Rattle",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Native Win64 software rendering engine written in Rattle",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/SamG-Coder/RattleSnake",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -45876,6 +46215,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOGZo2jA",
+      "name": "shuding/cobe",
+      "url": "https://github.com/shuding/cobe",
+      "description": "5KB WebGL globe lib.",
+      "category": "category_23",
+      "purpose": "5KB WebGL globe lib",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "5KB WebGL globe lib.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/shuding/cobe",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSIzinw",
@@ -51016,6 +51374,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxMTQ5NDg4MTY=",
+      "name": "uber/h3",
+      "url": "https://github.com/uber/h3",
+      "description": "Hexagonal hierarchical geospatial indexing system",
+      "category": "category_16",
+      "purpose": "Hexagonal hierarchical geospatial indexing system",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Hexagonal hierarchical geospatial indexing system",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/uber/h3",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWC5mAg",

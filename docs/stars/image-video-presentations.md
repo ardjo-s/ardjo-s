@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**188 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**190 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [barefootford/buttercut](https://github.com/barefootford/buttercut): Edit Video with Claude Code.
 - [benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill): Use when making MiniMax H3 video prompts from media + ideas.
 - [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
+- [Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes): HyperFrames rewritten in 100% Rattle.
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
 - [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect): :movie_camera: Python and OpenCV-based scene cut/transition detection program &amp; library.
 - [browser-use/video-use](https://github.com/browser-use/video-use): Edit videos with coding agents.
@@ -128,6 +129,7 @@
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): Create and edit videos with AI agents.
 - [opennookorg/screenshot-studio](https://github.com/opennookorg/screenshot-studio): A free, browser-based editor for creating stunning screenshots and visuals.
 - [openstory-so/openstory](https://github.com/openstory-so/openstory): Open-source AI-powered video sequence platform built with TanStack Start.
+- [originalankur/maptoposter](https://github.com/originalankur/maptoposter): Transform your favorite cities into beautiful, minimalist designs.
 - [Orva-Studio/beacon](https://github.com/Orva-Studio/beacon): Beacon by Orva: a macOS screen-recording editor with MCP server for AI agents.
 - [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro): macOS video editor built for AI.
 - [paulmil11/decks](https://github.com/paulmil11/decks): Agent-first slide decks: comment under a slide, and your coding agent (Claude Code or Codex) makes the change and replies on the slide.

@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**199 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**204 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [alattanzio/Box3DUnreal](https://github.com/alattanzio/Box3DUnreal): Box3DUnreal: Box3D Physics for Unreal Engine.
 - [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks): Three.quarks is a general purpose particle system /  VFX engine for three.js.
 - [amariichi/VideoDepthViewer3D](https://github.com/amariichi/VideoDepthViewer3D): Real-time 3D video player powered by Depth Anything 3.
+- [Amir-BK/FangEngine](https://github.com/Amir-BK/FangEngine): A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example.
 - [amirmushichge/unreal-home-wizard](https://github.com/amirmushichge/unreal-home-wizard): Turn room and home photographs into reviewable, walkable Unreal Engine projects with Codex.
 - [anomalyco/baku](https://github.com/anomalyco/baku): Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python).
 - [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova): Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev.
@@ -54,6 +55,7 @@
 - [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits): Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
 - [dimforge/rapier](https://github.com/dimforge/rapier): 2D and 3D physics engines focused on performance.
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
+- [domlysz/BlenderGIS](https://github.com/domlysz/BlenderGIS): Blender addons to make the bridge between Blender and geographic data.
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat): 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.
 - [drawcall/Proton](https://github.com/drawcall/Proton): Javascript particle animation library.
@@ -124,6 +126,7 @@
 - [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio): Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
 - [Mugen87/yuka](https://github.com/Mugen87/yuka): JavaScript library for developing Game AI.
 - [muskie82/MonoGS](https://github.com/muskie82/MonoGS): [CVPR'24 Highlight &amp; Best Demo Award] Gaussian Splatting SLAM.
+- [NASA-AMMOS/3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS): Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f.
 - [nathsou/nx](https://github.com/nathsou/nx): Static recompilation of Metroid Dread and ACNH to native macOS.
 - [neilsonnn/image-blaster](https://github.com/neilsonnn/image-blaster): An image-to-world skillset for Claude.
 - [nerfstudio-project/gsplat](https://github.com/nerfstudio-project/gsplat): CUDA accelerated rasterization of gaussian splatting.
@@ -164,11 +167,13 @@
 - [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp): A native PC port of Super Mario Odyssey 1.0.0 by static recompilation.
 - [Sam1983Aing/casa-serra](https://github.com/Sam1983Aing/casa-serra): A flat floor plan that becomes a house as you scroll.
 - [SamG-Coder/BlenderCLI](https://github.com/SamG-Coder/BlenderCLI): Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection.
+- [SamG-Coder/RattleSnake](https://github.com/SamG-Coder/RattleSnake): Native Win64 software rendering engine written in Rattle.
 - [SamG-Coder/SmartImposter](https://github.com/SamG-Coder/SmartImposter): Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores.
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d): 3D modeling in Python, built for LLMs.
 - [scenario-labs/blender-plugin](https://github.com/scenario-labs/blender-plugin): Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents.
 - [seedds/nxnative](https://github.com/seedds/nxnative): Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal).
 - [shinyobjectz/raea](https://github.com/shinyobjectz/raea): Render Anything Engine: tell your AI what to make.
+- [shuding/cobe](https://github.com/shuding/cobe): 5KB WebGL globe lib.
 - [sloemo01/diorama](https://github.com/sloemo01/diorama): Playbook and Three.js code kit for detailed dioramas: classic pixel art, stroked toon or pixel + stroke; two intake gates for look and model sourcing; free orbit, palette snap and ink; animated toy-scale cast; per-entity frame QA.
 - [sparkjsdev/spark](https://github.com/sparkjsdev/spark): :sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js.
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk): Idol: a single image to 3D Gaussians.
