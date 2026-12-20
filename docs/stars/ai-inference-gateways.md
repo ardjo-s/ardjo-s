@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models.
 - [facebookresearch/sam3](https://github.com/facebookresearch/sam3): The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [floneum/kalosm](https://github.com/floneum/kalosm): Instant, controllable, local pre-trained AI models in Rust.
+- [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals): Run many AI agents at once on your Mac, up to 3x faster.
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) · review needed · low confidence: Cross-platform, customizable ML solutions for live and streaming media.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
 - [katanemo/plano](https://github.com/katanemo/plano): Plano is an AI-native proxy server and data plane for agentic apps.

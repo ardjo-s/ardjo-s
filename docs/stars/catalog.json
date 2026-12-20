@@ -722,6 +722,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWZ0ZlQ",
+      "name": "3merillon/mote",
+      "url": "https://github.com/3merillon/mote",
+      "description": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+      "category": "category_23",
+      "purpose": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/3merillon/mote",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyNjI5MzI5MjA=",
       "name": "47ng/nuqs",
       "url": "https://github.com/47ng/nuqs",
@@ -10791,6 +10810,25 @@
       }
     },
     {
+      "id": "R_kgDOWCzfxQ",
+      "name": "crmne/takt",
+      "url": "https://github.com/crmne/takt",
+      "description": "The job scheduler for your coding agents",
+      "category": "category_02",
+      "purpose": "The job scheduler for your coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The job scheduler for your coding agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/crmne/takt",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTYuMrw",
       "name": "croffasia/itsaplan",
       "url": "https://github.com/croffasia/itsaplan",
@@ -17816,6 +17854,36 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOVGV2hw",
+      "name": "Generated-Computers/Locals",
+      "url": "https://github.com/Generated-Computers/Locals",
+      "description": "Run many AI agents at once on your Mac, up to 3x faster.",
+      "category": "category_07",
+      "purpose": "Run many AI agents at once on your Mac, up to 3x faster",
+      "keywords": [
+        "agents",
+        "apple-silicon",
+        "artificial-intelligence",
+        "coding-agents",
+        "inference",
+        "inference-acceleration",
+        "inference-engine",
+        "macos",
+        "mlx-lm",
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Locals Run many AI agents at once on your Mac, up to 3x faster.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Generated-Computers/Locals/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50563942829",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOKnOxWA",
