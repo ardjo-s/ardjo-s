@@ -38001,6 +38001,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOTPq93w",
+      "name": "oso95/scroll-world",
+      "url": "https://github.com/oso95/scroll-world",
+      "description": "A skill that turn any brand into a scrollable 3D world landing page",
+      "category": "category_03",
+      "purpose": "A skill that turn any brand into a scrollable 3D world landing page",
+      "keywords": [
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# scroll-world An agent skill — for Claude Code, Codex, and any -compatible agent — that builds an immersive, **scroll-scrubbed \"fly through the world\" landing page** for any industry or brand — the kind where, as you scroll, a camera flies from *outside* each scene *into* its interior, then flows on to the next scene with **no cuts**.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/oso95/scroll-world/blob/main/README.md",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVW30Ew",
       "name": "osolmaz/switch",
       "url": "https://github.com/osolmaz/switch",

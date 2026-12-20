@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**156 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**157 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -118,6 +118,7 @@
 - [openai/plugins](https://github.com/openai/plugins): OpenAI Plugins.
 - [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex.
 - [openclaw/clawhub](https://github.com/openclaw/clawhub): Skill + Plugin Registry for OpenClaw.
+- [oso95/scroll-world](https://github.com/oso95/scroll-world): A skill that turn any brand into a scrollable 3D world landing page.
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors.
 - [posts-design/skills](https://github.com/posts-design/skills): Free skills for making launch content, for Claude Code, Codex and other agents.
 - [r0b0tlab/hermes-buzz-shared-profile](https://github.com/r0b0tlab/hermes-buzz-shared-profile): macOS Hermes skill for sharing one canonical writable profile across Buzz and ACP surfaces.

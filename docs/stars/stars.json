@@ -5,7 +5,7 @@
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":126},
-    {"id":"category_03","name":"Agent Methods, Skills & Configuration","slug":"agent-methods-skills-configuration","count":156},
+    {"id":"category_03","name":"Agent Methods, Skills & Configuration","slug":"agent-methods-skills-configuration","count":157},
     {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":109},
     {"id":"category_05","name":"AI Memory, Context & RAG","slug":"ai-memory-context-rag","count":58},
     {"id":"category_06","name":"AI Models & Training","slug":"ai-models-training","count":54},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":26},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1601,7 +1600,7 @@
     {"id":"MDEwOlJlcG9zaXRvcnkxNDc0NzQ5NA==","name":"osmcode/osmium-tool","url":"https://github.com/osmcode/osmium-tool","description":"Command line tool for working with OpenStreetMap data based on the Osmium library.","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Command line tool for working with OpenStreetMap data based on the Osmium library","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkyNDM0NDI4MA==","name":"osmcode/pyosmium","url":"https://github.com/osmcode/pyosmium","description":"Python bindings for libosmium","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Python bindings for libosmium","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnk4ODIzNzcwNQ==","name":"osmlab/awesome-openstreetmap","url":"https://github.com/osmlab/awesome-openstreetmap","description":"😎 Curated list of awesome OpenSteetMap-projects","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Répertoire de projets utilisant et enrichissant OpenStreetMap.","keywords":["données","données publiques","travail","osm","openstreetmap","openstreetmap-data","awesome","awesome-list","opendata"]},
-    {"id":"R_kgDOTPq93w","name":"oso95/scroll-world","url":"https://github.com/oso95/scroll-world","description":"A skill that turn any brand into a scrollable 3D world landing page","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOTPq93w","name":"oso95/scroll-world","url":"https://github.com/oso95/scroll-world","description":"A skill that turn any brand into a scrollable 3D world landing page","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"A skill that turn any brand into a scrollable 3D world landing page","keywords":["JavaScript"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOVW30Ew","name":"osolmaz/switch","url":"https://github.com/osolmaz/switch","description":"A framework for building decision-model harnesses for any kind of task. Your program offers the model a short list of next steps, and the model picks one at a time until it can answer.","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Construire des boucles d’agents où un modèle de décision choisit parmi des options typées.","keywords":["agents","modèles IA","travail","classifiers","decision-models","evals","llm-harness"]},
     {"id":"MDEwOlJlcG9zaXRvcnkxOTQxNTA2NA==","name":"ossu/computer-science","url":"https://github.com/ossu/computer-science","description":"🎓 Path to a free self-taught education in Computer Science!","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"🎓 Path to a free self-taught education in Computer Science!","keywords":["awesome-list","computer-science","courses","curriculum","HTML"],"classification_confidence":"high","classification_rounds":3},
     {"id":"MDEwOlJlcG9zaXRvcnk1OTQzNTM2NA==","name":"outline/outline","url":"https://github.com/outline/outline","description":"The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Rédiger et partager une base de connaissances d’équipe collaborative.","keywords":["Markdown","notes","react","wiki","nodejs","mobx","slack","javascript","docker"]},
