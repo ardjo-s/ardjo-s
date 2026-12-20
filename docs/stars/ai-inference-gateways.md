@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**65 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
+- [bentoml/BentoML](https://github.com/bentoml/BentoML): The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!.
 - [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
 - [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): ~11.8B free tokens a month.
