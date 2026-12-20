@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -54,6 +54,7 @@
 - [run-llama/llama_index](https://github.com/run-llama/llama_index): LlamaIndex is the document processing platform for AI.
 - [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN): [MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276.
 - [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG): https://arxiv.org/abs/2606.28344.
+- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index): Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP.
 - [sulabhdubey/rta-smriti-brain](https://github.com/sulabhdubey/rta-smriti-brain): Local-first, evidence-aware project memory for AI coding agents.
 - [Supercompress/Supercompress](https://github.com/Supercompress/Supercompress): Query-aware context compression for LLMs and coding agents.
 - [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory): Memory and context engine + app that is extremely fast, scalable, and can be run fully locally.

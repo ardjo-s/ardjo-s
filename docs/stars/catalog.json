@@ -48439,6 +48439,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWaCt-g",
+      "name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "category": "category_05",
+      "purpose": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Sudhendra/pretrain-index",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOT4vimw",
       "name": "sulabhdubey/rta-smriti-brain",
       "url": "https://github.com/sulabhdubey/rta-smriti-brain",
