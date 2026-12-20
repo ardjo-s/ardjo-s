@@ -32476,7 +32476,7 @@
       "id": "R_kgDOTZYeaA",
       "name": "mintdotgg/mint-playground",
       "url": "https://github.com/mintdotgg/mint-playground",
-      "description": "Play 3D browser games and interactive Three.js demos. Explore MIT-licensed source for games, simulations, and configurators built with Mint.",
+      "description": "Play 3D browser games and interactive Three.js demos. Explore MIT-licensed source using GLB/glTF assets, Mint MCP, and free CC0 3D models.",
       "category": "category_23",
       "purpose": "Exemples d’expériences Three.js construites avec les outils Mint.",
       "keywords": [
@@ -32491,7 +32491,7 @@
         "previous": {
           "description": "Open-source Three.js experiences built with Mint MCP and Mint Three.js Skills"
         },
-        "date": "2026-12-04"
+        "date": "2026-12-20"
       }
     },
     {
