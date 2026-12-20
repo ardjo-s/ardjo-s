@@ -75,7 +75,6 @@
 - [microsoft/autogen](https://github.com/microsoft/autogen) · archived: A programming framework for agentic AI.
 - [mikesmullin/chat](https://github.com/mikesmullin/chat): Agentic group chat with factory, embedded in single binary.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot): Open-source Grok Bot alternative with a virtual machine that bots can use.
-- [mingo023/zoes](https://github.com/mingo023/zoes): Mission control for your coding agents.
 - [nearai/ironclaw](https://github.com/nearai/ironclaw): IronClaw is an Agent OS focused on privacy, security and extensibility.
 - [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui): Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent): The agent that grows with you.
@@ -124,6 +123,7 @@
 - [thunlp/ProactiveAgent](https://github.com/thunlp/ProactiveAgent): A LLM-based Agent that predict its tasks proactively.
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman): The fastest, cheapest, most efficient open-source agent harness.
 - [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent): Async-first agent harness.
+- [usezoes/zoes](https://github.com/usezoes/zoes): Mission control for your coding agents.
 - [vellum-ai/vellum-assistant](https://github.com/vellum-ai/vellum-assistant): An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 - [vercel-labs/steve](https://github.com/vercel-labs/steve): Self-hosted eve poc.
 - [vercel/chatbot](https://github.com/vercel/chatbot): A full-featured, hackable Next.js AI chatbot built by Vercel.

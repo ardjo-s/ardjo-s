@@ -31463,25 +31463,6 @@
       "classification_confidence": "high"
     },
     {
-      "id": "R_kgDOU0kGoQ",
-      "name": "mingo023/zoes",
-      "url": "https://github.com/mingo023/zoes",
-      "description": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
-      "category": "category_02",
-      "purpose": "Mission control for your coding agents",
-      "keywords": [],
-      "review_required": false,
-      "evidence_quote": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
-      "evidence_status": "description_only",
-      "archived": false,
-      "fork": false,
-      "evidence_url": "https://github.com/mingo023/zoes",
-      "evidence_read_at": "2026-12-18",
-      "classification_source": "jev:2026-12-18",
-      "classification_rounds": 1,
-      "classification_confidence": "high"
-    },
-    {
       "id": "R_kgDORwlKEQ",
       "name": "MiniMax-AI/cli",
       "url": "https://github.com/MiniMax-AI/cli",
@@ -51848,6 +51829,32 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOU0kGoQ",
+      "name": "usezoes/zoes",
+      "url": "https://github.com/usezoes/zoes",
+      "description": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
+      "category": "category_02",
+      "purpose": "Mission control for your coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mingo023/zoes",
+      "evidence_read_at": "2026-12-18",
+      "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "mingo023/zoes",
+          "url": "https://github.com/mingo023/zoes"
+        },
+        "date": "2026-12-20"
+      }
     },
     {
       "id": "R_kgDOWRpKrg",
