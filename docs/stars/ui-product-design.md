@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**209 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**212 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -71,6 +71,7 @@
 - [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill): A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guidelines kit.
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide): A guide on how to use the Figma MCP server.
 - [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx): Thirty-one ordinary UI controls that react like anime.
+- [flohoeller/affectui](https://github.com/flohoeller/affectui): UI for AI agents.
 - [franciscop/ola](https://github.com/franciscop/ola): 🌊 Smooth animation library for interpolating numbers.
 - [frappe/charts](https://github.com/frappe/charts): Simple, responsive, modern SVG Charts with zero dependencies.
 - [frappe/datatable](https://github.com/frappe/datatable): The Missing Javascript Datatable for the Web.
@@ -162,6 +163,8 @@
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
 - [productdevbook/hamur](https://github.com/productdevbook/hamur): Headless UI components and a full-stack web framework for Bun.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
+- [raphaelsalaja/userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki): A Living Manual for Better Interfaces.
+- [raphaelsalaja/web-kits](https://github.com/raphaelsalaja/web-kits): Interface kits for the web.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui): A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs.
 - [raycanvas-ai/paneloui](https://github.com/raycanvas-ai/paneloui): React components, charts and dashboard pages built on Vercel's UI SDK, made for AI agents to operate.
 - [recharts/recharts](https://github.com/recharts/recharts): Redefined chart library built with React and D3.

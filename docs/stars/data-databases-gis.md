@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**80 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -22,6 +22,7 @@
 - [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook): This is a repo with links to everything you'd ever want to learn about data engineering.
 - [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp): Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql): Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
+- [duckdb/duckdb](https://github.com/duckdb/duckdb): DuckDB is a high-performance analytical database system.
 - [every-app/open-analytics](https://github.com/every-app/open-analytics): Web analytics for your sites.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies): Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [founderdata/founderdata](https://github.com/founderdata/founderdata): Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.

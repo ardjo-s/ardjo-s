@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**26 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**27 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
 - [flatlogic/cadground](https://github.com/flatlogic/cadground): Open-source 3D agent harness for real-world scans.
+- [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills): Claude Code skills for parametric CAD with CadQuery (planning, codegen, assemblies, export, versioning).
 - [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world): Simulation platform for general-purpose robotics &amp; embodied AI learning.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
 - [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground): An open-source library for sim and real robot demos curated by the MuJoCo team.

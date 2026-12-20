@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**65 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**67 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
 - [bentoml/BentoML](https://github.com/bentoml/BentoML): The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!.
+- [BerriAI/litellm](https://github.com/BerriAI/litellm): The fastest, litest AI Gateway.
 - [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
 - [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): ~11.8B free tokens a month.
@@ -42,6 +43,7 @@
 - [meta-llama/llama](https://github.com/meta-llama/llama): Inference code for Llama models.
 - [microsoft/BitNet](https://github.com/microsoft/BitNet): Official inference framework for 1-bit LLMs.
 - [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis): List of Permanent Free LLM APIs  (API Keys).
+- [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev): Native vLLM serving for Jev decision models.
 - [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V): Lightweight Image Video Action Generation Inference Framework.
 - [morphic-lang/morphic](https://github.com/morphic-lang/morphic): Pure functional programming with whole-program mutability inference.
 - [MrMarciaOng/composer-api](https://github.com/MrMarciaOng/composer-api): Starred repository.

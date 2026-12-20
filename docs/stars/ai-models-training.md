@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -30,12 +30,14 @@
 - [google-research/timesfm](https://github.com/google-research/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
 - [Inception3D/AMoMo](https://github.com/Inception3D/AMoMo): AMoMo: The Future as a Query for World Motion Models.
+- [jianzongwu/DiffSensei](https://github.com/jianzongwu/DiffSensei): Implementation of [CVPR 2025] "DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation".
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch): AI agents running research on single-GPU nanochat training automatically.
 - [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Neural Networks: Zero to Hero.
 - [knightnemo/Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models): A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.
 - [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV): AgentENV (AENV) is a distributed platform for running agent environments at scale.
 - [lightly-ai/lightly](https://github.com/lightly-ai/lightly): A python library for self-supervised learning and latent world models on images.
+- [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet): Let us control diffusion models!.
 - [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.
 - [maderix/ANE](https://github.com/maderix/ANE): Training neural networks on Apple Neural Engine via reverse-engineered private APIs.
@@ -62,3 +64,4 @@
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.
 - [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm): Algorithm powering the For You feed on X.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA): INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
+- [zyddnys/manga-image-translator](https://github.com/zyddnys/manga-image-translator) · review needed · low confidence: Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ https://greasyfork.org/en/scripts/437569-cotrans-manga-image-translator-regular-edition.

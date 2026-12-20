@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**113 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -89,6 +89,7 @@
 - [photon-hq/imessage-kit](https://github.com/photon-hq/imessage-kit) · archived: A type-safe, elegant iMessage SDK for macOS with zero dependencies.
 - [pmndrs/react-spring](https://github.com/pmndrs/react-spring): ✌️ A spring physics based React animation library.
 - [pmndrs/zustand](https://github.com/pmndrs/zustand): 🐻 Bear necessities for state management in React.
+- [processing/p5.js](https://github.com/processing/p5.js): p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web.
 - [RapidNative/reactnative-run](https://github.com/RapidNative/reactnative-run): Run React Native in your browser.
 - [remix-run/remix](https://github.com/remix-run/remix): The fully-stacked web framework.
 - [remorses/gpuix](https://github.com/remorses/gpuix): Node.js &amp; Bun bindings for Zed’s GPUI.

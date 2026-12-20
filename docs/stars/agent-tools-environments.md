@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -19,6 +19,7 @@
 - [antopilo/Loom](https://github.com/antopilo/Loom): A customizable organic harness.
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent): GUI agent using WebMCP polyfill.
 - [ArcadeAI/arcade-mcp](https://github.com/ArcadeAI/arcade-mcp): MCP Server Framework and Tool Development library for building custom capabilities into agents.
+- [awesamarth/jevdrive](https://github.com/awesamarth/jevdrive): Cheap, fast computer use for any AI agent, powered by TypeSafe Jev and built on Cua Driver.
 - [BetterWright/betterwright](https://github.com/BetterWright/betterwright): A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving.
 - [Blueemi/codex-eu-patcher](https://github.com/Blueemi/codex-eu-patcher) · archived: Starred repository.
 - [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive): Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows.

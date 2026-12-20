@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**130 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [AFK-surf/Comma](https://github.com/AFK-surf/Comma): Best free &amp; open source super agent.
 - [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield): Build, run and scale AI agents like API and microservices.
 - [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat): Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs.
+- [agno-agi/agno](https://github.com/agno-agi/agno): The proactive agent platform.
 - [alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book): Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南.
 - [andrewyng/openworker](https://github.com/andrewyng/openworker): Starred repository.
 - [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent): Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.
@@ -54,6 +55,7 @@
 - [google/ax](https://github.com/google/ax): Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext): a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task.
 - [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm): AutoSwarm: Unify All Your Agents.
+- [huggingface/smolagents](https://github.com/huggingface/smolagents): 🤗 smolagents: a barebones library for agents that think in code.
 - [iii-hq/iii](https://github.com/iii-hq/iii): Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [instrument-org/instrument](https://github.com/instrument-org/instrument): The best AI workspace for everyday work.
 - [jasonkneen/openclicky](https://github.com/jasonkneen/openclicky): openclicky -- the open source version of clicky.
@@ -63,6 +65,7 @@
 - [Kylejeong2/fusion](https://github.com/Kylejeong2/fusion): Reference implementation of Devin Fusion.
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents): The batteries-included agent harness.
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain): The agent engineering platform.
+- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph): Build resilient agents.
 - [langchain-samples/Persistent-Agent](https://github.com/langchain-samples/Persistent-Agent): Persistent Agent is a proactive, always-on, goal-oriented agent.
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow): Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 - [langgenius/dify](https://github.com/langgenius/dify): Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace.

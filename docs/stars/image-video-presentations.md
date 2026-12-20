@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**195 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**210 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [3b1b/manim](https://github.com/3b1b/manim): Animation engine for explanatory math videos.
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx): The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.
+- [advimman/lama](https://github.com/advimman/lama): 🦙  LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022.
 - [agentnativeinc/v2](https://github.com/agentnativeinc/v2): Version control for video projects made with coding agents.
 - [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude): AI image generation skill for Claude Code - Creative Director powered by Gemini.
 - [AhmedAburady/imagine-cli](https://github.com/AhmedAburady/imagine-cli): One CLI.
@@ -18,6 +19,7 @@
 - [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion): 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
 - [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen): Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases.
 - [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle): Art and animation, written as code.
+- [ali-vilab/MangaNinjia](https://github.com/ali-vilab/MangaNinjia): [CVPR 2025 Highlight] Official implementation of "MangaNinja: Line Art Colorization with Precise Reference Following".
 - [amirmushichge/video-states-website](https://github.com/amirmushichge/video-states-website): Build a cinematic click-driven video website: LTX footage, image/video prompts, coding-agent build spec, workflow and seam-safe playback guide.
 - [amr3k/tayf](https://github.com/amr3k/tayf): Desktop Lottie files viewer application.
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI): Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo).
@@ -29,7 +31,9 @@
 - [averygan/reclip](https://github.com/averygan/reclip): Download videos from almost any website.
 - [barefootford/buttercut](https://github.com/barefootford/buttercut): Edit Video with Claude Code.
 - [benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill): Use when making MiniMax H3 video prompts from media + ideas.
+- [bilibili/ailab](https://github.com/bilibili/ailab): Starred repository.
 - [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
+- [bloc97/Anime4K](https://github.com/bloc97/Anime4K): A High-Quality Real Time Upscaler for Anime Video.
 - [Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes): HyperFrames rewritten in 100% Rattle.
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
 - [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect): :movie_camera: Python and OpenCV-based scene cut/transition detection program &amp; library.
@@ -49,11 +53,13 @@
 - [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp): MCP Server for Adobe After Effects.
 - [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) · fork: A fast AI Video Generator for the GPU Poor.
 - [different-ai/trail](https://github.com/different-ai/trail): Short-term screen memory for your agent.
+- [dmMaze/BallonsTranslator](https://github.com/dmMaze/BallonsTranslator) · review needed · low confidence: 深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 | Yet another computer-aided comic/manga translation tool powered by deeplearning.
 - [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes): programmatic video rendering framework that is actually fast.
 - [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video): Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost.
 - [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director): AI Agent Skill (Claude Code, Codex &amp; more): Turn any script into animated stickman videos for faceless YouTube, Shorts &amp; TikTok.
 - [dqev/rustorizer](https://github.com/dqev/rustorizer): Rust based PNG to SVG Vectorizer.
 - [dtinth/superwhite](https://github.com/dtinth/superwhite): display a very bright white color on HDR-enabled displays.
+- [EatTheFuture/camera_shakify](https://github.com/EatTheFuture/camera_shakify): Starred repository.
 - [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic): Open-source AI video style cloning for 2D animation.
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
 - [enonforetsam/lukis-community](https://github.com/enonforetsam/lukis-community): An open-source design editor built with Rust and WebAssembly.
@@ -80,6 +86,7 @@
 - [hollisorg/iv-studio](https://github.com/hollisorg/iv-studio): Free, open-source AI film studio that runs on your own PC.
 - [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora): Open-Sora: Democratizing Efficient Video Production for All.
 - [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals): A tool to generate normal maps from any sprite and animated sprite sheet.
+- [HVision-NKU/StoryDiffusion](https://github.com/HVision-NKU/StoryDiffusion): Accepted as [NeurIPS 2024] Spotlight Presentation Paper.
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit): Clone any viral video with AI agents.
 - [ideogram-oss/ideogram4](https://github.com/ideogram-oss/ideogram4): Ideogram 4: Open image model at the forefront of design.
 - [iina/iina](https://github.com/iina/iina): The modern video player for macOS.
@@ -100,6 +107,8 @@
 - [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video): Official repository for LTX-Video.
 - [liopoos/SwitchShots](https://github.com/liopoos/SwitchShots): Convert Nintendo Switch screenshots with friendly.
 - [lllyasviel/FramePack](https://github.com/lllyasviel/FramePack): Lets make video diffusion practical!.
+- [lllyasviel/Paints-UNDO](https://github.com/lllyasviel/Paints-UNDO): Understand Human Behavior to Align True Needs.
+- [lllyasviel/style2paints](https://github.com/lllyasviel/style2paints): sketch + style = paints :art: (TOG2018/SIGGRAPH2018ASIA).
 - [lovisdotio/falsprite](https://github.com/lovisdotio/falsprite): Generate animated sprite sheets from a text prompt.
 - [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram): Python building blocks for dense architecture diagrams that check their own layout.
 - [mainframecomputer/mainframe-plugins](https://github.com/mainframecomputer/mainframe-plugins): Starred repository.
@@ -109,10 +118,13 @@
 - [mattdesl/gifenc](https://github.com/mattdesl/gifenc): fast GIF encoding.
 - [michaelshimeles/rec-rs](https://github.com/michaelshimeles/rec-rs): Fast macOS screen and camera recorder in Rust, an OBS alternative reverse engineered (clean-room) from OBS Studio.
 - [mickadesign/metadata-gen](https://github.com/mickadesign/metadata-gen): Zero-install CLI to generate OG metadata images and favicon sets from your project's existing assets and config.
+- [mifi/lossless-cut](https://github.com/mifi/lossless-cut): The swiss army knife of lossless video/audio editing.
 - [monocurl/monocurl](https://github.com/monocurl/monocurl): A programming language used to make math-based videos and slideshows.
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas): Visualize Your Ideas With Code.
 - [msurguy/watercolor-playground](https://github.com/msurguy/watercolor-playground): Realistic watercolor drawings.
+- [Mukosame/Anime2Sketch](https://github.com/Mukosame/Anime2Sketch): A sketch extractor for anime/illustration.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
+- [mypaint/mypaint](https://github.com/mypaint/mypaint): MyPaint is a simple drawing and painting program that works well with Wacom-style graphics tablets.
 - [Netflix/void-model](https://github.com/Netflix/void-model): Starred repository.
 - [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources): :city_sunrise: A collection of links for free stock photography, video and Illustration websites.
 - [nexu-io/html-video](https://github.com/nexu-io/html-video): Programmatic video for coding agents — HTML to video on your laptop.
@@ -172,7 +184,9 @@
 - [tacyan/AffinityMCP](https://github.com/tacyan/AffinityMCP): Starred repository.
 - [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo): HunyuanVideo: A Systematic Framework For Large Video Generation Model.
 - [Tencent-Hunyuan/HunyuanWorld-Voyager](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager): Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.
+- [TencentARC/PhotoMaker](https://github.com/TencentARC/PhotoMaker): PhotoMaker [CVPR 2024].
 - [terkelg/awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding): Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.
+- [theatre-js/theatre](https://github.com/theatre-js/theatre): Motion design editor for the web.
 - [thenextnewthing/design-guide-youtube-shorts](https://github.com/thenextnewthing/design-guide-youtube-shorts): Codex skill for designing high-performing YouTube Shorts thumbnails for The Next New Thing.
 - [TheOrcDev/orcanva](https://github.com/TheOrcDev/orcanva): Orcanva is a free, open-source Canva alternative for YouTube thumbnails and social images.
 - [TheOrcDev/videorc](https://github.com/TheOrcDev/videorc): Open-source multistream studio and screen recorder for Mac: go live on 6+ platforms free, record in 4K, publish with AI.
@@ -203,3 +217,4 @@
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本.
 - [zhoy0409-debug/polish-sci-figures](https://github.com/zhoy0409-debug/polish-sci-figures): Scientific figure toolkit and Figure Studio: editable templates, local statistics, multi-panel editing and SVG/PNG/TIFF export, with skills for Codex and Claude.
 - [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) · review needed · low confidence: Starred repository.
+- [Zulko/moviepy](https://github.com/Zulko/moviepy): Video editing with Python.

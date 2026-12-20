@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -36,9 +36,11 @@
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): Starred repository.
 - [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template): Starred repository.
+- [lancedb/lancedb](https://github.com/lancedb/lancedb): Developer-friendly OSS embedded retrieval library for multimodal AI.
 - [Lap-Platform/LAP](https://github.com/Lap-Platform/LAP): Your agents are guessing at APIs.
 - [Lesur-ai/hivemind](https://github.com/Lesur-ai/hivemind): The open memory layer for collective agent awareness — a vendor-neutral MCP service for shared AI-agent memory.
 - [letta-ai/claude-subconscious](https://github.com/letta-ai/claude-subconscious): Give Claude Code a subconscious.
+- [letta-ai/letta](https://github.com/letta-ai/letta): Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
 - [mem0ai/mem0](https://github.com/mem0ai/mem0): The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps.
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace): The best-benchmarked open-source AI memory system.
 - [memvid/memvid](https://github.com/memvid/memvid): Memory layer for AI Agents.
