@@ -23943,6 +23943,25 @@
       }
     },
     {
+      "id": "R_kgDOWZMSLA",
+      "name": "jiayaoqijia/rattle-arm",
+      "url": "https://github.com/jiayaoqijia/rattle-arm",
+      "description": "Rattle for Apple silicon: write, prove and run Rattle programs natively on a Mac. An independent research port; proofs cover the MIR, not the arm64 executable",
+      "category": "category_13",
+      "purpose": "Rattle for Apple silicon: write, prove and run Rattle programs natively on a Mac",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Rattle for Apple silicon: write, prove and run Rattle programs natively on a Mac. An independent research port; proofs cover the MIR, not the arm64 executable",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jiayaoqijia/rattle-arm",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTdQJNg",
       "name": "jiminelee/agent-harness-course",
       "url": "https://github.com/jiminelee/agent-harness-course",
