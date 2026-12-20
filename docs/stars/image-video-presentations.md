@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**214 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**215 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -211,6 +211,7 @@
 - [wevm/ondine](https://github.com/wevm/ondine): Fast and simple diagrams.
 - [WordPress/openverse](https://github.com/WordPress/openverse): Openverse is a search engine for openly-licensed media.
 - [wquguru/shisei](https://github.com/wquguru/shisei): 💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko.
+- [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor): Effort free video editing!.
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN): Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
 - [ybouane/flashraw](https://github.com/ybouane/flashraw): Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management.
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them.
