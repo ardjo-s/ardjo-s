@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@
 - [InterfazeAI/insanely-fast-whisper-api](https://github.com/InterfazeAI/insanely-fast-whisper-api): An API to transcribe audio with OpenAI's Whisper Large v3!.
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox): The open-source AI voice studio.
 - [jyoutir/thinkur](https://github.com/jyoutir/thinkur): Dictation &amp; Meeting recording MacOS app.
+- [kenveroworks/benson](https://github.com/kenveroworks/benson): The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private).
 - [kyutai-labs/moshi](https://github.com/kyutai-labs/moshi): Moshi is a speech-text foundation model and full-duplex spoken dialogue framework.
 - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot): Sound effects for coding agents: ask in plain words and earshot renders the sound in code.
 - [Lesur-ai/transkryptor](https://github.com/Lesur-ai/transkryptor): Transkryptor est une application web sophistiquée conçue pour faciliter la transcription de fichiers audio Apple M4A, l'analyse des transcriptions, et la génération de synthèses.

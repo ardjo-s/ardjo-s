@@ -25353,6 +25353,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWWDPCQ",
+      "name": "kenveroworks/benson",
+      "url": "https://github.com/kenveroworks/benson",
+      "description": "The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)",
+      "category": "category_09",
+      "purpose": "The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kenveroworks/benson",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzMTI5MzQ5MzQ=",
       "name": "kepano/obsidian-minimal-settings",
       "url": "https://github.com/kepano/obsidian-minimal-settings",
