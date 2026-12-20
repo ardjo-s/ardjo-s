@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**109 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -74,6 +74,7 @@
 - [openai/mcp-extensions](https://github.com/openai/mcp-extensions): Build plugins that feel like native, first-class features of ChatGPT.
 - [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools.
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge): SkyBridge: Bridging Any Computer-Use Agent to Skydive.
+- [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp): Self-hostable MCP server for the Oxylabs Web API.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach): Give your AI agent eyes to see the entire internet.
 - [perplexityai/SPACE](https://github.com/perplexityai/SPACE): Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
 - [phone-harness/mcp](https://github.com/phone-harness/mcp): Connect AI agents to real iPhones and Androids.

@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -39,11 +39,13 @@
 - [Melvynx/portly](https://github.com/Melvynx/portly): One native macOS supervisor for every local development server.
 - [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope): Monoscope lets you ingest and explore your logs, traces and metrics.
 - [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server): Starred repository.
+- [nats-io/nats-server](https://github.com/nats-io/nats-server): High-Performance server for NATS.io, the cloud and edge native messaging system.
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver): Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility.
 - [oblien/openship](https://github.com/oblien/openship): Self-hosted deployment platform.
 - [omacom/omarchy](https://github.com/omacom/omarchy): Beautiful, Modern &amp; Opinionated Linux.
 - [omacom/try-omarchy](https://github.com/omacom/try-omarchy): Run Omarchy on MacOS without any setup.
 - [omamobile/omamobile](https://github.com/omamobile/omamobile): Omamobile: an independent community project running Omarchy on phones.
+- [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector): OpenTelemetry Collector.
 - [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
 - [Osmantic/ODS](https://github.com/Osmantic/ODS): Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.

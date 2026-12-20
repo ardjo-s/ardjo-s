@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**78 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**80 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse): ClickHouse® is a real-time analytics database management system.
 - [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB): Development at the speed of light.
 - [d3/d3](https://github.com/d3/d3): Bring data to life with SVG, Canvas and HTML.
+- [dagster-io/dagster](https://github.com/dagster-io/dagster): An orchestration platform for the development, production, and observation of data assets.
 - [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook): This is a repo with links to everything you'd ever want to learn about data engineering.
 - [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp): Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql): Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
@@ -85,4 +86,5 @@
 - [uber/h3](https://github.com/uber/h3): Hexagonal hierarchical geospatial indexing system.
 - [umami-software/umami](https://github.com/umami-software/umami): Umami is a privacy-first web and product analytics platform.
 - [valhalla/valhalla](https://github.com/valhalla/valhalla): Open Source Routing Engine for OpenStreetMap.
+- [valkey-io/valkey](https://github.com/valkey-io/valkey): A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 - [visgl/deck.gl](https://github.com/visgl/deck.gl): WebGL2 powered visualization framework.
