@@ -53903,7 +53903,7 @@
       "id": "R_kgDOSP2RaA",
       "name": "wlsdks/ontology-atlas",
       "url": "https://github.com/wlsdks/ontology-atlas",
-      "description": "A map of what your code does and why, kept as Markdown in your repository and read by both you and your coding agent. A macOS app with a built-in MCP server for Claude Code, Codex and Cursor. Local-first: no account, no server. Open source.",
+      "description": "A desktop app for work you hand to AI agents. You and your agent keep a Markdown map of your code or of a customer's organization, and every line says what it rests on. macOS, Linux and Windows (beta), with an MCP server for Claude Code, Codex and Cursor. No account, no Atlas server. Open source (MIT).",
       "category": "category_13",
       "purpose": "Understand what your codebase builds, why it is structured that way, and what a change could affect",
       "keywords": [
@@ -53949,7 +53949,7 @@
         "previous": {
           "description": "Understand what your codebase builds, why it is structured that way, and what a change could affect.  One shared Markdown ontology for humans and coding agents—visualized for people, accessible to agents through MCP, and reviewed with Git.  Local-first. Open source."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-20"
       }
     },
     {
