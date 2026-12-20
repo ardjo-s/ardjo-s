@@ -32524,6 +32524,25 @@
       }
     },
     {
+      "id": "R_kgDOVISfaA",
+      "name": "mirli-ai/soundbox",
+      "url": "https://github.com/mirli-ai/soundbox",
+      "description": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code.",
+      "category": "category_09",
+      "purpose": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mirli-ai/soundbox",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWM1PLA",
       "name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
@@ -56101,6 +56120,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNjAxMTcyNDg=",
+      "name": "WyattBlue/auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "description": "Effort free video editing!",
+      "category": "category_10",
+      "purpose": "Effort free video editing!",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Effort free video editing!",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/WyattBlue/auto-editor",
+      "evidence_read_at": "2026-12-20",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50695119207",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOODsgVw",
