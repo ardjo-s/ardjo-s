@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills): Skills for the Gemma and model/agent interactions.
 - [google-research/timesfm](https://github.com/google-research/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
+- [Inception3D/AMoMo](https://github.com/Inception3D/AMoMo): AMoMo: The Future as a Query for World Motion Models.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch): AI agents running research on single-GPU nanochat training automatically.
 - [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Neural Networks: Zero to Hero.
