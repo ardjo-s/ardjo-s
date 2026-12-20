@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2306,
+  "repository_count": 2307,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":127},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":26},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1023,6 +1024,7 @@
     {"id":"R_kgDOP1BqpQ","name":"JerryZLiu/Dayflow","url":"https://github.com/JerryZLiu/Dayflow","description":"The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Transformer l’activité écran du Mac en journal et chronologie de travail.","keywords":["conversion","modèles IA","local","gemini","lmstudio","ollama","productivity","productivity-tools","swift","time","timeline"]},
     {"id":"R_kgDOV14ovg","name":"JessWeng18/out-of-context","url":"https://github.com/JessWeng18/out-of-context","description":"A short escape game that teaches you about LangChain's Deep Agents Harness.","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"A short escape game that teaches you about LangChain's Deep Agents Harness","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQcAahA","name":"JetBrains/go-modern-guidelines","url":"https://github.com/JetBrains/go-modern-guidelines","description":"Help AI coding agents write modern Go","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Consignes apprenant aux agents à produire du Go idiomatique moderne.","keywords":["coder","agents","ai-agents","coding-agent","developer-tools","go","golang","guidelines"]},
+    {"id":"R_kgDOWZMSLA","name":"jiayaoqijia/rattle-arm","url":"https://github.com/jiayaoqijia/rattle-arm","description":"Rattle for Apple silicon: write, prove and run Rattle programs natively on a Mac. An independent research port; proofs cover the MIR, not the arm64 executable","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOTdQJNg","name":"jiminelee/agent-harness-course","url":"https://github.com/jiminelee/agent-harness-course","description":"A hands-on course for building an AI agent harness from scratch — grows one project from a single LLM call to tool calling, memory management, planning, guardrails, tracing, and multi-agent orchestration. No frameworks.","category":"AI Engineering & Learning","category_id":"category_26","archived":false,"fork":false,"purpose":"A hands-on course for building an AI agent harness from scratch — grows one project from a single LLM call to tool calling, memory management, planning, guardrails, tracing, and multi-agent orchestration","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOMbt5gA","name":"jingyaogong/minimind","url":"https://github.com/jingyaogong/minimind","description":"🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Entraîner un petit LLM depuis zéro avec une chaîne pédagogique complète.","keywords":["entraînement","modèles IA","apprentissage","artificial-intelligence","large-language-model"]},
     {"id":"R_kgDOSZ00vA","name":"jithin-sabu/purge-app","url":"https://github.com/jithin-sabu/purge-app","description":"Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Application Mac nettoyant caches et fichiers inutiles avec corbeille par défaut.","keywords":["local","cache-cleaner","developer-tools","mac-cleaner","macos-app","open-source","swiftui","free-disk-space","free-space"]},
