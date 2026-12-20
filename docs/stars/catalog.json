@@ -23819,7 +23819,7 @@
       "id": "R_kgDOM0VvvQ",
       "name": "iwe-org/iwe",
       "url": "https://github.com/iwe-org/iwe",
-      "description": "Markdown knowledge graph — persistent memory for your AI agents",
+      "description": "Markdown knowledge graph — persistent memory for you and your AI agents",
       "category": "category_19",
       "purpose": "Éditer une base Markdown en graphe partagée avec ses agents.",
       "keywords": [
@@ -23845,7 +23845,7 @@
         "previous": {
           "description": "Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents"
         },
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
