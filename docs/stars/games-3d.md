@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**208 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**215 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,6 +26,7 @@
 - [apekshik/anyscene](https://github.com/apekshik/anyscene): Photoreal Blender scenes from a one-paragraph brief, built by AI agents: image→3D props on fal, scripted layout, lighting, camera and grade.
 - [aras-p/UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting): Gaussian Splatting visualization for Unity.
 - [arjun988/blender-skills](https://github.com/arjun988/blender-skills): 94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.
+- [Arminando/GameRig](https://github.com/Arminando/GameRig): GameRig is an auto rigging for games addon for Blender.
 - [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush): 3D Reconstruction for all.
 - [Auburn/FastNoise2](https://github.com/Auburn/FastNoise2): Modular node graph based noise generation library using SIMD, C++17 and templates.
 - [autonomousvision/gaussian-opacity-fields](https://github.com/autonomousvision/gaussian-opacity-fields): [SIGGRAPH Asia'24 &amp; TOG] Gaussian Opacity Fields: Efficient Adaptive Surface Reconstruction in Unbounded Scenes.
@@ -111,6 +112,7 @@
 - [luigifreda/pyslam](https://github.com/luigifreda/pyslam): pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras.
 - [lume/lume](https://github.com/lume/lume): GPU-powered 3D HTML.
 - [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames): Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad.
+- [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills): Claude Code, Codex, Antigravity agent skills for game dev in Blender.
 - [markaren/threepp](https://github.com/markaren/threepp): A cross-platform C++20 3D library with Python bindings and the high-level API of three.js.
 - [martin226/vibe-draw](https://github.com/martin226/vibe-draw): 🎨 Turn your roughest sketches into stunning 3D worlds by vibe drawing.
 - [maximeraafat/BlenderNeRF](https://github.com/maximeraafat/BlenderNeRF): Easy NeRF synthetic dataset creation within Blender.
@@ -145,6 +147,7 @@
 - [patch-gg/anymove](https://github.com/patch-gg/anymove): Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
 - [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia): LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility.
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles): Explore 630 animation styles and 15 longer films.
+- [pixijs/pixijs](https://github.com/pixijs/pixijs): The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
 - [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas): A curated list of awesome PlayCanvas assets, resources, and more.
 - [playcanvas/create-playcanvas](https://github.com/playcanvas/create-playcanvas): Quickly scaffold a PlayCanvas project.
 - [playcanvas/engine](https://github.com/playcanvas/engine): Open-source web graphics engine built on WebGPU and WebGL2.
@@ -160,6 +163,7 @@
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
 - [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation): Industry-standard navigation-mesh toolset for games.
+- [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill): Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp): Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
 - [rive-app/rive-react](https://github.com/rive-app/rive-react): React runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
@@ -183,6 +187,7 @@
 - [splinetool/react-spline](https://github.com/splinetool/react-spline): React component for Spline scenes.
 - [sprmn24/hermes-game-forge](https://github.com/sprmn24/hermes-game-forge): Starred repository.
 - [sshkeda/minecraft-server-on-orange-cloud](https://github.com/sshkeda/minecraft-server-on-orange-cloud): Run a Minecraft Java server entirely on Cloudflare.
+- [Stability-AI/stable-fast-3d](https://github.com/Stability-AI/stable-fast-3d): SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement.
 - [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games): Rated, auto-refreshed list of decompiled, recompiled &amp; reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.
 - [SummerEngine/summer](https://github.com/SummerEngine/summer): The game engine built for AI.
 - [SwitchRECOMP-Dev/SwitchRECOMP](https://github.com/SwitchRECOMP-Dev/SwitchRECOMP): Static recompiler for Nintendo Switch games.
@@ -195,6 +200,7 @@
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp): Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer.
 - [VAST-AI-Research/MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D): [CVPR 2025] MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation.
 - [VAST-AI-Research/TriplaneGaussian](https://github.com/VAST-AI-Research/TriplaneGaussian): TriplaneGaussian: A new hybrid representation for single-view 3D reconstruction.
+- [VAST-AI-Research/TripoSG](https://github.com/VAST-AI-Research/TripoSG): TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models.
 - [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR): TripoSR: Fast 3D Object Reconstruction from a Single Image.
 - [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair): Mesh to hair.
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM): Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
@@ -213,6 +219,7 @@
 - [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed · low confidence: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.
 - [Zaneris/passenger](https://github.com/Zaneris/passenger): A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
+- [Zate/cc-godot](https://github.com/Zate/cc-godot): Starred repository.
 - [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer): Mesh optimization library that makes meshes smaller and faster to render.
 - [ZiYang-xie/WorldGen](https://github.com/ZiYang-xie/WorldGen): 🌍 WorldGen - Generate Any 3D Scene in Seconds.
 - [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel): Voxel module for Godot Engine.

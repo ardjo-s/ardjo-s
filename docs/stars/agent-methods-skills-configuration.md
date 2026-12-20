@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**157 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -59,6 +59,7 @@
 - [Enso-Team/enso-cli](https://github.com/Enso-Team/enso-cli) · review needed · low confidence: Starred repository.
 - [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack): pstack for Claude Code and Codex, tracking Cursor pstack upstream.
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more.
+- [everyinfra/jev-radar](https://github.com/everyinfra/jev-radar) · review needed · low confidence: 📡 The most rigorously verified tracker of the Jev (TypeSafe AI System One) ecosystem — 4535 confidence-graded entries (A3611·B924) · last scan 2026-12-14 · bilingual EN/中文 · API access guide.
 - [f/prompts.chat](https://github.com/f/prompts.chat): f.k.a.
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch): A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more.
 - [finna/Finn-loop](https://github.com/finna/Finn-loop): The Finn-loop: a 3-skill AI software factory for Claude Code — spec, build, review.
@@ -104,6 +105,7 @@
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand): The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer): Experience-Driven Black-Box Cost Control for Coding Agents.
 - [mihail911/modern-software-dev-assignments](https://github.com/mihail911/modern-software-dev-assignments): Assignments for CS146S: The Modern Software Dev (Stanford University Fall 2026/2025).
+- [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills): All powerful skills of ClaudeKit.cc!.
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents): A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers.
 - [msitarzewski/AGENT-ZERO](https://github.com/msitarzewski/AGENT-ZERO): Operational framework and patterns for high-quality, AI-assisted software development.
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
@@ -116,6 +118,7 @@
 - [obra/superpowers](https://github.com/obra/superpowers): An agentic skills framework &amp; software development methodology that works.
 - [OnlyTerp/hermes-optimization-guide](https://github.com/OnlyTerp/hermes-optimization-guide): Hermes Agent setup, migration, LightRAG, Telegram, and skill creation guide.
 - [openai/plugins](https://github.com/openai/plugins): OpenAI Plugins.
+- [openai/role-specific-plugins](https://github.com/openai/role-specific-plugins): Role-specific Codex plugin templates.
 - [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex.
 - [openclaw/clawhub](https://github.com/openclaw/clawhub): Skill + Plugin Registry for OpenClaw.
 - [oso95/scroll-world](https://github.com/oso95/scroll-world): A skill that turn any brand into a scrollable 3D world landing page.
@@ -123,6 +126,7 @@
 - [posts-design/skills](https://github.com/posts-design/skills): Free skills for making launch content, for Claude Code, Codex and other agents.
 - [r0b0tlab/hermes-buzz-shared-profile](https://github.com/r0b0tlab/hermes-buzz-shared-profile): macOS Hermes skill for sharing one canonical writable profile across Buzz and ACP surfaces.
 - [Railly/agentfiles](https://github.com/Railly/agentfiles): Browse, create, and edit AI agent files across Claude Code, Cursor, Codex, and 12 coding tools — from Obsidian.
+- [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills): A collection of agent skills for building interfaces with coding agents.
 - [razvangirgiz/wazap](https://github.com/razvangirgiz/wazap): WhatsApp for your AI agent.
 - [revfactory/harness](https://github.com/revfactory/harness): A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.
 - [rjs/shaping-skills](https://github.com/rjs/shaping-skills) · archived: Skills I use with Claude for shaping.
@@ -165,3 +169,4 @@
 - [willdphan/willphan-skills](https://github.com/willdphan/willphan-skills): Agent skills for making and showing interface work.
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0.
 - [yikart/AiToEarn](https://github.com/yikart/AiToEarn): Let's use AI to Earn!.
+- [zurfyx/jev-browser-skill](https://github.com/zurfyx/jev-browser-skill): Let Jev, TypeSafe's ~100ms decision model, drive your browser.

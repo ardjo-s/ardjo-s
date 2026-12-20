@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**145 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -65,6 +65,7 @@
 - [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew): Built by a PhD who couldn't make any other second brain stick.
 - [gokapso/whatsapp-cloud-inbox](https://github.com/gokapso/whatsapp-cloud-inbox): Open source Inbox for the official WhatsApp Cloud API.
 - [googleworkspace/cli](https://github.com/googleworkspace/cli): Community CLI for Google Workspace APIs.
+- [gotson/komga](https://github.com/gotson/komga): Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync and KOReader Sync support.
 - [gr8rstudio/gr8r-studio](https://github.com/gr8rstudio/gr8r-studio): Gr8r Studio: a calm, structured project management workspace.
 - [hackerkid/Mind-Expanding-Books](https://github.com/hackerkid/Mind-Expanding-Books): :books: Find your next book to read!.
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop): A skill file for removing AI tells from prose.
@@ -81,11 +82,13 @@
 - [jasonkneen/stacks](https://github.com/jasonkneen/stacks): Stacks -- an infinite imaginative canvas.
 - [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac):  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
 - [JerryZLiu/Dayflow](https://github.com/JerryZLiu/Dayflow): The automatic work journal/time tracker.
+- [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis): The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap.
 - [jnv/lists](https://github.com/jnv/lists): The definitive list of lists (of lists) curated on GitHub and elsewhere.
 - [joelbqz/writer-computer](https://github.com/joelbqz/writer-computer): Local-first desktop markdown editor.
 - [jonasleupe/fixate](https://github.com/jonasleupe/fixate): Bionic-style reader for iOS: share extension, Safari extension and read-aloud.
 - [kanwas-ai/kanwas](https://github.com/kanwas-ai/kanwas): Kanwas — Shared context board for teams and agents.
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep): A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search.
+- [Kareadita/Kavita](https://github.com/Kareadita/Kavita): Kavita is a fast, feature rich, cross platform reading server.
 - [kiloforgeai/codenamejo](https://github.com/kiloforgeai/codenamejo): A hands-free voice assistant for your inbox and tools.
 - [kuchin/awesome-cto](https://github.com/kuchin/awesome-cto): A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups.
 - [kunchenguid/lavish-axi](https://github.com/kunchenguid/lavish-axi): HTML is the new markdown.
@@ -102,6 +105,7 @@
 - [maxliebscher/PlotMapperTool](https://github.com/maxliebscher/PlotMapperTool): A lightweight tool to map story plots visually.
 - [michaelshimeles/bible](https://github.com/michaelshimeles/bible): A very fast native Bible reader for the Mac, written in Rust: typeset Scripture, instant search, highlights, notes, bookmarks.
 - [michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla): Open-source AI meeting notes for Mac.
+- [mihonapp/mihon](https://github.com/mihonapp/mihon): Free and open source manga reader for Android.
 - [mizorewww/course2md](https://github.com/mizorewww/course2md): Turn YouTube, Bilibili, or local course/meeting recordings into slide-illustrated Markdown and HTML lecture notes.
 - [mshll/ghostwriter](https://github.com/mshll/ghostwriter): System-wide, on-device AI autocomplete for macOS.
 - [Narcooo/inkos](https://github.com/Narcooo/inkos): Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content.
