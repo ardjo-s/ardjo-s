@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**67 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs): Fast, flexible LLM inference.
 - [exo-explore/exo](https://github.com/exo-explore/exo): Run frontier AI locally.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models.
+- [facebookresearch/sam2](https://github.com/facebookresearch/sam2): The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [facebookresearch/sam3](https://github.com/facebookresearch/sam3): The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [floneum/kalosm](https://github.com/floneum/kalosm): Instant, controllable, local pre-trained AI models in Rust.
 - [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals): Run many AI agents at once on your Mac, up to 3x faster.

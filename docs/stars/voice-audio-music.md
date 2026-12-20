@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -36,6 +36,7 @@
 - [lucataco/superkeet](https://github.com/lucataco/superkeet): macOS app for voice-to-text.
 - [ludwieapp/releases](https://github.com/ludwieapp/releases): Downloads of ludwie: https://ludwie.com.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX): WhisperX:  Automatic Speech Recognition with Word-level Timestamps (&amp; Diarization).
+- [mahiatlinux/LiquidLilly-stack](https://github.com/mahiatlinux/LiquidLilly-stack): Local full-duplex speech-to-speech with LFM3-Audio and Caramel-2.
 - [matthartman/ghost-pepper](https://github.com/matthartman/ghost-pepper): 100% private on-device voice models for speech-to-text and meeting transcription on macOS.
 - [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic): A cross-platform music app using YouTube Music for backend.
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice): Open-Source Frontier Voice AI.
