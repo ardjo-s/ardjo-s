@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2333,
+  "repository_count": 2334,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":127},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":26},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -861,6 +862,7 @@
     {"id":"MDEwOlJlcG9zaXRvcnkzNDgwNjY2","name":"graphhopper/graphhopper","url":"https://github.com/graphhopper/graphhopper","description":"Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server.","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Open source routing engine for OpenStreetMap","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOR4-pDw","name":"Graphify-Labs/graphify","url":"https://github.com/Graphify-Labs/graphify","description":"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Transforme code et documents du projet en graphe de connaissances interrogeable.","keywords":["conversion","notes","retrouver des informations","agents","données","analyse","local","travail","claude-code","graphrag","knowledge-graph","codex","openclaw","skills","antigravity","gemini"]},
     {"id":"MDEwOlJlcG9zaXRvcnk1OTA1MzMw","name":"greensock/GSAP","url":"https://github.com/greensock/GSAP","description":"GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web","keywords":["animation","gsap","javascript","javascript-library","scroll"]},
+    {"id":"R_kgDORec43Q","name":"greensock/gsap-skills","url":"https://github.com/greensock/gsap-skills","description":"Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOROPBHw","name":"greyhaven-ai/autocontext","url":"https://github.com/greyhaven-ai/autocontext","description":"a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Améliorer récursivement un harness d’agent au fil des tâches.","keywords":["coder","agents","modèles IA","travail","ai","autoresearch","llms","ml","openclaw","claude","claude-code"]},
     {"id":"R_kgDOT0oWTg","name":"grinich/replay","url":"https://github.com/grinich/replay","description":"A beautiful offline video queue for macOS.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Télécharger et regarder hors ligne des vidéos dans une file macOS.","keywords":["vidéo","local","macos","offline-video","swift","swiftui","watch-later","yt-dlp"]},
     {"id":"R_kgDORj5hbw","name":"gsd-build/gsd-2","url":"https://github.com/gsd-build/gsd-2","description":"A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture","category":"AI Coding Agents","category_id":"category_01","archived":true,"fork":false,"purpose":"Ancien point d’entrée de GSD 2, désormais poursuivi sous GSD Pi.","keywords":["mémoire","coder","agents","context-engineering","meta-prompting","spec-driven-development"]},
