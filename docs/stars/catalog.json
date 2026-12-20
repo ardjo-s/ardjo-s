@@ -3110,7 +3110,7 @@
       "id": "R_kgDORcUg0w",
       "name": "AlpacaLabsLLC/skills-for-architects",
       "url": "https://github.com/AlpacaLabsLLC/skills-for-architects",
-      "description": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go.",
+      "description": "Open-source AI skills for architecture, real estate, and workplace strategy. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.",
       "category": "category_03",
       "purpose": "Claude Code skills for architecture, real estate, and workplace strategy",
       "keywords": [],
@@ -3123,7 +3123,13 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go."
+        },
+        "date": "2026-12-20"
+      }
     },
     {
       "id": "R_kgDOUcdplA",
