@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -22,6 +22,7 @@
 - [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex): Incremental engine for long horizon agents 🌟 Star if you like it!.
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph): Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local.
 - [dcostenco/prism-coder](https://github.com/dcostenco/prism-coder): Persistent session memory for AI coding agents — local-first, with on-device inference, associative recall, and drift detection.
+- [DecapodLabs/memoria](https://github.com/DecapodLabs/memoria): memoria.
 - [deeplethe/utopia](https://github.com/deeplethe/utopia): World's first open-source enterprise world model.
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp): Local code intelligence for developers and AI agents.
 - [Einsia/OpenChronicle](https://github.com/Einsia/OpenChronicle): Starred repository.

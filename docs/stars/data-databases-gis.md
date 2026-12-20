@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**78 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [CesiumGS/cesium](https://github.com/CesiumGS/cesium): An open-source JavaScript library for world-class 3D globes and maps :earth_americas:.
 - [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse): ClickHouse® is a real-time analytics database management system.
 - [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB): Development at the speed of light.
+- [d3/d3](https://github.com/d3/d3): Bring data to life with SVG, Canvas and HTML.
 - [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook): This is a repo with links to everything you'd ever want to learn about data engineering.
 - [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp): Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql): Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
@@ -35,10 +36,13 @@
 - [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap): Free and open-source map hosting solution with custom styles for websites and apps, using OpenStreetMap data.
 - [jitsucom/jitsu](https://github.com/jitsucom/jitsu): Jitsu is an open-source Segment alternative.
 - [Kanaries/graphic-walker](https://github.com/Kanaries/graphic-walker): An open source alternative to Tableau.
+- [keplergl/kepler.gl](https://github.com/keplergl/kepler.gl): Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.
 - [kvistgaard/horoi](https://github.com/kvistgaard/horoi): Documentation pages for web ontologies.
+- [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet): 🍃 number one JavaScript library for interactive maps 🇺🇦.
 - [maaslalani/sheets](https://github.com/maaslalani/sheets): Terminal based spreadsheet tool.
 - [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js): MapLibre GL JS - Interactive vector tile maps in the browser.
 - [maplibre/martin](https://github.com/maplibre/martin): Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling.
+- [marceloprates/prettymaps](https://github.com/marceloprates/prettymaps): Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely.
 - [mddanishyusuf/traffic-source](https://github.com/mddanishyusuf/traffic-source): Open-source web analytics you deploy in one click.
 - [microsoft/data-formulator](https://github.com/microsoft/data-formulator): 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data.
 - [microsoft/Ontology-Playground](https://github.com/microsoft/Ontology-Playground): Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
@@ -47,10 +51,12 @@
 - [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph): Object-storage native graph database with branching and typed ontology.
 - [muskanvaswan/polishd](https://github.com/muskanvaswan/polishd): Open-source product analytics and design review for Next.js, installed into your own app.
 - [nagix/mini-tokyo-3d](https://github.com/nagix/mini-tokyo-3d): A real-time 3D digital map of Tokyo's public transport system.
+- [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector): A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data.
 - [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata): The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre): A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data.
 - [opengeos/terrio](https://github.com/opengeos/terrio): Pure-Rust geospatial raster and vector data I/O.
 - [openinframap/openinframap](https://github.com/openinframap/openinframap): Open Infrastructure Map, a view of infrastructure data in OpenStreetMap.
+- [openlayers/openlayers](https://github.com/openlayers/openlayers): OpenLayers.
 - [opentripplanner/OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner): An open source multi-modal trip planner.
 - [OSGeo/gdal](https://github.com/OSGeo/gdal): GDAL is an open source MIT licensed translator library for raster and vector geospatial data formats.
 - [osmcode/osmium-tool](https://github.com/osmcode/osmium-tool): Command line tool for working with OpenStreetMap data based on the Osmium library.
@@ -76,6 +82,7 @@
 - [tartini-ai/agent-traffic-analytics](https://github.com/tartini-ai/agent-traffic-analytics): AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.
 - [tordanik/OSM2World](https://github.com/tordanik/OSM2World): converter that creates three-dimensional models of the world from OpenStreetMap data.
 - [Turfjs/turf](https://github.com/Turfjs/turf): A modular geospatial engine written in JavaScript and TypeScript.
+- [uber/h3](https://github.com/uber/h3): Hexagonal hierarchical geospatial indexing system.
 - [umami-software/umami](https://github.com/umami-software/umami): Umami is a privacy-first web and product analytics platform.
 - [valhalla/valhalla](https://github.com/valhalla/valhalla): Open Source Routing Engine for OpenStreetMap.
 - [visgl/deck.gl](https://github.com/visgl/deck.gl): WebGL2 powered visualization framework.
