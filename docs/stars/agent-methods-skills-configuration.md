@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**155 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**156 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -89,6 +89,7 @@
 - [kitze/council](https://github.com/kitze/council): 🏛 Agent skill: your coding agent must convene the other agent CLIs on your machine and deliberate for X turns before giving you a plan.
 - [kitze/skillbox](https://github.com/kitze/skillbox): Self-hosted, versioned skills library for AI agents.
 - [ksimback/looper](https://github.com/ksimback/looper): Design visual, review-gated agent loops for Claude Code before you run them.
+- [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons): An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents.
 - [kunchenguid/axi](https://github.com/kunchenguid/axi): Design principles for agent ergonomics.
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring): Great designers don't respond to generic outreach.
 - [Learnmore-smart/software-craft-glossary](https://github.com/Learnmore-smart/software-craft-glossary): A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.

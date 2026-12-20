@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**205 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**207 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -161,6 +161,7 @@
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
 - [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation): Industry-standard navigation-mesh toolset for games.
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp): Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
+- [rive-app/rive-react](https://github.com/rive-app/rive-react): React runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
 - [RodZill4/material-maker](https://github.com/RodZill4/material-maker): A procedural textures authoring and 3D model painting tool based on the Godot game engine.
 - [rommapp/romm](https://github.com/rommapp/romm): A beautiful, powerful, self-hosted ROM manager and player.
@@ -179,6 +180,7 @@
 - [sparkjsdev/spark](https://github.com/sparkjsdev/spark): :sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js.
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk): Idol: a single image to 3D Gaussians.
 - [spla-tam/SplaTAM](https://github.com/spla-tam/SplaTAM): SplaTAM: Splat, Track &amp; Map 3D Gaussians for Dense RGB-D SLAM (CVPR 2024).
+- [splinetool/react-spline](https://github.com/splinetool/react-spline): React component for Spline scenes.
 - [sprmn24/hermes-game-forge](https://github.com/sprmn24/hermes-game-forge): Starred repository.
 - [sshkeda/minecraft-server-on-orange-cloud](https://github.com/sshkeda/minecraft-server-on-orange-cloud): Run a Minecraft Java server entirely on Cloudflare.
 - [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games): Rated, auto-refreshed list of decompiled, recompiled &amp; reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.
