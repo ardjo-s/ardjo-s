@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**126 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -33,6 +33,7 @@
 - [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse): A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
 - [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent): Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating role-playing, autonomous AI agents.
+- [crmne/takt](https://github.com/crmne/takt): The job scheduler for your coding agents.
 - [dctanner/jelly](https://github.com/dctanner/jelly): A local-first workspace for persistent AI agents.
 - [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo): Chat Demo.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
