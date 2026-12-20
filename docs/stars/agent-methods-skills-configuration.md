@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**153 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**154 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -36,6 +36,7 @@
 - [breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio): CC Workflow Studio.
 - [BuilderIO/skills](https://github.com/BuilderIO/skills): Skills for agents.
 - [caldoai/skills](https://github.com/caldoai/skills): Caldo's skills.
+- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.
 - [ccheever/llp](https://github.com/ccheever/llp): Linked Literate Programming.
 - [CL-ML/open-collider](https://github.com/CL-ML/open-collider): A semantic collision engine for non-trivial LLM idea generation.
 - [codejunkie99/agentic-stack](https://github.com/codejunkie99/agentic-stack): One brain, many harnesses.

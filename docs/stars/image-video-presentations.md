@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**190 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**193 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -91,6 +91,7 @@
 - [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper): Starred repository.
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) · review needed · low confidence: A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
+- [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi): Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic): Cinematic launch films and motion design from code, directed by your coding agent.
 - [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
 - [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2): Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.
@@ -114,6 +115,7 @@
 - [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources): :city_sunrise: A collection of links for free stock photography, video and Illustration websites.
 - [nexu-io/html-video](https://github.com/nexu-io/html-video): Programmatic video for coding agents — HTML to video on your laptop.
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion): The open-source Claude Motion &amp; CapCut alternative.
+- [nexu-io/opentv](https://github.com/nexu-io/opentv): 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows.
 - [nickvasilescu/parallax](https://github.com/nickvasilescu/parallax): Open-source AI image, video and audio studio, with an agent chat you can run on your own Hermes agent on Orgo.
 - [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer): Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps.
 - [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization): NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting.
@@ -137,6 +139,7 @@
 - [peylnog/ContinuousSR](https://github.com/peylnog/ContinuousSR): Official Code for “Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling” ICLR 2026.
 - [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images): A curated collection of fun and creative examples generated with Nano Banana &amp; Nano Banana Pro🍌, Gemini-2.5-flash-image based model.
 - [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios): [TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model.
+- [PopostAI/popost](https://github.com/PopostAI/popost): Remake viral videos and image posts with AI agents.
 - [posts-design/mcp](https://github.com/posts-design/mcp): Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
 - [prajvis/creative-plugins](https://github.com/prajvis/creative-plugins): Creative Work Plugins.
 - [presenton/presenton](https://github.com/presenton/presenton): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative).

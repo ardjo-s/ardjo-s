@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**204 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**205 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -144,6 +144,7 @@
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
 - [patch-gg/anymove](https://github.com/patch-gg/anymove): Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
 - [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia): LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility.
+- [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles): Explore 630 animation styles and 15 longer films.
 - [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas): A curated list of awesome PlayCanvas assets, resources, and more.
 - [playcanvas/create-playcanvas](https://github.com/playcanvas/create-playcanvas): Quickly scaffold a PlayCanvas project.
 - [playcanvas/engine](https://github.com/playcanvas/engine): Open-source web graphics engine built on WebGPU and WebGL2.
