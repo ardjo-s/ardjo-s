@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,414 public repositories across 26 categories plus 5 unsorted.**
+**2,414 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -28,9 +28,9 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Development, Infrastructure & Data
 
 - [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 113 · Web, backend, native and mobile frameworks for building applications.
-- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 133 · Languages, editors, terminals, Git tools and general developer resources.
-- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 45 · Software testing, debugging, code review and technical quality checks.
-- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 64 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
+- [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 134 · Languages, editors, terminals, Git tools and general developer resources.
+- [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 47 · Software testing, debugging, code review and technical quality checks.
+- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 66 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 81 · Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 41 · Web extraction, scraping, OCR, document conversion and automation.
 - [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 57 · Authentication, identity, secrets, privacy and security assessment.
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 27 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 74 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 5 · Public stars not yet classified in catalog.json.

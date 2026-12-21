@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**45 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**47 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -33,6 +33,7 @@
 - [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue): A set of lint rules that ensure your agents build better interfaces.
 - [K-Mistele/anti-slop](https://github.com/K-Mistele/anti-slop) · fork: Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
 - [leostera/lintbook](https://github.com/leostera/lintbook): :book: a fast, reproducible, flexible multi-language linter for the ai age.
+- [mapbox/pixelmatch](https://github.com/mapbox/pixelmatch): The smallest, simplest and fastest JavaScript pixel-level image comparison library.
 - [mattzcarey/everystate](https://github.com/mattzcarey/everystate): lightning fast, formal verification engine.
 - [microsoft/playwright](https://github.com/microsoft/playwright): Playwright is a framework for Web Testing and Automation.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk): Review-first terminal diff viewer for agentic coders.
@@ -43,6 +44,7 @@
 - [pmocz/noether](https://github.com/pmocz/noether) · review needed · low confidence: Automatically prove mathematical statements about your Python/JAX code in Lean.
 - [prassoai/macroscope-local](https://github.com/prassoai/macroscope-local): Macroscope CLI releases.
 - [pwa-today/pwa-check](https://github.com/pwa-today/pwa-check): Automated PWA health check tool to make sure your PWA looks, feels, and behaves like a real app.
+- [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog): 🐶 Automated code review tool integrated with any code analysis tools regardless of programming language.
 - [RevylAI/greenlight](https://github.com/RevylAI/greenlight): Pre-submission compliance scanner for the Apple App Store and Google Play.
 - [rust-lang/rust-clippy](https://github.com/rust-lang/rust-clippy): A bunch of lints to catch common mistakes and improve your Rust code.
 - [shadcn-ui/lint](https://github.com/shadcn-ui/lint): An agent-first linter for Tailwind design systems.
