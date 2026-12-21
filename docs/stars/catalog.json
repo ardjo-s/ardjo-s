@@ -56430,7 +56430,7 @@
       "id": "R_kgDOTr7lRA",
       "name": "WilliamLiu-1997/Gaussian-Splat-Lite",
       "url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
-      "description": "High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support. Loads PLY and SPZ files and supports LOD streaming for SOG, RAD, and LCC2 scenes. Includes a Node.js cli tool that converts PLY or SPZ files into streamable RAD or SOG scenes with multiple lods.",
+      "description": "High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support. Includes a converter to build streamable RAD or SOG scenes with multiple lods.",
       "category": "category_23",
       "purpose": "High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support",
       "keywords": [],
@@ -56443,7 +56443,13 @@
       "evidence_read_at": "2026-12-11",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/48713135321",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support. Loads PLY and SPZ files and supports LOD streaming for SOG, RAD, and LCC2 scenes. Includes a Node.js cli tool that converts PLY or SPZ files into streamable RAD or SOG scenes with multiple lods."
+        },
+        "date": "2026-12-21"
+      }
     },
     {
       "id": "R_kgDORPwFwQ",
