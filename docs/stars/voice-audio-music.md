@@ -28,7 +28,7 @@
 - [InterfazeAI/insanely-fast-whisper-api](https://github.com/InterfazeAI/insanely-fast-whisper-api): An API to transcribe audio with OpenAI's Whisper Large v3!.
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox): The open-source AI voice studio.
 - [jyoutir/thinkur](https://github.com/jyoutir/thinkur): Dictation &amp; Meeting recording MacOS app.
-- [kenveroworks/benson](https://github.com/kenveroworks/benson): The fastest open-source Skydive alternative for macOS and Windows (native Swift and .NET, 100% local voice, BYOK, no telemetry).
+- [kenveroworks/benson](https://github.com/kenveroworks/benson): The fastest open-source Skydive alternative for macOS, Windows and Linux (native Swift and .NET, 100% local voice, BYOK, no telemetry).
 - [kyutai-labs/moshi](https://github.com/kyutai-labs/moshi): Moshi is a speech-text foundation model and full-duplex spoken dialogue framework.
 - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot): Sound effects for coding agents: ask in plain words and earshot renders the sound in code.
 - [Lesur-ai/transkryptor](https://github.com/Lesur-ai/transkryptor): Transkryptor est une application web sophistiquée conçue pour faciliter la transcription de fichiers audio Apple M4A, l'analyse des transcriptions, et la génération de synthèses.
@@ -36,7 +36,7 @@
 - [lucataco/superkeet](https://github.com/lucataco/superkeet): macOS app for voice-to-text.
 - [ludwieapp/releases](https://github.com/ludwieapp/releases): Downloads of ludwie: https://ludwie.com.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX): WhisperX:  Automatic Speech Recognition with Word-level Timestamps (&amp; Diarization).
-- [mahiatlinux/LiquidLilly-stack](https://github.com/mahiatlinux/LiquidLilly-stack): Local full-duplex speech-to-speech with LFM3-Audio and Caramel-2.
+- [mahiatlinux/LiquidLilly-stack](https://github.com/mahiatlinux/LiquidLilly-stack): Stack for local full-duplex speech-to-speech model LiquidLilly.
 - [matthartman/ghost-pepper](https://github.com/matthartman/ghost-pepper): 100% private on-device voice models for speech-to-text and meeting transcription on macOS.
 - [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic): A cross-platform music app using YouTube Music for backend.
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice): Open-Source Frontier Voice AI.

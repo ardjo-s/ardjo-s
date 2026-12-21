@@ -26356,7 +26356,7 @@
       "id": "R_kgDOWWDPCQ",
       "name": "kenveroworks/benson",
       "url": "https://github.com/kenveroworks/benson",
-      "description": "The fastest open-source Skydive alternative for macOS and Windows (native Swift and .NET, 100% local voice, BYOK, no telemetry)",
+      "description": "The fastest open-source Skydive alternative for macOS, Windows and Linux (native Swift and .NET, 100% local voice, BYOK, no telemetry)",
       "category": "category_09",
       "purpose": "The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)",
       "keywords": [],
@@ -26374,7 +26374,7 @@
         "previous": {
           "description": "The fastest open-source Skydive alternative for macOS (native Swift, 100% local voice, BYOK, private)"
         },
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       }
     },
     {
@@ -29937,7 +29937,7 @@
       "id": "R_kgDOWZhCrQ",
       "name": "mahiatlinux/LiquidLilly-stack",
       "url": "https://github.com/mahiatlinux/LiquidLilly-stack",
-      "description": "Local full-duplex speech-to-speech with LFM3-Audio and Caramel-2",
+      "description": "Stack for local full-duplex speech-to-speech model LiquidLilly",
       "category": "category_09",
       "purpose": "Local full-duplex speech-to-speech with LFM3-Audio and Caramel-2",
       "keywords": [],
@@ -29950,7 +29950,13 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Local full-duplex speech-to-speech with LFM3-Audio and Caramel-2"
+        },
+        "date": "2026-12-21"
+      }
     },
     {
       "id": "R_kgDOOe-Hbg",
