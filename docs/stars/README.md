@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,437 public repositories across 26 categories plus 1 unsorted.**
+**2,437 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -15,7 +15,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 62 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 60 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 68 · Inference runtimes, model servers, API gateways and request routing.
-- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 56 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
+- [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 57 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
 - [📚 AI Engineering & Learning](ai-engineering-learning.md) · 38 · AI application SDKs, structured outputs, examples and engineering courses.
 
 ## Creative Tools & Interfaces
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 32 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 74 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 1 · Public stars not yet classified in catalog.json.

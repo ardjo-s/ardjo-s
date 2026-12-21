@@ -6475,6 +6475,25 @@
       }
     },
     {
+      "id": "R_kgDOTDrvdg",
+      "name": "benchflow-ai/awesome-evals",
+      "url": "https://github.com/benchflow-ai/awesome-evals",
+      "description": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.",
+      "category": "category_08",
+      "purpose": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/benchflow-ai/awesome-evals",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzMTEyNTM2Mg==",
       "name": "bendc/frontend-guidelines",
       "url": "https://github.com/bendc/frontend-guidelines",
