@@ -55424,7 +55424,7 @@
       "id": "R_kgDORA0Gfg",
       "name": "VoltAgent/awesome-openclaw-skills",
       "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
-      "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+      "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
       "category": "category_03",
       "purpose": "Découvrir et installer des skills OpenClaw pour services et tâches variées.",
       "keywords": [
@@ -55443,7 +55443,13 @@
       "evidence_quote": "OpenClaw is a locally-running AI assistant that operates directly on your machine. Skills extend its capabilities, allowing it to interact with external services, automate workflows, and perform specialized tasks. This collection helps you ",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
+        },
+        "date": "2026-12-21"
+      }
     },
     {
       "id": "R_kgDOVX8oQA",
