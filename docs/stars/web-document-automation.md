@@ -33,7 +33,7 @@
 - [jkrup/jeveryword](https://github.com/jkrup/jeveryword): Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev.
 - [kha-white/manga-ocr](https://github.com/kha-white/manga-ocr): Optical character recognition for Japanese text, with the main focus being Japanese manga.
 - [Kozea/WeasyPrint](https://github.com/Kozea/WeasyPrint): The awesome document factory.
-- [lawkitt/mdoc](https://github.com/lawkitt/mdoc): Prepare legal documents for AI.
+- [lawkitt/mdoc](https://github.com/lawkitt/mdoc): Prepare sensitive documents for AI.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown): Python tool for converting files and office documents to Markdown.
 - [mindee/doctr](https://github.com/mindee/doctr): docTR (Document Text Recognition) - a seamless, high-performing &amp; accessible library for OCR-related tasks powered by Deep Learning.
 - [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate): AI comic and manga translator app/browser extension for automatically translating comics, manga, manhwa, BDs, fumetti, and more in multiple languages and formats (Images, PDF, EPUB, CBR, CBZ etc).
