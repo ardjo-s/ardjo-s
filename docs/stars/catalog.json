@@ -9173,7 +9173,7 @@
       "id": "R_kgDORPf6yg",
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "category": "category_07",
       "purpose": "Passerelle IA auto-hébergeable réunissant fournisseurs, routage, quotas et compression.",
       "keywords": [
@@ -9201,7 +9201,7 @@
         "previous": {
           "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors"
         },
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       }
     },
     {
@@ -27798,7 +27798,7 @@
       "id": "R_kgDOUf_6DQ",
       "name": "lawkitt/mdoc",
       "url": "https://github.com/lawkitt/mdoc",
-      "description": "Local app that converts PDFs, scans and Word files to Markdown and replaces client names with aliases before you paste into ChatGPT or Claude. Nothing is uploaded. Desktop, iOS, iPadOS, Android",
+      "description": "Convert PDFs, scans and Word files to Markdown on your device. Replace client names with aliases before sharing text with AI, then restore the names in the reply.",
       "category": "category_17",
       "purpose": "Local app that converts PDFs, scans and Word files to Markdown and replaces client names with aliases before you paste into ChatGPT or Claude",
       "keywords": [],
@@ -27811,7 +27811,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Local app that converts PDFs, scans and Word files to Markdown and replaces client names with aliases before you paste into ChatGPT or Claude. Nothing is uploaded. Desktop, iOS, iPadOS, Android"
+        },
+        "date": "2026-12-21"
+      }
     },
     {
       "id": "R_kgDOQ5IJ7A",
