@@ -53913,7 +53913,7 @@
       "id": "R_kgDOU0kGoQ",
       "name": "usezoes/zoes",
       "url": "https://github.com/usezoes/zoes",
-      "description": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone.",
+      "description": "A native, open-source ADE for Claude Code, Codex, Cursor, OpenCode and more. Built in Rust.",
       "category": "category_02",
       "purpose": "Mission control for your coding agents",
       "keywords": [],
@@ -53930,9 +53930,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "mingo023/zoes",
-          "url": "https://github.com/mingo023/zoes"
+          "url": "https://github.com/mingo023/zoes",
+          "description": "Mission control for your coding agents. Claude Code, Codex, Cursor, OpenCode and more, on macOS, Linux and iPhone."
         },
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       }
     },
     {

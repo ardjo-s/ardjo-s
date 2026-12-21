@@ -126,7 +126,7 @@
 - [thunlp/ProactiveAgent](https://github.com/thunlp/ProactiveAgent): A LLM-based Agent that predict its tasks proactively.
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman): The fastest, cheapest, most efficient open-source agent harness.
 - [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent): Async-first agent harness.
-- [usezoes/zoes](https://github.com/usezoes/zoes): Mission control for your coding agents.
+- [usezoes/zoes](https://github.com/usezoes/zoes): A native, open-source ADE for Claude Code, Codex, Cursor, OpenCode and more.
 - [vellum-ai/vellum-assistant](https://github.com/vellum-ai/vellum-assistant): An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 - [vercel-labs/steve](https://github.com/vercel-labs/steve): Self-hosted eve poc.
 - [vercel/chatbot](https://github.com/vercel/chatbot): A full-featured, hackable Next.js AI chatbot built by Vercel.
