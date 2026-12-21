@@ -22762,7 +22762,7 @@
       "id": "R_kgDOWMo0FQ",
       "name": "iad1tya/Kiku",
       "url": "https://github.com/iad1tya/Kiku",
-      "description": "Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases in Rust + GPUI",
+      "description": "Beautiful, lightweight, high-performance local notes, made for people and agents to work together.",
       "category": "category_19",
       "purpose": "Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases in Rust + GPUI",
       "keywords": [],
@@ -22775,7 +22775,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases in Rust + GPUI"
+        },
+        "date": "2026-12-21"
+      }
     },
     {
       "id": "R_kgDORnWDCw",
