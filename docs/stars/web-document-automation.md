@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**41 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**48 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,8 @@
 - [Ademking/MD-This-Page](https://github.com/Ademking/MD-This-Page): Convert any web page to clean, readable Markdown with just one click.
 - [afizs/docnano](https://github.com/afizs/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
 - [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
+- [apache/nutch](https://github.com/apache/nutch): Apache Nutch is an extensible and scalable web crawler.
+- [apache/stormcrawler](https://github.com/apache/stormcrawler): A scalable, mature and versatile web crawler based on Apache Storm.
 - [apify/agent-skills](https://github.com/apify/agent-skills): Collection of Apify agent skills.
 - [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR): Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 - [browserbase/stagehand](https://github.com/browserbase/stagehand): The SDK to extract data and interact with any site on the web.
@@ -24,7 +26,9 @@
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
 - [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector): Fast Rust library for PDF inspection, classification, and text extraction.
+- [gocolly/colly](https://github.com/gocolly/colly): Elegant Scraper and Crawler Framework for Golang.
 - [google/langextract](https://github.com/google/langextract): A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+- [internetarchive/heritrix3](https://github.com/internetarchive/heritrix3): Heritrix is the Internet Archive's open-source, extensible, web-scale, archival-quality web crawler project.
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files.
 - [jkrup/jeveryword](https://github.com/jkrup/jeveryword): Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev.
 - [kha-white/manga-ocr](https://github.com/kha-white/manga-ocr): Optical character recognition for Japanese text, with the main focus being Japanese manga.
@@ -35,8 +39,10 @@
 - [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate): AI comic and manga translator app/browser extension for automatically translating comics, manga, manhwa, BDs, fumetti, and more in multiple languages and formats (Images, PDF, EPUB, CBR, CBZ etc).
 - [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
+- [projectdiscovery/katana](https://github.com/projectdiscovery/katana): A next-generation crawling and spidering framework.
 - [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
+- [scrapy/scrapy](https://github.com/scrapy/scrapy): Scrapy, a fast high-level web crawling &amp; scraping framework for Python.
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn): Beautiful pdf components, built on Takumi and Forme.
@@ -48,4 +54,5 @@
 - [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured): Convert documents to structured data effortlessly.
 - [weavon/weavon](https://github.com/weavon/weavon): Drop-in Pandoc 3.14 replacement in safe Rust.
 - [xevrion/gyotaku](https://github.com/xevrion/gyotaku): search every screenshot you've ever taken by the text inside it.
+- [xroche/httrack](https://github.com/xroche/httrack): HTTrack Website Copier, copy websites to your computer (Official repository).
 - [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR): GLM-OCR: Accurate ×  Fast × Comprehensive.

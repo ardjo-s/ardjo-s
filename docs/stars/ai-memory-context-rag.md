@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**62 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory): Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors.
 - [andrewyng/context-hub](https://github.com/andrewyng/context-hub): Starred repository.
+- [apify/crawlee](https://github.com/apify/crawlee): Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers.
 - [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki): Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents.
 - [Artistsyn/cortex_suite](https://github.com/Artistsyn/cortex_suite): Local MCP servers that give coding agents a reliable project memory.
 - [asdspal/reposhard](https://github.com/asdspal/reposhard): RepoShard: one git repository becomes three Relate single-file graph stores queried by coding agents over MCP.

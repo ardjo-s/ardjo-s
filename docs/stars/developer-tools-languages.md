@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**135 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -91,6 +91,7 @@
 - [messense/cargo-portable](https://github.com/messense/cargo-portable): Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): A comprehensive list of books on Software Architecture.
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript): TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+- [mirror/wget](https://github.com/mirror/wget): Wget Git mirror.
 - [mohi-devhub/antivibe](https://github.com/mohi-devhub/antivibe): Learn what AI writes, not just accept it.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust): Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config.
 - [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything, Reimagine everything.
