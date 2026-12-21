@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2436,
+  "repository_count": 2437,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":130},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":32},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -294,6 +295,7 @@
     {"id":"R_kgDOQHh8ng","name":"bastani-inc/atomic","url":"https://github.com/bastani-inc/atomic","description":"The verifiable coding agent runtime. Define your coding agent's process in natural language with stages, checks, and approval gates instead of hoping it follows your instructions. Primitives for verifiable software factories.","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Runtime d’agent réalisant recherche, implémentation et vérification de travaux longs.","keywords":["retrouver des informations","coder","agents","inférence","science"]},
     {"id":"R_kgDOWCElXQ","name":"bddicken/rostgres","url":"https://github.com/bddicken/rostgres","description":"PostgreSQL 19, ported to Rust in place","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"PostgreSQL 19, ported to Rust in place","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOSSIbRw","name":"beenuar/AiSOC","url":"https://github.com/beenuar/AiSOC","description":"Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.","category":"Security, Privacy & Identity","category_id":"category_18","archived":false,"fork":false,"purpose":"Trier et investiguer des alertes de sécurité avec des agents et une traçabilité des décisions.","keywords":["sécurité","security","SOC","alertes"]},
+    {"id":"R_kgDOTDrvdg","name":"benchflow-ai/awesome-evals","url":"https://github.com/benchflow-ai/awesome-evals","description":"A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"MDEwOlJlcG9zaXRvcnkzMTEyNTM2Mg==","name":"bendc/frontend-guidelines","url":"https://github.com/bendc/frontend-guidelines","description":"Some HTML, CSS and JS best practices.","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Appliquer des bonnes pratiques sémantiques HTML, CSS et JavaScript.","keywords":["retrouver des informations"]},
     {"id":"R_kgDORFUPMw","name":"BenedictKing/ccx","url":"https://github.com/BenedictKing/ccx","description":"Claude / Codex / Gemini API Proxy - CCX","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Unifier et traduire les protocoles API de plusieurs fournisseurs IA.","keywords":["inférence","claude","codex","gemini"]},
     {"id":"R_kgDORR2N2Q","name":"benjitaylor/liveline","url":"https://github.com/benjitaylor/liveline","description":"Real-time animated line chart for React.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Graphiques React animés en temps réel, lignes et chandeliers sur canvas.","keywords":["image","local","animated","chart","crypto"]},
