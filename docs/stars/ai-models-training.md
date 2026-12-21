@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills): Skills for the Gemma and model/agent interactions.
 - [google-research/timesfm](https://github.com/google-research/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
+- [huggingface/gym-hil](https://github.com/huggingface/gym-hil): Human in the loop Reinforcement Learning suite.
 - [Inception3D/AMoMo](https://github.com/Inception3D/AMoMo): AMoMo: The Future as a Query for World Motion Models.
 - [jianzongwu/DiffSensei](https://github.com/jianzongwu/DiffSensei): Implementation of [CVPR 2025] "DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation".
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
@@ -54,11 +55,13 @@
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer): Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization.
 - [QwenLM/Qwen](https://github.com/QwenLM/Qwen): The official repo of Qwen (通义千问) chat &amp; pretrained large language model proposed by Alibaba Cloud.
 - [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL): Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
+- [real-stanford/diffusion_policy](https://github.com/real-stanford/diffusion_policy): [RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion.
 - [rllm-org/rllm](https://github.com/rllm-org/rllm): Democratizing Reinforcement Learning for LLMs.
 - [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world): Advancing Open-source World Models.
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn): scikit-learn: machine learning in Python.
 - [sous-labs/songe](https://github.com/sous-labs/songe): A training engine for your local model, using your idle compute.
 - [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models): Generative Models by Stability AI.
+- [tonyzhaozh/act](https://github.com/tonyzhaozh/act): Starred repository.
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics): Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Run and train LLMs and diffusion models locally.
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.
