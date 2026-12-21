@@ -27798,7 +27798,7 @@
       "id": "R_kgDOUf_6DQ",
       "name": "lawkitt/mdoc",
       "url": "https://github.com/lawkitt/mdoc",
-      "description": "Convert PDFs, scans and Word files to Markdown on your device. Replace client names with aliases before sharing text with AI, then restore the names in the reply.",
+      "description": "Prepare legal documents for AI. Swap client names for aliases on your device, then restore them in the reply.",
       "category": "category_17",
       "purpose": "Local app that converts PDFs, scans and Word files to Markdown and replaces client names with aliases before you paste into ChatGPT or Claude",
       "keywords": [],
