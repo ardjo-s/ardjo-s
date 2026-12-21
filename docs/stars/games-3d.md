@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**217 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**218 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -54,6 +54,7 @@
 - [ctrl-cheeb-del/pokeheartgold](https://github.com/ctrl-cheeb-del/pokeheartgold): Full decompilation of Pokémon HeartGold and SoulSilver.
 - [deepopen-com/deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs): Image-driven 3D scene generation system.
 - [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits): Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
+- [devteamdrew/gym3d](https://github.com/devteamdrew/gym3d): A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours.
 - [dimforge/rapier](https://github.com/dimforge/rapier): 2D and 3D physics engines focused on performance.
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
 - [domlysz/BlenderGIS](https://github.com/domlysz/BlenderGIS): Blender addons to make the bridge between Blender and geographic data.

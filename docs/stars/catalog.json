@@ -13042,6 +13042,25 @@
       }
     },
     {
+      "id": "R_kgDOWY56EA",
+      "name": "devteamdrew/gym3d",
+      "url": "https://github.com/devteamdrew/gym3d",
+      "description": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours",
+      "category": "category_23",
+      "purpose": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/devteamdrew/gym3d",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOS4HNrw",
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
@@ -37799,6 +37818,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWWbzOQ",
+      "name": "openai/jillclimb",
+      "url": "https://github.com/openai/jillclimb",
+      "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+      "category": "category_13",
+      "purpose": "Experimental JavaScript engine written in 100% safe Rust without external dependencies",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openai/jillclimb",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUxbuGA",
