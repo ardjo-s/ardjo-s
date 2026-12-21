@@ -21754,7 +21754,7 @@
       "id": "R_kgDORi26-Q",
       "name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "category": "category_10",
       "purpose": "Rendre du HTML, CSS et médias en vidéos MP4 déterministes.",
       "keywords": [
@@ -21781,7 +21781,7 @@
         "previous": {
           "description": "Write HTML. Render video. Built for agents."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-21"
       }
     },
     {

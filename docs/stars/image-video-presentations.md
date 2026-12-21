@@ -81,7 +81,7 @@
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image.
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [heyderekj/dinky](https://github.com/heyderekj/dinky): Dinky makes files smaller.
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes): Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes): Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app.
 - [heygen-com/hyperframes-launch-video](https://github.com/heygen-com/hyperframes-launch-video): Starred repository.
 - [HisMax/RedInk](https://github.com/HisMax/RedInk): Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images.".
 - [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio): [CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis.
