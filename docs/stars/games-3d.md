@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**215 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**217 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -90,6 +90,8 @@
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
 - [IanCadle/Gelatin](https://github.com/IanCadle/Gelatin): Zero-dependency WebGPU, WebGL 2, Software &amp; WASM 3D engine for developers and AI agents.
 - [IanCadle/gelatin-ultra-water-native](https://github.com/IanCadle/gelatin-ultra-water-native): Interactive WebGPU island built with Gelatin (@gelatin/engine) — 71-viewpoint flight, tidal cave, waterfalls, coral reef, drivable jet ski &amp; spatial audio.
+- [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs): Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model.
+- [img2threejs/plugin-interior](https://github.com/img2threejs/plugin-interior): Production interior authoring and interactive Three.js delivery plugin for img2.
 - [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
