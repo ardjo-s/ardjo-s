@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2414,
+  "repository_count": 2416,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":130},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":27},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":74},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":2}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -990,6 +991,8 @@
     {"id":"R_kgDOSo8izA","name":"iliyami/MacSai","url":"https://github.com/iliyami/MacSai","description":"Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Nettoyer, optimiser et scanner un Mac."},
     {"id":"R_kgDOS2vaFw","name":"Illyism/seo-skills","url":"https://github.com/Illyism/seo-skills","description":"32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Skills SEO pour audits, balises, actualisation des contenus et recherche de mots-clés.","keywords":["vidéo","retrouver des informations","agents","automatiser","marketing","science","jeux","agent-skills","ai-agents","ai-seo","claude-code","claude-skills","codex","content-marketing","copywriting"]},
     {"id":"R_kgDORZOZYw","name":"Imbad0202/academic-research-skills","url":"https://github.com/Imbad0202/academic-research-skills","description":"Academic Research Skills for Claude Code: research → write → review → revise → finalize","category":"Research, Science & Health","category_id":"category_22","archived":false,"fork":false,"purpose":"Accompagner recherche académique, rédaction, revue et publication avec des skills.","keywords":["retrouver des informations","tests","science","academic-writing","ai-research","claude","claude-code","literature-review","peer-review","prompt-engineering","academic-pipeline"]},
+    {"id":"R_kgDOTY3VSA","name":"img2threejs/img2threejs","url":"https://github.com/img2threejs/img2threejs","description":"Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOVOj90Q","name":"img2threejs/plugin-interior","url":"https://github.com/img2threejs/plugin-interior","description":"Production interior authoring and interactive Three.js delivery plugin for img2.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOVsgSPQ","name":"Immortal-Protocols/lastbook","url":"https://github.com/Immortal-Protocols/lastbook","description":"Offline knowledge AI, maps and videos for survival and rebuilding","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Offline knowledge library for survival and rebuilding","keywords":["Python"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOOO68ow","name":"imskyleen/animate-ui","url":"https://github.com/imskyleen/animate-ui","description":"Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use in your projects.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Ajouter des primitives animées aux composants Radix, Base UI et React Aria.","keywords":["vidéo","design","copier","travail","components","framer-motion","motion","nextjs","radix","react","shadcn-ui","tailwindcss"]},
     {"id":"R_kgDOWJALdQ","name":"Inception3D/AMoMo","url":"https://github.com/Inception3D/AMoMo","description":"AMoMo: The Future as a Query for World Motion Models","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"AMoMo: The Future as a Query for World Motion Models","classification_confidence":"high","classification_rounds":1},
