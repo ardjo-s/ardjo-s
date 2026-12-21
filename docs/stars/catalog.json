@@ -7455,7 +7455,7 @@
       "id": "R_kgDOWY8TsA",
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
       "category": "category_23",
       "purpose": "Auto-classified as Games & 3D.",
       "keywords": [
