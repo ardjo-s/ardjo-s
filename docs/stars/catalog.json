@@ -1229,6 +1229,46 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxODQyODY4NzU=",
+      "name": "actions/runner",
+      "url": "https://github.com/actions/runner",
+      "description": "The Runner for GitHub Actions :rocket:",
+      "category": "category_15",
+      "purpose": "The Runner for GitHub Actions :rocket:",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The Runner for GitHub Actions :rocket:",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/actions/runner",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxOTI2MjU5NTU=",
+      "name": "actions/upload-artifact",
+      "url": "https://github.com/actions/upload-artifact",
+      "description": "",
+      "category": "category_15",
+      "purpose": "Auto-classified as Systems, Cloud & DevOps.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# > [!WARNING] > actions/upload-artifact@v3 is scheduled for deprecation on **November 30, 2024**.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/actions/upload-artifact/blob/main/README.md",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORRCyRw",
       "name": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
@@ -8701,6 +8741,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk2MTM0OTcyMw==",
+      "name": "casey/just",
+      "url": "https://github.com/casey/just",
+      "description": "🤖 Just a command runner",
+      "category": "category_13",
+      "purpose": "🤖 Just a command runner",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "🤖 Just a command runner",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/casey/just",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTejU8A",
@@ -30041,6 +30100,30 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk0NDE4MjE1Nw==",
+      "name": "mapbox/pixelmatch",
+      "url": "https://github.com/mapbox/pixelmatch",
+      "description": "The smallest, simplest and fastest JavaScript pixel-level image comparison library",
+      "category": "category_14",
+      "purpose": "The smallest, simplest and fastest JavaScript pixel-level image comparison library",
+      "keywords": [
+        "diff",
+        "image-comparison",
+        "testing-tools",
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# pixelmatch A small, simple and fast JavaScript pixel-level **image comparison library**, originally created to compare screenshots in tests.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mapbox/pixelmatch/blob/main/README.md",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORQ8P6g",
       "name": "MapleTechLabs/maple",
       "url": "https://github.com/MapleTechLabs/maple",
@@ -43589,6 +43672,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk3MTEzMzQ2OQ==",
+      "name": "reviewdog/reviewdog",
+      "url": "https://github.com/reviewdog/reviewdog",
+      "description": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
+      "category": "category_14",
+      "purpose": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/reviewdog/reviewdog",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVMk9fQ",

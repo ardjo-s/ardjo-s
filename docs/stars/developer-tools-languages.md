@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**133 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,6 +25,7 @@
 - [bolshchikov/js-must-watch](https://github.com/bolshchikov/js-must-watch): Must-watch videos about javascript.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow): Paste any GitHub URL → interactive architecture map.
 - [CarterT27/scion](https://github.com/CarterT27/scion): Implementation of Anthropic's version control system.
+- [casey/just](https://github.com/casey/just): 🤖 Just a command runner.
 - [chobitsX/githalo](https://github.com/chobitsX/githalo): A fast, open-source Git client built with Rust &amp; GPUI.
 - [cleverlang/cleverlang](https://github.com/cleverlang/cleverlang): The fast systems programming language with formal verification built-in.
 - [cli/cli](https://github.com/cli/cli): GitHub’s official command line tool.
