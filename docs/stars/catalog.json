@@ -6952,6 +6952,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOLEzKcw",
+      "name": "bilibili/GPT-SoVITS",
+      "url": "https://github.com/bilibili/GPT-SoVITS",
+      "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+      "category": "category_09",
+      "purpose": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/bilibili/GPT-SoVITS",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUi9dtg",
       "name": "bilune/jev-design",
       "url": "https://github.com/bilune/jev-design",
@@ -19252,6 +19271,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWI-YAg",
+      "name": "gitilla/gitilla",
+      "url": "https://github.com/gitilla/gitilla",
+      "description": "Open-source desktop Git client with a commit graph, line-level staging, reusable workflows, and GitLab pipelines.",
+      "category": "category_13",
+      "purpose": "Open-source desktop Git client with a commit graph, line-level staging, reusable workflows, and GitLab pipelines",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source desktop Git client with a commit graph, line-level staging, reusable workflows, and GitLab pipelines.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gitilla/gitilla",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMTkxOTAxODc=",
       "name": "gitleaks/gitleaks",
       "url": "https://github.com/gitleaks/gitleaks",
@@ -22214,6 +22252,25 @@
       "evidence_url": "https://github.com/huggingface/agents-course",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOOWjDHA",
+      "name": "huggingface/gym-hil",
+      "url": "https://github.com/huggingface/gym-hil",
+      "description": "Human in the loop Reinforcement Learning suite",
+      "category": "category_06",
+      "purpose": "Human in the loop Reinforcement Learning suite",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Human in the loop Reinforcement Learning suite",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/huggingface/gym-hil",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOLKB0uA",
@@ -36264,6 +36321,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOOG946w",
+      "name": "NVIDIA/Isaac-GR00T",
+      "url": "https://github.com/NVIDIA/Isaac-GR00T",
+      "description": "NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.",
+      "category": "category_24",
+      "purpose": "NVIDIA Isaac GR00T N1.7 - A Foundation Model for Generalist Robots",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA/Isaac-GR00T",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORnw8lA",
       "name": "NVIDIA/NemoClaw",
       "url": "https://github.com/NVIDIA/NemoClaw",
@@ -38848,6 +38924,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOMJHWyQ",
+      "name": "openvla/openvla",
+      "url": "https://github.com/openvla/openvla",
+      "description": "OpenVLA: An open-source vision-language-action model for robotic manipulation.",
+      "category": "category_24",
+      "purpose": "OpenVLA: An open-source vision-language-action model for robotic manipulation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "OpenVLA: An open-source vision-language-action model for robotic manipulation.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": true,
+      "evidence_url": "https://github.com/openvla/openvla",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWSqVIA",
       "name": "openwaka/openwaka",
       "url": "https://github.com/openwaka/openwaka",
@@ -40743,6 +40838,27 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDONDnnXg",
+      "name": "Physical-Intelligence/openpi",
+      "url": "https://github.com/Physical-Intelligence/openpi",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# openpi openpi holds open-source models and packages for robotics, published by the Physical Intelligence team .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Physical-Intelligence/openpi/blob/main/README.md",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
@@ -43175,6 +43291,25 @@
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "7bf0c553b7714088ca94db6485e434b57a1fe772292121801f5ec56d4cd8d0e8",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+    },
+    {
+      "id": "R_kgDOJGpCJw",
+      "name": "real-stanford/diffusion_policy",
+      "url": "https://github.com/real-stanford/diffusion_policy",
+      "description": "[RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion",
+      "category": "category_06",
+      "purpose": "[RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/real-stanford/diffusion_policy",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTemXfQ",
@@ -51740,6 +51875,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
     },
     {
+      "id": "R_kgDOL59_OQ",
+      "name": "TheRobotStudio/SO-ARM100",
+      "url": "https://github.com/TheRobotStudio/SO-ARM100",
+      "description": "Standard Open Arm 100",
+      "category": "category_24",
+      "purpose": "Standard Open Arm 100",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Standard Open Arm 100",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/TheRobotStudio/SO-ARM100",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTaHKYQ",
       "name": "thesysdev/appless",
       "url": "https://github.com/thesysdev/appless",
@@ -52472,6 +52626,48 @@
       "evidence_url": "https://github.com/TonnyL/Awesome_APIs",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
+    },
+    {
+      "id": "R_kgDOJBRNFQ",
+      "name": "tonyzhaozh/act",
+      "url": "https://github.com/tonyzhaozh/act",
+      "description": "",
+      "category": "category_06",
+      "purpose": "Auto-classified as AI Models & Training.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# ACT: Action Chunking with Transformers ### *New*: ACT tuning tips TL;DR: if your ACT policy is jerky or pauses in the middle of an episode, just train for longer!",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/tonyzhaozh/act/blob/main/README.md",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOJA7Obw",
+      "name": "tonyzhaozh/aloha",
+      "url": "https://github.com/tonyzhaozh/aloha",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# ALOHA: A Low-cost Open-source Hardware System for Bimanual Teleoperation #### Project Website: This codebase contains implementation for teleoperation and data collection with the ALOHA hardware.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/tonyzhaozh/aloha/blob/main/README.md",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "jev:2026-12-21",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOKH31kA",

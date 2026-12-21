@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**135 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**136 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,6 +53,7 @@
 - [git/git](https://github.com/git/git): Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/).
 - [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler): The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte.
 - [github/docs](https://github.com/github/docs): The open-source repo for docs.github.com.
+- [gitilla/gitilla](https://github.com/gitilla/gitilla): Open-source desktop Git client with a commit graph, line-level staging, reusable workflows, and GitLab pipelines.
 - [google/comprehensive-rust](https://github.com/google/comprehensive-rust): This is the Rust course used by the Android team at Google.
 - [google/rust-skills](https://github.com/google/rust-skills): Starred repository.
 - [harshkedia177/axon](https://github.com/harshkedia177/axon): Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.

@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [anomalyco/hex](https://github.com/anomalyco/hex): Local voice dictation for mac, windows and linux.
 - [AustinAWay/Darian-Voice](https://github.com/AustinAWay/Darian-Voice): Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices.
 - [barronlroth/localwhisper](https://github.com/barronlroth/localwhisper): Private, self-hosted Wispr Flow-style iOS dictation keyboard backed by local NVIDIA Parakeet MLX on Apple Silicon over Tailscale — with zero app-switching.
+- [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS): 1 min voice data can also be used to train a good TTS model! (few shot voice cloning).
 - [cathrynlavery/voice-memo-organizer](https://github.com/cathrynlavery/voice-memo-organizer): Claude Code skill that organizes hundreds of Apple Voice Memos into a searchable archive with transcriptions, summaries, and key quotes.
 - [cjpais/Handy](https://github.com/cjpais/Handy): A free, open source, and extensible speech-to-text application that works completely offline.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.

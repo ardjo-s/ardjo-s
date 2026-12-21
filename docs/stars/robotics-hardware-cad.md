@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**27 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**32 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,11 +27,16 @@
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling.
 - [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos): NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
+- [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T): NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.
 - [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo): NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.
+- [openvla/openvla](https://github.com/openvla/openvla) · fork: OpenVLA: An open-source vision-language-action model for robotic manipulation.
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
+- [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi): Starred repository.
 - [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
 - [RobotLocomotion/drake](https://github.com/RobotLocomotion/drake): Model-based design and verification for robotics.
 - [ruvnet/RuView](https://github.com/ruvnet/RuView): π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - [simpsoka/zigzag](https://github.com/simpsoka/zigzag): Free, open-source embroidery software for Mac and Windows.
 - [stack-of-tasks/pinocchio](https://github.com/stack-of-tasks/pinocchio): A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives.
+- [TheRobotStudio/SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100): Standard Open Arm 100.
 - [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi): 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources.
+- [tonyzhaozh/aloha](https://github.com/tonyzhaozh/aloha): Starred repository.
