@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**215 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**216 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -74,6 +74,7 @@
 - [full-aigc-plugins/artcraft-plugin](https://github.com/full-aigc-plugins/artcraft-plugin): Orchestrate VectorCraft, PhotoCraft, EffectCraft, and FilmCraft projects from one brief.
 - [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF): Edit PDF files with Nano Banana.
 - [gemini-cli-extensions/nanobanana](https://github.com/gemini-cli-extensions/nanobanana): Starred repository.
+- [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): All-in-one AI motion graphics &amp; 3D studio toolkit — 38 open-source video, 3D, CAD, voice &amp; audio tools wired for coding agents.
 - [gokayfem/the-invisible-planet](https://github.com/gokayfem/the-invisible-planet): A five-minute film drawn in Metal shaders from ocean acoustics, bird radar, satellite measurements and atmospheric pressure data.
 - [grinich/replay](https://github.com/grinich/replay): A beautiful offline video queue for macOS.
 - [guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff): Official implementation of AnimateDiff.
