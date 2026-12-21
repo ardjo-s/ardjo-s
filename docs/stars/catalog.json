@@ -19341,6 +19341,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWXsuXQ",
+      "name": "gmidave/ai-motion-studio",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "category": "category_10",
+      "purpose": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gmidave/ai-motion-studio",
+      "evidence_read_at": "2026-12-21",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50785555096",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORsynJA",
       "name": "gnekt/My-Brain-Is-Full-Crew",
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
