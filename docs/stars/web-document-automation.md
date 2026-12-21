@@ -10,7 +10,7 @@
 
 - [0xMassi/webclaw](https://github.com/0xMassi/webclaw): Fast, local-first web content extraction for LLMs.
 - [Ademking/MD-This-Page](https://github.com/Ademking/MD-This-Page): Convert any web page to clean, readable Markdown with just one click.
-- [afizs/docnano](https://github.com/afizs/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.
+- [afizs/docnano](https://github.com/afizs/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano.
 - [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
 - [apache/nutch](https://github.com/apache/nutch): Apache Nutch is an extensible and scalable web crawler.
 - [apache/stormcrawler](https://github.com/apache/stormcrawler): A scalable, mature and versatile web crawler based on Apache Storm.
