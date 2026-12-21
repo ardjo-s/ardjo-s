@@ -31239,7 +31239,7 @@
       "id": "R_kgDORHhxQA",
       "name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "category": "category_11",
       "purpose": "Guider la création d’interfaces riches et de systèmes frontend avec des agents.",
       "keywords": [
@@ -31264,6 +31264,12 @@
           "category": "category_12",
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+        },
+        "date": "2026-12-21"
       }
     },
     {
