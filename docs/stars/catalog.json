@@ -39668,7 +39668,7 @@
       "id": "R_kgDOWY7l4g",
       "name": "PallavAg/mobile-dive",
       "url": "https://github.com/PallavAg/mobile-dive",
-      "description": "Control your iPhone by voice with Skydive on your Mac. Native Swift apps for iOS and macOS.",
+      "description": "Control your iPhone by voice with Skydive. Standalone iOS app with on-device pairing, live screen sharing and touch control.",
       "category": "category_25",
       "purpose": "Control your iPhone by voice with Skydive on your Mac",
       "keywords": [],
@@ -39681,7 +39681,13 @@
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Control your iPhone by voice with Skydive on your Mac. Native Swift apps for iOS and macOS."
+        },
+        "date": "2026-12-21"
+      }
     },
     {
       "id": "R_kgDOR7t49Q",

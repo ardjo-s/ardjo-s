@@ -57,7 +57,7 @@
 - [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch): Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep.
 - [noh-rs/nohrs](https://github.com/noh-rs/nohrs): Launcher × Explorer - a fast, keyboard-driven Finder alternative, extensible with sandboxed WASM plugins.
 - [os6/nospeaker](https://github.com/os6/nospeaker): make your macbook's trackpad talk using its haptic motor.
-- [PallavAg/mobile-dive](https://github.com/PallavAg/mobile-dive): Control your iPhone by voice with Skydive on your Mac.
+- [PallavAg/mobile-dive](https://github.com/PallavAg/mobile-dive): Control your iPhone by voice with Skydive.
 - [Panchangam18/attune-app](https://github.com/Panchangam18/attune-app): Mod your desktop apps (Mac).
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
 - [ram-company/pool-cli](https://github.com/ram-company/pool-cli): Search your Mac's photos from the terminal, for you and your agents.
