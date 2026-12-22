@@ -35,7 +35,7 @@
 - [Dimillian/CodexMonitor](https://github.com/Dimillian/CodexMonitor): An app to monitor the (Codex) situation.
 - [dominikmartn/harp](https://github.com/dominikmartn/harp): Run many Claude Code and Codex agents side by side, in one sidebar that tells you which one needs you.
 - [Emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex): Remote Control for Codex.
-- [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara): The best place to build with your AI sub.
+- [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara): Free, open-source agentic development environment (ADE) for Claude Code, Codex, Cursor and more.
 - [erkamyaman/rustify](https://github.com/erkamyaman/rustify): Pick a repo.
 - [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) · archived: A reliable coding agent for complex software engineering tasks.
 - [EveryInc/tend](https://github.com/EveryInc/tend): grow what you know.
