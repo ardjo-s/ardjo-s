@@ -1472,7 +1472,7 @@
       "id": "R_kgDOWI2QsQ",
       "name": "AdityaKodez/winkfold",
       "url": "https://github.com/AdityaKodez/winkfold",
-      "description": "Winkfold avatar studio and SVG avatar library",
+      "description": "Animated, interactive SVG avatars for React, RSC & the web — drop-in boring-avatars replacement (163 characters, zero deps)",
       "category": "category_11",
       "purpose": "Winkfold avatar studio and SVG avatar library",
       "keywords": [
@@ -1489,7 +1489,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Winkfold avatar studio and SVG avatar library"
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDOVeWHNA",
