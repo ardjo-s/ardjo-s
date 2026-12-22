@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**218 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**226 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio): An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.
 - [3DTopia/LGM](https://github.com/3DTopia/LGM): [ECCV 2024 Oral] LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation.
 - [3merillon/mote](https://github.com/3merillon/mote): Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.
+- [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX): MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers.
 - [acher249/world-every-day](https://github.com/acher249/world-every-day): every day a new world will be generated.
 - [achimala/dream-loop](https://github.com/achimala/dream-loop): Agent skill for impressive 3D visuals using Blender + image gen + subagent critic.
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender): Community plugin to control Blender 3D with any LLM of your choice.
@@ -24,9 +25,11 @@
 - [Anttwo/SuGaR](https://github.com/Anttwo/SuGaR): [CVPR 2024] Official PyTorch implementation of SuGaR: Surface-Aligned Gaussian Splatting for Efficient 3D Mesh Reconstruction and High-Quality Mesh Rendering.
 - [apekshik/anymachine](https://github.com/apekshik/anymachine): Working mechanical rigs from a generated mesh: hinges, legs, and soft goods, every control a 0-1 parameter.
 - [apekshik/anyscene](https://github.com/apekshik/anyscene): Photoreal Blender scenes from a one-paragraph brief, built by AI agents: image→3D props on fal, scripted layout, lighting, camera and grade.
+- [apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp): Sharp Monocular View Synthesis in Less Than a Second.
 - [aras-p/UnityGaussianSplatting](https://github.com/aras-p/UnityGaussianSplatting): Gaussian Splatting visualization for Unity.
 - [arjun988/blender-skills](https://github.com/arjun988/blender-skills): 94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.
 - [Arminando/GameRig](https://github.com/Arminando/GameRig): GameRig is an auto rigging for games addon for Blender.
+- [armory3d/armory](https://github.com/armory3d/armory): 3D Graphics Creation Tools.
 - [ArthurBrussee/brush](https://github.com/ArthurBrussee/brush): 3D Reconstruction for all.
 - [Auburn/FastNoise2](https://github.com/Auburn/FastNoise2): Modular node graph based noise generation library using SIMD, C++17 and templates.
 - [autonomousvision/gaussian-opacity-fields](https://github.com/autonomousvision/gaussian-opacity-fields): [SIGGRAPH Asia'24 &amp; TOG] Gaussian Opacity Fields: Efficient Adaptive Surface Reconstruction in Unbounded Scenes.
@@ -49,6 +52,7 @@
 - [codepawl/crucible](https://github.com/codepawl/crucible): Open WebGL2/WebGPU 3D engine and MCP server for AI agents.
 - [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity): Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf and other IDEs.
 - [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp): MCP server for interfacing with Godot game engine.
+- [colmap/colmap](https://github.com/colmap/colmap): COLMAP - Structure-from-Motion and Multi-View Stereo.
 - [colyseus/colyseus](https://github.com/colyseus/colyseus): ⚔ Multiplayer Framework for Node.js.
 - [ConfettiFX/The-Forge](https://github.com/ConfettiFX/The-Forge): The Forge Cross-Platform Framework PC Windows, Steamdeck (native), Ray Tracing, macOS / iOS, Android, XBOX, PS4, PS5, Switch, Quest 2.
 - [ctrl-cheeb-del/pokeheartgold](https://github.com/ctrl-cheeb-del/pokeheartgold): Full decompilation of Pokémon HeartGold and SoulSilver.
@@ -76,6 +80,7 @@
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
 - [georgevibing/raysynapse](https://github.com/georgevibing/raysynapse): A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.
+- [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer): Path tracing renderer and utilities for three.js built on top of three-mesh-bvh.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
 - [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes): Agent skill and toolkit for reconstructing Gaussian splats as editable Blender Geometry Nodes meshes and Shader Node materials.
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies): 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
@@ -84,6 +89,7 @@
 - [gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender): Turn a reference video, image or idea into an editable procedural Blender node system: a coding-agent skill with a tested Geometry/Shader/compositor node-group library.
 - [gokayfem/video-to-physics](https://github.com/gokayfem/video-to-physics): Turn a reference video, image or idea into a verified physics reconstruction in Blender: measure the clip, solve and benchmark the real physics, verify it independently, render it in the same scene.
 - [google/GNM](https://github.com/google/GNM): An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+- [google/model-viewer](https://github.com/google/model-viewer): Easily display interactive 3D models on the web and in AR!.
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
@@ -167,6 +173,7 @@
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
 - [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation): Industry-standard navigation-mesh toolset for games.
 - [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill): Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).
+- [RenderKit/oidn](https://github.com/RenderKit/oidn): Intel® Open Image Denoise library.
 - [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp): Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux.
 - [rive-app/rive-react](https://github.com/rive-app/rive-react): React runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
@@ -209,6 +216,7 @@
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM): Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
 - [voyager-so/physika](https://github.com/voyager-so/physika): Physics engine for AI agents.
 - [voyager-so/vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine for AI agents.
+- [wgsxm/PartCrafter](https://github.com/wgsxm/PartCrafter): [NeurIPS 2025] PartCrafter: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers.
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy): An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame): The open-source studio for making games with AI.
 - [WilliamLiu-1997/Gaussian-Splat-Lite](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite): High-performance 3D Gaussian Splatting (3DGS) renderer for Three.js with WebGPU and WebGL2 support.

@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**32 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,10 +11,12 @@
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
 - [BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit): Starred repository.
+- [CadQuery/cadquery](https://github.com/CadQuery/cadquery): A python parametric CAD scripting framework based on OCCT.
 - [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos): Dimensional is the agentic operating system for physical space.
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
 - [flatlogic/cadground](https://github.com/flatlogic/cadground): Open-source 3D agent harness for real-world scans.
+- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD): Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 - [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills): Claude Code skills for parametric CAD with CadQuery (planning, codegen, assemblies, export, versioning).
 - [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world): Simulation platform for general-purpose robotics &amp; embodied AI learning.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
