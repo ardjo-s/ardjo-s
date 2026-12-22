@@ -132,7 +132,7 @@
 - [Rohithgilla12/open-mind](https://github.com/Rohithgilla12/open-mind): Starred repository.
 - [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives): Awesome list of open-source startup alternatives to well-known SaaS products 🚀.
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md): Quiet — beautiful, lightweight, high-performance local notes, built in Rust.
-- [SamisLife/OnlyWriter](https://github.com/SamisLife/OnlyWriter): X without the feed.
+- [SamisLife/OnlyWriter](https://github.com/SamisLife/OnlyWriter): X (Twitter) without the feed.
 - [schmayterling/hibi](https://github.com/schmayterling/hibi): the one app for everything you write.
 - [scopeclient/scope](https://github.com/scopeclient/scope): discord client for power users.
 - [Shpigford/clearly](https://github.com/Shpigford/clearly): Markdown editor for Mac, iOS and iPadOS.
