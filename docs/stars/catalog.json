@@ -23426,6 +23426,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDORvWklw",
+      "name": "ilhajs/ilha",
+      "url": "https://github.com/ilhajs/ilha",
+      "description": "The most versatile web UI library: ship minimal JavaScript, hydrate only what matters.",
+      "category": "category_12",
+      "purpose": "The most versatile web UI library: ship minimal JavaScript, hydrate only what matters",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The most versatile web UI library: ship minimal JavaScript, hydrate only what matters.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ilhajs/ilha",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSo8izA",
       "name": "iliyami/MacSai",
       "url": "https://github.com/iliyami/MacSai",
