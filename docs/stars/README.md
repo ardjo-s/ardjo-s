@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,453 public repositories across 26 categories plus 1 unsorted.**
+**2,453 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -37,7 +37,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 ## Knowledge, Research & Business
 
-- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 149 · Notes, writing, reading, tasks, calendars and collaboration.
+- [🗂 Knowledge & Productivity](knowledge-productivity.md) · 150 · Notes, writing, reading, tasks, calendars and collaboration.
 - [📈 Marketing, Sales & Careers](marketing-sales-careers.md) · 58 · Marketing, SEO, sales, customer relationships, recruiting and careers.
 - [💼 Finance, Legal & Business Operations](finance-legal-business-operations.md) · 38 · Finance, payments, legal work and business operations.
 - [🔬 Research, Science & Health](research-science-health.md) · 28 · Research, source discovery, science, health and fitness.
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 34 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 75 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 1 · Public stars not yet classified in catalog.json.

@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-2,453 public repositories · 26 categories · 1 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+2,453 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -56,11 +56,10 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 81 | Databases, data pipelines, analytics, visualization and geospatial tools. |
 | [⚙️ Web & Document Automation](docs/stars/web-document-automation.md) | 48 | Web extraction, scraping, OCR, document conversion and automation. |
 | [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 57 | Authentication, identity, secrets, privacy and security assessment. |
-| [🗂 Knowledge & Productivity](docs/stars/knowledge-productivity.md) | 149 | Notes, writing, reading, tasks, calendars and collaboration. |
+| [🗂 Knowledge & Productivity](docs/stars/knowledge-productivity.md) | 150 | Notes, writing, reading, tasks, calendars and collaboration. |
 | [📈 Marketing, Sales & Careers](docs/stars/marketing-sales-careers.md) | 58 | Marketing, SEO, sales, customer relationships, recruiting and careers. |
 | [💼 Finance, Legal & Business Operations](docs/stars/finance-legal-business-operations.md) | 38 | Finance, payments, legal work and business operations. |
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 28 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 34 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 75 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 1 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->
