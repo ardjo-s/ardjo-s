@@ -16638,9 +16638,9 @@
     },
     {
       "id": "R_kgDOVyt5wA",
-      "name": "fahniazz/claude-shorts-skills",
-      "url": "https://github.com/fahniazz/claude-shorts-skills",
-      "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
+      "name": "fahniazz/shorts-studio-skills",
+      "url": "https://github.com/fahniazz/shorts-studio-skills",
+      "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
       "category": "category_10",
       "purpose": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos",
       "keywords": [],
@@ -16653,7 +16653,15 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "fahniazz/claude-shorts-skills",
+          "url": "https://github.com/fahniazz/claude-shorts-skills",
+          "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator."
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDONpG8pw",

@@ -65,7 +65,7 @@
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
 - [enonforetsam/lukis-community](https://github.com/enonforetsam/lukis-community): An open-source design editor built with Rust and WebAssembly.
 - [facebookresearch/co-tracker](https://github.com/facebookresearch/co-tracker): CoTracker is a model for tracking any point (pixel) on a video.
-- [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills): Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos.
+- [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills): Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop): A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.
 - [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli): gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.
