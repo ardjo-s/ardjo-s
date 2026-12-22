@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -73,6 +73,7 @@
 - [vayungodara/cliproxy-rs](https://github.com/vayungodara/cliproxy-rs): Use DeepSeek, GLM, Kimi, OpenRouter and more in Codex CLI and Claude Code: one local endpoint, API translation, failover.
 - [vllm-project/vllm](https://github.com/vllm-project/vllm): A high-throughput and memory-efficient inference and serving engine for LLMs.
 - [weave-os/router](https://github.com/weave-os/router): Model router for agentic systems.
+- [xirtus/soma](https://github.com/xirtus/soma) · review needed · low confidence: Starred repository.
 - [yetone/magpie](https://github.com/yetone/magpie): Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock): Your GeForce runs AI at half speed.
 - [ZhiYi-R/moon-bridge](https://github.com/ZhiYi-R/moon-bridge): Moon Bridge 是一个用 Go 编写的协议转换与模型路由代理。对外暴露 OpenAI Responses API（/v1/responses），对内支持 Anthropic Messages、Google Gemini（GenAI）、OpenAI Chat Completions 等多种上游协议。客户端指定不同模型别名时，自动将请求路由到对应上游 Provider 并在协议间自动转换。.

@@ -2,13 +2,14 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**212 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**214 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [0kzh/glisse](https://github.com/0kzh/glisse): iOS 26 Liquid Glass for the web.
+- [21ar/open-ui](https://github.com/21ar/open-ui): Starred repository.
 - [37degree-studio/linejig](https://github.com/37degree-studio/linejig): Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js.
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui): Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [AdityaKodez/trazo](https://github.com/AdityaKodez/trazo): Hand-drawn crayon sticker SVGs for React and the web.
@@ -57,6 +58,7 @@
 - [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits): The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences.
 - [ddoemonn/interior](https://github.com/ddoemonn/interior): micro-interactions for react, built for the half-second after a click.
 - [DeepanshuMishraa/dither-kit-rs](https://github.com/DeepanshuMishraa/dither-kit-rs): Ordered-dither charts, buttons, gradients and backgrounds for GPUI Kit and Ratatui.
+- [DeepanshuMishraa/sheet](https://github.com/DeepanshuMishraa/sheet): A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.
 - [DioxusLabs/dioxus-components](https://github.com/DioxusLabs/dioxus-components): Accessible, unstyled, foundational components for Dioxus.
 - [dip/cmdk](https://github.com/dip/cmdk): Fast, unstyled command menu React component.
 - [doop-design/doop](https://github.com/doop-design/doop): The open-source alternative to Paper.design.

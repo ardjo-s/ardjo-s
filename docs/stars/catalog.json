@@ -629,6 +629,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWbfXDA",
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "",
+      "category": "category_11",
+      "purpose": "Auto-classified as UI & Product Design.",
+      "keywords": [
+        "Swift"
+      ],
+      "review_required": false,
+      "evidence_quote": "**Explore 2,500+ UI interactions from 500+ apps.** Watch how real interfaces respond to a tap, swipe, or drag.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/21ar/open-ui/blob/main/README.md",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORYDyzw",
       "name": "21st-dev/21st-sdk-examples",
       "url": "https://github.com/21st-dev/21st-sdk-examples",
@@ -12664,6 +12685,25 @@
       "evidence_url": "https://github.com/DeepanshuMishraa/dither-kit-rs",
       "evidence_read_at": "2026-11-16",
       "classification_source": "jev:2026-11-16",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOUrnNpw",
+      "name": "DeepanshuMishraa/sheet",
+      "url": "https://github.com/DeepanshuMishraa/sheet",
+      "description": "A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.",
+      "category": "category_11",
+      "purpose": "A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/DeepanshuMishraa/sheet",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -37235,6 +37275,37 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDORtmp1Q",
+      "name": "oh-my-mermaid/oh-my-mermaid",
+      "url": "https://github.com/oh-my-mermaid/oh-my-mermaid",
+      "description": "Turn complex codebases into clear, navigable architecture diagrams with Claude Code.",
+      "category": "category_13",
+      "purpose": "Turn complex codebases into clear, navigable architecture diagrams with Claude Code",
+      "keywords": [
+        "ai",
+        "architecture",
+        "claude-code",
+        "claude-code-skill",
+        "cli",
+        "codebase-visualization",
+        "developer-tools",
+        "diagrams",
+        "documentation",
+        "mermaid",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "English | Türkçe | 한국어 | 日本語 | 中文 Oh-my-mermaid AI writes code in seconds.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/oh-my-mermaid/oh-my-mermaid/blob/main/README.md",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU0Ob-A",
       "name": "oil-oil/oil-ui",
       "url": "https://github.com/oil-oil/oil-ui",
@@ -57420,6 +57491,31 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
       "classification_rounds": 1,
       "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWIH0iA",
+      "name": "xirtus/soma",
+      "url": "https://github.com/xirtus/soma",
+      "description": "",
+      "category": "category_07",
+      "purpose": "Auto-classified as AI Inference & Gateways.",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": true,
+      "evidence_quote": "# ### A Local, 4-Tier Living AI Body & Microkernel Encephalon for Apple Silicon, SexOS & Legacy GPUs *Open-weight models that compress, reason in relational energy, adapt mid-session without blurring exact facts, dream against a frozen teacher, and evolve through cryptographic epochs — on hardware you own.* Architecture · LeJEPA Critic · & 16 KB Engrams · Live Plasticity & Sleep · Benchmarks · Rep",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xirtus/soma/blob/main/README.md",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50970511202",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_13",
+        "category_07"
+      ]
     },
     {
       "id": "R_kgDOR6R3VQ",
