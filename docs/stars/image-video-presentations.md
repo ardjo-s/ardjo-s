@@ -211,7 +211,7 @@
 - [wassgha/rescript](https://github.com/wassgha/rescript): 🎬 Open source, transcript-based video/audio editor that lives in the browser.
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly): Create polished demo videos without editing skills.
 - [wevm/ondine](https://github.com/wevm/ondine): Fast and simple diagrams.
-- [WordPress/openverse](https://github.com/WordPress/openverse): Openverse is a search engine for openly-licensed media.
+- [WordPress/openverse](https://github.com/WordPress/openverse): Openverse is a search engine for openly licensed media.
 - [wquguru/shisei](https://github.com/wquguru/shisei): 💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko.
 - [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor): Effort free video editing!.
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN): Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.

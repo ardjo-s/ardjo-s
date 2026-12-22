@@ -56830,7 +56830,7 @@
       "id": "MDEwOlJlcG9zaXRvcnkzNTc1NTk5MzY=",
       "name": "WordPress/openverse",
       "url": "https://github.com/WordPress/openverse",
-      "description": "Openverse is a search engine for openly-licensed media. This monorepo includes all application code.",
+      "description": "Openverse is a search engine for openly licensed media. This monorepo includes all application code.",
       "category": "category_10",
       "purpose": "Openverse is a search engine for openly-licensed media",
       "keywords": [
@@ -56863,6 +56863,12 @@
           "category": "category_12",
           "classification_confidence": "high"
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Openverse is a search engine for openly-licensed media. This monorepo includes all application code."
+        },
+        "date": "2026-12-22"
       }
     },
     {
