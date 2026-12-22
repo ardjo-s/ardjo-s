@@ -38383,6 +38383,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDORGsMpQ",
+      "name": "openBitFun/OpenBitFun",
+      "url": "https://github.com/openBitFun/OpenBitFun",
+      "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+      "category": "category_02",
+      "purpose": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openBitFun/OpenBitFun",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPwqvLQ",
       "name": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
@@ -41419,6 +41438,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWcaGTg",
+      "name": "pingdotgg/ts-rattle",
+      "url": "https://github.com/pingdotgg/ts-rattle",
+      "description": "An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle",
+      "category": "category_13",
+      "purpose": "An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/pingdotgg/ts-rattle",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOU_C2tA",
@@ -51251,6 +51289,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWciwxQ",
+      "name": "t3dotgg/v8-rattle",
+      "url": "https://github.com/t3dotgg/v8-rattle",
+      "description": "⚠️ EXPERIMENTAL, DO NOT USE. V8 15.9 machine-translated from C++ to Rattle's Rust dialect by AI agents. Unproved, unreviewed, unmaintained and not secure. Not affiliated with Google, V8 or Anthropic.",
+      "category": "category_13",
+      "purpose": "⚠️ EXPERIMENTAL, DO NOT USE",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "⚠️ EXPERIMENTAL, DO NOT USE. V8 15.9 machine-translated from C++ to Rattle's Rust dialect by AI agents. Unproved, unreviewed, unmaintained and not secure. Not affiliated with Google, V8 or Anthropic.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/t3dotgg/v8-rattle",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQP_IvQ",
