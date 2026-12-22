@@ -13,7 +13,7 @@
     {"id":"category_08","name":"AI Evaluation & Observability","slug":"ai-evaluation-observability","count":57},
     {"id":"category_26","name":"AI Engineering & Learning","slug":"ai-engineering-learning","count":38},
     {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":64},
-    {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":225},
+    {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":226},
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":216},
     {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":228},
     {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":115},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":34},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":76},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":76}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1547,7 +1546,7 @@
     {"id":"R_kgDOJl1IZA","name":"nikitabobko/AeroSpace","url":"https://github.com/nikitabobko/AeroSpace","description":"AeroSpace is an i3-like tiling window manager for macOS","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"AeroSpace is an i3-like tiling window manager for macOS","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnk4NTA3NzU1OA==","name":"nilbuild/developer-roadmap","url":"https://github.com/nilbuild/developer-roadmap","description":"Interactive roadmaps, guides and other educational content to help developers grow in their careers.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Feuilles de route interactives et contenus pédagogiques pour développeurs.","keywords":["hébergement","carrière","apprentissage","science","computer-science","roadmap","developer-roadmap","frontend-roadmap","devops-roadmap","backend-roadmap","react-roadmap","angular-roadmap"]},
     {"id":"R_kgDOV1-kew","name":"nimbra-mail/desktop","url":"https://github.com/nimbra-mail/desktop","description":"Blazing fast mail. No bloat. A native email client written in Rust.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Blazing fast mail","classification_confidence":"high","classification_rounds":1},
-    {"id":"R_kgDOWcalzA","name":"nkieswetter/ashen-engine","url":"https://github.com/nkieswetter/ashen-engine","description":"Make 3D films with your AI on a Windows PC. Start with an eight-second flight through Ashen Bridge, then direct your own shot.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOWcalzA","name":"nkieswetter/ashen-engine","url":"https://github.com/nkieswetter/ashen-engine","description":"Make 3D films with your AI on a Windows PC. Start with an eight-second flight through Ashen Bridge, then direct your own shot.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Make 3D films with your AI on a Windows PC","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOSeYGWQ","name":"nkzw-tech/codiff","url":"https://github.com/nkzw-tech/codiff","description":"a fast local diff viewer","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Visionneuse locale de différences Git avec revue et commit.","keywords":["local","tests","Git"]},
     {"id":"R_kgDOS9fJDg","name":"noahdevkagan/meetmouse","url":"https://github.com/noahdevkagan/meetmouse","description":"MeetMouse — a private macOS meeting coach with on-device transcription and local AI. No bot joins your call; no audio ever leaves your Mac.","category":"Voice, Audio & Music","category_id":"category_09","archived":false,"fork":false,"purpose":"MeetMouse — a private macOS meeting coach with on-device transcription and local AI","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOVBZXvw","name":"noahdunnagan/fsearch","url":"https://github.com/noahdunnagan/fsearch","description":"Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep. ~1 ms over 8M files.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep","classification_confidence":"high","classification_rounds":1},

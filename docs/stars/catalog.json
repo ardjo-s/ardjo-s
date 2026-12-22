@@ -36312,6 +36312,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWcalzA",
+      "name": "nkieswetter/ashen-engine",
+      "url": "https://github.com/nkieswetter/ashen-engine",
+      "description": "Make 3D films with your AI on a Windows PC. Start with an eight-second flight through Ashen Bridge, then direct your own shot.",
+      "category": "category_10",
+      "purpose": "Make 3D films with your AI on a Windows PC",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Make 3D films with your AI on a Windows PC. Start with an eight-second flight through Ashen Bridge, then direct your own shot.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nkieswetter/ashen-engine",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSeYGWQ",
       "name": "nkzw-tech/codiff",
       "url": "https://github.com/nkzw-tech/codiff",
