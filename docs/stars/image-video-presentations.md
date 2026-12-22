@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**220 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**225 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,6 +32,7 @@
 - [averygan/reclip](https://github.com/averygan/reclip): Download videos from almost any website.
 - [barefootford/buttercut](https://github.com/barefootford/buttercut): Edit Video with Claude Code.
 - [benjiyaya/Minimax-H3-Prompt-AgentSkill](https://github.com/benjiyaya/Minimax-H3-Prompt-AgentSkill): Use when making MiniMax H3 video prompts from media + ideas.
+- [berlinify/motion-lab](https://github.com/berlinify/motion-lab): A lab for making videos in code.
 - [bilibili/ailab](https://github.com/bilibili/ailab): Starred repository.
 - [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
 - [bloc97/Anime4K](https://github.com/bloc97/Anime4K): A High-Quality Real Time Upscaler for Anime Video.
@@ -104,6 +105,7 @@
 - [k4yt3x/video2x](https://github.com/k4yt3x/video2x): A machine learning-based video super resolution and frame interpolation framework.
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
 - [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper): Starred repository.
+- [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code): Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame.
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) · review needed · low confidence: A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
 - [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi): Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code.
@@ -132,6 +134,7 @@
 - [Mukosame/Anime2Sketch](https://github.com/Mukosame/Anime2Sketch): A sketch extractor for anime/illustration.
 - [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts): Curated Muse Image &amp; Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
+- [mylxsw/cinematic-video-skill](https://github.com/mylxsw/cinematic-video-skill): Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.
 - [mypaint/mypaint](https://github.com/mypaint/mypaint): MyPaint is a simple drawing and painting program that works well with Wacom-style graphics tablets.
 - [Netflix/void-model](https://github.com/Netflix/void-model): Starred repository.
 - [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources): :city_sunrise: A collection of links for free stock photography, video and Illustration websites.
@@ -179,6 +182,7 @@
 - [robinebers/noisy-video-generator](https://github.com/robinebers/noisy-video-generator) · archived: GPU-accelerated procedural video generator.
 - [roboflow/supervision](https://github.com/roboflow/supervision): We write your reusable computer vision tools.
 - [rough-stuff/rough](https://github.com/rough-stuff/rough): Create graphics with a hand-drawn, sketchy, appearance.
+- [sarpstar/cinecode](https://github.com/sarpstar/cinecode): Films made with code.
 - [scenario-labs/skills](https://github.com/scenario-labs/skills): Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
 - [seezatnap/nano-banana-infinimap](https://github.com/seezatnap/nano-banana-infinimap): Starred repository.
 - [shadcn-labs/framecn](https://github.com/shadcn-labs/framecn): Beautiful video components, built on Editframe.
@@ -206,6 +210,7 @@
 - [veedstudio/open-edit](https://github.com/veedstudio/open-edit): Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.
 - [vegidio/open-photo-ai](https://github.com/vegidio/open-photo-ai): An open source alternative to the popular photo AI editor.
 - [vercel/satori](https://github.com/vercel/satori): Enlightened library to convert HTML and CSS to SVG.
+- [vibegameengine/video-motion-craft](https://github.com/vibegameengine/video-motion-craft): Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg.
 - [vincentsch/explainroo](https://github.com/vincentsch/explainroo): Explainer videos and product demos made by your AI agent.
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft): AI video skill for Claude Code &amp; Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench &amp; JianYing (CapCut CN) export.
 - [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1): Wan: Open and Advanced Large-Scale Video Generative Models.

@@ -6872,6 +6872,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOVSX1qA",
+      "name": "berlinify/motion-lab",
+      "url": "https://github.com/berlinify/motion-lab",
+      "description": "A lab for making videos in code. It holds three rendering pipelines that share one package.json, plus a set of Claude Code skills for analyzing, transcribing and editing real footage.",
+      "category": "category_10",
+      "purpose": "A lab for making videos in code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A lab for making videos in code. It holds three rendering pipelines that share one package.json, plus a set of Claude Code skills for analyzing, transcribing and editing real footage.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/berlinify/motion-lab",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOKALCgQ",
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
@@ -27186,6 +27205,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOUqzN4A",
+      "name": "kiselas/every-frame-is-code",
+      "url": "https://github.com/kiselas/every-frame-is-code",
+      "description": "Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame. Canvas 2D, WebGL, Three.js, GLSL, Web Audio.",
+      "category": "category_10",
+      "purpose": "Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame. Canvas 2D, WebGL, Three.js, GLSL, Web Audio.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kiselas/every-frame-is-code",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51192851232",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOV-cpHA",
       "name": "kitlangton/effect-institute",
       "url": "https://github.com/kitlangton/effect-institute",
@@ -28557,6 +28595,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOVngpVQ",
+      "name": "Leonxlnx/escapement",
+      "url": "https://github.com/Leonxlnx/escapement",
+      "description": "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python",
+      "category": "category_23",
+      "purpose": "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Leonxlnx/escapement",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51192851232",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVW52Gg",
@@ -34948,6 +35005,25 @@
         },
         "date": "2026-12-18"
       }
+    },
+    {
+      "id": "R_kgDOUvUorA",
+      "name": "mylxsw/cinematic-video-skill",
+      "url": "https://github.com/mylxsw/cinematic-video-skill",
+      "description": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.",
+      "category": "category_10",
+      "purpose": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mylxsw/cinematic-video-skill",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51192851232",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVsNbAA",
@@ -46982,6 +47058,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVhNo0Q",
+      "name": "sarpstar/cinecode",
+      "url": "https://github.com/sarpstar/cinecode",
+      "description": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+      "category": "category_10",
+      "purpose": "Films made with code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sarpstar/cinecode",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51192851232",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVNfmWg",
       "name": "sarthakguptadev/AppuBot",
       "url": "https://github.com/sarthakguptadev/AppuBot",
@@ -50657,6 +50752,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOTiamLQ",
+      "name": "sub-level/marketing-videos",
+      "url": "https://github.com/sub-level/marketing-videos",
+      "description": "Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films",
+      "category": "category_03",
+      "purpose": "Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sub-level/marketing-videos",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51192851232",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTVLBOw",
@@ -55530,6 +55644,25 @@
       "evidence_url": "https://github.com/vibegameengine/mesh-2-hair",
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOURoF0w",
+      "name": "vibegameengine/video-motion-craft",
+      "url": "https://github.com/vibegameengine/video-motion-craft",
+      "description": "Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg. Assembled from four open skills, keeping their case law intact.",
+      "category": "category_10",
+      "purpose": "Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg. Assembled from four open skills, keeping their case law intact.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/vibegameengine/video-motion-craft",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51192851232",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
