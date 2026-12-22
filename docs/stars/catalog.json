@@ -51872,7 +51872,7 @@
       "id": "R_kgDOMJ2XcA",
       "name": "tambo-ai/tambo",
       "url": "https://github.com/tambo-ai/tambo",
-      "description": "Generative UI SDK for React",
+      "description": "[Archived] Generative UI SDK for React",
       "category": "category_02",
       "purpose": "SDK React et backend pour agents affichant des composants interactifs à partir de schémas Zod.",
       "keywords": [
@@ -51889,8 +51889,15 @@
       "review_required": false,
       "evidence_quote": "Tambo is a React toolkit for building agents that render UI (also known as generative UI).",
       "evidence_status": "read",
-      "archived": false,
-      "fork": false
+      "archived": true,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Generative UI SDK for React",
+          "archived": false
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDOSHOh3A",
