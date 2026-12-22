@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2452,
+  "repository_count": 2453,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":130},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":38},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":28},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":34},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":75}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":75},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1957,6 +1958,7 @@
     {"id":"R_kgDOWQi-Yw","name":"SamG-Coder/BlenderCLI","url":"https://github.com/SamG-Coder/BlenderCLI","description":"Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Blender source fork for direct CLI modeling, persistent JSON commands and automatic Cycles hardware selection","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOWZCarQ","name":"SamG-Coder/RattleSnake","url":"https://github.com/SamG-Coder/RattleSnake","description":"Native Win64 software rendering engine written in Rattle","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Native Win64 software rendering engine written in Rattle","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOVxrfAw","name":"SamG-Coder/SmartImposter","url":"https://github.com/SamG-Coder/SmartImposter","description":"Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Hardware ray-traced forest renderer (Rust + Vulkan) with parallax octahedral impostors evaluated by the RTX cores","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOWclzgg","name":"SamisLife/OnlyWriter","url":"https://github.com/SamisLife/OnlyWriter","description":"","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOTbMCGQ","name":"samzydd/Sakaniui","url":"https://github.com/samzydd/Sakaniui","description":"An open-source, token-driven React component library for SaaS products: 1500+ accessible components and variants, Sicons (1,626 icons, based on Lucide) and Glass Icons, light/dark theming, and a fully documented design system built in Figma.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Assembler une librairie React tokenisée de composants SaaS accessibles.","keywords":["accessibility","component-library","dark-mode","design-system","design-tokens","figma","icon-set","icons","react","storybook","typescript","ui-components"]},
     {"id":"R_kgDOWLBCZA","name":"sandbox-technologies/radius","url":"https://github.com/sandbox-technologies/radius","description":"The super-app for work.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"The super-app for work","keywords":["TypeScript"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOVhHGTA","name":"Sandflow-ai/sand3d","url":"https://github.com/Sandflow-ai/sand3d","description":"3D modeling in Python, built for LLMs.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Modéliser des scènes 3D en Python pour des agents et Blender.","keywords":["3d","blender","cad","llm","procedural-modeling","python","usd"]},
