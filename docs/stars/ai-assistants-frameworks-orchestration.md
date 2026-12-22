@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**130 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**131 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -89,6 +89,7 @@
 - [open-software-network/os-clovy](https://github.com/open-software-network/os-clovy): Private AI on your Mac.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui): User-friendly AI Interface (Supports Ollama, OpenAI API, ...).
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python): A lightweight, powerful framework for multi-agent workflows.
+- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun): OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application.
 - [openclaw/openclaw](https://github.com/openclaw/openclaw): The AI that really does things.
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
 - [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): The all-in-one AI agent.

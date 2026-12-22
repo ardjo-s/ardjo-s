@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**138 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -112,6 +112,7 @@
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love): Papers from the computer science community to read and discuss.
 - [PaulSolt/DocSetQuery](https://github.com/PaulSolt/DocSetQuery): Tooling for Agents to Create Markdown Documentation from DocSet Bundles.
 - [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre): pierre’s open source code.
+- [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle.
 - [pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust): An experimental Rust port of the TypeScript 7 compiler (tsc).
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Curated list of project-based tutorials.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): :books: List of awesome university courses for learning Computer Science!.
@@ -130,6 +131,7 @@
 - [steipete/RepoBar](https://github.com/steipete/RepoBar): Show status of GitHub Repos right in your menu bar and terminal: CI, Issues, Pull Requests, Latest Release.
 - [stencil-hq/dquickts](https://github.com/stencil-hq/dquickts): QuickJS with durable execution: suspend running JS, snapshot the whole heap, resume it in another process.
 - [SwifterSwift/SwifterSwift](https://github.com/SwifterSwift/SwifterSwift): A handy collection of more than 500 native Swift extensions to boost your productivity.
+- [t3dotgg/v8-rattle](https://github.com/t3dotgg/v8-rattle): ⚠️ EXPERIMENTAL, DO NOT USE.
 - [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet): A list of cool features of Git and GitHub.
 - [tmux/tmux](https://github.com/tmux/tmux): tmux source code.
 - [tobi/try](https://github.com/tobi/try): fresh directories for every vibe.
