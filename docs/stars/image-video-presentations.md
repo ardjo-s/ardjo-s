@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**217 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**220 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,6 +26,7 @@
 - [Anil-matcha/open-genjutsu](https://github.com/Anil-matcha/open-genjutsu): Local-first AI video recasting with draft review, explicit HD approval, and source-audio restoration.
 - [Anionex/banana-slides](https://github.com/Anionex/banana-slides): 一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&amp;智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️.
 - [annnguyentt/anatomy-reveal-skill](https://github.com/annnguyentt/anatomy-reveal-skill): Starred repository.
+- [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts): 204 Muse Video prompts collected from X, each credited to its creator and linked to the original post.
 - [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video): 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine.
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui): Stable Diffusion web UI.
 - [averygan/reclip](https://github.com/averygan/reclip): Download videos from almost any website.
@@ -129,6 +130,7 @@
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas): Visualize Your Ideas With Code.
 - [msurguy/watercolor-playground](https://github.com/msurguy/watercolor-playground): Realistic watercolor drawings.
 - [Mukosame/Anime2Sketch](https://github.com/Mukosame/Anime2Sketch): A sketch extractor for anime/illustration.
+- [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts): Curated Muse Image &amp; Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
 - [mypaint/mypaint](https://github.com/mypaint/mypaint): MyPaint is a simple drawing and painting program that works well with Wacom-style graphics tablets.
 - [Netflix/void-model](https://github.com/Netflix/void-model): Starred repository.
@@ -214,6 +216,7 @@
 - [WordPress/openverse](https://github.com/WordPress/openverse): Openverse is a search engine for openly licensed media.
 - [wquguru/shisei](https://github.com/wquguru/shisei): 💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko.
 - [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor): Effort free video editing!.
+- [xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts): Curated Meta Muse Video 2 (muse-video-2.0) prompts, 1300+ cases and open-source index.
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN): Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
 - [ybouane/flashraw](https://github.com/ybouane/flashraw): Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management.
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them.

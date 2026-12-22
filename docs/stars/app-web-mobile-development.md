@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**114 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**115 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -100,6 +100,7 @@
 - [sanity-io/next-sanity](https://github.com/sanity-io/next-sanity): Sanity toolkit for Next.js.
 - [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app): The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone.
 - [shinycake/quill](https://github.com/shinycake/quill): Fast, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with GPUI and TDLib.
+- [shshaw/Splitting](https://github.com/shshaw/Splitting): JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!.
 - [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron): Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
 - [sitepins/sitepins](https://github.com/sitepins/sitepins): The open-source Git-based headless CMS you've been looking for.
 - [supabase/supabase](https://github.com/supabase/supabase): The Postgres development platform.

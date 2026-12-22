@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**214 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**216 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -91,6 +91,7 @@
 - [heyadam/tango](https://github.com/heyadam/tango): A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer.
 - [heyfabrika/styleui](https://github.com/heyfabrika/styleui): Starred repository.
 - [hunvreus/basecoat](https://github.com/hunvreus/basecoat): A components library built with Tailwind CSS that works with any web stack.
+- [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives): UI kit to make beautiful, animated interfaces, faster.
 - [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Skills for Design Engineers.
 - [iduuck/systomic](https://github.com/iduuck/systomic): Oxlint rules (JS plugin) that turn your design system into fixed rules.
 - [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui): Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI.
@@ -125,6 +126,7 @@
 - [lochie/torph](https://github.com/lochie/torph): Dependency-free animated text component.
 - [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill): Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
 - [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline): Isometric line figures that answer the pointer.
+- [magicuidesign/magicui](https://github.com/magicuidesign/magicui): UI Library for Design Engineers.
 - [Meliwat/awesome-ios-design-md](https://github.com/Meliwat/awesome-ios-design-md): 200 production-grade DESIGN.md design systems for the world's best apps.
 - [MengTo/Skills](https://github.com/MengTo/Skills): Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents.
 - [MengTo/threeui](https://github.com/MengTo/threeui): Open-source ThreeUI Community catalog with live interactive components and complete Community source.
