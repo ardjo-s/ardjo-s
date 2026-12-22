@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2460,
+  "repository_count": 2459,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":131},
@@ -15,7 +15,7 @@
     {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":64},
     {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":217},
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":214},
-    {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":226},
+    {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":225},
     {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":113},
     {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":140},
     {"id":"category_14","name":"Testing, Debugging & Code Quality","slug":"testing-debugging-code-quality","count":47},
@@ -2423,7 +2423,6 @@
     {"id":"R_kgDOWLgXmQ","name":"xkqin/SpatialRT","url":"https://github.com/xkqin/SpatialRT","description":"SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkzMjIwMjE2NQ==","name":"xroche/httrack","url":"https://github.com/xroche/httrack","description":"HTTrack Website Copier, copy websites to your computer (Official repository)","category":"Web & Document Automation","category_id":"category_17","archived":false,"fork":false,"purpose":"HTTrack Website Copier, copy websites to your computer (Official repository)","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQY_A4Q","name":"xxtomm/spell-ui","url":"https://github.com/xxtomm/spell-ui","description":"A large collection of high-quality React components that you can copy and paste into any project.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Réutiliser des composants React copiables dans ses interfaces.","keywords":["vidéo","design","copier","travail","components","motion","nextjs","react","shadcn-ui","tailwindcss","typescript","ui"]},
-    {"id":"R_kgDOQXbVdA","name":"xy-gao/DA3-blender","url":"https://github.com/xy-gao/DA3-blender","description":"Blender addon for Depth-Anything-3 3D reconstruction","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Extension Blender reconstruisant nuages de points et matériaux depuis des images avec DA3.","keywords":["image","3D"]},
     {"id":"R_kgDOQvVqgA","name":"xykong/flux-markdown","url":"https://github.com/xykong/flux-markdown","description":"Markdown Preview Enhanced for macOS QuickLook","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Prévisualiser du Markdown enrichi dans QuickLook sur macOS.","keywords":["Markdown","local","developer-tools","gfm","katex","macos","markdown","markdown-preview","markdown-viewer","mermaid"]},
     {"id":"R_kgDORYgvSQ","name":"y-s-z/Arcforge","url":"https://github.com/y-s-z/Arcforge","description":"Open source Architecture design IDE for building and visualizing backend logic. Explore relationships, generate boilerplate, and perform safe refactors without losing track of how everything connects.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"IDE graphique explorant contrôleurs, services, modèles et dépendances d’un backend.","keywords":["image","design","modèles IA"]},
     {"id":"R_kgDOMVwZRw","name":"yamadashy/repomix","url":"https://github.com/yamadashy/repomix","description":"📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Regroupe un dépôt entier dans un fichier adapté au contexte des modèles IA.","keywords":["mémoire","modèles IA","Git","ai","llm","generative-ai","chatgpt","claude","developer-tools","chatbot","gpt"]},
