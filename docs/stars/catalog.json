@@ -46480,6 +46480,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWclzgg",
+      "name": "SamisLife/OnlyWriter",
+      "url": "https://github.com/SamisLife/OnlyWriter",
+      "description": "",
+      "category": "category_19",
+      "purpose": "Auto-classified as Knowledge & Productivity.",
+      "keywords": [
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OnlyWriter ** Try the room in your browser **.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/SamisLife/OnlyWriter/blob/main/README.md",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTbMCGQ",
       "name": "samzydd/Sakaniui",
       "url": "https://github.com/samzydd/Sakaniui",
