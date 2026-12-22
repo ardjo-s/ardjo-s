@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**227 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**228 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -112,6 +112,7 @@
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.
+- [Leonxlnx/escapement](https://github.com/Leonxlnx/escapement): A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python.
 - [Leonxlnx/procedural-fire](https://github.com/Leonxlnx/procedural-fire): A fully procedural, physically based campfire in WebGPU: 3D combustion sim, blackbody rendering and synthesized sound.
 - [lightningpixel/modly](https://github.com/lightningpixel/modly): Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU.
 - [Linketic/CityGaussian](https://github.com/Linketic/CityGaussian): [ECCV`24&amp;ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians.
