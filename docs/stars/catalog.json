@@ -263,7 +263,7 @@
       "id": "R_kgDOT9OoFA",
       "name": "0sec-labs/0security",
       "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source testing, prompt optimization and security for code, AI applications and agents.",
+      "description": "The open-source framework to test, improve and secure code, AI applications and agents.",
       "category": "category_18",
       "purpose": "Automatiser l’analyse de code, le pentest et la vérification de vulnérabilités pour agents.",
       "keywords": [
@@ -294,7 +294,7 @@
           "url": "https://github.com/0sec-labs/0",
           "description": "The open-source cybersecurity harness. Automate code analysis, pentesting, LLM redteaming, reverse engineering, vulnerability verification, and fixing. Web Interface, CLI and MCP for agents."
         },
-        "date": "2026-12-19"
+        "date": "2026-12-22"
       }
     },
     {
@@ -3334,7 +3334,7 @@
       "id": "R_kgDOWZGQjA",
       "name": "Amir-BK/FangEngine",
       "url": "https://github.com/Amir-BK/FangEngine",
-      "description": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example",
+      "description": "A small game engine for Anthropic's Rattle language, built by AI agents: an endless procedural world to walk, drive and fly through, with a software rasterizer and a Vulkan backend",
       "category": "category_23",
       "purpose": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example",
       "keywords": [],
@@ -3347,7 +3347,13 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example"
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDOUotZ9A",

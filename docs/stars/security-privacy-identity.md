@@ -8,7 +8,7 @@
 
 ## Stars
 
-- [0sec-labs/0security](https://github.com/0sec-labs/0security): Open-source testing, prompt optimization and security for code, AI applications and agents.
+- [0sec-labs/0security](https://github.com/0sec-labs/0security): The open-source framework to test, improve and secure code, AI applications and agents.
 - [1Password/for-open-source](https://github.com/1Password/for-open-source): Get a 1Password team account for free to support your open source initiatives!.
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai): Your own uncensored AI on your computer or phone.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.

@@ -18,7 +18,7 @@
 - [alattanzio/Box3DUnreal](https://github.com/alattanzio/Box3DUnreal): Box3DUnreal: Box3D Physics for Unreal Engine.
 - [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks): Three.quarks is a general purpose particle system /  VFX engine for three.js.
 - [amariichi/VideoDepthViewer3D](https://github.com/amariichi/VideoDepthViewer3D): Real-time 3D video player powered by Depth Anything 3.
-- [Amir-BK/FangEngine](https://github.com/Amir-BK/FangEngine): A minimal software 3D engine for Anthropic's Rattle language, with a 3D asteroids example.
+- [Amir-BK/FangEngine](https://github.com/Amir-BK/FangEngine): A small game engine for Anthropic's Rattle language, built by AI agents: an endless procedural world to walk, drive and fly through, with a software rasterizer and a Vulkan backend.
 - [amirmushichge/unreal-home-wizard](https://github.com/amirmushichge/unreal-home-wizard): Turn room and home photographs into reviewable, walkable Unreal Engine projects with Codex.
 - [anomalyco/baku](https://github.com/anomalyco/baku): Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python).
 - [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova): Agent tooling for generative LEGO models building, built with Astra and Opus 5.5, powered by Jev.
