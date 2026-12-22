@@ -3775,7 +3775,7 @@
       "id": "R_kgDOWQMImA",
       "name": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "description": "A stupidly fast language for building anything.",
       "category": "category_13",
       "purpose": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler",
       "keywords": [],
@@ -3788,7 +3788,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDOTcCg9w",

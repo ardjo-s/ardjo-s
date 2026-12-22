@@ -14,7 +14,7 @@
 - [alienlang/alien](https://github.com/alienlang/alien): Starred repository.
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
 - [Aniket-508/effectpress](https://github.com/Aniket-508/effectpress): The beautiful &amp; flexible Effect docs framework.
-- [anomalyco/blood](https://github.com/anomalyco/blood): A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
+- [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything.
 - [anthropics/rattle](https://github.com/anthropics/rattle): Starred repository.
 - [astral-sh/uv](https://github.com/astral-sh/uv): An extremely fast Python package and project manager, written in Rust.
 - [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem): Semantic version control =&gt; entity-level diffs, blame, and impact analysis on top of git.
