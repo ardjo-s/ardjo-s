@@ -46604,7 +46604,7 @@
       "id": "R_kgDOWclzgg",
       "name": "SamisLife/OnlyWriter",
       "url": "https://github.com/SamisLife/OnlyWriter",
-      "description": "",
+      "description": "X without the feed. A quiet room only for writing, drawn in text characters, that lights up as you type.",
       "category": "category_19",
       "purpose": "Auto-classified as Knowledge & Productivity.",
       "keywords": [
@@ -46619,7 +46619,13 @@
       "evidence_read_at": "2026-12-22",
       "classification_source": "jev:2026-12-22",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": ""
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDOTbMCGQ",
