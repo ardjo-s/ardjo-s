@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**137 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**138 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -103,6 +103,7 @@
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
 - [nubjs/nub](https://github.com/nubjs/nub): The fast all-in-one Node.js toolkit.
 - [nyakang/nyaterm](https://github.com/nyakang/nyaterm): A modern remote terminal workspace.
+- [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid): Turn complex codebases into clear, navigable architecture diagrams with Claude Code.
 - [openai/jillclimb](https://github.com/openai/jillclimb): Experimental JavaScript engine written in 100% safe Rust without external dependencies.
 - [OpenModelica/OpenModelica](https://github.com/OpenModelica/OpenModelica): OpenModelica is an open-source Modelica-based modeling and simulation environment intended for industrial and academic usage.
 - [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!.
