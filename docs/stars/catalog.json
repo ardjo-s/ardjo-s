@@ -4481,6 +4481,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOViJY1w",
+      "name": "apimodels/muse-video-prompts",
+      "url": "https://github.com/apimodels/muse-video-prompts",
+      "description": "204 Muse Video prompts collected from X, each credited to its creator and linked to the original post. Searchable page, one file per prompt, JSON data. Curated by apimodels.app.",
+      "category": "category_10",
+      "purpose": "204 Muse Video prompts collected from X, each credited to its creator and linked to the original post",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "204 Muse Video prompts collected from X, each credited to its creator and linked to the original post. Searchable page, one file per prompt, JSON data. Curated by apimodels.app.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/apimodels/muse-video-prompts",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51083153934",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUA9cGQ",
       "name": "appeeky/ua-skills",
       "url": "https://github.com/appeeky/ua-skills",
@@ -4914,6 +4933,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWcA92A",
+      "name": "Argona7/jarvis",
+      "url": "https://github.com/Argona7/jarvis",
+      "description": "Wire GPT-6.3 Astra (brain) to call OpenAI Skydive (hands) directly — real Jarvis on Mac, Windows & Linux.",
+      "category": "category_02",
+      "purpose": "Wire GPT-6.3 Astra (brain) to call OpenAI Skydive (hands) directly — real Jarvis on Mac, Windows & Linux",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Wire GPT-6.3 Astra (brain) to call OpenAI Skydive (hands) directly — real Jarvis on Mac, Windows & Linux.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Argona7/jarvis",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDON6cn0g",
@@ -13494,6 +13532,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWTcVOg",
+      "name": "directed-games/charbaby",
+      "url": "https://github.com/directed-games/charbaby",
+      "description": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT.",
+      "category": "category_23",
+      "purpose": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/directed-games/charbaby",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51083153934",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVFZxEw",
@@ -23214,6 +23271,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOMRlBjw",
+      "name": "ibelick/motion-primitives",
+      "url": "https://github.com/ibelick/motion-primitives",
+      "description": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source.",
+      "category": "category_11",
+      "purpose": "UI kit to make beautiful, animated interfaces, faster",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ibelick/motion-primitives",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWBHA9g",
       "name": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
@@ -26884,6 +26960,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWWd8NA",
+      "name": "kevintngo/handcraft",
+      "url": "https://github.com/kevintngo/handcraft",
+      "description": "64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.",
+      "category": "category_23",
+      "purpose": "64 hand animations for both hands at 60 fps",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kevintngo/handcraft",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51083153934",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUoE8Gg",
       "name": "KevinXu02/aha-3d",
       "url": "https://github.com/KevinXu02/aha-3d",
@@ -30323,6 +30418,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOJ0ZZNA",
+      "name": "magicuidesign/magicui",
+      "url": "https://github.com/magicuidesign/magicui",
+      "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+      "category": "category_11",
+      "purpose": "UI Library for Design Engineers",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/magicuidesign/magicui",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWF1y8w",
       "name": "magicx-ai/intent-1-openui-starter",
       "url": "https://github.com/magicx-ai/intent-1-openui-starter",
@@ -32879,6 +32993,25 @@
       }
     },
     {
+      "id": "R_kgDOV_TF2w",
+      "name": "mikevillarroel/tunnelbox",
+      "url": "https://github.com/mikevillarroel/tunnelbox",
+      "description": "TunnelBox — your own loopback tunnel on your iPhone. No third-party VPN needed.",
+      "category": "category_25",
+      "purpose": "TunnelBox — your own loopback tunnel on your iPhone",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "# TunnelBox — v1.0.5 Your own loopback tunnel — your iPhone, talking to itself.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mikevillarroel/tunnelbox/blob/main/README.md",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTb7Mjw",
       "name": "milind-soni/axstream",
       "url": "https://github.com/milind-soni/axstream",
@@ -34456,6 +34589,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWPKuSg",
+      "name": "museaigen/awesome-muse-prompts",
+      "url": "https://github.com/museaigen/awesome-muse-prompts",
+      "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+      "category": "category_10",
+      "purpose": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/museaigen/awesome-muse-prompts",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51083153934",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTzkqbw",
@@ -48490,6 +48642,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxMTY0MTE0MjU=",
+      "name": "shshaw/Splitting",
+      "url": "https://github.com/shshaw/Splitting",
+      "description": "JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!",
+      "category": "category_12",
+      "purpose": "JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/shshaw/Splitting",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOL0nxgA",
       "name": "Shubhamsaboo/awesome-llm-apps",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
@@ -57463,6 +57634,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWaXoRg",
+      "name": "xianyu110/awesome-muse-video-2-prompts",
+      "url": "https://github.com/xianyu110/awesome-muse-video-2-prompts",
+      "description": "Curated Meta Muse Video 2 (muse-video-2.0) prompts, 1300+ cases and open-source index. Daily multi-upstream sync.",
+      "category": "category_10",
+      "purpose": "Curated Meta Muse Video 2 (muse-video-2.0) prompts, 1300+ cases and open-source index",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Curated Meta Muse Video 2 (muse-video-2.0) prompts, 1300+ cases and open-source index. Daily multi-upstream sync.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xianyu110/awesome-muse-video-2-prompts",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51083153934",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOV2HsVw",

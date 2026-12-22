@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**225 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**227 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -60,6 +60,7 @@
 - [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits): Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
 - [devteamdrew/gym3d](https://github.com/devteamdrew/gym3d): A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours.
 - [dimforge/rapier](https://github.com/dimforge/rapier): 2D and 3D physics engines focused on performance.
+- [directed-games/charbaby](https://github.com/directed-games/charbaby): Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal.
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
 - [domlysz/BlenderGIS](https://github.com/domlysz/BlenderGIS): Blender addons to make the bridge between Blender and geographic data.
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
@@ -107,6 +108,7 @@
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
 - [ketansingrole/KChess](https://github.com/ketansingrole/KChess): Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train.
+- [kevintngo/handcraft](https://github.com/kevintngo/handcraft): 64 hand animations for both hands at 60 fps.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.

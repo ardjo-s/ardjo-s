@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**132 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**133 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book): Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南.
 - [andrewyng/openworker](https://github.com/andrewyng/openworker): Starred repository.
 - [Anil-matcha/suparagent](https://github.com/Anil-matcha/suparagent): Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.
+- [Argona7/jarvis](https://github.com/Argona7/jarvis): Wire GPT-6.3 Astra (brain) to call OpenAI Skydive (hands) directly — real Jarvis on Mac, Windows &amp; Linux.
 - [aronprins/paperclip-desktop](https://github.com/aronprins/paperclip-desktop): Paperclip Desktop is an unofficial Electron wrapper around Paperclip.
 - [ArtificialAnalysis/Stirrup](https://github.com/ArtificialAnalysis/Stirrup): The lightweight framework for building agents.
 - [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io): 💬 Typebot is a powerful chatbot builder that you can self-host.
