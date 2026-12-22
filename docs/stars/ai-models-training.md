@@ -53,8 +53,8 @@
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) · archived: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more.
 - [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan): This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project.
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer): Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization.
-- [QwenLM/Qwen](https://github.com/QwenLM/Qwen): The official repo of Qwen (通义千问) chat &amp; pretrained large language model proposed by Alibaba Cloud.
-- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL): Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
+- [QwenLM/Qwen](https://github.com/QwenLM/Qwen): The official repo of Qwen (通义千问) chat &amp; pretrained large language model proposed by Alibaba Group.
+- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL): Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.
 - [real-stanford/diffusion_policy](https://github.com/real-stanford/diffusion_policy): [RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion.
 - [rllm-org/rllm](https://github.com/rllm-org/rllm): Democratizing Reinforcement Learning for LLMs.
 - [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world): Advancing Open-source World Models.

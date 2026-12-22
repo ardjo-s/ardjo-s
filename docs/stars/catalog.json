@@ -42975,7 +42975,7 @@
       "id": "R_kgDOKC2TNA",
       "name": "QwenLM/Qwen",
       "url": "https://github.com/QwenLM/Qwen",
-      "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
+      "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Group.",
       "category": "category_06",
       "purpose": "Utiliser les modèles de langage préentraînés et conversationnels Qwen.",
       "keywords": [
@@ -43005,6 +43005,12 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud."
+        },
+        "date": "2026-12-22"
       }
     },
     {
@@ -43063,7 +43069,7 @@
       "id": "R_kgDOMp5djQ",
       "name": "QwenLM/Qwen3-VL",
       "url": "https://github.com/QwenLM/Qwen3-VL",
-      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
+      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.",
       "category": "category_06",
       "purpose": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud",
       "keywords": [],
@@ -43076,7 +43082,13 @@
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud."
+        },
+        "date": "2026-12-22"
+      }
     },
     {
       "id": "R_kgDOTnzmAw",
