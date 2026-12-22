@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**131 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**132 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -107,6 +107,7 @@
 - [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness): An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.
 - [poteto/noodle](https://github.com/poteto/noodle): Orchestrate agents using skills.
 - [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai): How Python does AI.
+- [RealtimeAgents/awesome-skydive-agents](https://github.com/RealtimeAgents/awesome-skydive-agents): A curated list of open-source Skydive agents.
 - [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core): Your Personal AI OS.
 - [replit/amuse](https://github.com/replit/amuse): Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions.
 - [rerun-build/rerun](https://github.com/rerun-build/rerun): AI coworkers that run your work.
