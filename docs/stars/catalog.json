@@ -21826,6 +21826,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWajpHQ",
+      "name": "heyglide/glide",
+      "url": "https://github.com/heyglide/glide",
+      "description": "A fast, native macOS screen assistant that clicks, draws on your screen, and explains in 3D—in under two seconds. Built with Rust and Swift. Bring your own key (NVIDIA NIM, Gemini, OpenAI, or local).",
+      "category": "category_25",
+      "purpose": "A fast, native macOS screen assistant that clicks, draws on your screen, and explains in 3D—in under two seconds",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A fast, native macOS screen assistant that clicks, draws on your screen, and explains in 3D—in under two seconds. Built with Rust and Swift. Bring your own key (NVIDIA NIM, Gemini, OpenAI, or local).",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/heyglide/glide",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2NzA0MzcxNA==",
       "name": "heynickc/awesome-ddd",
       "url": "https://github.com/heynickc/awesome-ddd",
@@ -23203,6 +23222,25 @@
       "evidence_url": "https://github.com/iliyami/MacSai",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
+    },
+    {
+      "id": "R_kgDOWb0htw",
+      "name": "ilkerzg/retake",
+      "url": "https://github.com/ilkerzg/retake",
+      "description": "Reconstruct a video in 3D, preview new camera paths in Blender and evaluate generated shots. Python CLI and MCP tools for fal.",
+      "category": "category_10",
+      "purpose": "Reconstruct a video in 3D, preview new camera paths in Blender and evaluate generated shots",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Reconstruct a video in 3D, preview new camera paths in Blender and evaluate generated shots. Python CLI and MCP tools for fal.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ilkerzg/retake",
+      "evidence_read_at": "2026-12-22",
+      "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOS2vaFw",

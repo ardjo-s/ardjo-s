@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,441 public repositories across 26 categories plus 2 unsorted.**
+**2,441 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -21,7 +21,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Creative Tools & Interfaces
 
 - [🎙️ Voice, Audio & Music](voice-audio-music.md) · 64 · Speech, dictation, transcription, audio processing and music.
-- [🎬 Image, Video & Presentations](image-video-presentations.md) · 216 · Image and video creation, capture, editing, animation and presentations.
+- [🎬 Image, Video & Presentations](image-video-presentations.md) · 217 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 212 · UI components, design systems, typography, prototyping and product design.
 - [🎮 Games & 3D](games-3d.md) · 218 · Games, rendering, geometry, avatars and interactive 3D worlds.
 
@@ -45,8 +45,4 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Hardware & Devices
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 32 · Robotics, electronics, embedded systems, CAD and physical fabrication.
-- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 74 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 2 · Public stars not yet classified in catalog.json.
+- [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 75 · Browsers, desktop utilities, file transfers and device tools.

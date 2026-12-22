@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**74 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**75 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,6 +34,7 @@
 - [govijr/terminal-mac](https://github.com/govijr/terminal-mac): Entire MacOS running in your terminal.
 - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet): Comfortably monitor your network traffic 🕵️‍♂️.
 - [heyderekj/binky](https://github.com/heyderekj/binky): Binky sorts your files.
+- [heyglide/glide](https://github.com/heyglide/glide): A fast, native macOS screen assistant that clicks, draws on your screen, and explains in 3D—in under two seconds.
 - [hungryfoolishwork/mosaic](https://github.com/hungryfoolishwork/mosaic): Starred repository.
 - [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland): Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
 - [ianyh/Amethyst](https://github.com/ianyh/Amethyst): Automatic tiling window manager for macOS à la xmonad.
