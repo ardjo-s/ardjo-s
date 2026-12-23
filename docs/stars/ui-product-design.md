@@ -9,7 +9,7 @@
 ## Stars
 
 - [0kzh/glisse](https://github.com/0kzh/glisse): iOS 26 Liquid Glass for the web.
-- [21ar/open-ui](https://github.com/21ar/open-ui): Starred repository.
+- [21ar/open-ui](https://github.com/21ar/open-ui): A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 - [37degree-studio/linejig](https://github.com/37degree-studio/linejig): Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js.
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui): Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [AdityaKodez/trazo](https://github.com/AdityaKodez/trazo): Hand-drawn crayon sticker SVGs for React and the web.

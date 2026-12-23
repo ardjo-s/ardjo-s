@@ -632,7 +632,7 @@
       "id": "R_kgDOWbfXDA",
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "description": "",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "category": "category_11",
       "purpose": "Auto-classified as UI & Product Design.",
       "keywords": [
@@ -647,7 +647,13 @@
       "evidence_read_at": "2026-12-22",
       "classification_source": "jev:2026-12-22",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": ""
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "R_kgDORYDyzw",
