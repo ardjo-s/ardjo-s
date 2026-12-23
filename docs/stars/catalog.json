@@ -23800,7 +23800,7 @@
       "id": "R_kgDOVQNsMQ",
       "name": "indexable-inc/blaze",
       "url": "https://github.com/indexable-inc/blaze",
-      "description": "A Rust-compatible programming system for machines that write code. Backed by Y Combinator (F26).",
+      "description": "A programming system for machines that write code. Backed by Y Combinator (F26).",
       "category": "category_13",
       "purpose": "Outil de compilation Rust incrémentale conservant le projet pour accélérer les reconstructions.",
       "keywords": [

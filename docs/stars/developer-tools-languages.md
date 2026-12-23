@@ -63,7 +63,7 @@
 - [heynickc/awesome-ddd](https://github.com/heynickc/awesome-ddd): A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
 - [hjunhuh/awesome-rust](https://github.com/hjunhuh/awesome-rust) · fork: A curated list of Rust code and resources.
 - [hound-search/hound](https://github.com/hound-search/hound): Lightning fast code searching made easy.
-- [indexable-inc/blaze](https://github.com/indexable-inc/blaze): A Rust-compatible programming system for machines that write code.
+- [indexable-inc/blaze](https://github.com/indexable-inc/blaze): A programming system for machines that write code.
 - [jbee37142/Interview_Question_for_Beginner](https://github.com/jbee37142/Interview_Question_for_Beginner): :boy: :girl: Technical-Interview guidelines written for those who started studying programming.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington): A build cache for Rust.
 - [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines): Help AI coding agents write modern Go.
