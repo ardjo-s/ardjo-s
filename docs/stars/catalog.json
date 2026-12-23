@@ -43031,7 +43031,7 @@
       "id": "R_kgDORb7naQ",
       "name": "proxysoul/Empryo",
       "url": "https://github.com/proxysoul/Empryo",
-      "description": "AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com",
+      "description": "AI coding agent for desktop, terminal and phone. Maps your projects, edits code by name and checks its own work. Mito leads many agents for you. Any model, or the plan you already pay for.",
       "category": "category_01",
       "purpose": "AI coding harness for desktop, terminal and CI",
       "keywords": [],
@@ -43044,7 +43044,13 @@
       "evidence_read_at": "2026-12-17",
       "classification_source": "jev:2026-12-17",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com"
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "R_kgDOUVS-yA",

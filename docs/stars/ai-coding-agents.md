@@ -89,7 +89,7 @@
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.
 - [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents): A playful way to manage your AI workforce.
 - [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent): A self-improving RLM agent for coding workflows and long-running autonomous tasks.
-- [proxysoul/Empryo](https://github.com/proxysoul/Empryo): AI coding harness for desktop, terminal and CI.
+- [proxysoul/Empryo](https://github.com/proxysoul/Empryo): AI coding agent for desktop, terminal and phone.
 - [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog): Open-source model-agnostic BYOK GitHub bot that runs in GitHub Actions.
 - [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code): Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK.
 - [react-native-vibe-code/react-native-vibe-code-sdk](https://github.com/react-native-vibe-code/react-native-vibe-code-sdk): The React Native Vibe Code SDK lets you build text to mobile &amp; web apps in seconds.
