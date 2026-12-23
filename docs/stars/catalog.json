@@ -22484,7 +22484,7 @@
       "id": "R_kgDOVa0SuQ",
       "name": "hollisorg/iv-studio",
       "url": "https://github.com/hollisorg/iv-studio",
-      "description": "Free, open-source AI film studio that runs on your own PC. Recurring characters, MiniMax H3 shots, voices, music and a real editor, on your ComfyUI or your own cloud GPU. Windows, Mac and Linux. 247 MCP tools so Claude Code, Codex or Hermes can drive it.",
+      "description": "Free, open-source AI film studio that runs on your own PC. Recurring characters, MiniMax H3 shots, voices, music and a real editor, on your ComfyUI or your own cloud GPU. Windows, Mac and Linux. 254 MCP tools so Claude Code, Codex or Hermes can drive it.",
       "category": "category_10",
       "purpose": "Free, open-source AI film studio that runs on your own PC",
       "keywords": [],
@@ -22497,7 +22497,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Free, open-source AI film studio that runs on your own PC. Recurring characters, MiniMax H3 shots, voices, music and a real editor, on your ComfyUI or your own cloud GPU. Windows, Mac and Linux. 247 MCP tools so Claude Code, Codex or Hermes can drive it."
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxOTU0Mjc2OA==",
