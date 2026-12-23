@@ -33,7 +33,7 @@
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.
-- [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph): Build and query versioned knowledge graphs for AI agents, with any graph database.
+- [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph): Build and query versioned context graphs for AI agents, with any graph database.
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): Starred repository.
 - [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template): Starred repository.

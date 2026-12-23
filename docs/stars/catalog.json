@@ -23051,7 +23051,7 @@
       "id": "R_kgDOViPJjQ",
       "name": "hydra-db/selfgraph",
       "url": "https://github.com/hydra-db/selfgraph",
-      "description": "Build and query versioned knowledge graphs for AI agents, with any graph database.",
+      "description": "Build and query versioned context graphs for AI agents, with any graph database. Fastest way to build ontologies.",
       "category": "category_05",
       "purpose": "Build and query versioned knowledge graphs for AI agents, with any graph database",
       "keywords": [
@@ -23070,7 +23070,13 @@
       "fork": false,
       "evidence_url": "https://github.com/hydra-db/selfgraph/blob/main/README.md",
       "evidence_read_at": "2026-11-15",
-      "classification_source": "jev:2026-11-15"
+      "classification_source": "jev:2026-11-15",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Build and query versioned knowledge graphs for AI agents, with any graph database."
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyMzUwMDg2NQ==",
