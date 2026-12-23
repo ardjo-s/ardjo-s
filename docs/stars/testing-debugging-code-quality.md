@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**47 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**48 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,5 +53,6 @@
 - [tns-research/counterpoint](https://github.com/tns-research/counterpoint): A producer-critic loop inside Claude Code: Claude Opus and OpenAI Codex cross-check each other before a turn ships.
 - [vercel-labs/dev3000](https://github.com/vercel-labs/dev3000): Captures your web app's complete development timeline - server logs, browser events, console messages, network requests, and automatic screenshots - in a unified, timestamped feed for AI debugging.
 - [vercel-labs/emulate](https://github.com/vercel-labs/emulate): API emulators for local dev, CI and sandboxes.
+- [vitest-dev/vitest](https://github.com/vitest-dev/vitest): Next generation testing framework powered by Vite.
 - [whiskerrs/benchmarks](https://github.com/whiskerrs/benchmarks): The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone.
 - [yusuftayman/porism](https://github.com/yusuftayman/porism): Coding agents model your code's rules with TLA+ and Lean, then pin them to your own tests as known violations.

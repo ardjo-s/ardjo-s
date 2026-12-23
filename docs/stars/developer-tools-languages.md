@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -120,6 +120,7 @@
 - [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui): A curated list of TUI apps and libraries built with Ratatui.
 - [ratatui/ratatui-website](https://github.com/ratatui/ratatui-website): Ratatui Website/Documentation.
 - [remorses/holocron](https://github.com/remorses/holocron): Open source drop-in replacement for Mintlify as a Vite plugin.
+- [renovatebot/renovate](https://github.com/renovatebot/renovate): Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io.
 - [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.

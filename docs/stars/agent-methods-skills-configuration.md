@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**164 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**165 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -88,6 +88,7 @@
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): Clone any website with one command using AI coding agents.
 - [jmdarre-v/claude-multiprofile](https://github.com/jmdarre-v/claude-multiprofile): Run multiple Claude Desktop and Claude Code accounts side by side on macOS.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): why use many token when few token do trick.
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): Reverse engineer any website into a typed API client.
 - [kitze/council](https://github.com/kitze/council): 🏛 Agent skill: your coding agent must convene the other agent CLIs on your machine and deliberate for X turns before giving you a plan.
 - [kitze/skillbox](https://github.com/kitze/skillbox): Self-hosted, versioned skills library for AI agents.
 - [ksimback/looper](https://github.com/ksimback/looper): Design visual, review-gated agent loops for Claude Code before you run them.

@@ -26519,6 +26519,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOQtyyfg",
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "category": "category_03",
+      "purpose": "Reverse engineer any website into a typed API client",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "evidence_read_at": "2026-12-23",
+      "classification_source": "jev:2026-12-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQvLmpA",
       "name": "kaltwrk/motion-core",
       "url": "https://github.com/kaltwrk/motion-core",
@@ -44618,6 +44637,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk3NjczNDA2OA==",
+      "name": "renovatebot/renovate",
+      "url": "https://github.com/renovatebot/renovate",
+      "description": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
+      "category": "category_13",
+      "purpose": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/renovatebot/renovate",
+      "evidence_read_at": "2026-12-23",
+      "classification_source": "jev:2026-12-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVz3BDQ",
       "name": "replit/amuse",
       "url": "https://github.com/replit/amuse",
@@ -56117,6 +56155,25 @@
       "evidence_url": "https://github.com/vitejs/awesome-vite",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
+    },
+    {
+      "id": "R_kgDOGekgxw",
+      "name": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "description": "Next generation testing framework powered by Vite.",
+      "category": "category_14",
+      "purpose": "Next generation testing framework powered by Vite",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Next generation testing framework powered by Vite.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/vitest-dev/vitest",
+      "evidence_read_at": "2026-12-23",
+      "classification_source": "jev:2026-12-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOV1LJHw",
