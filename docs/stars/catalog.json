@@ -3564,7 +3564,7 @@
       "id": "R_kgDOJg7yeg",
       "name": "Anil-matcha/Open-Generative-AI",
       "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "category": "category_10",
       "purpose": "Générer images et vidéos dans un studio ouvert donnant accès à de nombreux modèles.",
       "keywords": [
@@ -3589,7 +3589,7 @@
         "previous": {
           "description": "Unrestricted Open-source alternative to AI video platforms — Free AI image & video generation studio with 600+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-23"
       }
     },
     {
