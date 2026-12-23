@@ -52235,6 +52235,25 @@
       }
     },
     {
+      "id": "R_kgDOTtXMIQ",
+      "name": "tellus-rs/tellus",
+      "url": "https://github.com/tellus-rs/tellus",
+      "description": "An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering.",
+      "category": "category_13",
+      "purpose": "An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/tellus-rs/tellus",
+      "evidence_read_at": "2026-12-23",
+      "classification_source": "jev:2026-12-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyMTU2NTQwNjQ=",
       "name": "temporalio/temporal",
       "url": "https://github.com/temporalio/temporal",
