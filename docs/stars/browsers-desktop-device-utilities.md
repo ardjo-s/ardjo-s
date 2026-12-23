@@ -64,7 +64,7 @@
 - [progrium/keepsync](https://github.com/progrium/keepsync): syncthing and perkeep had a baby.
 - [ram-company/pool-cli](https://github.com/ram-company/pool-cli): Search your Mac's photos from the terminal, for you and your agents.
 - [RenanGreca/Switch-Screenshots](https://github.com/RenanGreca/Switch-Screenshots): Script to organize Nintendo Switch screenshots by game title instead of date.
-- [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): A native Mac app for making space and earning your tea.
+- [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): Small, open source AI models that punch well above their weight.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk): An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
 - [sandbox-technologies/radius](https://github.com/sandbox-technologies/radius): The super-app for work.

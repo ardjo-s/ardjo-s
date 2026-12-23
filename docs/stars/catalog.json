@@ -44844,7 +44844,7 @@
       "id": "R_kgDOUJqtIA",
       "name": "richiemcilroy/chippytea",
       "url": "https://github.com/richiemcilroy/chippytea",
-      "description": "A native Mac app for making space and earning your tea. SwiftUI + Rust.",
+      "description": "Small, open source AI models that punch well above their weight. Made in Liverpool.",
       "category": "category_25",
       "purpose": "Identifier caches, anciens builds et téléchargements pour libérer l’espace disque macOS.",
       "keywords": [
@@ -44859,7 +44859,13 @@
       "evidence_quote": "chippytea is an ultra-performant, native macOS app that clears space on your Mac.\n  Built with SwiftUI and Rust, it helps you find app caches, developer tools, old build folders\n  and downloads you ma",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "A native Mac app for making space and earning your tea. SwiftUI + Rust."
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "R_kgDOVKqSvA",
