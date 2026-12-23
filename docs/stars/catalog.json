@@ -54171,7 +54171,7 @@
       "id": "R_kgDOR2fj6A",
       "name": "Twigpine/openclaude",
       "url": "https://github.com/Twigpine/openclaude",
-      "description": "runs anywhere. uses anything",
+      "description": "Open terminal for any LLM",
       "category": "category_01",
       "purpose": "Exécuter un agent de codage CLI avec fournisseurs locaux ou cloud.",
       "keywords": [
@@ -54188,7 +54188,13 @@
       "evidence_quote": "OpenClaude is an open-source coding-agent CLI for cloud and local model providers.",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "runs anywhere. uses anything"
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "R_kgDORfd2LQ",
