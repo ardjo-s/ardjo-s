@@ -24675,6 +24675,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOUdebdQ",
+      "name": "Jakeschincariol/youtube-agent-skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+      "category": "category_03",
+      "purpose": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually le",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "evidence_read_at": "2026-12-23",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51304329811",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSAvt2w",
       "name": "Jakubantalik/Libraries.dev",
       "url": "https://github.com/Jakubantalik/Libraries.dev",
