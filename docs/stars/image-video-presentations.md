@@ -230,7 +230,7 @@
 - [yossdotpro/removerized](https://github.com/yossdotpro/removerized): AI Image Toolkit that runs fully in your browser — free, private, and offline-first.
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts): 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages.
 - [zai-org/CogVideo](https://github.com/zai-org/CogVideo): text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023).
-- [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演.
+- [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演.
 - [zhoy0409-debug/polish-sci-figures](https://github.com/zhoy0409-debug/polish-sci-figures): Scientific figure toolkit and Figure Studio: editable templates, local statistics, multi-panel editing and SVG/PNG/TIFF export, with skills for Codex and Claude.
 - [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) · review needed · low confidence: Starred repository.
 - [Zulko/moviepy](https://github.com/Zulko/moviepy): Video editing with Python.
