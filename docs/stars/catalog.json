@@ -23800,7 +23800,7 @@
       "id": "R_kgDOVQNsMQ",
       "name": "indexable-inc/blaze",
       "url": "https://github.com/indexable-inc/blaze",
-      "description": "Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).",
+      "description": "A Rust-compatible programming system for machines that write code. Backed by Y Combinator (F26).",
       "category": "category_13",
       "purpose": "Outil de compilation Rust incrémentale conservant le projet pour accélérer les reconstructions.",
       "keywords": [
@@ -23824,7 +23824,7 @@
         "previous": {
           "description": "Incremental rust builds up to 92x faster than cargo/rustc"
         },
-        "date": "2026-12-04"
+        "date": "2026-12-23"
       }
     },
     {
@@ -30734,7 +30734,7 @@
       "id": "R_kgDOWEBwdw",
       "name": "Makisuo/bark",
       "url": "https://github.com/Makisuo/bark",
-      "description": "An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI",
+      "description": "Bark Browser: an Arc-style browser for Mac with built-in ad blocking and agent control. Chromium pages, native UI.",
       "category": "category_25",
       "purpose": "An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI",
       "keywords": [],
@@ -30747,7 +30747,13 @@
       "evidence_read_at": "2026-12-15",
       "classification_source": "jev:2026-12-15",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI"
+        },
+        "date": "2026-12-23"
+      }
     },
     {
       "id": "R_kgDORDHQWA",

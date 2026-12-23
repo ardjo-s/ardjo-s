@@ -52,7 +52,7 @@
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): The fastest remote desktop.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
-- [Makisuo/bark](https://github.com/Makisuo/bark): An Arc-style Chromium browser, but designed to support other browser engines in the future, with its UI in Effect UI.
+- [Makisuo/bark](https://github.com/Makisuo/bark): Bark Browser: an Arc-style browser for Mac with built-in ad blocking and agent control.
 - [mikevillarroel/tunnelbox](https://github.com/mikevillarroel/tunnelbox): TunnelBox — your own loopback tunnel on your iPhone.
 - [neethanwu/onit](https://github.com/neethanwu/onit): keep an eye on everything your mac does on a schedule, from the notch or the menu bar.
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace): AeroSpace is an i3-like tiling window manager for macOS.
