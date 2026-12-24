@@ -42592,7 +42592,7 @@
       "id": "R_kgDOWHCKVg",
       "name": "posts-design/skills",
       "url": "https://github.com/posts-design/skills",
-      "description": "Free skills for making launch content, for Claude Code, Codex and other agents. No account needed.",
+      "description": "Claude skills for social media design: make posts, link previews, mockups and videos, built to avoid AI slop. Give your agent a real post you like and it builds yours in that style. Free, no account. Works in Claude Code, Codex and other agents.",
       "category": "category_03",
       "purpose": "Free skills for making launch content, for Claude Code, Codex and other agents",
       "keywords": [],
@@ -42605,7 +42605,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Free skills for making launch content, for Claude Code, Codex and other agents. No account needed."
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDORV0Jog",

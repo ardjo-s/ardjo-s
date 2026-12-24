@@ -125,7 +125,7 @@
 - [openclaw/clawhub](https://github.com/openclaw/clawhub): Skill + Plugin Registry for OpenClaw.
 - [oso95/scroll-world](https://github.com/oso95/scroll-world): A skill that turn any brand into a scrollable 3D world landing page.
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors.
-- [posts-design/skills](https://github.com/posts-design/skills): Free skills for making launch content, for Claude Code, Codex and other agents.
+- [posts-design/skills](https://github.com/posts-design/skills): Claude skills for social media design: make posts, link previews, mockups and videos, built to avoid AI slop.
 - [r0b0tlab/hermes-buzz-shared-profile](https://github.com/r0b0tlab/hermes-buzz-shared-profile): macOS Hermes skill for sharing one canonical writable profile across Buzz and ACP surfaces.
 - [Railly/agentfiles](https://github.com/Railly/agentfiles): Browse, create, and edit AI agent files across Claude Code, Cursor, Codex, and 12 coding tools — from Obsidian.
 - [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills): A collection of agent skills for building interfaces with coding agents.
