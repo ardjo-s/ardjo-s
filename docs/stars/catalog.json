@@ -11587,6 +11587,39 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk4MTg5NTE2Nw==",
+      "name": "css-doodle/css-doodle",
+      "url": "https://github.com/css-doodle/css-doodle",
+      "description": "A web component for visual art and creative coding",
+      "category": "category_10",
+      "purpose": "A web component for visual art and creative coding",
+      "keywords": [
+        "creative-coding",
+        "css",
+        "css-doodle",
+        "generative",
+        "generative-art",
+        "patterns",
+        "visual-art",
+        "web-component",
+        "JavaScript"
+      ],
+      "review_required": true,
+      "evidence_quote": "css-doodle A web component for visual art and creative coding with CSS.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/css-doodle/css-doodle/blob/main/README.md",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51478468191",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_10",
+        "category_11"
+      ]
+    },
+    {
       "id": "R_kgDOUfKcoA",
       "name": "ctrl-cheeb-del/pokeheartgold",
       "url": "https://github.com/ctrl-cheeb-del/pokeheartgold",
@@ -21254,6 +21287,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOTp_r_A",
+      "name": "guillermolg00/morphicons",
+      "url": "https://github.com/guillermolg00/morphicons",
+      "description": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 KB gzip.",
+      "category": "category_11",
+      "purpose": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 KB gzip.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/guillermolg00/morphicons",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOJwlzXg",
@@ -32654,6 +32706,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkzOTA4OTY0MjY=",
+      "name": "microsoft/fluentui-emoji",
+      "url": "https://github.com/microsoft/fluentui-emoji",
+      "description": "A collection of familiar, friendly, and modern emoji from Microsoft",
+      "category": "category_11",
+      "purpose": "A collection of familiar, friendly, and modern emoji from Microsoft",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A collection of familiar, friendly, and modern emoji from Microsoft",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/microsoft/fluentui-emoji",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVxeWWg",
       "name": "microsoft/FreeHand",
       "url": "https://github.com/microsoft/FreeHand",
@@ -35885,6 +35956,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOTPWAJw",
+      "name": "nexu-io/motion-anything",
+      "url": "https://github.com/nexu-io/motion-anything",
+      "description": "✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation.",
+      "category": "category_10",
+      "purpose": "✨ The agentic motion layer — an open-source, chat-native motion engine",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "✨ The agentic motion layer — an open-source, chat-native motion engine. Describe the feeling; your AI ships the animation.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nexu-io/motion-anything",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSOgY8g",
@@ -42634,6 +42724,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDONIvyBg",
+      "name": "pqoqubbw/icons",
+      "url": "https://github.com/pqoqubbw/icons",
+      "description": "beautifully crafted animated icons",
+      "category": "category_11",
+      "purpose": "beautifully crafted animated icons",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "beautifully crafted animated icons",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/pqoqubbw/icons",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk4ODAxMTkwOA==",
@@ -55932,6 +56041,25 @@
       "evidence_url": "https://github.com/vincentsch/explainroo",
       "evidence_read_at": "2026-12-19",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50511465010",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOU4ibMw",
+      "name": "Vincentwei1021/mg-styles-15",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "description": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
+      "category": "category_10",
+      "purpose": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
