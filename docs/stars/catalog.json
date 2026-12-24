@@ -59361,7 +59361,7 @@
       "id": "R_kgDOTKovVw",
       "name": "zealsprince/rox",
       "url": "https://github.com/zealsprince/rox",
-      "description": "If Foobar2000 was made in the current year",
+      "description": "If Foobar2000 was made in the current year.",
       "category": "category_09",
       "purpose": "If Foobar2000 was made in the current year",
       "keywords": [],
@@ -59374,7 +59374,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "If Foobar2000 was made in the current year"
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOHiJ8Yg",
