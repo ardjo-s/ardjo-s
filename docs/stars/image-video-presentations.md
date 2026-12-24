@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**226 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**229 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@
 - [co-r-e/rollberry](https://github.com/co-r-e/rollberry): Starred repository.
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
 - [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content): Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook &amp; Instagram on autopilot — from idea → script → video → scheduled posts.
+- [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) · review needed · low confidence: A web component for visual art and creative coding.
 - [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW): A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
 - [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp): MCP Server for Adobe After Effects.
 - [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) · fork: A fast AI Video Generator for the GPU Poor.
@@ -139,6 +140,7 @@
 - [Netflix/void-model](https://github.com/Netflix/void-model): Starred repository.
 - [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources): :city_sunrise: A collection of links for free stock photography, video and Illustration websites.
 - [nexu-io/html-video](https://github.com/nexu-io/html-video): Programmatic video for coding agents — HTML to video on your laptop.
+- [nexu-io/motion-anything](https://github.com/nexu-io/motion-anything): ✨ The agentic motion layer — an open-source, chat-native motion engine.
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion): The open-source Claude Motion &amp; CapCut alternative.
 - [nexu-io/opentv](https://github.com/nexu-io/opentv): 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows.
 - [nickvasilescu/parallax](https://github.com/nickvasilescu/parallax): Open-source AI image, video and audio studio, with an agent chat you can run on your own Hermes agent on Orgo.
@@ -213,6 +215,7 @@
 - [vercel/satori](https://github.com/vercel/satori): Enlightened library to convert HTML and CSS to SVG.
 - [vibegameengine/video-motion-craft](https://github.com/vibegameengine/video-motion-craft): Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg.
 - [vincentsch/explainroo](https://github.com/vincentsch/explainroo): Explainer videos and product demos made by your AI agent.
+- [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15): 15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft): AI video skill for Claude Code &amp; Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench &amp; JianYing (CapCut CN) export.
 - [Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1): Wan: Open and Advanced Large-Scale Video Generative Models.
 - [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2): Wan: Open and Advanced Large-Scale Video Generative Models.

@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**216 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**219 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -86,6 +86,7 @@
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills): A library of Agent Skills designed to work with the Stitch MCP server.
 - [GOURAVSINGH19/kinetik-free](https://github.com/GOURAVSINGH19/kinetik-free): Free, open source React components with smooth micro-interactions, built with Tailwind CSS and Motion.
 - [greensock/GSAP](https://github.com/greensock/GSAP): GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.
+- [guillermolg00/morphicons](https://github.com/guillermolg00/morphicons): Any icon morphs into any other — universal morphing for stroke-based icons with spring physics.
 - [harshjdhv/componentry](https://github.com/harshjdhv/componentry): Animated, production-ready UI components.
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui): 🚀 Beautiful, fast and modern React UI library.
 - [heyadam/tango](https://github.com/heyadam/tango): A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer.
@@ -134,6 +135,7 @@
 - [meta/stylex](https://github.com/meta/stylex): StyleX is the styling system for ambitious user interfaces.
 - [michaelshimeles/sketch](https://github.com/michaelshimeles/sketch): Native Rust (egui/wgpu) infinite canvas design app, a clean-room reimplementation reverse engineered from Paper.
 - [mickadesign/fluid-functionalism](https://github.com/mickadesign/fluid-functionalism): Starred repository.
+- [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji): A collection of familiar, friendly, and modern emoji from Microsoft.
 - [mikelikesdesign/dialkit-ios](https://github.com/mikelikesdesign/dialkit-ios): DialKit is a SwiftUI package for editing and previewing interface updates live.
 - [moguzbulbul/blueprint-animation](https://github.com/moguzbulbul/blueprint-animation): Claude Design skill: animated before → after UX redesign, explained step by step through a blueprint drawing.
 - [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit): A Cursor plugin for Motion.
@@ -165,6 +167,7 @@
 - [plannotator/effective-html](https://github.com/plannotator/effective-html): Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
+- [pqoqubbw/icons](https://github.com/pqoqubbw/icons): beautifully crafted animated icons.
 - [productdevbook/hamur](https://github.com/productdevbook/hamur): Headless UI components and a full-stack web framework for Bun.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
 - [raphaelsalaja/userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki): A Living Manual for Better Interfaces.
