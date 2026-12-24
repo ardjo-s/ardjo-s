@@ -11327,7 +11327,7 @@
       "id": "R_kgDOUtUtlA",
       "name": "cradiy/rovar",
       "url": "https://github.com/cradiy/rovar",
-      "description": "A Figma-like desktop design editor built with Rust and GPUI. ",
+      "description": "A desktop design editor built with Rust and GPUI. ",
       "category": "category_11",
       "purpose": "A Figma-like desktop design editor built with Rust and GPUI",
       "keywords": [],
@@ -11340,7 +11340,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49052652491",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A Figma-like desktop design editor built with Rust and GPUI. "
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDONe9o9g",
