@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**65 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -68,6 +68,7 @@
 - [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac): Local speech-to-text for macOS  on-device AI, fully private, optional cloud.
 - [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): Starred repository.
 - [vleerapp/vleer](https://github.com/vleerapp/vleer): Music, but without the subscription.
+- [webville-dev/timbre-blood](https://github.com/webville-dev/timbre-blood): A native Spotify player for Linux, written in Blood.
 - [wrong-nebula/glide](https://github.com/wrong-nebula/glide): Fast, local-first native Swift 6 macOS voice &amp; desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror.
 - [xikhar/persona](https://github.com/xikhar/persona): Bringing real-time voice to life.
 - [ygivenx/freeWispr](https://github.com/ygivenx/freeWispr): Free, local, privacy-first dictation for macOS — like Wispr but open source.

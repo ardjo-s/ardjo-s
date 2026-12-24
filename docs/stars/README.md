@@ -2,17 +2,17 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,528 public repositories across 26 categories plus 3 unsorted.**
+**2,528 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
 ## AI & Agents
 
 - [🤖 AI Coding Agents](ai-coding-agents.md) · 113 · AI agents whose primary job is building and maintaining software.
-- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 133 · General-purpose AI assistants, agent frameworks and orchestration platforms.
+- [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 134 · General-purpose AI assistants, agent frameworks and orchestration platforms.
 - [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 168 · Reusable agent methods, instructions, skills, prompts and configuration.
 - [🔌 Agent Tools & Environments](agent-tools-environments.md) · 111 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
-- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 63 · Memory, context management, semantic retrieval and RAG for AI systems.
+- [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 64 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 61 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 70 · Inference runtimes, model servers, API gateways and request routing.
 - [📏 AI Evaluation & Observability](ai-evaluation-observability.md) · 58 · AI evaluations, traces, diagnostics, token usage, costs and quotas.
@@ -20,7 +20,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 65 · Speech, dictation, transcription, audio processing and music.
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 66 · Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 234 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 221 · UI components, design systems, typography, prototyping and product design.
 - [🎮 Games & 3D](games-3d.md) · 239 · Games, rendering, geometry, avatars and interactive 3D worlds.
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 35 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 76 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 3 · Public stars not yet classified in catalog.json.

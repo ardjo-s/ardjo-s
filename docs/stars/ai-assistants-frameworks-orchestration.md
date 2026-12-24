@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**133 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control): Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow): An open-source long-horizon SuperAgent harness that researches, codes, and creates.
 - [cloudflare/agents](https://github.com/cloudflare/agents): Build and deploy AI Agents on Cloudflare.
+- [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack): Deploy your own always-on AI bots to Vercel with one command.
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit): The Frontend Stack for Agents &amp; Generative UI.
 - [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot): The open, self-hostable alternative to closed AI bots.
 - [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots): Your always-on AI coworkers that move between text, calls, and Slack.
