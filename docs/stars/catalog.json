@@ -9113,7 +9113,7 @@
       "id": "R_kgDOSGUYOg",
       "name": "Cawlumm/lyftr",
       "url": "https://github.com/Cawlumm/lyftr",
-      "description": "Self-hosted fitness tracker. Log workouts, track nutrition, and monitor progress. Docker deployment, mobile-friendly.",
+      "description": "Self-hosted workout tracker that's fun to come back to. Log lifting, food and body weight. Docker, web and Android.",
       "category": "category_22",
       "purpose": "Suivre séances sportives, programmes, nutrition et poids en auto-hébergement.",
       "keywords": [
@@ -9134,7 +9134,13 @@
       "evidence_quote": "A workout tracker you fully own. Log workouts, build reusable programs, run a guided gym session with\na rest timer, and track nutrition and bodyweight, all self-hosted and lightweight, with your data ",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Self-hosted fitness tracker. Log workouts, track nutrition, and monitor progress. Docker deployment, mobile-friendly."
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOWRV4YQ",

@@ -13,7 +13,7 @@
 - [adidshaft/atria](https://github.com/adidshaft/atria): Open-source, local-first iOS companion for compatible WHOOP straps.
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Fully autonomous &amp; self-evolving research from idea to paper.
 - [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity): Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization.
-- [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr): Self-hosted fitness tracker.
+- [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr): Self-hosted workout tracker that's fun to come back to.
 - [celltype/celltype-agent](https://github.com/celltype/celltype-agent): Starred repository.
 - [charles-postiaux/caffeine-day](https://github.com/charles-postiaux/caffeine-day): How much caffeine is still in you at bedtime.
 - [Companion-Inc/feynman](https://github.com/Companion-Inc/feynman): The open source AI research agent.
