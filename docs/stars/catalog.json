@@ -13457,7 +13457,7 @@
       "id": "R_kgDOWY56EA",
       "name": "devteamdrew/gym3d",
       "url": "https://github.com/devteamdrew/gym3d",
-      "description": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours",
+      "description": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 68 pieces so far: real-world sizes, moving parts, live colours",
       "category": "category_23",
       "purpose": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours",
       "keywords": [],
@@ -13470,7 +13470,13 @@
       "evidence_read_at": "2026-12-21",
       "classification_source": "jev:2026-12-21",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A growing catalogue of gym equipment modelled in code with three.js and GLSL, 66 pieces so far: real-world sizes, moving parts, live colours"
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOS4HNrw",
@@ -43312,7 +43318,7 @@
       "id": "R_kgDOWHCKVg",
       "name": "posts-design/skills",
       "url": "https://github.com/posts-design/skills",
-      "description": "Claude skills for social media design: make posts, link previews, mockups and videos, built to avoid AI slop. Give your agent a real post you like and it builds yours in that style. Free, no account. Works in Claude Code, Codex and other agents.",
+      "description": "Claude skills for social media post design and product launch videos: make posts, link previews and mockups, film your website on a laptop, or turn your own video into editable code. Built to avoid AI slop. Free, no account. Works in Claude Code, Codex and other agents.",
       "category": "category_03",
       "purpose": "Free skills for making launch content, for Claude Code, Codex and other agents",
       "keywords": [],
