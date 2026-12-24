@@ -54492,7 +54492,7 @@
       "id": "R_kgDOKH31kA",
       "name": "topoteretes/cognee",
       "url": "https://github.com/topoteretes/cognee",
-      "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
+      "description": "Cognee: AI Memory for Agents",
       "category": "category_05",
       "purpose": "Plateforme de mémoire persistante transformant documents et conversations en graphe de connaissances.",
       "keywords": [
@@ -54520,7 +54520,7 @@
         "previous": {
           "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free"
         },
-        "date": "2026-12-10"
+        "date": "2026-12-24"
       }
     },
     {
