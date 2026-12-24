@@ -25,7 +25,7 @@
 - [BasedHardware/omi](https://github.com/BasedHardware/omi): AI that sees your screen, listens to your conversations and tells you what to do.
 - [botseverywhere-ai/BotsEverywhere](https://github.com/botseverywhere-ai/BotsEverywhere): The open source team management tool for bots.
 - [browserbase/bell-stack](https://github.com/browserbase/bell-stack): BELL: the open source personal assistant powered by Browserbase, Stripe, Vercel, and Linq.
-- [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native): A framework for building agentic apps.
+- [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native): Apps that adapt to every person.
 - [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control): Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow): An open-source long-horizon SuperAgent harness that researches, codes, and creates.
 - [cloudflare/agents](https://github.com/cloudflare/agents): Build and deploy AI Agents on Cloudflare.

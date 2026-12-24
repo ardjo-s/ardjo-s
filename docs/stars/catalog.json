@@ -8418,7 +8418,7 @@
       "id": "R_kgDORlS_jw",
       "name": "BuilderIO/agent-native",
       "url": "https://github.com/BuilderIO/agent-native",
-      "description": "A framework for building agentic apps",
+      "description": "Apps that adapt to every person",
       "category": "category_02",
       "purpose": "Construire des agents autonomes associés à une interface produit dédiée.",
       "keywords": [
@@ -8433,7 +8433,13 @@
       "evidence_quote": "Agent-Native is an open-source TypeScript framework for building agents that pair autonomous work with a purpose-built UI. Define each capability once as an [action](https://agent-native.com/docs/acti",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "A framework for building agentic apps"
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOS2pp1w",
