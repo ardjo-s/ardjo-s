@@ -11007,6 +11007,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWcwgVw",
+      "name": "ComposioHQ/botstack",
+      "url": "https://github.com/ComposioHQ/botstack",
+      "description": "Deploy your own always-on AI bots to Vercel with one command.",
+      "category": "category_02",
+      "purpose": "Deploy your own always-on AI bots to Vercel with one command",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Deploy your own always-on AI bots to Vercel with one command.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ComposioHQ/botstack",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLW_YDA",
       "name": "ComposioHQ/composio",
       "url": "https://github.com/ComposioHQ/composio",
@@ -40347,6 +40366,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOSVQ-AA",
+      "name": "oplane/lean-ctx",
+      "url": "https://github.com/oplane/lean-ctx",
+      "description": "The Context OS for AI Development. Reduce token waste in Cursor, Claude Code, Copilot, Windsurf, Codex, Gemini & more by 60–95% (up to 99% on cached reads) Shell Hook + MCP Server · 49 tools · 10 read modes · 90+ patterns · Single Rust binary ",
+      "category": "category_05",
+      "purpose": "The Context OS for AI Development",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The Context OS for AI Development. Reduce token waste in Cursor, Claude Code, Copilot, Windsurf, Codex, Gemini & more by 60–95% (up to 99% on cached reads) Shell Hook + MCP Server · 49 tools · 10 read modes · 90+ patterns · Single Rust binary",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": true,
+      "evidence_url": "https://github.com/oplane/lean-ctx",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORPZUAQ",
       "name": "OrchestratorInc/agent-orchestrator",
       "url": "https://github.com/OrchestratorInc/agent-orchestrator",
@@ -57830,6 +57868,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWfBe6A",
+      "name": "webville-dev/timbre-blood",
+      "url": "https://github.com/webville-dev/timbre-blood",
+      "description": "A native Spotify player for Linux, written in Blood",
+      "category": "category_09",
+      "purpose": "A native Spotify player for Linux, written in Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A native Spotify player for Linux, written in Blood",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/webville-dev/timbre-blood",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "jev:2026-12-24",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQk0d1Q",
