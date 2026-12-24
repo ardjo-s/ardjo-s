@@ -886,7 +886,7 @@
       "id": "R_kgDOPGrN8A",
       "name": "847850277/postman-gpui",
       "url": "https://github.com/847850277/postman-gpui",
-      "description": "postman-gpui",
+      "description": "A native cross-platform HTTP client built with Rust and GPUI, plus postman-g, a Git-native CLI and MCP server for HTTP and SQL end-to-end testing.",
       "category": "category_25",
       "purpose": "postman-gpui",
       "keywords": [
@@ -901,7 +901,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "postman-gpui"
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOS5FJVQ",

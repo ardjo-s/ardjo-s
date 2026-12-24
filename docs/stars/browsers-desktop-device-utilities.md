@@ -8,7 +8,7 @@
 
 ## Stars
 
-- [847850277/postman-gpui](https://github.com/847850277/postman-gpui): postman-gpui.
+- [847850277/postman-gpui](https://github.com/847850277/postman-gpui): A native cross-platform HTTP client built with Rust and GPUI, plus postman-g, a Git-native CLI and MCP server for HTTP and SQL end-to-end testing.
 - [9ced176/ceramic-releases](https://github.com/9ced176/ceramic-releases): Ceramic for macOS · downloads and software updates.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
