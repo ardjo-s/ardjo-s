@@ -24475,7 +24475,7 @@
       "id": "R_kgDOR7aRYA",
       "name": "instrument-org/instrument",
       "url": "https://github.com/instrument-org/instrument",
-      "description": "The best AI workspace for everyday work.",
+      "description": "The best AI workspace for everyday work. Puts your ChatGPT, Claude or Grok subscription to use in hundreds of apps, on Mac, Windows and Linux.",
       "category": "category_02",
       "purpose": "The best AI workspace for everyday work",
       "keywords": [
@@ -24490,7 +24490,13 @@
       "evidence_read_at": "2026-12-15",
       "classification_source": "jev:2026-12-15",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "The best AI workspace for everyday work."
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk3NDA1ODk5NQ==",
