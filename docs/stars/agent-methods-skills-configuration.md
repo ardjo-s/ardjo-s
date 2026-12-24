@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**167 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**168 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -109,6 +109,7 @@
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand): The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer): Experience-Driven Black-Box Cost Control for Coding Agents.
 - [mihail911/modern-software-dev-assignments](https://github.com/mihail911/modern-software-dev-assignments): Assignments for CS146S: The Modern Software Dev (Stanford University Fall 2026/2025).
+- [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill): Agent skill for narrated cinematic films built entirely from code.
 - [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills): All powerful skills of ClaudeKit.cc!.
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents): A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers.
 - [msitarzewski/AGENT-ZERO](https://github.com/msitarzewski/AGENT-ZERO): Operational framework and patterns for high-quality, AI-assisted software development.
