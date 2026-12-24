@@ -126,7 +126,7 @@
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
-- [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before.
+- [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
 - [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs): Turn code into clarity.
 - [steipete/ReleaseBar](https://github.com/steipete/ReleaseBar): Release freshness dashboard for open source maintainers.

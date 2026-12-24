@@ -48733,7 +48733,7 @@
       "id": "R_kgDOV_cv6g",
       "name": "servil-software-factory/git-bolt",
       "url": "https://github.com/servil-software-factory/git-bolt",
-      "description": "Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before.",
+      "description": "A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.",
       "category": "category_13",
       "purpose": "Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before",
       "keywords": [],
@@ -48746,7 +48746,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Transparent overlay that stamps every Git commit with a 256-bit BLAKE3 hash of its full tree and prior history via native hooks, plus digest-bound tags — stock Git and collaborators work as before."
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOLCAjRg",
