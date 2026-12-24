@@ -12712,7 +12712,7 @@
       "id": "R_kgDOWaAfsw",
       "name": "DecapodLabs/memoria",
       "url": "https://github.com/DecapodLabs/memoria",
-      "description": "memoria... memoria... memoria... (come as you are)",
+      "description": "Git-native, agent-operated personal knowledge graph built in Rust. You own the library; agents are the librarians.",
       "category": "category_05",
       "purpose": "memoria",
       "keywords": [
@@ -12727,7 +12727,13 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "memoria... memoria... memoria... (come as you are)"
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOQzxPKw",
