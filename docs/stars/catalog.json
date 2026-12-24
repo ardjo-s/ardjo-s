@@ -24832,7 +24832,7 @@
       "id": "R_kgDOSI_-2g",
       "name": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "category": "category_11",
       "purpose": "Réutiliser des transitions CSS interactives avec snippets copiables.",
       "keywords": [
@@ -24852,7 +24852,13 @@
       "evidence_quote": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow."
+        },
+        "date": "2026-12-24"
+      }
     },
     {
       "id": "R_kgDOUbCPmA",

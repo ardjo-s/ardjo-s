@@ -102,7 +102,7 @@
 - [Jakubantalik/Libraries.dev](https://github.com/Jakubantalik/Libraries.dev): Libraries and models for next-gen UI.
 - [Jakubantalik/metal-fx](https://github.com/Jakubantalik/metal-fx): Animated WebGL liquid-metal effect for React buttons and UI components.
 - [Jakubantalik/thinking-orbs](https://github.com/Jakubantalik/thinking-orbs): Dotted thought-orb loading indicators for AI &amp; agent UIs, 9 tuned types, two sizes, auto dark/light.
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev): UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev): UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
 - [jakubkrehel/loading](https://github.com/jakubkrehel/loading): A lightweight library full of beautiful loading indicators for React.
 - [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better): An agent skill that helps make your interfaces feel better.
 - [jamesrochabrun/Easel](https://github.com/jamesrochabrun/Easel): Easel is a Codex and Claude macOS workspace for AI-assisted product design and frontend iteration.
