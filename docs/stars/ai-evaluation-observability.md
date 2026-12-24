@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -41,6 +41,7 @@
 - [NVIDIA-NeMo/nemo-helix](https://github.com/NVIDIA-NeMo/nemo-helix): NeMo Helix: Make the agents you ship faster, more accurate, and safer.
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.
 - [open-telemetry/semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai): Starred repository.
+- [phuryn/claude-usage](https://github.com/phuryn/claude-usage): A local dashboard for tracking your Claude Code token usage, costs, and session history.
 - [probabl-ai/skore](https://github.com/probabl-ai/skore): Track your Data Science.
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo): Test your prompts, agents, and RAGs.
 - [raindrop-ai/workshop](https://github.com/raindrop-ai/workshop): Give your coding agent the power to write and run agent evals.

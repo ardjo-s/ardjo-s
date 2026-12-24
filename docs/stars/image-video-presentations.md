@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**229 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**231 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -104,6 +104,7 @@
 - [JuneYaooo/rea-toon](https://github.com/JuneYaooo/rea-toon): AI 拆解学习短剧：为什么火、剧本怎么写、每一镜怎么拍 | Break down any short drama with AI: why it works, the script, every shot.
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it.
 - [k4yt3x/video2x](https://github.com/k4yt3x/video2x): A machine learning-based video super resolution and frame interpolation framework.
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill): Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex.
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
 - [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper): Starred repository.
 - [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code): Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame.
@@ -128,6 +129,7 @@
 - [michaelshimeles/rec-rs](https://github.com/michaelshimeles/rec-rs): Fast macOS screen and camera recorder in Rust, an OBS alternative reverse engineered (clean-room) from OBS Studio.
 - [mickadesign/metadata-gen](https://github.com/mickadesign/metadata-gen): Zero-install CLI to generate OG metadata images and favicon sets from your project's existing assets and config.
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut): The swiss army knife of lossless video/audio editing.
+- [mizunoreisuke/AI-Video-Workflow](https://github.com/mizunoreisuke/AI-Video-Workflow): A portable prompt-driven video production workflow that generates personalized project packages for AI assistants like ChatGPT and Claude.
 - [mltframework/shotcut](https://github.com/mltframework/shotcut): cross-platform (Qt), open-source (GPLv3) video editor.
 - [monocurl/monocurl](https://github.com/monocurl/monocurl): A programming language used to make math-based videos and slideshows.
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas): Visualize Your Ideas With Code.

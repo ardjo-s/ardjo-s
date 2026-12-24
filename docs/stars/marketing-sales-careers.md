@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [AienTech/dossier](https://github.com/AienTech/dossier): A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
 - [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide): Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026.
 - [appeeky/ua-skills](https://github.com/appeeky/ua-skills): Agent skills for mobile app paid growth powered by real-time data with APPEEKY MCP.
+- [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills): 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack.
 - [brainstormity/LightPost](https://github.com/brainstormity/LightPost): A lightweight system to automate posting to all of your socials from one dashboard.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops): Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies.
 - [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills): Starred repository.
@@ -31,6 +32,7 @@
 - [frappe/crm](https://github.com/frappe/crm): Fully featured, open source CRM.
 - [frappe/helpdesk](https://github.com/frappe/helpdesk): Modern, Streamlined, Free and Open Source Customer Service Software.
 - [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2): Automate the process of making money online.
+- [getanyapi-com/lurk](https://github.com/getanyapi-com/lurk): lurk finds the people on Reddit asking for what you sell.
 - [getcargohq/lurka](https://github.com/getcargohq/lurka): Find buyers engaged with your posts.
 - [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app): 📨 The ultimate agentic social media scheduling tool 🤖.
 - [Illyism/seo-skills](https://github.com/Illyism/seo-skills): 32 free AI SEO skills for Claude Code, Cursor, Codex &amp; Antigravity: technical &amp; on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO &amp; backlinks.
@@ -66,3 +68,4 @@
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.
 - [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo): Starred repository.
 - [whoisyurii/checkmygit](https://github.com/whoisyurii/checkmygit): Visualize and share your Github profile in seconds!.
+- [zernio-dev/madison](https://github.com/zernio-dev/madison): Madison is an open source AI agent for your Google and Meta ads.

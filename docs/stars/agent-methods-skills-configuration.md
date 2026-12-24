@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**165 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**167 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -58,6 +58,7 @@
 - [educlopez/ui-craft](https://github.com/educlopez/ui-craft): Design engineering system for AI coding agents — ship UI with craft-level quality.
 - [Enso-Team/enso-cli](https://github.com/Enso-Team/enso-cli) · review needed · low confidence: Starred repository.
 - [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack): pstack for Claude Code and Codex, tracking Cursor pstack upstream.
+- [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste): Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin): Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more.
 - [everyinfra/jev-radar](https://github.com/everyinfra/jev-radar) · review needed · low confidence: 📡 The most rigorously verified tracker of the Jev (TypeSafe AI System One) ecosystem — 4535 confidence-graded entries (A3611·B924) · last scan 2026-12-14 · bilingual EN/中文 · API access guide.
 - [f/prompts.chat](https://github.com/f/prompts.chat): f.k.a.
@@ -82,6 +83,7 @@
 - [huggingface/skills](https://github.com/huggingface/skills): Give your agents the power of the Hugging Face ecosystem.
 - [ibelick/skills](https://github.com/ibelick/skills): Making things with agents.
 - [inspicado/skills](https://github.com/inspicado/skills): Agent skills for product design research with the Inspicado MCP.
+- [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill): Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents.
 - [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill): Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate.
 - [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill): Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine.
 - [janestreet/agent_skills](https://github.com/janestreet/agent_skills): Agent skills.

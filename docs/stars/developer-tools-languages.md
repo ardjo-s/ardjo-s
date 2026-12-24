@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,6 +53,7 @@
 - [git/git](https://github.com/git/git): Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/).
 - [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler): The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte.
 - [github/docs](https://github.com/github/docs): The open-source repo for docs.github.com.
+- [githubnext/projections](https://github.com/githubnext/projections): Review code changes (without reviewing code).
 - [gitilla/gitilla](https://github.com/gitilla/gitilla): Open-source desktop Git client with a commit graph, line-level staging, reusable workflows, and GitLab pipelines.
 - [google/comprehensive-rust](https://github.com/google/comprehensive-rust): This is the Rust course used by the Android team at Google.
 - [google/rust-skills](https://github.com/google/rust-skills): Starred repository.
@@ -133,6 +134,7 @@
 - [stencil-hq/dquickts](https://github.com/stencil-hq/dquickts): QuickJS with durable execution: suspend running JS, snapshot the whole heap, resume it in another process.
 - [SwifterSwift/SwifterSwift](https://github.com/SwifterSwift/SwifterSwift): A handy collection of more than 500 native Swift extensions to boost your productivity.
 - [t3dotgg/v8-rattle](https://github.com/t3dotgg/v8-rattle): ⚠️ EXPERIMENTAL, DO NOT USE.
+- [taichi-dev/taichi](https://github.com/taichi-dev/taichi): Productive, portable, and performant GPU programming in Python.
 - [tellus-rs/tellus](https://github.com/tellus-rs/tellus): An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering.
 - [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet): A list of cool features of Git and GitHub.
 - [tmux/tmux](https://github.com/tmux/tmux): tmux source code.

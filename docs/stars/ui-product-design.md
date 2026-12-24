@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**219 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**221 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -90,6 +90,7 @@
 - [harshjdhv/componentry](https://github.com/harshjdhv/componentry): Animated, production-ready UI components.
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui): 🚀 Beautiful, fast and modern React UI library.
 - [heyadam/tango](https://github.com/heyadam/tango): A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer.
+- [heydamir/unslop](https://github.com/heydamir/unslop): A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
 - [heyfabrika/styleui](https://github.com/heyfabrika/styleui): Starred repository.
 - [hunvreus/basecoat](https://github.com/hunvreus/basecoat): A components library built with Tailwind CSS that works with any web stack.
 - [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives): UI kit to make beautiful, animated interfaces, faster.
@@ -161,6 +162,7 @@
 - [pacocoursey/next-themes](https://github.com/pacocoursey/next-themes): Perfect Next.js dark mode in 2 lines of code.
 - [panel-ui/PanelUI](https://github.com/panel-ui/PanelUI): High-performance React Native  and React components .
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable): The design vocabulary for your coding agent.
+- [penpot/penpot](https://github.com/penpot/penpot): Penpot: The open-source design platform for Product teams that need scalable collaboration.
 - [petyosi/react-virtuoso](https://github.com/petyosi/react-virtuoso): The most powerful virtual list component for React.
 - [pheralb/code-blocks](https://github.com/pheralb/code-blocks): ✨ A set of UI components &amp; utilities to show your code beautifully.
 - [pixel-point/toolcraft](https://github.com/pixel-point/toolcraft): Build your own design apps with AI.

@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -46,6 +46,7 @@
 - [MoonshotAI/MoonEP](https://github.com/MoonshotAI/MoonEP): MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts.
 - [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya): Non-autoregressive System 1 decision engine.
 - [nik-55/world-models](https://github.com/nik-55/world-models): A curated list of research and projects on world models.
+- [nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo): Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
 - [NVIDIA-NeMo/ProRL-Agent-Server](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server): Agentic RL on Any Harness at Scale.
 - [openai/gpt-oss](https://github.com/openai/gpt-oss): gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI.
 - [OpenDCAI/OpenWorldLib](https://github.com/OpenDCAI/OpenWorldLib): Unified Codebase for Advanced World Models.
