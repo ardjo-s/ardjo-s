@@ -59804,6 +59804,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDORuy30Q",
+      "name": "yvgude/lean-ctx",
+      "url": "https://github.com/yvgude/lean-ctx",
+      "description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
+      "category": "category_07",
+      "purpose": "LeanCTX is the Context Gateway for AI Systems",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yvgude/lean-ctx",
+      "evidence_read_at": "2026-12-24",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51644390510",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVrcYRA",
       "name": "ywEdAi/OpenLanguageKit",
       "url": "https://github.com/ywEdAi/OpenLanguageKit",
