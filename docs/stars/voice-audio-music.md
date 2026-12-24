@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**65 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic): A cross-platform music app using YouTube Music for backend.
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice): Open-Source Frontier Voice AI.
 - [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox): Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models.
+- [Muesli-HQ/muesli](https://github.com/Muesli-HQ/muesli): Muesli: agent-native private meeting transcription + dictation for macOS (Granola + WisprFlow + Littlebird/Screenpipe alternative).
 - [native-bond-lab/Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction): Full-duplex voice for coding agents: talk to Claude Code and DeepSeek Harness out loud.
 - [noahdevkagan/meetmouse](https://github.com/noahdevkagan/meetmouse): MeetMouse — a private macOS meeting coach with on-device transcription and local AI.
 - [NVIDIA-AI-Blueprints/pdf-to-podcast](https://github.com/NVIDIA-AI-Blueprints/pdf-to-podcast): Transform PDFs into AI podcasts for engaging on-the-go audio content.

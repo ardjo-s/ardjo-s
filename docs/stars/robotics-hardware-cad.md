@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,6 +34,7 @@
 - [openvla/openvla](https://github.com/openvla/openvla) · fork: OpenVLA: An open-source vision-language-action model for robotic manipulation.
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
 - [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi): Starred repository.
+- [projectchrono/chrono](https://github.com/projectchrono/chrono) · review needed · low confidence: High-performance C++ library for multiphysics and multibody dynamics simulations.
 - [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
 - [RobotLocomotion/drake](https://github.com/RobotLocomotion/drake): Model-based design and verification for robotics.
 - [ruvnet/RuView](https://github.com/ruvnet/RuView): π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.

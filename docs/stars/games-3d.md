@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**228 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**238 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [3DTopia/LGM](https://github.com/3DTopia/LGM): [ECCV 2024 Oral] LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation.
 - [3merillon/mote](https://github.com/3merillon/mote): Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.
 - [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX): MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers.
+- [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb): OpenVDB - Sparse volume data structure and tools.
 - [acher249/world-every-day](https://github.com/acher249/world-every-day): every day a new world will be generated.
 - [achimala/dream-loop](https://github.com/achimala/dream-loop): Agent skill for impressive 3D visuals using Blender + image gen + subagent critic.
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender): Community plugin to control Blender 3D with any LLM of your choice.
@@ -42,6 +43,7 @@
 - [Bndrwe/bob](https://github.com/Bndrwe/bob): A 3D modeling, lighting and rendering engine for AI agents.
 - [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD): An AI agent skill for interior LiDAR scans.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows.
+- [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3): Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3): Depth Anything 3.
 - [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot): A curated list of free/libre plugins, scripts and add-ons for Godot.
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo): Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
@@ -101,12 +103,15 @@
 - [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs): Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model.
 - [img2threejs/plugin-interior](https://github.com/img2threejs/plugin-interior): Production interior authoring and interactive Three.js delivery plugin for img2.
 - [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
+- [InteractiveComputerGraphics/SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH): SPlisHSPlasH is an open-source library for the physically-based simulation of fluids.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
 - [JDhruv14/glyphform](https://github.com/JDhruv14/glyphform): Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
+- [JSBSim-Team/jsbsim](https://github.com/JSBSim-Team/jsbsim): An open source flight dynamics &amp; control software library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
+- [kavan010/black_hole](https://github.com/kavan010/black_hole): Black hole simulation project:.
 - [ketansingrole/KChess](https://github.com/ketansingrole/KChess): Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train.
 - [kevintngo/handcraft](https://github.com/kevintngo/handcraft): 64 hand animations for both hands at 60 fps.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
@@ -139,6 +144,7 @@
 - [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting): Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
 - [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio): Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
 - [Mugen87/yuka](https://github.com/Mugen87/yuka): JavaScript library for developing Game AI.
+- [muratozturkdev/homescape](https://github.com/muratozturkdev/homescape): Your Home Assistant home as a live, interactive 3D dollhouse.
 - [muskie82/MonoGS](https://github.com/muskie82/MonoGS): [CVPR'24 Highlight &amp; Best Demo Award] Gaussian Splatting SLAM.
 - [NASA-AMMOS/3DTilesRendererJS](https://github.com/NASA-AMMOS/3DTilesRendererJS): Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f.
 - [nathsou/nx](https://github.com/nathsou/nx): Static recompilation of Metroid Dread and ACNH to native macOS.
@@ -156,9 +162,12 @@
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
+- [OpenMoonRay/openmoonray](https://github.com/OpenMoonRay/openmoonray): MoonRay is an open-source, award-winning, state-of-the-art production path tracing renderer, initially developed at DreamWorks and an active member project of the Academy Software Foundation.
+- [OpenSpace/OpenSpace](https://github.com/OpenSpace/OpenSpace): This is the official GitHub repository for OpenSpace: an open source astrovisualization project.
 - [patch-gg/anymove](https://github.com/patch-gg/anymove): Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
 - [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia): LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility.
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles): Explore 630 animation styles and 15 longer films.
+- [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD): Universal Scene Description.
 - [pixijs/pixijs](https://github.com/pixijs/pixijs): The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
 - [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas): A curated list of awesome PlayCanvas assets, resources, and more.
 - [playcanvas/create-playcanvas](https://github.com/playcanvas/create-playcanvas): Quickly scaffold a PlayCanvas project.
@@ -219,6 +228,7 @@
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM): Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
 - [voyager-so/physika](https://github.com/voyager-so/physika): Physics engine for AI agents.
 - [voyager-so/vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine for AI agents.
+- [vvoovv/blosm](https://github.com/vvoovv/blosm): Blosm addon for Blender.
 - [wgsxm/PartCrafter](https://github.com/wgsxm/PartCrafter): [NeurIPS 2025] PartCrafter: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers.
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy): An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems.
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame): The open-source studio for making games with AI.

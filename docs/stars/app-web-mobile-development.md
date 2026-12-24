@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**115 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**116 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -21,6 +21,7 @@
 - [BandarLabs/Cobalt](https://github.com/BandarLabs/Cobalt): SDK &amp; apps for your Kobo eInk reader.
 - [basecamp/once-campfire-rust](https://github.com/basecamp/once-campfire-rust): ONCE Campfire in Rust: one binary, the Rails app's data, 19–44× faster.
 - [bendc/frontend-guidelines](https://github.com/bendc/frontend-guidelines): Some HTML, CSS and JS best practices.
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view): God's Eye View: a spy satellite simulator in your browser, except the data is real.
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun): Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
 - [Budibase/budibase](https://github.com/Budibase/budibase): AI agents, automations and apps that run your operations.
 - [buildzaku/zaku](https://github.com/buildzaku/zaku): Zaku is a native Rust, local-first, open-source API client engineered for speed and productivity.
