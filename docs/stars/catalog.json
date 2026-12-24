@@ -11327,7 +11327,7 @@
       "id": "R_kgDOUtUtlA",
       "name": "cradiy/rovar",
       "url": "https://github.com/cradiy/rovar",
-      "description": "A desktop design editor built with Rust and GPUI. ",
+      "description": "A desktop design editor built with Rust. ",
       "category": "category_11",
       "purpose": "A Figma-like desktop design editor built with Rust and GPUI",
       "keywords": [],

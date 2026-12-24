@@ -49,7 +49,7 @@
 - [cocopon/tweakpane](https://github.com/cocopon/tweakpane): :control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes.
 - [codse/animata](https://github.com/codse/animata): Bring your site to life with easy to use animation &amp; interaction code.
 - [CopilotKit/shadify](https://github.com/CopilotKit/shadify): Stream AI generated Shadcn components, not just text.
-- [cradiy/rovar](https://github.com/cradiy/rovar): A desktop design editor built with Rust and GPUI.
+- [cradiy/rovar](https://github.com/cradiy/rovar): A desktop design editor built with Rust.
 - [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS): A simple but powerful tweening / animation library for Javascript.
 - [damien-schneider/retouche](https://github.com/damien-schneider/retouche): Starred repository.
 - [danielwh2/cuelume](https://github.com/danielwh2/cuelume): Cuelume is a curated sound palette, not an audio engine.
