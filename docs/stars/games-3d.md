@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**238 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**239 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -78,6 +78,7 @@
 - [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects): SAM 3D Objects.
 - [fastgs/FastGS](https://github.com/fastgs/FastGS): [CVPR 2026 Highlight, the CVPR Compute Gold Star] Offical code for "FastGS: Training 3D Gaussian Splatting in 100 Seconds".
 - [fedesanchez0/shader-lab](https://github.com/fedesanchez0/shader-lab): A playground for live Metal shaders on iPhone, iPad, iPhone Duo, Apple TV, Apple Vision Pro and Apple Watch.
+- [FishWoWater/Open3DStudio](https://github.com/FishWoWater/Open3DStudio): A self-hosted cross-platform 3DAIGC software.
 - [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed · low confidence: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more.

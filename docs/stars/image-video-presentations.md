@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**231 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**234 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude): AI image generation skill for Claude Code - Creative Director powered by Gemini.
 - [AhmedAburady/imagine-cli](https://github.com/AhmedAburady/imagine-cli): One CLI.
 - [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra): A hardware-accelerated video editor built on Rust, Tauri v2, and React 19.
+- [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion): 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。.
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design): Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent.
 - [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion): 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
 - [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen): Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases.
@@ -27,6 +28,7 @@
 - [Anionex/banana-slides](https://github.com/Anionex/banana-slides): 一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&amp;智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️.
 - [annnguyentt/anatomy-reveal-skill](https://github.com/annnguyentt/anatomy-reveal-skill): Starred repository.
 - [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts): 204 Muse Video prompts collected from X, each credited to its creator and linked to the original post.
+- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills): Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more.
 - [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video): 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine.
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui): Stable Diffusion web UI.
 - [averygan/reclip](https://github.com/averygan/reclip): Download videos from almost any website.
@@ -111,6 +113,7 @@
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) · review needed · low confidence: A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
 - [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi): Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code.
+- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar): A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic): Cinematic launch films and motion design from code, directed by your coding agent.
 - [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
 - [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2): Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.

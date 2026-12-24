@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -74,6 +74,7 @@
 - [protomaps/PMTiles](https://github.com/protomaps/PMTiles): Pyramids of map tiles in a single file on static storage.
 - [qdrant/qdrant](https://github.com/qdrant/qdrant): Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI.
 - [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare): A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
+- [RexaDB/RexaDB](https://github.com/RexaDB/RexaDB): Modern database studio for teams who ship.
 - [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings.
 - [SaeedKhan36/liverow](https://github.com/SaeedKhan36/liverow): Keep every screen in sync with your database.
 - [shapely/shapely](https://github.com/shapely/shapely): Manipulation and analysis of geometric objects.
