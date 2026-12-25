@@ -50,7 +50,7 @@
 - [chawlaaditya/NanoBananaASO](https://github.com/chawlaaditya/NanoBananaASO): Nano Banana App Store Screenshot Skill.
 - [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers): My Python scripts to make high-quality figures for publications in top AI conferences and journals.
 - [ChetasLua/moss-keeper](https://github.com/ChetasLua/moss-keeper): The Moss Keeper — a one-file HTML anime short made with Fable 5.5.
-- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy): Open-source, AI-native screen recorder.
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy): Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux.
 - [co-r-e/rollberry](https://github.com/co-r-e/rollberry): Starred repository.
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
 - [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content): Learn how to automate faceless short-form + long-form video content and dominate YouTube, TikTok, Facebook &amp; Instagram on autopilot — from idea → script → video → scheduled posts.

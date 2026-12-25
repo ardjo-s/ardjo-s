@@ -10100,7 +10100,7 @@
       "id": "R_kgDOV3vhqQ",
       "name": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy",
-      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
       "category": "category_10",
       "purpose": "Open-source, AI-native screen recorder",
       "keywords": [],
@@ -10113,7 +10113,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
+        },
+        "date": "2026-12-25"
+      }
     },
     {
       "id": "R_kgDORV6yrg",
