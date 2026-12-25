@@ -16,7 +16,7 @@
 - [asdspal/reposhard](https://github.com/asdspal/reposhard): RepoShard: one git repository becomes three Relate single-file graph stores queried by coding agents over MCP.
 - [asimons81/hermes-dreaming](https://github.com/asimons81/hermes-dreaming): Staged self-improvement engine for Hermes-style memory, skill, and fact updates with explicit review and apply/discard gates.
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon): The cross-harness, self-improving memory layer for AI agents.
-- [busabase/busabase](https://github.com/busabase/busabase): Open-source database &amp; workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter.
+- [busabase/busabase](https://github.com/busabase/busabase): Open-source database &amp; workspace for AI agents: a database, knowledge base, apps library and skills hub your team and its agents share.
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin): Deepseek Harness Plugin for Busabase.
 - [ClaudioDrews/memory-os](https://github.com/ClaudioDrews/memory-os): A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection.
 - [claudioemmanuel/squeez](https://github.com/claudioemmanuel/squeez): Hook-based token compressor for 7 AI CLI hosts (Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI, Pi, Hermes).

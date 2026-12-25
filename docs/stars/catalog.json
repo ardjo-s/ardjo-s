@@ -8569,7 +8569,7 @@
       "id": "R_kgDOTCbVpA",
       "name": "busabase/busabase",
       "url": "https://github.com/busabase/busabase",
-      "description": "Open-source database & workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter. Local-first and self-hostable.",
+      "description": "Open-source database & workspace for AI agents: a database, knowledge base, apps library and skills hub your team and its agents share. Track customers and tasks, keep decisions and research, share how-to skills, have agents build internal tools, with human review on the writes that matter. Local-first and self-hostable.",
       "category": "category_05",
       "purpose": "Conserver données structurées, documents et skills durables dans un espace pour agents.",
       "keywords": [
@@ -8604,6 +8604,12 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source database & workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter. Local-first and self-hostable."
+        },
+        "date": "2026-12-25"
       }
     },
     {
