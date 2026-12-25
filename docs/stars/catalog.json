@@ -10653,7 +10653,7 @@
       "id": "R_kgDOVBiftw",
       "name": "codepawl/crucible",
       "url": "https://github.com/codepawl/crucible",
-      "description": "Open WebGL2/WebGPU 3D engine and MCP server for AI agents",
+      "description": "An open optimized 3D engine you run in your own pages",
       "category": "category_23",
       "purpose": "3D engine that AI agents drive",
       "keywords": [],
@@ -10671,7 +10671,7 @@
         "previous": {
           "description": "3D engine that AI agents drive"
         },
-        "date": "2026-12-20"
+        "date": "2026-12-25"
       }
     },
     {
