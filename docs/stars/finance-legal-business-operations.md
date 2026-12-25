@@ -2,12 +2,13 @@
 
 > Finance, payments, legal work and business operations.
 
-**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**39 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
 - [anthropics/financial-services](https://github.com/anthropics/financial-services): Starred repository.
 - [BigoudOps/Libre-financement](https://github.com/BigoudOps/Libre-financement): Annuaire en français des moyens de financer un projet libre, hors sponsors classiques.
 - [bloomsynth/latte-books](https://github.com/bloomsynth/latte-books): Accounting software for the AI era.

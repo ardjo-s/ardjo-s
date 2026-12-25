@@ -1359,6 +1359,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWfhUyw",
+      "name": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "category": "category_21",
+      "purpose": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/adaptyteam/paywall-expert",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORRCyRw",
       "name": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
@@ -21147,6 +21166,27 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWQI9Xg",
+      "name": "google/vrooom",
+      "url": "https://github.com/google/vrooom",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# VROOOM — **V**ulkan **R**ust **O**ut-**o**f-**O**rder **M**achine > *\"No OOM in VROOOM.\"* **VROOOM** is a 64-bit software Vulkan 1.4 Installable Client Driver (ICD) written in Rust (+ minimal C Wayland/XCB/Xlib WSI), powered by **Cranelift** for wide-wave SIMD shader & sampler JIT compilation, portable ** ** runtime kernels, and direct-threaded command buffer replay.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/google/vrooom/blob/main/README.md",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxODM0OTk0NjQ=",
@@ -42702,6 +42742,37 @@
       }
     },
     {
+      "id": "R_kgDOWbqQdA",
+      "name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "category": "category_04",
+      "purpose": "An OS for your agents",
+      "keywords": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab",
+        "mini-pc",
+        "self-hosted",
+        "t3-code",
+        "ubuntu",
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "> [!WARNING] > This is an early alpha release.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/pingdotgg/t3os/blob/main/README.md",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWcaGTg",
       "name": "pingdotgg/ts-rattle",
       "url": "https://github.com/pingdotgg/ts-rattle",
@@ -57340,6 +57411,25 @@
       "evidence_url": "https://github.com/vitest-dev/vitest",
       "evidence_read_at": "2026-12-23",
       "classification_source": "jev:2026-12-23",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWgQJpA",
+      "name": "vixhal-baraiya/microgpt-blood",
+      "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "category": "category_07",
+      "purpose": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51838645641",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

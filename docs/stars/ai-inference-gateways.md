@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -72,6 +72,7 @@
 - [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi): 10.1 billion tokens per month.
 - [trymirai/uzu](https://github.com/trymirai/uzu): A high-performance inference engine for AI models.
 - [vayungodara/cliproxy-rs](https://github.com/vayungodara/cliproxy-rs): Use DeepSeek, GLM, Kimi, OpenRouter and more in Codex CLI and Claude Code: one local endpoint, API translation, failover.
+- [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood): The most atomic way to train and inference a GPT in pure, dependency-free Blood.
 - [vllm-project/vllm](https://github.com/vllm-project/vllm): A high-throughput and memory-efficient inference and serving engine for LLMs.
 - [weave-os/router](https://github.com/weave-os/router): Model router for agentic systems.
 - [xirtus/soma](https://github.com/xirtus/soma) · review needed · low confidence: Starred repository.
