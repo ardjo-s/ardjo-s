@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai): Your own uncensored AI on your computer or phone.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
+- [baronunread/blood-oath](https://github.com/baronunread/blood-oath): Accounts and sign-in for Blood apps.
 - [bartan34/yardmaster](https://github.com/bartan34/yardmaster): Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets.
 - [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step.
 - [BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker): Open-source intelligence for the global theater.

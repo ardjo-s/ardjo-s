@@ -6481,6 +6481,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWfhlag",
+      "name": "baronunread/blood-oath",
+      "url": "https://github.com/baronunread/blood-oath",
+      "description": "Accounts and sign-in for Blood apps",
+      "category": "category_18",
+      "purpose": "Accounts and sign-in for Blood apps",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Accounts and sign-in for Blood apps",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/baronunread/blood-oath",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOV3WngA",
       "name": "barronlroth/localwhisper",
       "url": "https://github.com/barronlroth/localwhisper",
@@ -11940,6 +11959,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWfdAGA",
+      "name": "cyriltovena/leech",
+      "url": "https://github.com/cyriltovena/leech",
+      "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
+      "category": "category_25",
+      "purpose": "A native macOS disk explorer built with Blood and Metal",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/cyriltovena/leech",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk5NDMxNDk=",
@@ -21625,6 +21663,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWd_8Yg",
+      "name": "gwevans/skills",
+      "url": "https://github.com/gwevans/skills",
+      "description": "Skills for coding agents",
+      "category": "category_03",
+      "purpose": "Skills for coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Skills for coding agents",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gwevans/skills",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51835096101",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOHvz5Qw",
       "name": "GyulyVGC/sniffnet",
       "url": "https://github.com/GyulyVGC/sniffnet",
@@ -28025,6 +28082,25 @@
       "evidence_url": "https://github.com/konvajs/konva",
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWf8aEw",
+      "name": "kovalang-org/kjq",
+      "url": "https://github.com/kovalang-org/kjq",
+      "description": "jq in pure Kova, 7x faster than the original, with a C ABI.",
+      "category": "category_13",
+      "purpose": "jq in pure Kova, 7x faster than the original, with a C ABI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "jq in pure Kova, 7x faster than the original, with a C ABI.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/kovalang-org/kjq",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -55719,6 +55795,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWe4gaw",
+      "name": "UrosNikolic/bloodql",
+      "url": "https://github.com/UrosNikolic/bloodql",
+      "description": "The fastest open source database GUI. PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux",
+      "category": "category_16",
+      "purpose": "The fastest open source database GUI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The fastest open source database GUI. PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/UrosNikolic/bloodql",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORLCY_Q",
