@@ -1108,6 +1108,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWgtCzw",
+      "name": "Abomination81/magic-scraper",
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "category": "category_17",
+      "purpose": "A local Python web scraper for your terminal or AI assistant",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Abomination81/magic-scraper",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTIqiAg",
       "name": "abue-ammar/tinycast",
       "url": "https://github.com/abue-ammar/tinycast",
@@ -7477,6 +7496,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWgM-3A",
+      "name": "blakecyze/smart-fonts",
+      "url": "https://github.com/blakecyze/smart-fonts",
+      "description": "Eight versions of Geist that react to what you type. Hex codes show their colour, lists turn into charts. No JavaScript.",
+      "category": "category_11",
+      "purpose": "Eight versions of Geist that react to what you type",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Eight versions of Geist that react to what you type. Hex codes show their colour, lists turn into charts. No JavaScript.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/blakecyze/smart-fonts",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyMTM5MTY4OTY=",
@@ -18219,6 +18257,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWgnyfA",
+      "name": "fonoster/answr",
+      "url": "https://github.com/fonoster/answr",
+      "description": "Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.",
+      "category": "category_02",
+      "purpose": "Ahead-of-Time compiler and runtime for Voice AI agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/fonoster/answr",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMjAxNDk5NzQ=",
       "name": "fonoster/fonoster",
       "url": "https://github.com/fonoster/fonoster",
@@ -22245,6 +22302,25 @@
       "evidence_url": "https://github.com/Helvesec/rmux",
       "evidence_read_at": "2026-12-18",
       "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWhUtrw",
+      "name": "Heman10x-NGU/blood.cpp",
+      "url": "https://github.com/Heman10x-NGU/blood.cpp",
+      "description": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
+      "category": "category_07",
+      "purpose": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Heman10x-NGU/blood.cpp",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51836910455",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

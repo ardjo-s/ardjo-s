@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**221 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**222 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -36,6 +36,7 @@
 - [bilune/jev-design](https://github.com/bilune/jev-design): Can a model design a dashboard? A console whose whole design system is generated at runtime by Jev from a one-sentence brief.
 - [birobirobiro/awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui): A curated list of awesome things related to shadcn/ui.
 - [bklit/bklit-ui](https://github.com/bklit/bklit-ui): Open-source react charts library.
+- [blakecyze/smart-fonts](https://github.com/blakecyze/smart-fonts): Eight versions of Geist that react to what you type.
 - [BoardUI/boardui](https://github.com/BoardUI/boardui): React design system for agentic interfaces.
 - [bogdan239/uberdesigner-studio](https://github.com/bogdan239/uberdesigner-studio): Starred repository.
 - [Boring-Software-Inc/dither-kit](https://github.com/Boring-Software-Inc/dither-kit): Composable, dithered charts for shadcn/ui — area, line, bar, pie &amp; radar.
