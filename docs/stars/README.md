@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**2,529 public repositories across 26 categories.**
+**2,528 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -11,7 +11,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🤖 AI Coding Agents](ai-coding-agents.md) · 113 · AI agents whose primary job is building and maintaining software.
 - [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 134 · General-purpose AI assistants, agent frameworks and orchestration platforms.
 - [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 168 · Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 111 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 110 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 64 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 61 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 71 · Inference runtimes, model servers, API gateways and request routing.

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 2529,
+  "repository_count": 2528,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":113},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":134},
     {"id":"category_03","name":"Agent Methods, Skills & Configuration","slug":"agent-methods-skills-configuration","count":168},
-    {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":111},
+    {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":110},
     {"id":"category_05","name":"AI Memory, Context & RAG","slug":"ai-memory-context-rag","count":64},
     {"id":"category_06","name":"AI Models & Training","slug":"ai-models-training","count":61},
     {"id":"category_07","name":"AI Inference & Gateways","slug":"ai-inference-gateways","count":71},
@@ -2320,7 +2320,6 @@
     {"id":"MDEwOlJlcG9zaXRvcnkzNTc0NDI4NDU=","name":"tuan3w/linearapp_clone","url":"https://github.com/tuan3w/linearapp_clone","description":"A Linear App clone with React and Tailwind CSS","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Explorer un clone d’interface de gestion de projets Linear en React.","keywords":["design","coder","travail","react","tailwindcss","clone","reactjs","react-practice","coding-challenge"]},
     {"id":"R_kgDOGLI5SQ","name":"tulir/whatsmeow","url":"https://github.com/tulir/whatsmeow","description":"Go library for the WhatsApp web multidevice API","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Bibliothèque Go pour l’API WhatsApp Web multiappareils.","keywords":["go","golang","whatsapp","whatsapp-web"]},
     {"id":"MDEwOlJlcG9zaXRvcnkxMzMwMTAzOA==","name":"Turfjs/turf","url":"https://github.com/Turfjs/turf","description":"A modular geospatial engine written in JavaScript and TypeScript","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"A modular geospatial engine written in JavaScript and TypeScript","classification_confidence":"high","classification_rounds":1},
-    {"id":"R_kgDOS49S_A","name":"turing-machines/berry","url":"https://github.com/turing-machines/berry","description":"execution runtime for AI agents - built from first principles. Immutable history, enforced permissions and safe crash recovery.","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"execution runtime for AI agents - built from first principles","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOIN1WiA","name":"tw93/Pake","url":"https://github.com/tw93/Pake","description":"Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.","category":"App, Web & Mobile Development","category_id":"category_12","archived":false,"fork":false,"purpose":"Transforme des sites en applications de bureau légères fondées sur Tauri.","keywords":["local","rust","tauri","no-electron","chatgpt","youtube","gemini","claude","desktop"]},
     {"id":"R_kgDOIicM-w","name":"twentyhq/twenty","url":"https://github.com/twentyhq/twenty","description":"The open alternative to Salesforce, designed for AI.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Plateforme CRM personnalisable et versionnable pour les équipes techniques.","keywords":["marketing","crm","customer","graphql","react","sales","typescript","crm-system"]},
     {"id":"R_kgDOR2fj6A","name":"Twigpine/openclaude","url":"https://github.com/Twigpine/openclaude","description":"Open terminal for any LLM","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Exécuter un agent de codage CLI avec fournisseurs locaux ou cloud.","keywords":["coder","agents","hébergement","ai","ai-agent","ai-tools","cli","coding"]},
