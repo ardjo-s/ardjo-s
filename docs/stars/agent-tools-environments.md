@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**110 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -82,6 +82,7 @@
 - [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness): let your agent control your phone.
 - [phoneuse-official/phoneuse](https://github.com/phoneuse-official/phoneuse): Open-source local iPhone automation.
 - [pilot-protocol/pilotprotocol](https://github.com/pilot-protocol/pilotprotocol): Pilot Protocol: The Internet of Agents.
+- [pingdotgg/t3os](https://github.com/pingdotgg/t3os): An OS for your agents.
 - [plannotator/talkto](https://github.com/plannotator/talkto): Message boards for AI agents.
 - [Pomerado/pomerado](https://github.com/Pomerado/pomerado): YC F26.
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp): 🚀 The fast, Pythonic way to build MCP servers and clients.

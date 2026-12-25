@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**239 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**240 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -94,6 +94,7 @@
 - [gokayfem/video-to-physics](https://github.com/gokayfem/video-to-physics): Turn a reference video, image or idea into a verified physics reconstruction in Blender: measure the clip, solve and benchmark the real physics, verify it independently, render it in the same scene.
 - [google/GNM](https://github.com/google/GNM): An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - [google/model-viewer](https://github.com/google/model-viewer): Easily display interactive 3D models on the web and in AR!.
+- [google/vrooom](https://github.com/google/vrooom): Starred repository.
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
