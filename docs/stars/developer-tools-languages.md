@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**145 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,6 +32,7 @@
 - [cloudflare/nimbus](https://github.com/cloudflare/nimbus): Docs for humans and agents, built on Astro.
 - [CodeBoarding/CodeBoarding](https://github.com/CodeBoarding/CodeBoarding): Interactive architecture diagrams for codebases.
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
+- [decocereus/blood-code](https://github.com/decocereus/blood-code): Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
 - [denoland/deno](https://github.com/denoland/deno): A modern runtime for JavaScript and TypeScript.
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering): 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
 - [dmtrKovalenko/fff](https://github.com/dmtrKovalenko/fff): The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS.
@@ -120,11 +121,13 @@
 - [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 - [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui): A curated list of TUI apps and libraries built with Ratatui.
 - [ratatui/ratatui-website](https://github.com/ratatui/ratatui-website): Ratatui Website/Documentation.
+- [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle): The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises.
 - [remorses/holocron](https://github.com/remorses/holocron): Open source drop-in replacement for Mintlify as a Vite plugin.
 - [renovatebot/renovate](https://github.com/renovatebot/renovate): Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io.
 - [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
+- [rtzll/sap](https://github.com/rtzll/sap): Lightweight Git worktrees for Apple Silicon Macs.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].

@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**234 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**235 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -179,6 +179,7 @@
 - [qhy991/Scientific-Figure-Design](https://github.com/qhy991/Scientific-Figure-Design): Starred repository.
 - [rabidgremlin/affinity-scripting](https://github.com/rabidgremlin/affinity-scripting): Some scripts to interact with the Affinity MCP and scriping.
 - [raph651/open-source-canvas](https://github.com/raph651/open-source-canvas): Open Source Canvas: an open-source node canvas that runs ComfyUI workflows.
+- [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas): A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board.
 - [rauchg/xeet](https://github.com/rauchg/xeet): X posts rendered to PNG without a browser, in safe Rust and WebAssembly.
 - [Remocn/remocn](https://github.com/Remocn/remocn): Production-ready animations, transitions, backgrounds, and scenes for Remotion.
 - [Remocn/remocn-studio](https://github.com/Remocn/remocn-studio): Agent-native video editor.

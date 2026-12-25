@@ -12938,6 +12938,25 @@
       }
     },
     {
+      "id": "R_kgDOWhFskQ",
+      "name": "decocereus/blood-code",
+      "url": "https://github.com/decocereus/blood-code",
+      "description": "Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.",
+      "category": "category_13",
+      "purpose": "Custom frontend for T3 Code, written in Blood and compiled to WebAssembly",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/decocereus/blood-code",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQzxPKw",
       "name": "decolua/9router",
       "url": "https://github.com/decolua/9router",
@@ -44652,6 +44671,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWZOfdw",
+      "name": "rassul-red/napkin-canvas",
+      "url": "https://github.com/rassul-red/napkin-canvas",
+      "description": "A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board. Written in Blood, with no browser inside.",
+      "category": "category_10",
+      "purpose": "A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board",
+      "keywords": [
+        "HTML"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Napkin Canvas Napkin Canvas is a Mac app that shows you the designs your coding agent makes.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rassul-red/napkin-canvas/blob/main/README.md",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOK2m3QQ",
       "name": "ratatui/awesome-ratatui",
       "url": "https://github.com/ratatui/awesome-ratatui",
@@ -44738,6 +44778,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWdPJ1g",
+      "name": "rattle-foundation/rattle",
+      "url": "https://github.com/rattle-foundation/rattle",
+      "description": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic.",
+      "category": "category_13",
+      "purpose": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises. Formal verification, with downloads for Linux and Windows. Independent community project, not affiliated with Anthropic.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rattle-foundation/rattle",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVvgGyA",
@@ -46935,6 +46994,25 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWgccnA",
+      "name": "rtzll/sap",
+      "url": "https://github.com/rtzll/sap",
+      "description": "Lightweight Git worktrees for Apple Silicon Macs. Written in Blood, with copy-on-write file sharing on APFS.",
+      "category": "category_13",
+      "purpose": "Lightweight Git worktrees for Apple Silicon Macs",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Lightweight Git worktrees for Apple Silicon Macs. Written in Blood, with copy-on-write file sharing on APFS.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rtzll/sap",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
@@ -58304,6 +58382,25 @@
       "evidence_url": "https://github.com/willdphan/willphan-skills",
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47397509260",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWfg7ww",
+      "name": "william-wei-zhu/opencities",
+      "url": "https://github.com/william-wei-zhu/opencities",
+      "description": "Build our cities in 3D, together. A 100% open-source 3D map of real cities and national parks.",
+      "category": "category_16",
+      "purpose": "Build our cities in 3D, together",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Build our cities in 3D, together. A 100% open-source 3D map of real cities and national parks.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/william-wei-zhu/opencities",
+      "evidence_read_at": "2026-12-25",
+      "classification_source": "jev:2026-12-25",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

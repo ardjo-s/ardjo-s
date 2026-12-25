@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**83 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -90,3 +90,4 @@
 - [valhalla/valhalla](https://github.com/valhalla/valhalla): Open Source Routing Engine for OpenStreetMap.
 - [valkey-io/valkey](https://github.com/valkey-io/valkey): A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 - [visgl/deck.gl](https://github.com/visgl/deck.gl): WebGL2 powered visualization framework.
+- [william-wei-zhu/opencities](https://github.com/william-wei-zhu/opencities): Build our cities in 3D, together.
