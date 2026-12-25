@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**135 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot): A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
 - [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.
 - [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) · archived: Build AI Agents, Visually.
+- [fonoster/answr](https://github.com/fonoster/answr): Ahead-of-Time compiler and runtime for Voice AI agents.
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob): An easier way to use AI on your own computer.
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything): RSI-Anything: Unlocking Recursive Self-Improvement with World Models.
 - [google-research/harness2](https://github.com/google-research/harness2): Starred repository.

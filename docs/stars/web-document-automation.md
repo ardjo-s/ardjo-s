@@ -2,13 +2,14 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**48 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**49 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [0xMassi/webclaw](https://github.com/0xMassi/webclaw): Fast, local-first web content extraction for LLMs.
+- [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper): A local Python web scraper for your terminal or AI assistant.
 - [Ademking/MD-This-Page](https://github.com/Ademking/MD-This-Page): Convert any web page to clean, readable Markdown with just one click.
 - [afizs/docnano](https://github.com/afizs/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano.
 - [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
