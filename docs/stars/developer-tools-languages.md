@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -78,6 +78,7 @@
 - [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute): Strange, semi-interactive, voice-narrated lessons for learning Effect.
 - [kitlangton/stack](https://github.com/kitlangton/stack): Starred repository.
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach &gt; graphs that impress.
+- [kovalang-org/kjq](https://github.com/kovalang-org/kjq): jq in pure Kova, 7x faster than the original, with a C ABI.
 - [Kristories/awesome-guidelines](https://github.com/Kristories/awesome-guidelines): Programming style, best practices, and coding conventions.
 - [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes): git push no-mistakes.
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache): Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more.

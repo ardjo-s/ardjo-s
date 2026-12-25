@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-2,538 public repositories · 26 categories · 5 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+2,538 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -38,7 +38,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | --- | ---: | --- |
 | [🤖 AI Coding Agents](docs/stars/ai-coding-agents.md) | 113 | AI agents whose primary job is building and maintaining software. |
 | [🕸 AI Assistants, Frameworks & Orchestration](docs/stars/ai-assistants-frameworks-orchestration.md) | 134 | General-purpose AI assistants, agent frameworks and orchestration platforms. |
-| [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 168 | Reusable agent methods, instructions, skills, prompts and configuration. |
+| [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 169 | Reusable agent methods, instructions, skills, prompts and configuration. |
 | [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 110 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
 | [💭 AI Memory, Context & RAG](docs/stars/ai-memory-context-rag.md) | 64 | Memory, context management, semantic retrieval and RAG for AI systems. |
 | [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 61 | Model architectures, machine learning, datasets, fine-tuning and training. |
@@ -50,17 +50,16 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 221 | UI components, design systems, typography, prototyping and product design. |
 | [🎮 Games & 3D](docs/stars/games-3d.md) | 239 | Games, rendering, geometry, avatars and interactive 3D worlds. |
 | [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 116 | Web, backend, native and mobile frameworks for building applications. |
-| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 148 | Languages, editors, terminals, Git tools and general developer resources. |
+| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 149 | Languages, editors, terminals, Git tools and general developer resources. |
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 48 | Software testing, debugging, code review and technical quality checks. |
 | [🚀 Systems, Cloud & DevOps](docs/stars/systems-cloud-devops.md) | 66 | Operating systems, networking, deployment, cloud infrastructure and DevOps. |
-| [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 83 | Databases, data pipelines, analytics, visualization and geospatial tools. |
+| [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 84 | Databases, data pipelines, analytics, visualization and geospatial tools. |
 | [⚙️ Web & Document Automation](docs/stars/web-document-automation.md) | 48 | Web extraction, scraping, OCR, document conversion and automation. |
-| [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 57 | Authentication, identity, secrets, privacy and security assessment. |
+| [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 58 | Authentication, identity, secrets, privacy and security assessment. |
 | [🗂 Knowledge & Productivity](docs/stars/knowledge-productivity.md) | 150 | Notes, writing, reading, tasks, calendars and collaboration. |
 | [📈 Marketing, Sales & Careers](docs/stars/marketing-sales-careers.md) | 61 | Marketing, SEO, sales, customer relationships, recruiting and careers. |
 | [💼 Finance, Legal & Business Operations](docs/stars/finance-legal-business-operations.md) | 38 | Finance, payments, legal work and business operations. |
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 29 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 35 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
-| [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 76 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 5 | Public stars not yet classified in catalog.json. |
+| [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 77 | Browsers, desktop utilities, file transfers and device tools. |
 <!-- starred-repos-end -->
