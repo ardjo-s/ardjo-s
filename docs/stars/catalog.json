@@ -8200,7 +8200,7 @@
       "id": "R_kgDONIn9tw",
       "name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "description": "Stealth browser infrastructure for AI agents.",
       "category": "category_04",
       "purpose": "Bibliothèque d’agents capables de piloter un navigateur, avec service cloud complémentaire.",
       "keywords": [
@@ -8228,7 +8228,7 @@
         "previous": {
           "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API."
         },
-        "date": "2026-12-08"
+        "date": "2026-12-25"
       }
     },
     {
