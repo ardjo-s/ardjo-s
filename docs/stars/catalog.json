@@ -22349,8 +22349,8 @@
     },
     {
       "id": "R_kgDOWhUtrw",
-      "name": "Heman10x-NGU/blood.cpp",
-      "url": "https://github.com/Heman10x-NGU/blood.cpp",
+      "name": "Heman10x-NGU/llama.blood",
+      "url": "https://github.com/Heman10x-NGU/llama.blood",
       "description": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
       "category": "category_07",
       "purpose": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
@@ -22364,7 +22364,14 @@
       "evidence_read_at": "2026-12-25",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51836910455",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "Heman10x-NGU/blood.cpp",
+          "url": "https://github.com/Heman10x-NGU/blood.cpp"
+        },
+        "date": "2026-12-25"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzMTE2ODU3OA==",
