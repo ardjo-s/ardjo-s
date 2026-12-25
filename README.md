@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-2,538 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+2,542 public repositories · 26 categories · 4 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -62,4 +62,5 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 29 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 35 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 77 | Browsers, desktop utilities, file transfers and device tools. |
+| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 4 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->
