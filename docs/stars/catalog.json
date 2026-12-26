@@ -64734,7 +64734,7 @@
       "id": "R_kgDOWHCIwg",
       "name": "vaportown/vapor",
       "url": "https://github.com/vaportown/vapor",
-      "description": "Send coding agents a task from your menu bar, and keep working when a subscription hits its limit. The CLI and local service for Claude Code, Codex and Antigravity.",
+      "description": "Run Claude Code, Codex, Antigravity, and OpenCode in Rex on macOS or Linux. Vapor lets you answer agents and track usage limits from one terminal screen.",
       "category": "category_01",
       "purpose": "Send coding agents a task from your menu bar, and keep working when a subscription hits its limit",
       "keywords": [],
@@ -64747,7 +64747,13 @@
       "evidence_read_at": "2026-12-15",
       "classification_source": "jev:2026-12-15",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Send coding agents a task from your menu bar, and keep working when a subscription hits its limit. The CLI and local service for Claude Code, Codex and Antigravity."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOSBU3fQ",
