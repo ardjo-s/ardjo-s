@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**225 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**226 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -131,6 +131,7 @@
 - [lochie/torph](https://github.com/lochie/torph): Dependency-free animated text component.
 - [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill): Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
 - [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline): Isometric line figures that answer the pointer.
+- [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign): 75+ free React components, for everyone who can't afford premium but deserves quality.
 - [magicuidesign/magicui](https://github.com/magicuidesign/magicui): UI Library for Design Engineers.
 - [Meliwat/awesome-ios-design-md](https://github.com/Meliwat/awesome-ios-design-md): 200 production-grade DESIGN.md design systems for the world's best apps.
 - [MengTo/Skills](https://github.com/MengTo/Skills): Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents.

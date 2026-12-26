@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**74 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [AbdelStark/awesome-jepa](https://github.com/AbdelStark/awesome-jepa): Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning.
 - [alansong1322/OpenVGL](https://github.com/alansong1322/OpenVGL): OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning.
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) · review needed · low confidence: Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score.
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev): An open-source database of AI models.
 - [apple/coreai-models](https://github.com/apple/coreai-models): Model export recipes, Python primitives, and Swift runtime utilities for on-device AI.
 - [bharathgs/Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list): A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.
@@ -42,6 +43,7 @@
 - [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.
 - [maderix/ANE](https://github.com/maderix/ANE): Training neural networks on Apple Neural Engine via reverse-engineered private APIs.
+- [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning): The absolute trainer to light up AI agents.
 - [microsoft/echo-rl](https://github.com/microsoft/echo-rl): Starred repository.
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners): 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.
 - [microsoft/Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic): Orchard-Agentic is a collection of open-source work on agentic modeling.
@@ -78,4 +80,5 @@
 - [yandex-research/mmview](https://github.com/yandex-research/mmview): Multiview ensemble for multimodal tabular data.
 - [YanjieZe/GMR](https://github.com/YanjieZe/GMR): [ICRA 2026] GMR: General Motion Retargeting.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA): INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
+- [zou-group/textgrad](https://github.com/zou-group/textgrad): TextGrad: Automatic ''Differentiation'' via Text -- using large language models to backpropagate textual gradients.
 - [zyddnys/manga-image-translator](https://github.com/zyddnys/manga-image-translator) · review needed · low confidence: Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ https://greasyfork.org/en/scripts/437569-cotrans-manga-image-translator-regular-edition.

@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**192 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**195 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [agentcompanies/agentcompanies](https://github.com/agentcompanies/agentcompanies): Starred repository.
 - [agentskills/agentskills](https://github.com/agentskills/agentskills): Specification and documentation for Agent Skills.
 - [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills): Codebase harness + loop engineer.
+- [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills): A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use.
 - [aicodeking/leanrea](https://github.com/aicodeking/leanrea): One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP.
 - [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill): 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 - [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered): Don't reverse engineer it twice.
@@ -55,6 +56,7 @@
 - [davidondrej/skills](https://github.com/davidondrej/skills): access to david ondrej's personal agent skills.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.
 - [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll): A Hinge writing skill for Claude Code and Codex.
+- [diet103/claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase): Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room.
 - [dnnyngyen/kimi-agent-internals](https://github.com/dnnyngyen/kimi-agent-internals): Extracted artifacts from Kimi OK-Computer (and other agents) system for AI studies in agentic architecture.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer): STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
@@ -173,6 +175,7 @@
 - [standardagents/spec](https://github.com/standardagents/spec): Standard Agent Specification — an open-source standard for creating portable, composable, domain-specific agents.
 - [steipete/agent-scripts](https://github.com/steipete/agent-scripts): Scripts for agents, shared between my repositories.
 - [sub-level/marketing-videos](https://github.com/sub-level/marketing-videos): Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films.
+- [SuperClaude-Org/SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework): A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.
 - [superloglabs/superlog](https://github.com/superloglabs/superlog): Open-source observability tool that uses AI agents to self-heal your software.
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill): Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack): The agent skills I use every day.
