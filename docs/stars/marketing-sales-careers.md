@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume): free online AI resume editor，the only official website is  https://magicv.art.
 - [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill): A Codex skill that finds evidence-backed potential first customers from recent public signals.
 - [Kappaemme-git/x-phoenix-score-codex-skill](https://github.com/Kappaemme-git/x-phoenix-score-codex-skill): Codex skill for scoring and improving X posts with Phoenix-style engagement weights.
+- [knadh/listmonk](https://github.com/knadh/listmonk): High performance, self-hosted, newsletter and mailing list manager with a modern dashboard.
 - [KylonAI/self-driving-growth](https://github.com/KylonAI/self-driving-growth): Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting.
 - [linkcraftstudio/feedlog](https://github.com/linkcraftstudio/feedlog): Open-source AI customer support for SaaS teams — AI agent, help center, shared inbox, and feedback-to-changelog loop in one self-hostable platform.
 - [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job): A curated list of awesome remote jobs and resources.
@@ -71,4 +72,5 @@
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.
 - [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo): Starred repository.
 - [whoisyurii/checkmygit](https://github.com/whoisyurii/checkmygit): Visualize and share your Github profile in seconds!.
+- [zammad/zammad](https://github.com/zammad/zammad) · review needed · low confidence: Zammad is a web based open source helpdesk/customer support system.
 - [zernio-dev/madison](https://github.com/zernio-dev/madison): Madison is an open source AI agent for your Google and Meta ads.

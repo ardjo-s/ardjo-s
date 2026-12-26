@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [getmaxun/maxun](https://github.com/getmaxun/maxun): Turn any website into a structured API.
 - [gocolly/colly](https://github.com/gocolly/colly): Elegant Scraper and Crawler Framework for Golang.
 - [google/langextract](https://github.com/google/langextract): A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+- [huginn/huginn](https://github.com/huginn/huginn): Create agents that monitor and act on your behalf.
 - [internetarchive/heritrix3](https://github.com/internetarchive/heritrix3): Heritrix is the Internet Archive's open-source, extensible, web-scale, archival-quality web crawler project.
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files.
 - [jkrup/jeveryword](https://github.com/jkrup/jeveryword): Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev.
@@ -57,6 +58,7 @@
 - [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern): Automate browser based workflows with AI.
 - [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR): An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.
 - [steipete/summarize](https://github.com/steipete/summarize): Point at any URL/YouTube/Podcast or file.
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF): #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents.
 - [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured): Convert documents to structured data effortlessly.
 - [weavon/weavon](https://github.com/weavon/weavon): Drop-in Pandoc 3.14 replacement in safe Rust.

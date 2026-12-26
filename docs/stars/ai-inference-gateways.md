@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Next Generation Agentic Proxy for AI Agents and MCP servers.
 - [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo): A Datacenter Scale Distributed Inference Serving Framework.
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm): Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
+- [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) · review needed · low confidence: Hundreds of models &amp; providers.
 - [allenai/RobotDLSS](https://github.com/allenai/RobotDLSS): RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code).
 - [antirez/ds4](https://github.com/antirez/ds4): DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm.
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
@@ -40,21 +41,29 @@
 - [facebookresearch/sam3](https://github.com/facebookresearch/sam3): The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [floneum/kalosm](https://github.com/floneum/kalosm): Instant, controllable, local pre-trained AI models in Rust.
 - [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals): Run many AI agents at once on your Mac, up to 3x faster.
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp): LLM inference in C/C++.
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) · review needed · low confidence: Cross-platform, customizable ML solutions for live and streaming media.
+- [gpustack/gguf-parser-go](https://github.com/gpustack/gguf-parser-go): Review/Check GGUF files and estimate the memory usage and maximum tokens per second.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood): llama.cpp, rebuilt in Blood — Apple Metal &amp; NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &amp; Anthropic APIs.
 - [JINO-ROHIT/ml-systems-notes](https://github.com/JINO-ROHIT/ml-systems-notes) · review needed · low confidence: a personal collection of my notes for ml sys.
 - [JINO-ROHIT/tachyon](https://github.com/JINO-ROHIT/tachyon): a LLM inference engine to run on consumer hardware.
+- [jundot/omlx](https://github.com/jundot/omlx): LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar.
 - [katanemo/plano](https://github.com/katanemo/plano): Plano is an AI-native proxy server and data plane for agentic apps.
+- [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransformers): A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine-tune Optimizations.
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex): Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code.
+- [LMCache/LMCache](https://github.com/LMCache/LMCache): LMCache: Supercharge Your LLM with the Fastest KV Cache Layer.
 - [m1guelpf/cog-rust](https://github.com/m1guelpf/cog-rust): Rust containers for machine learning.
 - [meshapplied/goethe](https://github.com/meshapplied/goethe): Serve your models fast on your own infra in 3 steps.
 - [meta-llama/llama](https://github.com/meta-llama/llama): Inference code for Llama models.
 - [microsoft/BitNet](https://github.com/microsoft/BitNet): Official inference framework for 1-bit LLMs.
+- [ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm): Run LLMs with MLX.
+- [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm): High-performance In-browser LLM Inference Engine.
 - [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis): List of Permanent Free LLM APIs  (API Keys).
 - [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev): Native vLLM serving for Jev decision models.
 - [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V): Lightweight Image Video Action Generation Inference Framework.
 - [morphic-lang/morphic](https://github.com/morphic-lang/morphic): Pure functional programming with whole-program mutability inference.
+- [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap): Reliable model swapping for any local AI server.
 - [MrMarciaOng/composer-api](https://github.com/MrMarciaOng/composer-api): Starred repository.
 - [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router): One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
 - [mw00/project-maya](https://github.com/mw00/project-maya): Run 26B-748B open MoE models locally across VRAM, RAM &amp; NVMe on NVIDIA, AMD &amp; Intel Arc (from 8 GB VRAM).

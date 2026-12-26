@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**41 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**46 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,7 +10,9 @@
 
 - [aarora4/Awesome-Prediction-Market-Tools](https://github.com/aarora4/Awesome-Prediction-Market-Tools): A curated list of Prediction Market Tools - AI Agents, Analytics, APIs, Dashboards, Copy Trading, Alerting, Tracking and More!!.
 - [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+- [akaunting/akaunting](https://github.com/akaunting/akaunting): Online Accounting Software.
 - [anthropics/financial-services](https://github.com/anthropics/financial-services): Starred repository.
+- [automatisch/automatisch](https://github.com/automatisch/automatisch) · review needed · low confidence: The open source Zapier alternative.
 - [BigoudOps/Libre-financement](https://github.com/BigoudOps/Libre-financement): Annuaire en français des moyens de financer un projet libre, hors sponsors classiques.
 - [bloomsynth/latte-books](https://github.com/bloomsynth/latte-books): Accounting software for the AI era.
 - [Cloeille/picsou-finance](https://github.com/Cloeille/picsou-finance): Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.
@@ -19,16 +21,19 @@
 - [docusealco/docuseal](https://github.com/docusealco/docuseal): Open source DocuSign alternative.
 - [enatega/food-delivery-multivendor](https://github.com/enatega/food-delivery-multivendor): Enatega is a fully customizable and scalable delivery management system that supports multiple business models and service verticals.
 - [ent0n29/polybot](https://github.com/ent0n29/polybot): Reverse-engineering of  every polymarket strategy and high-frequency trading infrastructure for Polymarket.
+- [frappe/erpnext](https://github.com/frappe/erpnext): Free and Open Source Enterprise Resource Planning (ERP).
 - [gokapso/whatsapp-spend-tracker](https://github.com/gokapso/whatsapp-spend-tracker): An agent that helps you manage daily expenses through whatsapp with Kapso and Chat SDK.
 - [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): "AI-Trader: 100% Fully-Automated Agent-Native Trading".
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): "Vibe-Trading: Your Personal Trading Agent".
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): A source-available invoice, quote, project and time-tracking app built with Laravel.
+- [kimai/kimai](https://github.com/kimai/kimai): Kimai is the #1 open-source time-tracking application.
 - [lexifina/global-law](https://github.com/lexifina/global-law): The world's law in git: any provision, any country, any date, and the law that wrote each word.
 - [LexMachinaInc/node-lexmachina-api-client](https://github.com/LexMachinaInc/node-lexmachina-api-client): Client for Lex Machina Litigation Analytics API.
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
 - [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit): Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 572 Lean 4 proofs, DE/FR/IT contradictions).
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
 - [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc): Open-source document signature platform.
+- [odoo/odoo](https://github.com/odoo/odoo): Odoo.
 - [open-legal-products/mike](https://github.com/open-legal-products/mike): Open Source Legal AI Platform.
 - [paulklayvc/skills](https://github.com/paulklayvc/skills): Agent skills from a VC.
 - [polarsource/polar](https://github.com/polarsource/polar): Polar — A billing platform for the intelligence era.

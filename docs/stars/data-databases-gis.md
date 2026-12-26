@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**84 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**85 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,6 +53,7 @@
 - [ModernRelay/omnigraph](https://github.com/ModernRelay/omnigraph): Object-storage native graph database with branching and typed ontology.
 - [muskanvaswan/polishd](https://github.com/muskanvaswan/polishd): Open-source product analytics and design review for Next.js, installed into your own app.
 - [nagix/mini-tokyo-3d](https://github.com/nagix/mini-tokyo-3d): A real-time 3D digital map of Tokyo's public transport system.
+- [nocodb/nocodb](https://github.com/nocodb/nocodb): 🔥 🔥 🔥 A Free &amp; Self-hostable Airtable Alternative.
 - [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector): A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data.
 - [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata): The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre): A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data.

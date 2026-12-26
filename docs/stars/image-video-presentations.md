@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**285 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**297 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx): The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.
 - [AcademySoftwareFoundation/OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO): A color management framework for visual effects and animation.
 - [AcademySoftwareFoundation/OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO): Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications.
+- [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion): Streamlined interface for generating images with AI in Krita.
 - [advimman/lama](https://github.com/advimman/lama): 🦙  LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022.
 - [agentnativeinc/v2](https://github.com/agentnativeinc/v2): Version control for video projects made with coding agents.
 - [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude): AI image generation skill for Claude Code - Creative Director powered by Gemini.
@@ -46,6 +47,7 @@
 - [berlinify/motion-lab](https://github.com/berlinify/motion-lab): A lab for making videos in code.
 - [bilibili/ailab](https://github.com/bilibili/ailab): Starred repository.
 - [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) · review needed · low confidence: NVR with realtime local object detection for IP cameras.
 - [bloc97/Anime4K](https://github.com/bloc97/Anime4K): A High-Quality Real Time Upscaler for Anime Video.
 - [Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes): HyperFrames rewritten in 100% Rattle.
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.
@@ -67,7 +69,9 @@
 - [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) · review needed · low confidence: A web component for visual art and creative coding.
 - [cth9191/animate](https://github.com/cth9191/animate): Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins.
 - [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW): A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
+- [danielgatis/rembg](https://github.com/danielgatis/rembg): Rembg is a tool to remove images background.
 - [dannystuart/sketch-to-3d](https://github.com/dannystuart/sketch-to-3d): A Claude skill that turns any 3D model into a marker sketch that draws itself on, then wipes to the real render.
+- [darktable-org/darktable](https://github.com/darktable-org/darktable): darktable is an open source photography workflow application and raw developer.
 - [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp): MCP Server for Adobe After Effects.
 - [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles): 39 animation styles drawn in code with Remotion, as a Claude Code skill.
 - [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) · fork: A fast AI Video Generator for the GPU Poor.
@@ -102,6 +106,7 @@
 - [grinich/replay](https://github.com/grinich/replay): A beautiful offline video queue for macOS.
 - [guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff): Official implementation of AnimateDiff.
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image.
+- [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake): HandBrake's development repository.
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - [heyderekj/dinky](https://github.com/heyderekj/dinky): Dinky makes files smaller.
 - [heygen-com/heygen-cli](https://github.com/heygen-com/heygen-cli): Create AI videos from the terminal.
@@ -121,11 +126,14 @@
 - [ideogram-oss/ideogram4](https://github.com/ideogram-oss/ideogram4): Ideogram 4: Open image model at the forefront of design.
 - [iina/iina](https://github.com/iina/iina): The modern video player for macOS.
 - [ilkerzg/retake](https://github.com/ilkerzg/retake): Reconstruct a video in 3D, preview new camera paths in Blender and evaluate generated shots.
+- [immich-app/immich](https://github.com/immich-app/immich): High performance self-hosted photo and video management solution.
+- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI): Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies.
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) · review needed · low confidence: Collection of publicly available IPTV channels from all over the world.
 - [isthisben/clot](https://github.com/isthisben/clot): 350 KB native macOS screen recorder + MCP server in Blood &amp; Objective-C.
 - [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d): Open-source 2D skeletal animation editor for games and film.
 - [jal-co/shieldcn](https://github.com/jal-co/shieldcn): Beautiful README badges, inspired by shields.io and styled like shadcn/ui.
 - [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film): Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief.
+- [jgraph/drawio](https://github.com/jgraph/drawio) · review needed · low confidence: draw.io is a JavaScript, client-side editor for general diagramming.
 - [JJenglert1/video-production-workflow](https://github.com/JJenglert1/video-production-workflow): JJ's special video production workflow for programatic editing.
 - [jub0t/Concat](https://github.com/jub0t/Concat): The open-source CapCut alternative (with MCP).
 - [JuneYaooo/capsule-cinema](https://github.com/JuneYaooo/capsule-cinema): 把视频做成模版，一次配方无限视频 · Turn videos into templates.
@@ -133,6 +141,7 @@
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it.
 - [k4yt3x/video2x](https://github.com/k4yt3x/video2x): A machine learning-based video super resolution and frame interpolation framework.
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill): Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file.
+- [KDE/kdenlive](https://github.com/KDE/kdenlive): Free and open source video editor, based on MLT Framework and KDE Frameworks.
 - [KDE/krita](https://github.com/KDE/krita): Krita is a free and open source cross-platform application that offers an end-to-end solution for creating digital art files from scratch built on the KDE and Qt frameworks.
 - [kelano86/reverse-video](https://github.com/kelano86/reverse-video): Take any video apart and see exactly how it's made: script, pacing, cuts, captions, animation, colour, music and sound effects.
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
@@ -169,6 +178,7 @@
 - [monocurl/monocurl](https://github.com/monocurl/monocurl): A programming language used to make math-based videos and slideshows.
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas): Visualize Your Ideas With Code.
 - [msurguy/watercolor-playground](https://github.com/msurguy/watercolor-playground): Realistic watercolor drawings.
+- [mudler/LocalAI](https://github.com/mudler/LocalAI): LocalAI is the open-source AI engine.
 - [Mukosame/Anime2Sketch](https://github.com/Mukosame/Anime2Sketch): A sketch extractor for anime/illustration.
 - [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts): Curated Muse Image &amp; Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing.
@@ -210,6 +220,7 @@
 - [peylnog/ContinuousSR](https://github.com/peylnog/ContinuousSR): Official Code for “Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling” ICLR 2026.
 - [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images): A curated collection of fun and creative examples generated with Nano Banana &amp; Nano Banana Pro🍌, Gemini-2.5-flash-image based model.
 - [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios): [TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model.
+- [pluja/anysub](https://github.com/pluja/anysub): Turn audio and video into subtitles with an easy-to-use web UI.
 - [PopostAI/popost](https://github.com/PopostAI/popost): Remake viral videos and image posts with AI agents.
 - [posts-design/mcp](https://github.com/posts-design/mcp): Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
 - [pradeepxkapoor/mechanical-evolution](https://github.com/pradeepxkapoor/mechanical-evolution): A short animated film rendered entirely from code: a tiny machine that rebuilds itself to survive.
@@ -289,6 +300,7 @@
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts): 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages.
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp): A feature-rich command-line audio/video downloader.
 - [zai-org/CogVideo](https://github.com/zai-org/CogVideo): text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023).
+- [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides): Create beautiful slides on the web using a coding agent's frontend skills.
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演.
 - [zhoy0409-debug/polish-sci-figures](https://github.com/zhoy0409-debug/polish-sci-figures): Scientific figure toolkit and Figure Studio: editable templates, local statistics, multi-panel editing and SVG/PNG/TIFF export, with skills for Codex and Claude.
 - [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) · review needed · low confidence: Starred repository.

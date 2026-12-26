@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**122 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
 - [anshpay/simbox](https://github.com/anshpay/simbox): Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 - [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills): A builder, not just a researcher.
+- [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith): Platform to build admin panels, internal tools, and dashboards.
 - [appwrite/appwrite](https://github.com/appwrite/appwrite): The open-source cloud for agents &amp; devs.
 - [arkorlab/upwind](https://github.com/arkorlab/upwind): Open-source Next.js Adapter for natively self-hosting Next.js on Cloudflare, with highest compatibility in the industry.
 - [artembobkin/ImmersiveMap](https://github.com/artembobkin/ImmersiveMap): Native Swift 6 + Metal map rendering engine for SwiftUI.
@@ -49,10 +50,12 @@
 - [foldkit/foldkit](https://github.com/foldkit/foldkit): Starred repository.
 - [frappe/frappe](https://github.com/frappe/frappe): Low code web framework for real world applications, in Python and Javascript.
 - [gabimoncha/openui-exact](https://github.com/gabimoncha/openui-exact): Starred repository.
+- [gohugoio/hugo](https://github.com/gohugoio/hugo): The world’s fastest framework for building websites.
 - [gokapso/agent-skills](https://github.com/gokapso/agent-skills): Kapso agent skills for WhatsApp.
 - [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco): Multi-Joint dynamics with Contact.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src): Keep your coding agent up to date with the latest web best practices.
 - [Haven-Organization/matrix-appservice-nostr](https://github.com/Haven-Organization/matrix-appservice-nostr): Turns your matrix server into a nostr relay and bridge.
+- [heyform/heyform](https://github.com/heyform/heyform): Open-Source Form Builder.
 - [hunvreus/pagescms](https://github.com/hunvreus/pagescms): Give your team an editor for the content and media you already have in Git.
 - [hyperium/hyper](https://github.com/hyperium/hyper): An HTTP library for Rust.
 - [IanCadle/gelatin-native](https://github.com/IanCadle/gelatin-native): Native Rust + wgpu + embedded V8 desktop and mobile runtime (Vulkan, Direct3D 12, Metal, Android, iOS) for Gelatin.
@@ -80,6 +83,7 @@
 - [matrix-org/matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk): Matrix Client-Server SDK for Rust.
 - [mattrobenolt/appify](https://github.com/mattrobenolt/appify): Turn TUI apps into real macOS applications.
 - [mddanishyusuf/kurz](https://github.com/mddanishyusuf/kurz): Starred repository.
+- [medusajs/medusa](https://github.com/medusajs/medusa): The world's most flexible commerce platform for agents and developers.
 - [middleapi/orpc](https://github.com/middleapi/orpc): Typesafe APIs Made Simple 🪄.
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills): Starred repository.
 - [mintlify/starter](https://github.com/mintlify/starter): The starter kit for your mintlify project.
@@ -102,12 +106,14 @@
 - [rodrigonso/loopui](https://github.com/rodrigonso/loopui): An agent-first native desktop UI framework for Windows and macOS, in C++.
 - [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI): Fast, scriptable CLI for the App Store Connect API.
 - [ruma/ruma](https://github.com/ruma/ruma): A set of Rust crates for interacting with the Matrix chat network.
+- [saleor/saleor](https://github.com/saleor/saleor): Saleor Core: the high performance, composable, headless commerce API.
 - [sanity-io/next-sanity](https://github.com/sanity-io/next-sanity): Sanity toolkit for Next.js.
 - [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app): The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone.
 - [shinycake/quill](https://github.com/shinycake/quill): Fast, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with GPUI and TDLib.
 - [shshaw/Splitting](https://github.com/shshaw/Splitting): JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!.
 - [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron): Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
 - [sitepins/sitepins](https://github.com/sitepins/sitepins): The open-source Git-based headless CMS you've been looking for.
+- [strapi/strapi](https://github.com/strapi/strapi): 🚀 Strapi is the leading open-source headless CMS.
 - [supabase/supabase](https://github.com/supabase/supabase): The Postgres development platform.
 - [SurfacePHP/surface](https://github.com/SurfacePHP/surface): Framework-agnostic PHP SDK for desktop and mobile apps.
 - [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app): The best way to start a full-stack, typesafe Next.js app.
@@ -116,7 +122,9 @@
 - [thesysdev/openui](https://github.com/thesysdev/openui): The Open Standard for Generative UI.
 - [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic): First class CMS experience, TypeScript API, Markdown &amp; YAML/JSON based, no DB.
 - [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat): A batteries-included framework for building web apps.
+- [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet): Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents.
 - [trpc/trpc](https://github.com/trpc/trpc): 🧙‍♀️  Move Fast and Break Nothing.
+- [TryGhost/Ghost](https://github.com/TryGhost/Ghost): Independent technology for modern publishing, memberships, subscriptions and newsletters.
 - [tulir/whatsmeow](https://github.com/tulir/whatsmeow): Go library for the WhatsApp web multidevice API.
 - [tw93/Pake](https://github.com/tw93/Pake): Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill): SwiftUI agent skill for Claude Code, Codex, and other AI tools.
@@ -124,9 +132,13 @@
 - [uuvsimulator/uuv_simulator](https://github.com/uuvsimulator/uuv_simulator) · archived: Gazebo/ROS packages for underwater robotics simulation.
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render): The Generative UI framework.
 - [vercel/examples](https://github.com/vercel/examples): Enjoy our curated collection of examples and solutions.
+- [vercel/next.js](https://github.com/vercel/next.js): The React Framework.
 - [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios): A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects.
 - [vuejs/core](https://github.com/vuejs/core): 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
+- [vuejs/vitepress](https://github.com/vuejs/vitepress): Vite &amp; Vue powered static site generator.
 - [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas): A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma).
 - [whiskerrs/whisker](https://github.com/whiskerrs/whisker): Build native iOS, Android, web and desktop apps in Rust.
+- [withastro/astro](https://github.com/withastro/astro): The web framework for content-driven websites.
+- [WordPress/WordPress](https://github.com/WordPress/WordPress): WordPress, Git-ified.
 - [zats/permiso](https://github.com/zats/permiso): Permission dialog for accessibility settings as seen in Codex Computer Use https://x.com/lexrus/status/2044929029334245819.
 - [zed-industries/gpui](https://github.com/zed-industries/gpui): A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.

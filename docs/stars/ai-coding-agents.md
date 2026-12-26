@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**120 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**124 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -46,6 +46,7 @@
 - [generalaction/emdash](https://github.com/generalaction/emdash): Emdash Classic is the open-source desktop app for running coding agents in parallel.
 - [get-bb/bb](https://github.com/get-bb/bb): The agent IDE that builds itself.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo): Orchestrate multiple coding agents from desktop and mobile.
+- [ggml-org/llama.vscode](https://github.com/ggml-org/llama.vscode) · review needed · low confidence: VS Code extension for LLM-assisted code/text completion.
 - [goat-si/goat](https://github.com/goat-si/goat): Run Claude Code, Codex, Cursor and other AI agents across your computers from one desktop or mobile app.
 - [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent): Talk to your agent mid-task: every request is a git branch, an ontology decides what to redo and how to merge.
 - [gragland/codex-imessage-handoff](https://github.com/gragland/codex-imessage-handoff): Work from iMessage baby.
@@ -83,8 +84,10 @@
 - [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst): Nimbalyst - The open-source visual workspace for Claude Code, Codex, and OpenCode.
 - [open-inspect/background-agents](https://github.com/open-inspect/background-agents): An open-source background agents coding system.
 - [openai/codex](https://github.com/openai/codex): Coding agent that runs in your terminal.
+- [openai/codex-action](https://github.com/openai/codex-action): Starred repository.
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc): Use Codex from Claude Code to review code or delegate tasks.
 - [openai/symphony](https://github.com/openai/symphony): Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.
+- [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper): ClawSweeper scans all issues and PRs and suggest what we can close, and why.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands): 🙌 OpenHands: AI-Driven Development.
 - [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter): A coding agent for open models like Kimi K3.1 and GLM 5.3.
 - [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): Plan, run and supervise fleets of agents from task to merged PR.
@@ -120,6 +123,7 @@
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code): An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 - [vaportown/vapor](https://github.com/vaportown/vapor): Send coding agents a task from your menu bar, and keep working when a subscription hits its limit.
 - [vinhnx/VTCode](https://github.com/vinhnx/VTCode): VT Code is an open-source agent harness.
+- [vkpdeveloper/t3code-rune](https://github.com/vkpdeveloper/t3code-rune): Very very Unofficial app btw.
 - [warpdotdev/oz-agent-action](https://github.com/warpdotdev/oz-agent-action): Use the Oz coding agent in GitHub Actions.
 - [warpdotdev/warp](https://github.com/warpdotdev/warp): Warp is an agentic development environment, born out of the terminal.
 - [wxtsky/CodeIsland](https://github.com/wxtsky/CodeIsland): Real-time AI coding agent status panel in your MacBook notch — live status, approvals &amp; replies for 30+ AI coding tools, with iPhone &amp; Apple Watch companions.

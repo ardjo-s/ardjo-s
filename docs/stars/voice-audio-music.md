@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -60,6 +60,7 @@
 - [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox): SoTA open-source TTS.
 - [Robinnnnn/yt-guitar-tabs](https://github.com/Robinnnnn/yt-guitar-tabs): Synchronized guitar tablature from solo YouTube performances, with visual fingering checks and playable exports.
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
+- [snakers4/silero-vad](https://github.com/snakers4/silero-vad): Silero VAD: pre-trained enterprise-grade Voice Activity Detector.
 - [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper): macOS dictation app.
 - [stdevMac/orb-audio](https://github.com/stdevMac/orb-audio): Sound as code: a 15M-parameter, from-scratch text-to-SFX engine for agents.
 - [stevyhacker/LokalBot](https://github.com/stevyhacker/LokalBot): Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS, and Android.

@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**163 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -111,6 +111,7 @@
 - [networkx/networkx](https://github.com/networkx/networkx) · review needed · low confidence: Network Analysis in Python.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
+- [node-red/node-red](https://github.com/node-red/node-red): Low-code programming for event-driven applications.
 - [nubjs/nub](https://github.com/nubjs/nub): The fast all-in-one Node.js toolkit.
 - [nyakang/nyaterm](https://github.com/nyakang/nyaterm): A modern remote terminal workspace.
 - [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid): Turn complex codebases into clear, navigable architecture diagrams with Claude Code.

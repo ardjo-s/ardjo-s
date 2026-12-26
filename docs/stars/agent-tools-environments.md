@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**133 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -68,6 +68,7 @@
 - [Microck/t3-repo-companion](https://github.com/Microck/t3-repo-companion) · review needed · low confidence: Automatically move T3 Code threads from No project into the GitHub repo you worked in.
 - [microsoft/CUAWright](https://github.com/microsoft/CUAWright): A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks.
 - [microsoft/fara](https://github.com/microsoft/fara): Fara1.5 – A family of frontier computer use agent models.
+- [microsoft/OmniParser](https://github.com/microsoft/OmniParser): A simple screen parsing tool towards pure vision based GUI agent.
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp): Playwright MCP server.
 - [milind-soni/axstream](https://github.com/milind-soni/axstream): A streaming action language for computer-use agents.
 - [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos): An open-source alternative to Skydive for macOS.
@@ -83,10 +84,15 @@
 - [nhrbuilds/flashbrowse](https://github.com/nhrbuilds/flashbrowse): Token-compressed, AXTree-native headless browser controller and MCP server for AI agents.
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference.
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+- [openai/codex-universal](https://github.com/openai/codex-universal): Base docker image used in Codex environments.
 - [openai/mcp-extensions](https://github.com/openai/mcp-extensions): Build plugins that feel like native, first-class features of ChatGPT.
 - [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools.
+- [openai/openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app): Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments.
+- [openclaw/acpx](https://github.com/openclaw/acpx): Headless CLI client for stateful Agent Client Protocol (ACP) sessions.
+- [openclaw/mcporter](https://github.com/openclaw/mcporter): Call MCPs via TypeScript, masquerading as simple TypeScript API.
 - [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo): Peekaboo is a macOS CLI &amp; optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge): SkyBridge: Bridging Any Computer-Use Agent to Skydive.
+- [oraios/serena](https://github.com/oraios/serena): A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent.
 - [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp): Self-hostable MCP server for the Oxylabs Web API.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach): Give your AI agent eyes to see the entire internet.
 - [perplexityai/SPACE](https://github.com/perplexityai/SPACE): Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.

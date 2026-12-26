@@ -2,12 +2,13 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker): If you can describe it, you can make it.
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
 - [amazon-far/holosoma](https://github.com/amazon-far/holosoma): Starred repository.
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
@@ -39,10 +40,12 @@
 - [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T): NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.
 - [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo): NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.
 - [NVlabs/HOVER](https://github.com/NVlabs/HOVER): HOVER.
+- [openai/openai-live-esp32](https://github.com/openai/openai-live-esp32): Experimental Live API SDK for ESP32-S3 with a Waveshare voice app.
 - [openvla/openvla](https://github.com/openvla/openvla) · fork: OpenVLA: An open-source vision-language-action model for robotic manipulation.
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
 - [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi): Starred repository.
 - [projectchrono/chrono](https://github.com/projectchrono/chrono) · review needed · low confidence: High-performance C++ library for multiphysics and multibody dynamics simulations.
+- [prusa3d/PrusaSlicer](https://github.com/prusa3d/PrusaSlicer): G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.).
 - [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot): PX4 Autopilot Software.
 - [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
 - [robfiras/loco-mujoco](https://github.com/robfiras/loco-mujoco) · review needed · low confidence: Imitation learning benchmark focusing on complex locomotion tasks using MuJoCo.

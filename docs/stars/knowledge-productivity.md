@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**152 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**153 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -112,6 +112,7 @@
 - [Narcooo/inkos](https://github.com/Narcooo/inkos): Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content.
 - [nateherkai/snagtime](https://github.com/nateherkai/snagtime): Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments.
 - [ncvgl/slawk](https://github.com/ncvgl/slawk): A 14 day experiment to clone Slack with Claude Code.
+- [nextcloud/server](https://github.com/nextcloud/server): ☁️ Nextcloud server, a safe home for all your data.
 - [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop): Blazing fast mail.
 - [normen/whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp.
 - [nyllon-software/ember](https://github.com/nyllon-software/ember): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
