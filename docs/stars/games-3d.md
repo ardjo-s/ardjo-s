@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**265 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**266 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -123,6 +123,7 @@
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [JSBSim-Team/jsbsim](https://github.com/JSBSim-Team/jsbsim): An open source flight dynamics &amp; control software library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
+- [justianbuilds/OpenPersonGS](https://github.com/justianbuilds/OpenPersonGS): Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar &amp; portrait pipeline for a single GPU (RTX 3090/4090/5090).
 - [kavan010/black_hole](https://github.com/kavan010/black_hole): Black hole simulation project:.
 - [ketansingrole/KChess](https://github.com/ketansingrole/KChess): Free, open-source chess app for macOS, Windows and Linux: play Stockfish and Lichess, review games, solve puzzles and train.
 - [kevintngo/handcraft](https://github.com/kevintngo/handcraft): 64 hand animations for both hands at 60 fps.

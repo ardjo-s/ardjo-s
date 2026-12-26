@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**266 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**269 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -114,6 +114,7 @@
 - [iina/iina](https://github.com/iina/iina): The modern video player for macOS.
 - [ilkerzg/retake](https://github.com/ilkerzg/retake): Reconstruct a video in 3D, preview new camera paths in Blender and evaluate generated shots.
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) · review needed · low confidence: Collection of publicly available IPTV channels from all over the world.
+- [isthisben/clot](https://github.com/isthisben/clot): 350 KB native macOS screen recorder + MCP server in Blood &amp; Objective-C.
 - [jal-co/shieldcn](https://github.com/jal-co/shieldcn): Beautiful README badges, inspired by shields.io and styled like shadcn/ui.
 - [JJenglert1/video-production-workflow](https://github.com/JJenglert1/video-production-workflow): JJ's special video production workflow for programatic editing.
 - [jub0t/Concat](https://github.com/jub0t/Concat): The open-source CapCut alternative (with MCP).
@@ -174,6 +175,7 @@
 - [nkieswetter/ashen-engine](https://github.com/nkieswetter/ashen-engine): Make 3D films with your AI on a Windows PC.
 - [ntsc-rs/ntsc-rs](https://github.com/ntsc-rs/ntsc-rs): Free, open-source VHS effect.
 - [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization): NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting.
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize): Start nano.
 - [NVlabs/Sana](https://github.com/NVlabs/Sana): SANA &amp; Sol: Efficient Generative Models and Full-Stack Training &amp; Inference Engines for Image, Video, World Modeling and Robotics.
 - [obsidianmd/pele](https://github.com/obsidianmd/pele): Renders Mermaid diagrams faster than you'd run from a volcano! 🌋.
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio): OBS Studio - Free and open source software for live streaming and screen recording.
@@ -263,6 +265,7 @@
 - [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor): Effort free video editing!.
 - [xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts): Curated Meta Muse Video 2 (muse-video-2.0) prompts, 1300+ cases and open-source index.
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN): Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
+- [xt42io/avnac](https://github.com/xt42io/avnac): Free browser-based design software.
 - [ybouane/flashraw](https://github.com/ybouane/flashraw): Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management.
 - [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them.
 - [yoheinakajima/graphcon-deck](https://github.com/yoheinakajima/graphcon-deck): Starred repository.

@@ -8504,6 +8504,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOTJIu8Q",
+      "name": "boringcomputers/nehemiah",
+      "url": "https://github.com/boringcomputers/nehemiah",
+      "description": "On-demand Linux computers you can hand to an AI — real Firecracker microVMs with a browser, terminal, coding agents, and an AI that drives them.",
+      "category": "category_04",
+      "purpose": "On-demand Linux computers you can hand to an AI — real Firecracker microVMs with a browser, terminal, coding agents, and an AI that drives them",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "On-demand Linux computers you can hand to an AI — real Firecracker microVMs with a browser, terminal, coding agents, and an AI that drives them.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/boringcomputers/nehemiah",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVwiXBA",
       "name": "boringmarketer/boring-marketing-skills",
       "url": "https://github.com/boringmarketer/boring-marketing-skills",
@@ -19918,6 +19937,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWgtS3g",
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "category": "category_25",
+      "purpose": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/fursonek/smooth",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONr6MgA",
       "name": "gaauwe/fast-forward",
       "url": "https://github.com/gaauwe/fast-forward",
@@ -26400,6 +26438,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWhaDZQ",
+      "name": "isthisben/clot",
+      "url": "https://github.com/isthisben/clot",
+      "description": "350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
+      "category": "category_10",
+      "purpose": "350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/isthisben/clot",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOV18tqA",
       "name": "ItsNotRexed/Leonida",
       "url": "https://github.com/ItsNotRexed/Leonida",
@@ -28461,6 +28518,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWf8cXw",
+      "name": "justianbuilds/OpenPersonGS",
+      "url": "https://github.com/justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+      "category": "category_23",
+      "purpose": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/justianbuilds/OpenPersonGS",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORn6hNg",
       "name": "justinwetch/HIGAgentSkills",
       "url": "https://github.com/justinwetch/HIGAgentSkills",
@@ -28928,6 +29004,27 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOSjP4gQ",
+      "name": "Kappaemme-git/x-phoenix-score-codex-skill",
+      "url": "https://github.com/Kappaemme-git/x-phoenix-score-codex-skill",
+      "description": "Codex skill for scoring and improving X posts with Phoenix-style engagement weights.",
+      "category": "category_20",
+      "purpose": "Codex skill for scoring and improving X posts with Phoenix-style engagement weights",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# x-phoenix-score-codex-skill Codex skill for scoring and improving X/Twitter posts with PhoenixScore-style engagement weights.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Kappaemme-git/x-phoenix-score-codex-skill/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOLOre2w",
@@ -40236,6 +40333,25 @@
       }
     },
     {
+      "id": "R_kgDOWG-6lw",
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "category": "category_10",
+      "purpose": "Start nano",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVlabs/nanolize",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOM_AHpw",
       "name": "NVlabs/Sana",
       "url": "https://github.com/NVlabs/Sana",
@@ -42937,6 +43053,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOTAtBww",
+      "name": "ornith-ai/Ornith-1",
+      "url": "https://github.com/ornith-ai/Ornith-1",
+      "description": "",
+      "category": "category_06",
+      "purpose": "Auto-classified as AI Models & Training.",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "| --- # Ornith Aloha!",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ornith-ai/Ornith-1/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOVGd6mQ",
@@ -62839,6 +62974,25 @@
       "evidence_url": "https://github.com/xroche/httrack",
       "evidence_read_at": "2026-12-21",
       "classification_source": "jev:2026-12-21",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOSDfV-Q",
+      "name": "xt42io/avnac",
+      "url": "https://github.com/xt42io/avnac",
+      "description": "Free browser-based design software.",
+      "category": "category_10",
+      "purpose": "Free browser-based design software",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free browser-based design software.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xt42io/avnac",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

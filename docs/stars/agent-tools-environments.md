@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**122 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**123 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -24,6 +24,7 @@
 - [awesamarth/jevdrive](https://github.com/awesamarth/jevdrive): Cheap, fast computer use for any AI agent, powered by TypeSafe Jev and built on Cua Driver.
 - [BetterWright/betterwright](https://github.com/BetterWright/betterwright): A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving.
 - [Blueemi/codex-eu-patcher](https://github.com/Blueemi/codex-eu-patcher) · archived: Starred repository.
+- [boringcomputers/nehemiah](https://github.com/boringcomputers/nehemiah): On-demand Linux computers you can hand to an AI — real Firecracker microVMs with a browser, terminal, coding agents, and an AI that drives them.
 - [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive): Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows.
 - [brainstormity/System-One-Computer-Use](https://github.com/brainstormity/System-One-Computer-Use): Computer/Phone Use with a System 1 AI model, making is fast and cheap.
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness): Let Claude Code, Codex or Cursor use your real Chrome, logged in as you.
