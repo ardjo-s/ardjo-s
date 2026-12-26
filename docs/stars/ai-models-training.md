@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,7 +42,11 @@
 - [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.
 - [maderix/ANE](https://github.com/maderix/ANE): Training neural networks on Apple Neural Engine via reverse-engineered private APIs.
+- [microsoft/echo-rl](https://github.com/microsoft/echo-rl): Starred repository.
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners): 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.
 - [microsoft/Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic): Orchard-Agentic is a collection of open-source work on agentic modeling.
+- [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2): Kimi K2 is the large language model series developed by Moonshot AI team.
+- [MoonshotAI/Kimi-VL](https://github.com/MoonshotAI/Kimi-VL): Kimi-VL: Mixture-of-Experts Vision-Language Model for Multimodal Reasoning, Long-Context Understanding, and Strong Agent Capabilities.
 - [MoonshotAI/MoonEP](https://github.com/MoonshotAI/MoonEP): MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts.
 - [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya): Non-autoregressive System 1 decision engine.
 - [nik-55/world-models](https://github.com/nik-55/world-models): A curated list of research and projects on world models.
@@ -60,12 +64,15 @@
 - [rllm-org/rllm](https://github.com/rllm-org/rllm): Democratizing Reinforcement Learning for LLMs.
 - [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world): Advancing Open-source World Models.
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn): scikit-learn: machine learning in Python.
+- [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL): SkyRL: A Modular Full-stack RL Library for LLMs.
 - [sous-labs/songe](https://github.com/sous-labs/songe): A training engine for your local model, using your idle compute.
 - [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models): Generative Models by Stability AI.
+- [timkosters/weekend-tinker-starter](https://github.com/timkosters/weekend-tinker-starter): Weekend starter kit for fine-tuning and preference-tuning your own writing model on Tinker (hand it straight to your coding agent).
 - [tonyzhaozh/act](https://github.com/tonyzhaozh/act): Starred repository.
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics): Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Run and train LLMs and diffusion models locally.
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.
+- [WeiminWu2000/Genome_JEPA](https://github.com/WeiminWu2000/Genome_JEPA): Genome-JEPA: Can JEPA improve DNA sequence design?.
 - [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm): Algorithm powering the For You feed on X.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA): INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
 - [zyddnys/manga-image-translator](https://github.com/zyddnys/manga-image-translator) · review needed · low confidence: Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ https://greasyfork.org/en/scripts/437569-cotrans-manga-image-translator-regular-edition.

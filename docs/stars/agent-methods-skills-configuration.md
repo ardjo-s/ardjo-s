@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**169 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**189 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,7 +15,9 @@
 - [agentcompanies/agentcompanies](https://github.com/agentcompanies/agentcompanies): Starred repository.
 - [agentskills/agentskills](https://github.com/agentskills/agentskills): Specification and documentation for Agent Skills.
 - [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills): Codebase harness + loop engineer.
+- [aicodeking/leanrea](https://github.com/aicodeking/leanrea): One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP.
 - [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill): 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
+- [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered): Don't reverse engineer it twice.
 - [alextnetto/res](https://github.com/alextnetto/res): Agent skill to reverse engineer a SaaS product through the browser into a knowledge base for rebuilding it: screens, rules, data model, design tokens and production barriers, without touching production data.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills): 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial &amp; finance, and your daily productivity skills.
 - [AlpacaLabsLLC/skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects): Open source AI skills for architects and designers.
@@ -24,6 +26,7 @@
 - [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial): Anthropic's Interactive Prompt Engineering Tutorial.
 - [anthropics/skills](https://github.com/anthropics/skills): Public repository for Agent Skills.
 - [arjanchaudharyy/wellmade](https://github.com/arjanchaudharyy/wellmade): Skills that make coding agents build software that looks made, not generated.
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks): Leaked system prompts of ChatGPT, Claude, Gemini and more.
 - [Atharvsinh-codez/REA-Web](https://github.com/Atharvsinh-codez/REA-Web): reverse engineer any website.
 - [awesome-busabase/awsome-busabase](https://github.com/awesome-busabase/awsome-busabase): A curated list of plugins, adapters, and integrations for Busabase.
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin): A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表.
@@ -40,6 +43,7 @@
 - [ccheever/llp](https://github.com/ccheever/llp): Linked Literate Programming.
 - [CL-ML/open-collider](https://github.com/CL-ML/open-collider): A semantic collision engine for non-trivial LLM idea generation.
 - [codejunkie99/agentic-stack](https://github.com/codejunkie99/agentic-stack): One brain, many harnesses.
+- [codepawl/creator-generalist](https://github.com/codepawl/creator-generalist): AI agent skills to be professional at 2D and 3D.
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills): A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
 - [crosshatch/traits](https://github.com/crosshatch/traits): Teach your agent to code like you.
 - [cursor/cookbook](https://github.com/cursor/cookbook): Starred repository.
@@ -52,6 +56,7 @@
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.
 - [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll): A Hinge writing skill for Claude Code and Codex.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room.
+- [dnnyngyen/kimi-agent-internals](https://github.com/dnnyngyen/kimi-agent-internals): Extracted artifacts from Kimi OK-Computer (and other agents) system for AI studies in agentic architecture.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer): STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [dontriskit/awesome-ai-software-engineering](https://github.com/dontriskit/awesome-ai-software-engineering): Starred repository.
 - [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5): ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents.
@@ -81,16 +86,22 @@
 - [gwevans/skills](https://github.com/gwevans/skills): Skills for coding agents.
 - [harryvondiesel-web/5-persona-advisory-board](https://github.com/harryvondiesel-web/5-persona-advisory-board): A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.
 - [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code): A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation).
+- [Himanshu040604/Claude-Skills](https://github.com/Himanshu040604/Claude-Skills): Starred repository.
 - [huggingface/skills](https://github.com/huggingface/skills): Give your agents the power of the Hugging Face ecosystem.
 - [ibelick/skills](https://github.com/ibelick/skills): Making things with agents.
 - [inspicado/skills](https://github.com/inspicado/skills): Agent skills for product design research with the Inspicado MCP.
+- [intincrab/blueprint](https://github.com/intincrab/blueprint): A Claude Code skill that draws animated explainers like patent sheets.
 - [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill): Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents.
 - [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill): Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate.
 - [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill): Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine.
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills): A collection of agent skills that help you build great interfaces.
 - [janestreet/agent_skills](https://github.com/janestreet/agent_skills): Agent skills.
+- [jarrodwatts/long-running-agent-skill](https://github.com/jarrodwatts/long-running-agent-skill): Starred repository.
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): Clone any website with one command using AI coding agents.
+- [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris): Iris · The art of scientific visualization.
 - [jmdarre-v/claude-multiprofile](https://github.com/jmdarre-v/claude-multiprofile): Run multiple Claude Desktop and Claude Code accounts side by side on macOS.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): why use many token when few token do trick.
+- [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill): A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): Reverse engineer any website into a typed API client.
 - [kitze/council](https://github.com/kitze/council): 🏛 Agent skill: your coding agent must convene the other agent CLIs on your machine and deliberate for X turns before giving you a plan.
 - [kitze/skillbox](https://github.com/kitze/skillbox): Self-hosted, versioned skills library for AI agents.
@@ -99,6 +110,7 @@
 - [kunchenguid/axi](https://github.com/kunchenguid/axi): Design principles for agent ergonomics.
 - [kylezantos/soleio-design-hiring](https://github.com/kylezantos/soleio-design-hiring): Great designers don't respond to generic outreach.
 - [Learnmore-smart/software-craft-glossary](https://github.com/Learnmore-smart/software-craft-glossary): A Devin-compatible software craft glossary and agent skill: 430+ named concepts across UX, resilience, systems, measurement, and product evolution.
+- [Leonxlnx/cook](https://github.com/Leonxlnx/cook): Give your agent a target, a bar and time, then let it cook.
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy): Anti-laziness skill for AI agents.
 - [lirantal/oss-factory](https://github.com/lirantal/oss-factory): OSS Maintainer Factory.
 - [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt): A collection of GPT system prompts and various prompt injection/leaking knowledge.
@@ -106,6 +118,7 @@
 - [maxrave-dev/kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns): Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentation.
 - [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents): 197 production-ready AI agent templates for OpenClaw.
 - [mgechev/skills-best-practices](https://github.com/mgechev/skills-best-practices): Write professional-grade skills for agents, validate them using LLMs, and maintain a lean context window.
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents): Give an AI agent a picture, get a real-time cinematic three.js scene.
 - [michaelshimeles/rstack](https://github.com/michaelshimeles/rstack): Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand): The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer): Experience-Driven Black-Box Cost Control for Coding Agents.
@@ -130,6 +143,7 @@
 - [oso95/scroll-world](https://github.com/oso95/scroll-world): A skill that turn any brand into a scrollable 3D world landing page.
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors.
 - [posts-design/skills](https://github.com/posts-design/skills): Claude skills for social media post design and product launch videos: make posts, link previews and mockups, film your website on a laptop, or turn your own video into editable code.
+- [poteto/how](https://github.com/poteto/how): skill for explaining architecture.
 - [r0b0tlab/hermes-buzz-shared-profile](https://github.com/r0b0tlab/hermes-buzz-shared-profile): macOS Hermes skill for sharing one canonical writable profile across Buzz and ACP surfaces.
 - [Railly/agentfiles](https://github.com/Railly/agentfiles): Browse, create, and edit AI agent files across Claude Code, Cursor, Codex, and 12 coding tools — from Obsidian.
 - [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills): A collection of agent skills for building interfaces with coding agents.
@@ -139,6 +153,7 @@
 - [robinebers/skills](https://github.com/robinebers/skills): A selection of personal Cursor agents/commands/rules/skills that I use for my work.
 - [rossark0/rossark-viral-scout](https://github.com/rossark0/rossark-viral-scout): Skill for your AI agent: finds TikTok accounts that promote one app and are going viral right now, and files their formats in an Obsidian vault.
 - [ryana/jevify](https://github.com/ryana/jevify): Prompts to jev-ify your projects.
+- [scottstts/Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills): A three.js agent skills for producing awesome graphics for scenes and games.
 - [secemp9/goal](https://github.com/secemp9/goal): /goal port from codex to arbitrary agents and harnesses, opencode, claude code, etc.
 - [sermakarevich/sddw](https://github.com/sermakarevich/sddw): Spec Driven Development Workflow.
 - [shadcn-labs/agentcn](https://github.com/shadcn-labs/agentcn): shadcn/ui, but for building agents.
@@ -154,6 +169,7 @@
 - [sorrycc/skills](https://github.com/sorrycc/skills): Starred repository.
 - [spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins): Starred repository.
 - [standardagents/spec](https://github.com/standardagents/spec): Standard Agent Specification — an open-source standard for creating portable, composable, domain-specific agents.
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts): Scripts for agents, shared between my repositories.
 - [sub-level/marketing-videos](https://github.com/sub-level/marketing-videos): Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films.
 - [superloglabs/superlog](https://github.com/superloglabs/superlog): Open-source observability tool that uses AI agents to self-heal your software.
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill): Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task.
@@ -168,12 +184,16 @@
 - [uditgoenka/ubench](https://github.com/uditgoenka/ubench): Four agent skills for Claude Code and Codex: plan, build, bug-hunt and restructure code with measured proof, explicit state machines and a checked architecture.
 - [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes): Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build.
 - [vercel-labs/skills](https://github.com/vercel-labs/skills): The open agent skills tool - npx skills.
+- [vgrichina/re-skill](https://github.com/vgrichina/re-skill): Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port.
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill): Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
 - [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents): A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases.
 - [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents): A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
 - [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills): A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category.
+- [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills): Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering): Harness engineering beginner tutorial, from 0 to 1.
 - [willdphan/willphan-skills](https://github.com/willdphan/willphan-skills): Agent skills for making and showing interface work.
+- [wquguru/harness-books](https://github.com/wquguru/harness-books): Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex.
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore): An Agent Skill for making pixel art games and animations.
 - [yikart/AiToEarn](https://github.com/yikart/AiToEarn): Let's use AI to Earn!.
 - [zurfyx/jev-browser-skill](https://github.com/zurfyx/jev-browser-skill): Let Jev, TypeSafe's ~100ms decision model, drive your browser.

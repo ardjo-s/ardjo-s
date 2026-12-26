@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -53,6 +53,7 @@
 - [okyssta/Ariadne](https://github.com/okyssta/Ariadne) · archived: Next-generation AI memory system — sub-millisecond search across 100K memories.
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx): Open Source AI Platform - AI Chat with advanced features that works with every LLM.
 - [oplane/lean-ctx](https://github.com/oplane/lean-ctx) · fork: The Context OS for AI Development.
+- [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing): stupid simple persistent memory and skill improvement.
 - [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context): A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): #1 Persistent memory for AI coding agents based on real-world benchmarks.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands.
@@ -61,6 +62,7 @@
 - [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG): https://arxiv.org/abs/2606.28344.
 - [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index): Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP.
 - [sulabhdubey/rta-smriti-brain](https://github.com/sulabhdubey/rta-smriti-brain): Local-first, evidence-aware project memory for AI coding agents.
+- [supavec/supavec](https://github.com/supavec/supavec): The open-source alternative to Carbon.ai.
 - [Supercompress/Supercompress](https://github.com/Supercompress/Supercompress): Query-aware context compression for LLMs and coding agents.
 - [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory): Memory and context engine + app that is extremely fast, scalable, and can be run fully locally.
 - [teamchong/pxpipe](https://github.com/teamchong/pxpipe): cut Claude Code token usage by rendering text context as images.

@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [langfuse/langfuse](https://github.com/langfuse/langfuse): 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry.
 - [langwatch/langwatch](https://github.com/langwatch/langwatch): Open-Source Agent Observability &amp; Evals for AI Platform teams.
 - [llm-as-a-verifier/llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier): LLM-as-a-Verifier is a general-purpose framework that provides fine-grained feedback for any agent without requiring additional training.
+- [lmnr-ai/lmnr](https://github.com/lmnr-ai/lmnr): Laminar - open-source observability platform purpose-built for AI agents.
 - [microsoft/waza](https://github.com/microsoft/waza): CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.
 - [NVIDIA-NeMo/nemo-helix](https://github.com/NVIDIA-NeMo/nemo-helix): NeMo Helix: Make the agents you ship faster, more accurate, and safer.
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.
@@ -61,6 +62,7 @@
 - [tinybirdco/llm-performance-tracker](https://github.com/tinybirdco/llm-performance-tracker): Starred repository.
 - [traceloop/openllmetry](https://github.com/traceloop/openllmetry): Open-source observability for your GenAI or LLM application, based on OpenTelemetry.
 - [truera/trulens](https://github.com/truera/trulens): Evaluation and Tracking for LLM Experiments and AI Agents.
+- [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai): Inspect: A framework for large language model evaluations.
 - [Vela3202019/wisen](https://github.com/Vela3202019/wisen): Your coding agents repeat mistakes you already corrected.
 - [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas): Supercharge Your LLM Application Evaluations 🚀.
 - [vinzdg/codenotch](https://github.com/vinzdg/codenotch): A macOS app that pins usage limits from Claude Code, Cursor, Codex, and Antigravity to a screen edge.

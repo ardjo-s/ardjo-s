@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -28,6 +28,8 @@
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic): Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
 - [devopness/devopness](https://github.com/devopness/devopness): Devopness: AI DevOps on your cloud.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems.
+- [DsThakurRawat/Backend-from-first-Principle](https://github.com/DsThakurRawat/Backend-from-first-Principle): A comprehensive open-source reference for backend engineering  HTTP, concurrency, gRPC, distributed systems, observability, and cloud-native deployment.
+- [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker): Secure and fast microVMs for serverless computing.
 - [googleapis/release-please](https://github.com/googleapis/release-please): generate release PRs based on the conventionalcommits.org spec.
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli): A CLI for interacting with Google Colab runtimes.
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.

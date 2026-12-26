@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@
 - [huggingface/lerobot](https://github.com/huggingface/lerobot): 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning.
 - [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab): Unified framework for robot learning with multi-physics/renderer support.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
+- [newton-physics/newton](https://github.com/newton-physics/newton): An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling.
 - [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos): NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
 - [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T): NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.
@@ -35,8 +36,15 @@
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
 - [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi): Starred repository.
 - [projectchrono/chrono](https://github.com/projectchrono/chrono) · review needed · low confidence: High-performance C++ library for multiphysics and multibody dynamics simulations.
+- [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot): PX4 Autopilot Software.
 - [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
+- [roboticsgroup/roboticsgroup_gazebo_plugins](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins): Collection of small gazebo plugins for ROS.
 - [RobotLocomotion/drake](https://github.com/RobotLocomotion/drake): Model-based design and verification for robotics.
+- [ros-controls/ros2_control](https://github.com/ros-controls/ros2_control): Generic and simple controls framework for ROS 2.
+- [ros-controls/ros2_controllers](https://github.com/ros-controls/ros2_controllers): Generic robotic controllers to accompany ros2_control.
+- [ros-industrial/abb](https://github.com/ros-industrial/abb): ROS-Industrial ABB support (http://wiki.ros.org/abb).
+- [ros-industrial/motoman](https://github.com/ros-industrial/motoman): ROS-Industrial Motoman support (http://wiki.ros.org/motoman).
+- [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2): ROS 2 Navigation Framework and System.
 - [ruvnet/RuView](https://github.com/ruvnet/RuView): π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - [simpsoka/zigzag](https://github.com/simpsoka/zigzag): Free, open-source embroidery software for Mac and Windows.
 - [stack-of-tasks/pinocchio](https://github.com/stack-of-tasks/pinocchio): A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives.

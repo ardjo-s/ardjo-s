@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV): :page_facing_up: Awesome CV is LaTeX template for your outstanding job application.
 - [qbeka/jev-job-search](https://github.com/qbeka/jev-job-search): Find software internships and new-grad jobs, fill the application forms, check every answer on the page, and send the ones you approve.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume): A one-of-a-kind resume builder that keeps your privacy in mind.
+- [robinsadeghpour/content-workflow](https://github.com/robinsadeghpour/content-workflow): Starred repository.
 - [romangojiberryAI/gojiberryai-sales-os](https://github.com/romangojiberryAI/gojiberryai-sales-os): GojiberryAI Sales OS: a full AI outbound team for Grok Bot, powered by the GojiberryAI MCP.
 - [santmun/forja](https://github.com/santmun/forja): Chatbot de IA self-hosted para WhatsApp, Instagram y Telegram en tu propia Cloudflare.
 - [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills): AI agent skills for social media research.
@@ -63,6 +64,7 @@
 - [twentyhq/twenty](https://github.com/twentyhq/twenty): The open alternative to Salesforce, designed for AI.
 - [unkeyed/byname](https://github.com/unkeyed/byname): AEO / GEO / visibility platform that you self host and get the answers you need about your product.
 - [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory): AI Agent Skills built for Founders who hate Marketing.
+- [vasu-devs/JustHireMe](https://github.com/vasu-devs/JustHireMe): Local-first AI job intelligence workbench for scraping roles, ranking fit, and generating tailored application materials.
 - [VecterAI/reacher-x](https://github.com/VecterAI/reacher-x): An open-source Go-To-Market stack for everyone.
 - [warmbly/warmbly](https://github.com/warmbly/warmbly): The largest open-source B2B cold outreach and email warmup service.
 - [weberwcwei/job-scout](https://github.com/weberwcwei/job-scout): CLI tool that scrapes 6 job boards, scores matches against your profile, and sends Telegram/Slack/Discord/email alerts.

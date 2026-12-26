@@ -2,12 +2,13 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**122 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [2akouwu/reverify](https://github.com/2akouwu/reverify): Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence.
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui): AG-UI: the Agent-User Interaction Protocol.
 - [agent-infra/sandbox](https://github.com/agent-infra/sandbox): All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
 - [agent-messenger/agent-messenger](https://github.com/agent-messenger/agent-messenger): Messenger automation CLI &amp; SDK for AI agents.
@@ -36,6 +37,7 @@
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall): Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android.
 - [ComposioHQ/composio](https://github.com/ComposioHQ/composio): The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.
 - [danielealbano/android-remote-control-mcp](https://github.com/danielealbano/android-remote-control-mcp): An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).
+- [daytonaio/daytona](https://github.com/daytonaio/daytona) · archived: Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code.
 - [droidrun/mobilerun](https://github.com/droidrun/mobilerun): Open-source mobile automation framework for Android and iOS.
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd): Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL.
 - [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs.
@@ -43,15 +45,20 @@
 - [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive): The #1 fully local, free and open source alternative to OpenAI Skydive.
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim): The `npx serve` of Apple Simulators.
 - [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui): Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser.
+- [getsentry/toolkit](https://github.com/getsentry/toolkit): Agentic tooling for Sentry.
 - [github/github-mcp-server](https://github.com/github/github-mcp-server): GitHub's official MCP Server.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura): The headless browser for AI agents and web scraping.
 - [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter): HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/.
+- [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp): Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
 - [hridaya423/phonedriver](https://github.com/hridaya423/phonedriver): MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones.
+- [hypothesi/mcp-server-tauri](https://github.com/hypothesi/mcp-server-tauri): A Model Context Protocol (MCP) server and plugin for Tauri v2 development.
+- [instructa/browser-echo](https://github.com/instructa/browser-echo): ⚡ Stream browser logs to terminal, zero setup, perfect for Ai Agents.
 - [jasonkneen/agent-simulator](https://github.com/jasonkneen/agent-simulator): An iOS simulator in a browser you can inspect.
 - [jasonkneen/n3code](https://github.com/jasonkneen/n3code) · fork: The best way to control Claude Code, Codex and more from any computer or phone.
 - [khadgi-sujan/retune](https://github.com/khadgi-sujan/retune): The visual layer for vibe coding.
 - [kody-hq/kody](https://github.com/kody-hq/kody): 🐨 The cloud for your team's agents.
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox): agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).
 - [kunchenguid/treehouse](https://github.com/kunchenguid/treehouse): Manage worktrees without managing worktrees.
 - [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP): MCP Server for Ghidra.
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser): Lightpanda: the headless browser designed for AI and automation.
@@ -60,6 +67,7 @@
 - [Microck/t3-repo-companion](https://github.com/Microck/t3-repo-companion) · review needed · low confidence: Automatically move T3 Code threads from No project into the GitHub repo you worked in.
 - [microsoft/CUAWright](https://github.com/microsoft/CUAWright): A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks.
 - [microsoft/fara](https://github.com/microsoft/fara): Fara1.5 – A family of frontier computer use agent models.
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp): Playwright MCP server.
 - [milind-soni/axstream](https://github.com/milind-soni/axstream): A streaming action language for computer-use agents.
 - [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos): An open-source alternative to Skydive for macOS.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers): Model Context Protocol Reference Servers.
@@ -75,6 +83,7 @@
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 - [openai/mcp-extensions](https://github.com/openai/mcp-extensions): Build plugins that feel like native, first-class features of ChatGPT.
 - [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools.
+- [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo): Peekaboo is a macOS CLI &amp; optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge): SkyBridge: Bridging Any Computer-Use Agent to Skydive.
 - [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp): Self-hostable MCP server for the Oxylabs Web API.
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach): Give your AI agent eyes to see the entire internet.
@@ -111,6 +120,7 @@
 - [trycua/cua](https://github.com/trycua/cua): Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 - [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive): 🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit.
 - [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor): The missing integration layer for AI agents.
+- [vectora-foundry/native-devtools-mcp](https://github.com/vectora-foundry/native-devtools-mcp): MCP server for computer use &amp; browser automation  - screenshot, OCR, click, type, find_text, Chrome/Electron CDP, template matching.
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser): Browser automation CLI for AI agents.
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop): Computer use CLI for AI agents.
 - [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge): Run T3 Code agents on cloud VMs.

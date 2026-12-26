@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**113 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**117 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,8 @@
 - [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) · archived: A reliable coding agent for complex software engineering tasks.
 - [EveryInc/tend](https://github.com/EveryInc/tend): grow what you know.
 - [fabro-sh/fabro](https://github.com/fabro-sh/fabro): ⚒️ The open source dark software factory for expert engineers.
+- [filipecalegario/awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding): A curated list of vibe coding references, collaborating with AI to write code.
+- [fitchmultz/pi-cursor-sdk](https://github.com/fitchmultz/pi-cursor-sdk): Run Cursor agents from Pi—locally with access to your Pi tools, or remotely in Cursor Cloud.
 - [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT): 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Emdash Classic is the open-source desktop app for running coding agents in parallel.
 - [get-bb/bb](https://github.com/get-bb/bb): The agent IDE that builds itself.
@@ -55,6 +57,7 @@
 - [iamlukethedev/Claw3D](https://github.com/iamlukethedev/Claw3D): Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications.
 - [icons8/hub](https://github.com/icons8/hub): Hub: run 100 Claude Code or Codex sessions like 5.
 - [inferstep/ATLAS](https://github.com/inferstep/ATLAS): Adaptive Test-time Learning and Autonomous Specialization.
+- [jarrodwatts/claude-delegator](https://github.com/jarrodwatts/claude-delegator) · archived: Delegate tasks to Codex and Gemini directly from within Claude Code.
 - [jasonkneen/r3code](https://github.com/jasonkneen/r3code): A rust-based implementation of T3-Code.
 - [jeremymcs/patchdeck](https://github.com/jeremymcs/patchdeck): Autonomous GitHub PR/Issue babysitter — watches repos, triages Issues &amp; PR review feedback, and dispatches local AI agents to fix code.
 - [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate): Talk to one agent.
@@ -107,6 +110,7 @@
 - [stablyai/orca](https://github.com/stablyai/orca): Orca lets you run a fleet of bots with your own subscription (e.g.
 - [standardagents/dmux](https://github.com/standardagents/dmux): A dev agent multiplexer for git worktrees and coding agents.
 - [storytold/craft-anything](https://github.com/storytold/craft-anything): Craft Anything: understand how any software works, and craft your own.
+- [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent): The 100 line AI agent that solves GitHub issues or helps you in your command line.
 - [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode): AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models.
 - [thruwire/foreman](https://github.com/thruwire/foreman): An agent supervisor and software factory foreman powered by decision models.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Open terminal for any LLM.

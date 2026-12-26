@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**77 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [847850277/postman-gpui](https://github.com/847850277/postman-gpui): A native cross-platform HTTP client built with Rust and GPUI, plus postman-g, a Git-native CLI and MCP server for HTTP and SQL end-to-end testing.
 - [9ced176/ceramic-releases](https://github.com/9ced176/ceramic-releases): Ceramic for macOS · downloads and software updates.
+- [a-funk/open-appleremote](https://github.com/a-funk/open-appleremote): Use the first-gen Apple Siri Remote (A1513/A1962) on Linux: unlock it, decode touch and buttons, tvOS-style gestures, a virtual keyboard.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
 - [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
@@ -17,6 +18,7 @@
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
 - [asadm/mechpad](https://github.com/asadm/mechpad): Simulate mechanical keyboard sounds through your MacBook's Force Touch trackpad (no speakers).
 - [aspauldingcode/macwmfx](https://github.com/aspauldingcode/macwmfx): mac window manager effects.
+- [b-nnett/codex-plusplus](https://github.com/b-nnett/codex-plusplus): Codex++ tweak system for the Codex desktop app.
 - [bgub/frostlight](https://github.com/bgub/frostlight): Screen sharing from macOS to Wayland.
 - [blitzreels/blitzclean](https://github.com/blitzreels/blitzclean): Native macOS menu-bar monitor for CPU, memory, and disk, with reviewed cleanup for caches, builds, simulators, and AI agents.
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens): Remote desktop for Mac, iPhone and iPad.
@@ -51,6 +53,7 @@
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
 - [kristoferlund/windowz](https://github.com/kristoferlund/windowz): Zero to desktop.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
+- [levelsio/superlevels](https://github.com/levelsio/superlevels): A super Chrome extension I made that's safer than installing external malware/spyware-filled extensions that form a massive security risk, this one is open source and you can read and check the source code (with AI) before you install it, and customize it to your liking!.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): The fastest remote desktop.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.
 - [Makisuo/bark](https://github.com/Makisuo/bark): Bark Browser: an Arc-style browser for Mac with built-in ad blocking and agent control.
@@ -75,12 +78,14 @@
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
 - [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm): Doriterm: your devices, one terminal.
 - [tahayvr/omarchist](https://github.com/tahayvr/omarchist): A GUI app for Omarchy Linux.
+- [termux/termux-x11](https://github.com/termux/termux-x11): Termux X-server add-on.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw): The open source menu bar manager.
 - [tobi/disktree](https://github.com/tobi/disktree): A treemap for finding and removing what fills your disk, for Omarchy.
 - [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein): Tiny, Performant &amp; 100% Native client for Discord made in Rust.
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils): Free and open-source macOS menu bar toolkit.
 - [weihyo/ropy](https://github.com/weihyo/ropy): Cross-platform, lightweight clipboard manager written in Rust and GPUI.
+- [WerWolv/ImHex](https://github.com/WerWolv/ImHex): 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip): HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only.
 - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab): Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion.
 - [zacharytgray/HyprMac](https://github.com/zacharytgray/HyprMac): Hyprland-style tiling window manager for macOS: automatic dwindle (BSP) layout, 10 workspaces, keyboard-first, SIP stays on.

@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**29 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**31 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,8 +27,10 @@
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): Turn any AI agent into an AI Scientist.
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · archived: Starred repository.
+- [mattzh72/articraft](https://github.com/mattzh72/articraft): Reference code for the articraft paper.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
+- [openai/math](https://github.com/openai/math): Starred repository.
 - [ryanbr/noop](https://github.com/ryanbr/noop) · fork: Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl): Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components.

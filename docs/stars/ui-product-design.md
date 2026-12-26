@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**222 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**225 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [21ar/open-ui](https://github.com/21ar/open-ui): A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 - [37degree-studio/linejig](https://github.com/37degree-studio/linejig): Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js.
 - [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui): Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
+- [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code): Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue).
 - [AdityaKodez/trazo](https://github.com/AdityaKodez/trazo): Hand-drawn crayon sticker SVGs for React and the web.
 - [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold): Animated, interactive SVG avatars for React, RSC &amp; the web — drop-in boring-avatars replacement (163 characters, zero deps).
 - [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios): An iOS library to natively render After Effects vector animations.
@@ -81,6 +82,7 @@
 - [frappe/frappe-ui](https://github.com/frappe/frappe-ui): The all-in-one toolkit for modern frontends.
 - [frappe/gantt](https://github.com/frappe/gantt): Open Source Javascript Gantt.
 - [github/replica](https://github.com/github/replica): Interactive prototyping tools for your team.
+- [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP): MCP server to provide Figma layout information to AI coding agents like Cursor.
 - [gnurio/refactoring-ui-plugin](https://github.com/gnurio/refactoring-ui-plugin): 10 applied skills for Claude Code and Cursor that turn the principles of Refactoring UI into structured AI-assisted design reviews | not affiliated, big fan, get their book here:.
 - [goabstract/Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools): The best design tools and plugins for everything 👉.
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md): A format specification for describing a visual identity to coding agents.
@@ -228,5 +230,6 @@
 - [xandemon/developer-icons](https://github.com/xandemon/developer-icons): A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.
 - [xxtomm/spell-ui](https://github.com/xxtomm/spell-ui): A large collection of high-quality React components that you can copy and paste into any project.
 - [YusufCeng1z/ding](https://github.com/YusufCeng1z/ding): Toasts with real spring physics.
+- [zanwei/design-dna](https://github.com/zanwei/design-dna): Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.
 - [zerostaticthemes/square-ui](https://github.com/zerostaticthemes/square-ui): Collection of beautifully crafted open-source layouts UI built with shadcn/ui.
 - [zzzzshawn/matrix](https://github.com/zzzzshawn/matrix): Starred repository.
