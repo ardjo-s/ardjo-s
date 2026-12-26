@@ -11,7 +11,7 @@
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) · review needed · low confidence: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [0xpratzyy/dissect](https://github.com/0xpratzyy/dissect): Let Claude watch and analyze any video (YouTube, TikTok, Reels, X): get a frame-accurate blueprint you can rebuild from.
 - [3b1b/manim](https://github.com/3b1b/manim): Animation engine for explanatory math videos.
-- [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library): Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.
+- [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library): Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx): The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.
 - [AcademySoftwareFoundation/OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO): A color management framework for visual effects and animation.
 - [AcademySoftwareFoundation/OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO): Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications.

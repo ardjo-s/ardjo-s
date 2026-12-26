@@ -1298,7 +1298,7 @@
       "id": "R_kgDOWhWKrQ",
       "name": "Aaryan6/ai-video-library",
       "url": "https://github.com/Aaryan6/ai-video-library",
-      "description": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.",
+      "description": "Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.",
       "category": "category_10",
       "purpose": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows",
       "keywords": [],
@@ -1311,7 +1311,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOS1L8IA",
