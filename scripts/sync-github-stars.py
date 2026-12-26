@@ -3,19 +3,29 @@
 from __future__ import annotations
 
 import argparse
+import gzip
 import html
+import http.client
 import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
 API = 'https://api.github.com'
+STAR_PAGE_WORKERS = 8
+LAST_PAGE_LINK = re.compile(r'<[^>]*[?&]page=(\d+)[^>]*>;\s*rel="last"')
+_HTTP_LOCAL = threading.local()
+_HTTP_CONNS_LOCK = threading.Lock()
+_HTTP_CONNS: list[http.client.HTTPSConnection] = []
 START = '<!-- starred-repos-start -->'
 END = '<!-- starred-repos-end -->'
 GENERATED = '<!-- generated: sol-star-catalog -->'
@@ -44,20 +54,110 @@ STALE_MARKERS = (
 REPO_ROW = re.compile(r'^- \[([^\]]+)\]\((https://github\.com/[^)]+)\)(.*)$', re.M)
 
 
-def request_json(url: str, token: str) -> dict | list:
-    request = urllib.request.Request(url)
-    request.add_header('Accept', 'application/vnd.github+json')
-    request.add_header('Authorization', f'Bearer {token}')
-    request.add_header('X-GitHub-Api-Version', '2022-11-28')
+def _get_https_connection(netloc: str) -> http.client.HTTPSConnection:
+    conns: dict[str, http.client.HTTPSConnection] = getattr(_HTTP_LOCAL, 'conns', None)
+    if conns is None:
+        conns = {}
+        _HTTP_LOCAL.conns = conns
+    conn = conns.get(netloc)
+    if conn is None:
+        conn = http.client.HTTPSConnection(netloc, timeout=60)
+        conns[netloc] = conn
+        with _HTTP_CONNS_LOCK:
+            _HTTP_CONNS.append(conn)
+    return conn
+
+
+def _reset_https_connection(netloc: str) -> None:
+    conns: dict[str, http.client.HTTPSConnection] | None = getattr(_HTTP_LOCAL, 'conns', None)
+    if not conns:
+        return
+    conn = conns.pop(netloc, None)
+    if conn is not None:
+        try:
+            conn.close()
+        except OSError:
+            pass
+
+
+def _close_http_connections() -> None:
+    with _HTTP_CONNS_LOCK:
+        conns = list(_HTTP_CONNS)
+        _HTTP_CONNS.clear()
+    for conn in conns:
+        try:
+            conn.close()
+        except OSError:
+            pass
+    conns_map = getattr(_HTTP_LOCAL, 'conns', None)
+    if isinstance(conns_map, dict):
+        conns_map.clear()
+
+
+def _request_json_with_headers(url: str, token: str, *, _redirects: int = 5) -> tuple[dict | list, dict[str, str]]:
+    parsed = urllib.parse.urlsplit(url)
+    headers = {
+        'Accept': 'application/vnd.github+json',
+        'Accept-Encoding': 'gzip',
+        'Authorization': f'Bearer {token}',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'User-Agent': 'ardjo-s-star-sync',
+    }
+    if parsed.scheme != 'https':
+        request = urllib.request.Request(url, headers=headers)
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(request, timeout=60) as response:
+                    raw = response.read()
+                    if response.headers.get('Content-Encoding') == 'gzip':
+                        raw = gzip.decompress(raw)
+                    resp_headers = {k.lower(): v for k, v in response.headers.items()}
+                    return json.loads(raw.decode('utf-8')), resp_headers
+            except urllib.error.HTTPError as error:
+                if error.code in {502, 503, 504} and attempt < 2:
+                    time.sleep(2 ** attempt)
+                    continue
+                raise RuntimeError(f'GitHub API {error.code} for {url}') from error
+
+    path = parsed.path or '/'
+    if parsed.query:
+        path = f'{path}?{parsed.query}'
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(request, timeout=60) as response:
-                return json.load(response)
-        except urllib.error.HTTPError as error:
-            if error.code in {502, 503, 504} and attempt < 2:
-                time.sleep(2 ** attempt)
+            conn = _get_https_connection(parsed.netloc)
+            conn.request('GET', path, headers=headers)
+            response = conn.getresponse()
+            raw = response.read()
+            resp_headers = {k.lower(): v for k, v in response.getheaders()}
+            status = response.status
+        except (http.client.HTTPException, OSError, TimeoutError) as error:
+            _reset_https_connection(parsed.netloc)
+            if attempt < 2:
+                time.sleep(2 ** attempt if attempt else 0.1)
                 continue
-            raise RuntimeError(f'GitHub API {error.code} for {url}') from error
+            raise RuntimeError(f'GitHub API transport error for {url}') from error
+        if status in {301, 302, 303, 307, 308} and resp_headers.get('location') and _redirects > 0:
+            next_url = urllib.parse.urljoin(url, resp_headers['location'])
+            next_parsed = urllib.parse.urlsplit(next_url)
+            if next_parsed.scheme != 'https' or next_parsed.netloc != parsed.netloc:
+                raise RuntimeError(f'GitHub API {status} cross-host redirect for {url}')
+            return _request_json_with_headers(next_url, token, _redirects=_redirects - 1)
+        if status in {502, 503, 504} and attempt < 2:
+            time.sleep(2 ** attempt)
+            continue
+        if status >= 400 or status < 200 or status >= 300:
+            raise RuntimeError(f'GitHub API {status} for {url}')
+        if resp_headers.get('content-encoding') == 'gzip':
+            raw = gzip.decompress(raw)
+        return json.loads(raw.decode('utf-8')), resp_headers
+    raise RuntimeError(f'GitHub API request failed for {url}')
+
+
+def request_json(url: str, token: str) -> dict | list:
+    return _request_json_with_headers(url, token)[0]
+
+
+_DEFAULT_REQUEST_JSON = request_json
 
 
 def _star_record(repo: dict) -> dict:
@@ -71,6 +171,27 @@ def _star_record(repo: dict) -> dict:
     }
 
 
+def _parse_last_page(link_header: str) -> int | None:
+    match = LAST_PAGE_LINK.search(link_header or '')
+    return int(match.group(1)) if match else None
+
+
+def _consume_starred_page(rows: object, stars: list[dict], seen: dict[str, bool], duplicates: list[str]) -> None:
+    if not isinstance(rows, list):
+        raise ValueError('Invalid public star inventory from GitHub')
+    for row in rows:
+        repo = row.get('repo', row)
+        if repo.get('private'):
+            continue
+        record = _star_record(repo)
+        repo_id = record['id']
+        if repo_id in seen:
+            duplicates.append(record['name'])
+            continue
+        seen[repo_id] = True
+        stars.append(record)
+
+
 def paginate_starred(token: str) -> tuple[list[dict], list[str]]:
     """Walk /user/starred pages and keep the first record per repository node id.
 
@@ -78,46 +199,86 @@ def paginate_starred(token: str) -> tuple[list[dict], list[str]]:
     shift later pages so the same repo appears twice (and another is skipped).
     """
     stars, seen, duplicates = [], {}, []
-    page = 1
-    while True:
-        rows = request_json(f'{API}/user/starred?per_page=100&page={page}', token)
-        if not rows:
-            return stars, duplicates
-        if not isinstance(rows, list):
-            raise ValueError('Invalid public star inventory from GitHub')
-        for row in rows:
-            repo = row.get('repo', row)
-            if repo.get('private'):
-                continue
-            record = _star_record(repo)
-            repo_id = record['id']
-            if repo_id in seen:
-                duplicates.append(record['name'])
-                continue
-            seen[repo_id] = True
-            stars.append(record)
-        page += 1
+    if request_json is not _DEFAULT_REQUEST_JSON:
+        page = 1
+        while True:
+            rows = request_json(f'{API}/user/starred?per_page=100&page={page}', token)
+            if not rows:
+                return stars, duplicates
+            _consume_starred_page(rows, stars, seen, duplicates)
+            page += 1
+
+    first_rows, first_headers = _request_json_with_headers(f'{API}/user/starred?per_page=100&page=1', token)
+    if not first_rows:
+        return stars, duplicates
+    if not isinstance(first_rows, list):
+        raise ValueError('Invalid public star inventory from GitHub')
+    pages: dict[int, list] = {1: first_rows}
+    last_page = _parse_last_page(first_headers.get('link', ''))
+    if last_page and last_page > 1:
+        def fetch_page(page_num: int) -> tuple[int, dict | list]:
+            rows, _headers = _request_json_with_headers(
+                f'{API}/user/starred?per_page=100&page={page_num}', token,
+            )
+            return page_num, rows
+
+        workers = min(STAR_PAGE_WORKERS, last_page - 1)
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for page_num, rows in pool.map(fetch_page, range(2, last_page + 1)):
+                if not isinstance(rows, list):
+                    raise ValueError('Invalid public star inventory from GitHub')
+                pages[page_num] = rows
+        next_page = last_page + 1
+        while len(pages.get(next_page - 1) or []) == 100:
+            rows, _headers = _request_json_with_headers(
+                f'{API}/user/starred?per_page=100&page={next_page}', token,
+            )
+            if not rows:
+                break
+            if not isinstance(rows, list):
+                raise ValueError('Invalid public star inventory from GitHub')
+            pages[next_page] = rows
+            next_page += 1
+    elif len(first_rows) == 100:
+        page = 2
+        while True:
+            rows, _headers = _request_json_with_headers(
+                f'{API}/user/starred?per_page=100&page={page}', token,
+            )
+            if not rows:
+                break
+            if not isinstance(rows, list):
+                raise ValueError('Invalid public star inventory from GitHub')
+            pages[page] = rows
+            page += 1
+
+    for page_num in sorted(pages):
+        _consume_starred_page(pages[page_num], stars, seen, duplicates)
+    return stars, duplicates
 
 
 def fetch_stars(token: str, account: str) -> list[dict]:
-    if request_json(f'{API}/user', token)['login'].casefold() != account.casefold():
-        raise ValueError('The token must belong to the catalog owner')
-    stars, duplicates = paginate_starred(token)
-    if duplicates:
-        names = ', '.join(dict.fromkeys(duplicates))
-        print(
-            f'Duplicate starred-list items skipped (pagination shifted): {names}',
-            file=sys.stderr,
-        )
-        print('Re-fetching starred list once after pagination duplicates.', file=sys.stderr)
+    try:
+        if request_json(f'{API}/user', token)['login'].casefold() != account.casefold():
+            raise ValueError('The token must belong to the catalog owner')
         stars, duplicates = paginate_starred(token)
         if duplicates:
             names = ', '.join(dict.fromkeys(duplicates))
             print(
-                f'Still saw duplicate starred-list items after re-fetch; using unique set: {names}',
+                f'Duplicate starred-list items skipped (pagination shifted): {names}',
                 file=sys.stderr,
             )
-    return stars
+            print('Re-fetching starred list once after pagination duplicates.', file=sys.stderr)
+            stars, duplicates = paginate_starred(token)
+            if duplicates:
+                names = ', '.join(dict.fromkeys(duplicates))
+                print(
+                    f'Still saw duplicate starred-list items after re-fetch; using unique set: {names}',
+                    file=sys.stderr,
+                )
+        return stars
+    finally:
+        _close_http_connections()
 
 
 def category_sort_key(category: dict) -> tuple[int, int]:
