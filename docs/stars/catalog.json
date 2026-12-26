@@ -2625,6 +2625,25 @@
       }
     },
     {
+      "id": "R_kgDOWh7SUw",
+      "name": "ajanraj/agent-screens",
+      "url": "https://github.com/ajanraj/agent-screens",
+      "description": "Give every Claude Code and Codex session its own private screen on your Linux PC",
+      "category": "category_04",
+      "purpose": "Give every Claude Code and Codex session its own private screen on your Linux PC",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Give every Claude Code and Codex session its own private screen on your Linux PC",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ajanraj/agent-screens",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSka2Jw",
       "name": "akitaonrails/ai-memory",
       "url": "https://github.com/akitaonrails/ai-memory",

@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**111 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**112 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [agentclientprotocol/codex-acp](https://github.com/agentclientprotocol/codex-acp): ACP server implementation that exposes Codex CLI functionality for smoother client and IDE integration.
 - [ai-openshell/openshell](https://github.com/ai-openshell/openshell): OpenShell is the safe, private runtime for autonomous AI agents.
 - [aicodeking/pandacode](https://github.com/aicodeking/pandacode): PandaCode: a calm desktop workspace for coding agents.
+- [ajanraj/agent-screens](https://github.com/ajanraj/agent-screens): Give every Claude Code and Codex session its own private screen on your Linux PC.
 - [alibaba/page-agent](https://github.com/alibaba/page-agent): JavaScript in-page GUI agent.
 - [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript): A confined JavaScript runtime for programs that call schema-described tools.
 - [antopilo/Loom](https://github.com/antopilo/Loom): A customizable organic harness.
