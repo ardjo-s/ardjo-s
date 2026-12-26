@@ -2,8 +2,179 @@
 
 > Public stars not yet classified in catalog.json.
 
-**0 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**170 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
+
+- [0xpratzyy/dissect](https://github.com/0xpratzyy/dissect) · review needed: Let Claude watch and analyze any video (YouTube, TikTok, Reels, X): get a frame-accurate blueprint you can rebuild from.
+- [0xSero/parchi](https://github.com/0xSero/parchi) · review needed: Your AI friend right in your browser.
+- [0xSero/reap-expert-swap](https://github.com/0xSero/reap-expert-swap) · review needed: How much experts do we need to serve a model?.
+- [2akouwu/reverify](https://github.com/2akouwu/reverify) · review needed: Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence.
+- [a-funk/open-appleremote](https://github.com/a-funk/open-appleremote) · review needed: Use the first-gen Apple Siri Remote (A1513/A1962) on Linux: unlock it, decode touch and buttons, tvOS-style gestures, a virtual keyboard.
+- [aarora4/Awesome-Prediction-Market-Tools](https://github.com/aarora4/Awesome-Prediction-Market-Tools) · review needed: A curated list of Prediction Market Tools - AI Agents, Analytics, APIs, Dashboards, Copy Trading, Alerting, Tracking and More!!.
+- [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) · review needed: Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue).
+- [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) · review needed: Self-organizing AI second brain for Obsidian + Claude Code.
+- [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) · review needed: Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
+- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) · review needed: A Datacenter Scale Distributed Inference Serving Framework.
+- [aicodeking/leanrea](https://github.com/aicodeking/leanrea) · review needed: One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP.
+- [al1brn/geonodes](https://github.com/al1brn/geonodes) · review needed: Create Blender geometry nodes with python script.
+- [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) · review needed: Don't reverse engineer it twice.
+- [amirmushichge/anime-game-builder](https://github.com/amirmushichge/anime-game-builder) · review needed: A Codex skill for playable 3D anime towns.
+- [amirmushichge/blender-cinematic-loops](https://github.com/amirmushichge/blender-cinematic-loops) · review needed: A Codex skill for cinematic Blender loops, camera choreography, render breakdowns and delivery checks.
+- [anadim/anadim.github.io](https://github.com/anadim/anadim.github.io) · review needed: Starred repository.
+- [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) · review needed: Starred repository.
+- [antirez/ds4](https://github.com/antirez/ds4) · review needed: DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm.
+- [antiwork/chromeless](https://github.com/antiwork/chromeless) · review needed: The browser that isn't there — zero-chrome macOS browser for clean screenshots and fullscreen video.
+- [artellblender/springbones](https://github.com/artellblender/springbones) · review needed: Blender addon to add spring/bouncy dynamic effect to bones.
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) · review needed: Leaked system prompts of ChatGPT, Claude, Gemini and more.
+- [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep) · review needed: ⚡A CLI tool for code structural search, lint and rewriting.
+- [av/harbor](https://github.com/av/harbor) · review needed: Stop configuring your AI stack.
+- [avenoxai/subway-game](https://github.com/avenoxai/subway-game) · review needed: A two-lap Three.js hoverboard time trial.
+- [b-nnett/codex-plusplus](https://github.com/b-nnett/codex-plusplus) · review needed: Codex++ tweak system for the Codex desktop app.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) · review needed: ARTEX: AI autonomous penetration testing system.
+- [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) · review needed: Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides.
+- [blender/cycles](https://github.com/blender/cycles) · review needed: The Cycles Render Engine - official mirror.
+- [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) · review needed: An LLM-as-a-judge HTTP proxy to secure agents in production.
+- [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) · review needed: 13 Claude Code skills for launch-grade motion graphics.
+- [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab) · review needed: The open source mesh processing python library.
+- [codepawl/creator-generalist](https://github.com/codepawl/creator-generalist) · review needed: AI agent skills to be professional at 2D and 3D.
+- [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) · review needed: Unity MCP acts as a bridge between AI assistants and your Unity Editor.
+- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) · review needed: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
+- [dannystuart/sketch-to-3d](https://github.com/dannystuart/sketch-to-3d) · review needed: A Claude skill that turns any 3D model into a marker sketch that draws itself on, then wipes to the real render.
+- [davidvkimball/vaultcms](https://github.com/davidvkimball/vaultcms) · review needed: Use Obsidian as a content management system for your Astro website.
+- [daytonaio/daytona](https://github.com/daytonaio/daytona) · archived · review needed: Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code.
+- [dedene/zentty](https://github.com/dedene/zentty) · review needed: A native macOS terminal for agent-driven development, built on Ghostty.
+- [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) · review needed: 39 animation styles drawn in code with Remotion, as a Claude Code skill.
+- [dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree) · review needed: Procedural tree generator written with JavaScript and Three.js.
+- [dnnyngyen/kimi-agent-internals](https://github.com/dnnyngyen/kimi-agent-internals) · review needed: Extracted artifacts from Kimi OK-Computer (and other agents) system for AI studies in agentic architecture.
+- [DsThakurRawat/Backend-from-first-Principle](https://github.com/DsThakurRawat/Backend-from-first-Principle) · review needed: A comprehensive open-source reference for backend engineering  HTTP, concurrency, gRPC, distributed systems, observability, and cloud-native deployment.
+- [ent0n29/polybot](https://github.com/ent0n29/polybot) · review needed: Reverse-engineering of  every polymarket strategy and high-frequency trading infrastructure for Polymarket.
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · review needed: Virtual whiteboard for sketching hand-drawn like diagrams.
+- [feitangyuan/onetake](https://github.com/feitangyuan/onetake) · review needed: Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle.
+- [filipecalegario/awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) · review needed: A curated list of vibe coding references, collaborating with AI to write code.
+- [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) · review needed: Secure and fast microVMs for serverless computing.
+- [fitchmultz/pi-cursor-sdk](https://github.com/fitchmultz/pi-cursor-sdk) · review needed: Run Cursor agents from Pi—locally with access to your Pi tools, or remotely in Cursor Cloud.
+- [frida/frida](https://github.com/frida/frida) · review needed: Main repo for hosting release binaries.
+- [getmaxun/maxun](https://github.com/getmaxun/maxun) · review needed: Turn any website into a structured API.
+- [getsentry/toolkit](https://github.com/getsentry/toolkit) · review needed: Agentic tooling for Sentry.
+- [givemotion/givemotion](https://github.com/givemotion/givemotion) · review needed: givemotion is a free, open-source (MIT) video engine that lets AI agents like Claude Code, Codex and Cursor make motion graphics and render them to MP4.
+- [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) · review needed: The open collection of GL Transitions.
+- [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) · review needed: MCP server to provide Figma layout information to AI coding agents like Cursor.
+- [gojue/ecapture](https://github.com/gojue/ecapture) · review needed: Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation.
+- [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) · review needed: Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelapse.
+- [hexgrad/kokoro](https://github.com/hexgrad/kokoro) · review needed: https://hf.co/hexgrad/Kokoro-82M.
+- [heygen-com/heygen-cli](https://github.com/heygen-com/heygen-cli) · review needed: Create AI videos from the terminal.
+- [Himanshu040604/Claude-Skills](https://github.com/Himanshu040604/Claude-Skills) · review needed: Starred repository.
+- [HKUDS/ViMax](https://github.com/HKUDS/ViMax) · review needed: "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)".
+- [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) · review needed: Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
+- [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) · review needed: Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组.
+- [hypothesi/mcp-server-tauri](https://github.com/hypothesi/mcp-server-tauri) · review needed: A Model Context Protocol (MCP) server and plugin for Tauri v2 development.
+- [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy) · review needed: .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&amp;more) - cross-platform!.
+- [instructa/browser-echo](https://github.com/instructa/browser-echo) · review needed: ⚡ Stream browser logs to terminal, zero setup, perfect for Ai Agents.
+- [intincrab/blueprint](https://github.com/intincrab/blueprint) · review needed: A Claude Code skill that draws animated explainers like patent sheets.
+- [iptv-org/iptv](https://github.com/iptv-org/iptv) · review needed: Collection of publicly available IPTV channels from all over the world.
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) · review needed: A collection of agent skills that help you build great interfaces.
+- [jarrodwatts/claude-delegator](https://github.com/jarrodwatts/claude-delegator) · archived · review needed: Delegate tasks to Codex and Gemini directly from within Claude Code.
+- [jarrodwatts/long-running-agent-skill](https://github.com/jarrodwatts/long-running-agent-skill) · review needed: Starred repository.
+- [JINO-ROHIT/ml-systems-notes](https://github.com/JINO-ROHIT/ml-systems-notes) · review needed: a personal collection of my notes for ml sys.
+- [JINO-ROHIT/tachyon](https://github.com/JINO-ROHIT/tachyon) · review needed: a LLM inference engine to run on consumer hardware.
+- [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris) · review needed: Iris · The art of scientific visualization.
+- [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) · review needed: Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping.
+- [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) · review needed: A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue &amp; React Native.
+- [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) · review needed: A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+- [kelano86/reverse-video](https://github.com/kelano86/reverse-video) · review needed: Take any video apart and see exactly how it's made: script, pacing, cuts, captions, animation, colour, music and sound effects.
+- [KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) · review needed: Blender glTF 2.0 importer and exporter.
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) · review needed: agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) · review needed: OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
+- [Leonxlnx/cook](https://github.com/Leonxlnx/cook) · review needed: Give your agent a target, a bar and time, then let it cook.
+- [Leonxlnx/tutorialnexora](https://github.com/Leonxlnx/tutorialnexora) · review needed: Open-source Nexora AI product studio landing page built with Next.js and React.
+- [levelsio/superlevels](https://github.com/levelsio/superlevels) · review needed: A super Chrome extension I made that's safer than installing external malware/spyware-filled extensions that form a massive security risk, this one is open source and you can read and check the source code (with AI) before you install it, and customize it to your liking!.
+- [lmnr-ai/lmnr](https://github.com/lmnr-ai/lmnr) · review needed: Laminar - open-source observability platform purpose-built for AI agents.
+- [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) · review needed: Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+- [makehumancommunity/makehuman](https://github.com/makehumancommunity/makehuman) · review needed: This is the main repository for the MakeHuman application as such.
+- [mankidev/codixel](https://github.com/mankidev/codixel) · review needed: Pixel art skill for Claude Code: how to make good pixel, animated game sprite out, effects etc.
+- [mattzh72/articraft](https://github.com/mattzh72/articraft) · review needed: Reference code for the articraft paper.
+- [maxktz/opensec](https://github.com/maxktz/opensec) · review needed: Donate your spare AI usage for Open Source security.
+- [MeshInspector/MeshLib](https://github.com/MeshInspector/MeshLib) · review needed: 3D geometry processing SDK: fast mesh boolean, mesh repair, decimation, remeshing, offset, point cloud triangulation and ICP registration.
+- [MG1937/ASC](https://github.com/MG1937/ASC) · review needed: ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) · review needed: Give an AI agent a picture, get a real-time cinematic three.js scene.
+- [microsoft/echo-rl](https://github.com/microsoft/echo-rl) · review needed: Starred repository.
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) · review needed: 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · review needed: Playwright MCP server.
+- [millionco/react-doctor](https://github.com/millionco/react-doctor) · review needed: Your agent writes bad React.
+- [mlabonne/llm-course](https://github.com/mlabonne/llm-course) · review needed: Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
+- [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills) · review needed: Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording.
+- [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) · review needed: Kimi K2 is the large language model series developed by Moonshot AI team.
+- [MoonshotAI/Kimi-VL](https://github.com/MoonshotAI/Kimi-VL) · review needed: Kimi-VL: Mixture-of-Experts Vision-Language Model for Multimodal Reasoning, Long-Context Understanding, and Strong Agent Capabilities.
+- [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) · review needed: YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.
+- [NatronGitHub/Natron](https://github.com/NatronGitHub/Natron) · review needed: Open-source video compositing software.
+- [newton-physics/newton](https://github.com/newton-physics/newton) · review needed: An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.
+- [nikopueringer/CorridorKey](https://github.com/nikopueringer/CorridorKey) · review needed: Perfect Green Screen Keys.
+- [ntsc-rs/ntsc-rs](https://github.com/ntsc-rs/ntsc-rs) · review needed: Free, open-source VHS effect.
+- [NVIDIA/asset-harvester](https://github.com/NVIDIA/asset-harvester) · review needed: NVIDIA Asset Harvester is a generative AI model for autonomous vehicle simulation that extracts reusable 3D Gaussian assets directly from captured driving scenes, even from partial or obstructed views.
+- [openai/math](https://github.com/openai/math) · review needed: Starred repository.
+- [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) · review needed: Peekaboo is a macOS CLI &amp; optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
+- [oxc-project/oxc](https://github.com/oxc-project/oxc) · review needed: ⚓ A collection of high-performance JavaScript tools.
+- [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) · review needed: end to end app store screenshot creation using AI.
+- [pissang/mutracer](https://github.com/pissang/mutracer) · review needed: WebGPU physically based path tracer.
+- [pixiv/three-vrm](https://github.com/pixiv/three-vrm) · review needed: Use VRM on Three.js.
+- [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) · review needed: A blazing fast AI Gateway with integrated guardrails.
+- [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) · review needed: stupid simple persistent memory and skill improvement.
+- [poteto/how](https://github.com/poteto/how) · review needed: skill for explaining architecture.
+- [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot) · review needed: PX4 Autopilot Software.
+- [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) · review needed: Point Claude at any game.
+- [robinsadeghpour/content-workflow](https://github.com/robinsadeghpour/content-workflow) · review needed: Starred repository.
+- [roboticsgroup/roboticsgroup_gazebo_plugins](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins) · review needed: Collection of small gazebo plugins for ROS.
+- [ros-controls/ros2_control](https://github.com/ros-controls/ros2_control) · review needed: Generic and simple controls framework for ROS 2.
+- [ros-controls/ros2_controllers](https://github.com/ros-controls/ros2_controllers) · review needed: Generic robotic controllers to accompany ros2_control.
+- [ros-industrial/abb](https://github.com/ros-industrial/abb) · review needed: ROS-Industrial ABB support (http://wiki.ros.org/abb).
+- [ros-industrial/motoman](https://github.com/ros-industrial/motoman) · review needed: ROS-Industrial Motoman support (http://wiki.ros.org/motoman).
+- [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2) · review needed: ROS 2 Navigation Framework and System.
+- [SakanaAI/digital-ecosystem](https://github.com/SakanaAI/digital-ecosystem) · review needed: Interactive multi-agent NCA ecosystem simulation.
+- [scottstts/Threejs-Awesome-Graphics-Agent-Skills](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills) · review needed: A three.js agent skills for producing awesome graphics for scenes and games.
+- [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) · review needed: Python scraper based on AI.
+- [shang-zhu/violin](https://github.com/shang-zhu/violin) · review needed: Open-source Video Translation Skill.
+- [shannhk/hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room) · review needed: Control Room-first template for managing Hermes agents from one VPS agent to specialist teams and orchestrated workflows.
+- [sharbelxyz/motion-director](https://github.com/sharbelxyz/motion-director) · review needed: Branded motion graphics from one prompt: launch films, B-roll and transparent overlays, rendered locally.
+- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) · review needed: A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run.
+- [sidwebworks/nit](https://github.com/sidwebworks/nit) · review needed: Code review for power users: go to definition and search across the repository in any pull request, from the keyboard.
+- [skylot/jadx](https://github.com/skylot/jadx) · review needed: Dex to Java decompiler.
+- [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL) · review needed: SkyRL: A Modular Full-stack RL Library for LLMs.
+- [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste) · review needed: Gives your coding agent taste for 3D worlds.
+- [steipete/agent-scripts](https://github.com/steipete/agent-scripts) · review needed: Scripts for agents, shared between my repositories.
+- [storytold/effectcraft](https://github.com/storytold/effectcraft) · review needed: EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.
+- [supavec/supavec](https://github.com/supavec/supavec) · review needed: The open-source alternative to Carbon.ai.
+- [sverweij/dependency-cruiser](https://github.com/sverweij/dependency-cruiser) · review needed: Validate and visualize dependencies.
+- [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) · review needed: The 100 line AI agent that solves GitHub issues or helps you in your command line.
+- [takram-design-engineering/three-geospatial](https://github.com/takram-design-engineering/three-geospatial) · review needed: Geospatial Rendering in Three.js.
+- [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) · review needed: Looksmaxxing for motion graphics.
+- [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) · review needed: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material.
+- [termux/termux-app](https://github.com/termux/termux-app) · review needed: Termux - a terminal emulator application for Android OS extendible by variety of packages.
+- [termux/termux-x11](https://github.com/termux/termux-x11) · review needed: Termux X-server add-on.
+- [timkosters/weekend-tinker-starter](https://github.com/timkosters/weekend-tinker-starter) · review needed: Weekend starter kit for fine-tuning and preference-tuning your own writing model on Tinker (hand it straight to your coding agent).
+- [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) · review needed: MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting.
+- [tum-pbs/mantaflow](https://github.com/tum-pbs/mantaflow) · fork · review needed: mantaflow is an open-source framework targeted at fluid simulation research in Computer Graphics and Machine Learning.
+- [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint) · review needed: Ucupaint is Blender addon to manage texture layers for Eevee and Cycles renderer.
+- [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) · review needed: Inspect: A framework for large language model evaluations.
+- [uuvsimulator/uuv_simulator](https://github.com/uuvsimulator/uuv_simulator) · archived · review needed: Gazebo/ROS packages for underwater robotics simulation.
+- [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) · review needed: [SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig.
+- [vasu-devs/JustHireMe](https://github.com/vasu-devs/JustHireMe) · review needed: Local-first AI job intelligence workbench for scraping roles, ranking fit, and generating tailored application materials.
+- [vectora-foundry/native-devtools-mcp](https://github.com/vectora-foundry/native-devtools-mcp) · review needed: MCP server for computer use &amp; browser automation  - screenshot, OCR, click, type, find_text, Chrome/Electron CDP, template matching.
+- [vgrichina/re-skill](https://github.com/vgrichina/re-skill) · review needed: Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port.
+- [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) · review needed: Topic in, narrated explainer video out.
+- [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) · review needed: Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.
+- [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) · review needed: Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
+- [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent) · review needed: AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework.
+- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) · review needed: A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma).
+- [webpro-nl/knip](https://github.com/webpro-nl/knip) · review needed: ✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects.
+- [WeiminWu2000/Genome_JEPA](https://github.com/WeiminWu2000/Genome_JEPA) · review needed: Genome-JEPA: Can JEPA improve DNA sequence design?.
+- [WerWolv/ImHex](https://github.com/WerWolv/ImHex) · review needed: 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
+- [williamzujkowski/live-coding-music-mcp](https://github.com/williamzujkowski/live-coding-music-mcp) · review needed: A Model Context Protocol (MCP) server that gives Claude direct control over Strudel.cc for AI-assisted music generation and live coding.
+- [wquguru/harness-books](https://github.com/wquguru/harness-books) · review needed: Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex.
+- [xdevplatform/xurl](https://github.com/xdevplatform/xurl) · review needed: The official CLI for the X API.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) · review needed: An Agent Skill for making pixel art games and animations.
+- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) · review needed: A feature-rich command-line audio/video downloader.
+- [zanwei/design-dna](https://github.com/zanwei/design-dna) · review needed: Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.
+- [zju3dv/GVHMR](https://github.com/zju3dv/GVHMR) · review needed: Code for "GVHMR: World-Grounded Human Motion Recovery via Gravity-View Coordinates", Siggraph Asia 2024, TPAMI 2026.
