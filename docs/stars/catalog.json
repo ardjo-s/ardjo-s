@@ -9221,7 +9221,7 @@
       "id": "R_kgDOVp-M8A",
       "name": "burakgon/OpenScreens",
       "url": "https://github.com/burakgon/OpenScreens",
-      "description": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.",
+      "description": "Remote desktop for Mac, iPhone and iPad. Open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.",
       "category": "category_25",
       "purpose": "Remote desktop for Mac, iPhone and iPad",
       "keywords": [],
@@ -9239,7 +9239,7 @@
         "previous": {
           "description": "Remote desktop for Mac, iPhone and iPad. Free and open source: Apple Screen Sharing with High Performance mode, VNC, SSH tunnels, Tailscale."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-26"
       }
     },
     {
