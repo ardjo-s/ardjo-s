@@ -15,7 +15,6 @@
 - [automatisch/automatisch](https://github.com/automatisch/automatisch) · review needed · low confidence: The open source Zapier alternative.
 - [BigoudOps/Libre-financement](https://github.com/BigoudOps/Libre-financement): Annuaire en français des moyens de financer un projet libre, hors sponsors classiques.
 - [bloomsynth/latte-books](https://github.com/bloomsynth/latte-books): Accounting software for the AI era.
-- [Cloeille/picsou-finance](https://github.com/Cloeille/picsou-finance): Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.
 - [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio): Portfolio optimization and back-testing.
 - [demarche-numerique/demarche.numerique.gouv.fr](https://github.com/demarche-numerique/demarche.numerique.gouv.fr): Dématérialiser et simplifier les démarches administratives.
 - [documenso/documenso](https://github.com/documenso/documenso): The Open Source DocuSign Alternative.
@@ -40,6 +39,7 @@
 - [odoo/odoo](https://github.com/odoo/odoo): Odoo.
 - [open-legal-products/mike](https://github.com/open-legal-products/mike): Open Source Legal AI Platform.
 - [paulklayvc/skills](https://github.com/paulklayvc/skills): Agent skills from a VC.
+- [Picsou-Finance/picsou-finance](https://github.com/Picsou-Finance/picsou-finance): Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.
 - [polarsource/polar](https://github.com/polarsource/polar): Polar — A billing platform for the intelligence era.
 - [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt): Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity.
 - [remoteoss/remote-cli](https://github.com/remoteoss/remote-cli): Interact with the Remote.com API to manage your company and employees directly from your terminal.

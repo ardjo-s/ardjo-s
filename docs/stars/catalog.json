@@ -12032,26 +12032,6 @@
       }
     },
     {
-      "id": "R_kgDORxvRgQ",
-      "name": "Cloeille/picsou-finance",
-      "url": "https://github.com/Cloeille/picsou-finance",
-      "description": "Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.",
-      "category": "category_21",
-      "purpose": "Suivre comptes bancaires, placements, crypto et patrimoine personnel.",
-      "keywords": [
-        "pilotage",
-        "finance",
-        "bank",
-        "budget",
-        "sync"
-      ],
-      "review_required": false,
-      "evidence_quote": "Track bank accounts, brokerage, crypto, and net worth — all in one place.",
-      "evidence_status": "readme_read_excerpt",
-      "archived": false,
-      "fork": false
-    },
-    {
       "id": "R_kgDONxkjBA",
       "name": "cloudflare/agents",
       "url": "https://github.com/cloudflare/agents",
@@ -34697,7 +34677,7 @@
       "id": "R_kgDOVgVHyQ",
       "name": "libracoder/kiri",
       "url": "https://github.com/libracoder/kiri",
-      "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
+      "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
       "category": "category_15",
       "purpose": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running",
       "keywords": [
@@ -34741,7 +34721,7 @@
         "previous": {
           "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running."
         },
-        "date": "2026-12-23"
+        "date": "2026-12-26"
       }
     },
     {
@@ -49326,6 +49306,33 @@
           "category": "category_03",
           "review_required": true
         }
+      }
+    },
+    {
+      "id": "R_kgDORxvRgQ",
+      "name": "Picsou-Finance/picsou-finance",
+      "url": "https://github.com/Picsou-Finance/picsou-finance",
+      "description": "Self-hosted personal finance dashboard  Track bank accounts, brokerage, crypto, and net worth — all in one place.",
+      "category": "category_21",
+      "purpose": "Suivre comptes bancaires, placements, crypto et patrimoine personnel.",
+      "keywords": [
+        "pilotage",
+        "finance",
+        "bank",
+        "budget",
+        "sync"
+      ],
+      "review_required": false,
+      "evidence_quote": "Track bank accounts, brokerage, crypto, and net worth — all in one place.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "name": "Cloeille/picsou-finance",
+          "url": "https://github.com/Cloeille/picsou-finance"
+        },
+        "date": "2026-12-26"
       }
     },
     {

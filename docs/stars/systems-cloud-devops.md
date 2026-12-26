@@ -41,7 +41,7 @@
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
 - [kestra-io/kestra](https://github.com/kestra-io/kestra): Orchestrate everything, everywhere.
-- [libracoder/kiri](https://github.com/libracoder/kiri): Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers.
+- [libracoder/kiri](https://github.com/libracoder/kiri): Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
 - [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma): A fancy self-hosted monitoring tool.
