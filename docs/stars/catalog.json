@@ -50455,7 +50455,7 @@
       "id": "R_kgDOVXTGog",
       "name": "posts-design/mcp",
       "url": "https://github.com/posts-design/mcp",
-      "description": "Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.",
+      "description": "Hosted MCP server for posts.design: Open Graph image examples, launch videos, X headers and real social posts from top brands, for your design agent.",
       "category": "category_10",
       "purpose": "Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent",
       "keywords": [],
@@ -50468,7 +50468,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49370460300",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOWHCKVg",

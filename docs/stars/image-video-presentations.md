@@ -226,7 +226,7 @@
 - [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios): [TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model.
 - [pluja/anysub](https://github.com/pluja/anysub): Turn audio and video into subtitles with an easy-to-use web UI.
 - [PopostAI/popost](https://github.com/PopostAI/popost): Remake viral videos and image posts with AI agents.
-- [posts-design/mcp](https://github.com/posts-design/mcp): Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
+- [posts-design/mcp](https://github.com/posts-design/mcp): Hosted MCP server for posts.design: Open Graph image examples, launch videos, X headers and real social posts from top brands, for your design agent.
 - [pradeepxkapoor/mechanical-evolution](https://github.com/pradeepxkapoor/mechanical-evolution): A short animated film rendered entirely from code: a tiny machine that rebuilds itself to survive.
 - [prajvis/creative-plugins](https://github.com/prajvis/creative-plugins): Creative Work Plugins.
 - [presenton/presenton](https://github.com/presenton/presenton): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative).
