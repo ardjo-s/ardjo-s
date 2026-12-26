@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**266 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**276 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -92,9 +92,11 @@
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
+- [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop): Open-source desktop app for AI-native game dev.
 - [georgevibing/raysynapse](https://github.com/georgevibing/raysynapse): A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.
 - [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer): Path tracing renderer and utilities for three.js built on top of three-mesh-bvh.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
+- [gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging): Blender rigging workflow, deformation checks and a worked orc parkour scene.
 - [gokayfem/gaussian-splat-to-blender-nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes): Agent skill and toolkit for reconstructing Gaussian splats as editable Blender Geometry Nodes meshes and Shader Node materials.
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies): 1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics.
 - [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt): Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelapse.
@@ -108,6 +110,7 @@
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
+- [heroiclabs/nakama](https://github.com/heroiclabs/nakama): Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
 - [IanCadle/Gelatin](https://github.com/IanCadle/Gelatin): Zero-dependency WebGPU, WebGL 2, Software &amp; WASM 3D engine for developers and AI agents.
@@ -129,6 +132,7 @@
 - [kevintngo/handcraft](https://github.com/kevintngo/handcraft): 64 hand animations for both hands at 60 fps.
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
 - [KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO): Blender glTF 2.0 importer and exporter.
+- [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets): An assortment of assets that demonstrate features and capabilities of the glTF format.
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.
 - [Leonxlnx/escapement](https://github.com/Leonxlnx/escapement): A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python.
@@ -176,6 +180,7 @@
 - [nv-tlabs/lyra](https://github.com/nv-tlabs/lyra): Project Lyra: Open Generative 3D World Models.
 - [NVIDIA-RTX/Whitepapers](https://github.com/NVIDIA-RTX/Whitepapers): The location for longer form whitepapers and other interesting documentation.
 - [NVIDIA/asset-harvester](https://github.com/NVIDIA/asset-harvester): NVIDIA Asset Harvester is a generative AI model for autonomous vehicle simulation that extracts reusable 3D Gaussian assets directly from captured driving scenes, even from partial or obstructed views.
+- [NVIDIA/optix-dev](https://github.com/NVIDIA/optix-dev): OptiX SDK headers, everything needed to build &amp; run OptiX applications.
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
@@ -185,6 +190,7 @@
 - [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia): LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility.
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles): Explore 630 animation styles and 15 longer films.
 - [pissang/mutracer](https://github.com/pissang/mutracer): WebGPU physically based path tracer.
+- [PixarAnimationStudios/OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv): An Open-Source subdivision surface library.
 - [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD): Universal Scene Description.
 - [pixijs/pixijs](https://github.com/pixijs/pixijs): The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
 - [pixiv/three-vrm](https://github.com/pixiv/three-vrm): Use VRM on Three.js.
@@ -198,6 +204,7 @@
 - [pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing): 📬  Postprocessing for react-three-fiber.
 - [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber): 🇨🇭 A React renderer for Three.js.
 - [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier): 🤺 Rapier physics in React.
+- [Poly-Haven/Public-API](https://github.com/Poly-Haven/Public-API): The public API used by polyhaven.com itself, as well as any third party applications.
 - [princeton-vl/infinigen](https://github.com/princeton-vl/infinigen): Infinite Photorealistic Worlds using Procedural Generation.
 - [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender): A 10 second 8K film of Manhattan, built entirely with code in Blender.
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
@@ -238,6 +245,7 @@
 - [takram-design-engineering/three-geospatial](https://github.com/takram-design-engineering/three-geospatial): Geospatial Rendering in Three.js.
 - [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1): From Images to High-Fidelity 3D Assets with Production-Ready PBR Material.
 - [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0): Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels with Hunyuan3D World Model.
+- [Tencent-Hunyuan/HY-Motion-1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0): HY-Motion model for 3D human motion or 3D character animation generation.
 - [Tencent-Hunyuan/HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0): HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds.
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
 - [thecuvii/solaris](https://github.com/thecuvii/solaris): Starred repository.
@@ -265,12 +273,14 @@
 - [xikhar/playbanana3](https://github.com/xikhar/playbanana3): Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene.
 - [xikhar/spiderbench](https://github.com/xikhar/spiderbench): Anyone can make games.
 - [xikhar/terrabanana](https://github.com/xikhar/terrabanana): Paint a layout, let Nano Banana 3 turn it into 3D terrain.
+- [xirtus/Matsynth](https://github.com/xirtus/Matsynth): mathematically better textures.
 - [xkqin/SpatialRT](https://github.com/xkqin/SpatialRT): SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation.
 - [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed · low confidence: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.
 - [Zaneris/passenger](https://github.com/Zaneris/passenger): A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 - [Zate/cc-godot](https://github.com/Zate/cc-godot): Starred repository.
 - [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer): Mesh optimization library that makes meshes smaller and faster to render.
+- [ZhengyiLuo/PHC](https://github.com/ZhengyiLuo/PHC): Official Implementation of the ICCV 2023 paper:  Perpetual Humanoid Control for Real-time Simulated Avatars.
 - [ZiYang-xie/WorldGen](https://github.com/ZiYang-xie/WorldGen): 🌍 WorldGen - Generate Any 3D Scene in Seconds.
 - [zju3dv/GVHMR](https://github.com/zju3dv/GVHMR): Code for "GVHMR: World-Grounded Human Motion Recovery via Gravity-View Coordinates", Siggraph Asia 2024, TPAMI 2026.
 - [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel): Voxel module for Godot Engine.

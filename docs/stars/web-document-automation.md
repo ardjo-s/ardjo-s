@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**55 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -23,6 +23,7 @@
 - [datalab-to/chandra](https://github.com/datalab-to/chandra): OCR model that handles complex tables, forms, handwriting with full layout.
 - [datalab-to/marker](https://github.com/datalab-to/marker): Convert PDF to markdown + JSON quickly with high accuracy.
 - [datalab-to/surya](https://github.com/datalab-to/surya): OCR, layout analysis, reading order, table recognition in 90+ languages.
+- [docling-project/docling](https://github.com/docling-project/docling): Get your documents ready for gen AI.
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
@@ -41,7 +42,9 @@
 - [mindee/doctr](https://github.com/mindee/doctr): docTR (Document Text Recognition) - a seamless, high-performing &amp; accessible library for OCR-related tasks powered by Deep Learning.
 - [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate): AI comic and manga translator app/browser extension for automatically translating comics, manga, manhwa, BDs, fumetti, and more in multiple languages and formats (Images, PDF, EPUB, CBR, CBZ etc).
 - [openclaw/notcrawl](https://github.com/openclaw/notcrawl): Local-first Notion crawler into SQLite and normalized Markdown.
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU): Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
+- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR): Turn any PDF or image document into structured data for your AI.
 - [projectdiscovery/katana](https://github.com/projectdiscovery/katana): A next-generation crawling and spidering framework.
 - [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.

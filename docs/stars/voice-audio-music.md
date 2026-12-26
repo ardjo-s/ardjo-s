@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [barronlroth/localwhisper](https://github.com/barronlroth/localwhisper): Private, self-hosted Wispr Flow-style iOS dictation keyboard backed by local NVIDIA Parakeet MLX on Apple Silicon over Tailscale — with zero app-switching.
 - [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS): 1 min voice data can also be used to train a good TTS model! (few shot voice cloning).
 - [cathrynlavery/voice-memo-organizer](https://github.com/cathrynlavery/voice-memo-organizer): Claude Code skill that organizes hundreds of Apple Voice Memos into a searchable archive with transcriptions, summaries, and key quotes.
+- [chr15m/jsfxr](https://github.com/chr15m/jsfxr) · fork: JavaScript sound effects generator.
 - [cjpais/Handy](https://github.com/cjpais/Handy): A free, open source, and extensible speech-to-text application that works completely offline.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
 - [fikrikarim/volocal](https://github.com/fikrikarim/volocal): Fully local voice AI for iOS.

@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**189 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**192 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -60,6 +60,7 @@
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer): STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [dontriskit/awesome-ai-software-engineering](https://github.com/dontriskit/awesome-ai-software-engineering): Starred repository.
 - [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5): ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents.
+- [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload): 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili.
 - [educlopez/ui-craft](https://github.com/educlopez/ui-craft): Design engineering system for AI coding agents — ship UI with craft-level quality.
 - [Enso-Team/enso-cli](https://github.com/Enso-Team/enso-cli) · review needed · low confidence: Starred repository.
 - [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack): pstack for Claude Code and Codex, tracking Cursor pstack upstream.
@@ -80,6 +81,7 @@
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [github/spec-kit](https://github.com/github/spec-kit): 💫 Toolkit to help you get started with SDD or any other process!.
 - [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit): PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.
+- [google-gemini/demolab](https://github.com/google-gemini/demolab): Skills, prompts, and scripts used to build and reproduce Gemini model demos.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model): Open-source plugin for designing and reviewing software with agents.
 - [google/skills](https://github.com/google/skills): Agent Skills for Google products and technologies.
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills): Official AI skills for GSAP.
@@ -183,6 +185,7 @@
 - [typesafe-ai/skills](https://github.com/typesafe-ai/skills): Agent skills for building with TypeSafe's System One API.
 - [uditgoenka/ubench](https://github.com/uditgoenka/ubench): Four agent skills for Claude Code and Codex: plan, build, bug-hunt and restructure code with measured proof, explicit state machines and a checked architecture.
 - [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes): Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build.
+- [uxlfoundation/oneTBB](https://github.com/uxlfoundation/oneTBB) · review needed · low confidence: oneAPI Threading Building Blocks (oneTBB).
 - [vercel-labs/skills](https://github.com/vercel-labs/skills): The open agent skills tool - npx skills.
 - [vgrichina/re-skill](https://github.com/vgrichina/re-skill): Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port.
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill): Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.

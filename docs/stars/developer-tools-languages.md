@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**158 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [1Password/typeshare](https://github.com/1Password/typeshare): Typeshare is the ultimate tool for synchronizing your type definitions between Rust and other languages for seamless FFI.
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus): GitNexus: The Zero-Server Code Intelligence Engine.
 - [adithya-s-k/GitVizz](https://github.com/adithya-s-k/GitVizz): Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
+- [AFK-surf/pion](https://github.com/AFK-surf/pion): Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting.
 - [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering): Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
 - [alienlang/alien](https://github.com/alienlang/alien): Starred repository.
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
@@ -34,6 +35,7 @@
 - [cloudflare/nimbus](https://github.com/cloudflare/nimbus): Docs for humans and agents, built on Astro.
 - [CodeBoarding/CodeBoarding](https://github.com/CodeBoarding/CodeBoarding): Interactive architecture diagrams for codebases.
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
+- [curl/curl](https://github.com/curl/curl): A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS.
 - [decocereus/blood-code](https://github.com/decocereus/blood-code): Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
 - [dedene/zentty](https://github.com/dedene/zentty): A native macOS terminal for agent-driven development, built on Ghostty.
 - [denoland/deno](https://github.com/denoland/deno): A modern runtime for JavaScript and TypeScript.
@@ -126,6 +128,7 @@
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Curated list of project-based tutorials.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): :books: List of awesome university courses for learning Computer Science!.
 - [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
+- [python/cpython](https://github.com/python/cpython): The Python programming language.
 - [ratatui/awesome-ratatui](https://github.com/ratatui/awesome-ratatui): A curated list of TUI apps and libraries built with Ratatui.
 - [ratatui/ratatui-website](https://github.com/ratatui/ratatui-website): Ratatui Website/Documentation.
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle): The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises.
@@ -162,6 +165,7 @@
 - [xdevplatform/xurl](https://github.com/xdevplatform/xurl): The official CLI for the X API.
 - [xevrion/peek-a-repo](https://github.com/xevrion/peek-a-repo): Peek inside GitHub files and folders without clicking.
 - [y-s-z/Arcforge](https://github.com/y-s-z/Arcforge): Open source Architecture design IDE for building and visualizing backend logic.
+- [yvescomputer/v8-blood](https://github.com/yvescomputer/v8-blood): V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.
 - [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course): A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.
 - [zed-industries/zed](https://github.com/zed-industries/zed): Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 - [ziglang/zig](https://github.com/ziglang/zig): Moved to Codeberg.

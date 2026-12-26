@@ -1157,6 +1157,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWhWKrQ",
+      "name": "Aaryan6/ai-video-library",
+      "url": "https://github.com/Aaryan6/ai-video-library",
+      "description": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.",
+      "category": "category_10",
+      "purpose": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Aaryan6/ai-video-library",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOS1L8IA",
       "name": "AbdelStark/awesome-jepa",
       "url": "https://github.com/AbdelStark/awesome-jepa",
@@ -1319,6 +1338,47 @@
       "evidence_url": "https://github.com/AcademySoftwareFoundation/MaterialX",
       "evidence_read_at": "2026-12-22",
       "classification_source": "jev:2026-12-22",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk3NzUxMzE=",
+      "name": "AcademySoftwareFoundation/OpenColorIO",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenColorIO",
+      "description": "A color management framework for visual effects and animation.",
+      "category": "category_10",
+      "purpose": "A color management framework for visual effects and animation",
+      "keywords": [
+        "opencolorio",
+        "C++"
+      ],
+      "review_required": false,
+      "evidence_quote": "OpenColorIO =========== Introduction ------------ [linear]: [log]: [vd]: ![lnh][linear] ![lm10][log] ![vd8][vd] OpenColorIO (OCIO) is a complete color management solution geared towards motion picture production with an emphasis on visual effects and computer animation.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AcademySoftwareFoundation/OpenColorIO/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxMzIyMjg0",
+      "name": "AcademySoftwareFoundation/OpenImageIO",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenImageIO",
+      "description": "Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications.",
+      "category": "category_10",
+      "purpose": "Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AcademySoftwareFoundation/OpenImageIO",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -1866,6 +1926,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOV1W4xw",
+      "name": "AFK-surf/pion",
+      "url": "https://github.com/AFK-surf/pion",
+      "description": "Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting",
+      "category": "category_13",
+      "purpose": "Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AFK-surf/pion",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOOmBWgw",
@@ -3656,6 +3735,27 @@
       }
     },
     {
+      "id": "R_kgDOSzNzqQ",
+      "name": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "category": "category_22",
+      "purpose": "Turn your coding agents into research agents",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "OpenResearch The local-first harness & workspace for research agents.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/alphaXiv/OpenResearch/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUcdplA",
       "name": "alvaroinckot/identity-engineering-roadmap",
       "url": "https://github.com/alvaroinckot/identity-engineering-roadmap",
@@ -3691,6 +3791,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOQVS_2A",
+      "name": "amazon-far/holosoma",
+      "url": "https://github.com/amazon-far/holosoma",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Holosoma Holosoma (Greek: \"whole-body\") is a comprehensive humanoid robotics framework for training and deploying reinforcement learning policies on humanoid robots, as well as motion retargeting.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/amazon-far/holosoma/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWZGQjA",
@@ -4214,6 +4335,27 @@
         },
         "date": "2026-12-22"
       }
+    },
+    {
+      "id": "R_kgDOWh0u4Q",
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "category": "category_10",
+      "purpose": "A code-first film studio written in Blood",
+      "keywords": [
+        "C"
+      ],
+      "review_required": false,
+      "evidence_quote": "**A code-first film studio written in Blood .** Install · Example films · Make a film · Docs > [!WARNING] > **Bloodshot is early ( ) and will change a lot, with no backward compatibility before .** > It targets Blood .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anomalyco/bloodshot/blob/dev/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTcCg9w",
@@ -5578,6 +5720,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
     },
     {
+      "id": "R_kgDOVOT1Jg",
+      "name": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "category": "category_25",
+      "purpose": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/armanlife/arman-vpn-client",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzNDc2NDcwMjE=",
       "name": "Arminando/GameRig",
       "url": "https://github.com/Arminando/GameRig",
@@ -6851,6 +7012,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDORv91BQ",
+      "name": "Azure/PyRIT",
+      "url": "https://github.com/Azure/PyRIT",
+      "description": "The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower security professionals and engineers to proactively identify risks in generative AI systems.",
+      "category": "category_18",
+      "purpose": "The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower security professionals and engineers to proactively identify risks in generative AI systems",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower security professionals and engineers to proactively identify risks in generative AI systems.",
+      "evidence_status": "description_only",
+      "archived": true,
+      "fork": false,
+      "evidence_url": "https://github.com/Azure/PyRIT",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSOxblw",
       "name": "b-nnett/codex-plusplus",
       "url": "https://github.com/b-nnett/codex-plusplus",
@@ -6960,6 +7140,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOV7A9Fg",
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "category": "category_10",
+      "purpose": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Unlimited SVG Works Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/baidu/Unlimited-SVG/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTnSeLA",
@@ -9794,6 +9995,31 @@
       }
     },
     {
+      "id": "R_kgDOLiMyUA",
+      "name": "carlosferrazza/humanoid-bench",
+      "url": "https://github.com/carlosferrazza/humanoid-bench",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": true,
+      "evidence_quote": "# HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation Paper Website We present HumanoidBench , a simulated humanoid robot benchmark consisting of $15$ whole-body manipulation and $12$ locomotion tasks.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/carlosferrazza/humanoid-bench/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_24",
+        "category_06"
+      ]
+    },
+    {
       "id": "R_kgDOVJ7OwQ",
       "name": "CarterT27/scion",
       "url": "https://github.com/CarterT27/scion",
@@ -9967,6 +10193,25 @@
       "evidence_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "evidence_read_at": "2026-12-20",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50622395293",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVWlZiw",
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "category": "category_02",
+      "purpose": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -10410,6 +10655,25 @@
       "evidence_url": "https://github.com/chongdashu/unreal-mcp",
       "evidence_read_at": "2026-12-19",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50427459971",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzOTc3MzkzMw==",
+      "name": "chr15m/jsfxr",
+      "url": "https://github.com/chr15m/jsfxr",
+      "description": "JavaScript sound effects generator.",
+      "category": "category_09",
+      "purpose": "JavaScript sound effects generator",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "JavaScript sound effects generator.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": true,
+      "evidence_url": "https://github.com/chr15m/jsfxr",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -12569,6 +12833,25 @@
       ]
     },
     {
+      "id": "R_kgDOU6tADA",
+      "name": "cth9191/animate",
+      "url": "https://github.com/cth9191/animate",
+      "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
+      "category": "category_10",
+      "purpose": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/cth9191/animate",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUfKcoA",
       "name": "ctrl-cheeb-del/pokeheartgold",
       "url": "https://github.com/ctrl-cheeb-del/pokeheartgold",
@@ -12617,6 +12900,25 @@
       "evidence_url": "https://github.com/cullenwebber/wprs",
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk1NjkwNDE=",
+      "name": "curl/curl",
+      "url": "https://github.com/curl/curl",
+      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "category": "category_13",
+      "purpose": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/curl/curl",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -14961,6 +15263,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOMT5TYA",
+      "name": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "description": "Get your documents ready for gen AI",
+      "category": "category_17",
+      "purpose": "Get your documents ready for gen AI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Get your documents ready for gen AI",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/docling-project/docling",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOJInNkw",
       "name": "documenso/documenso",
       "url": "https://github.com/documenso/documenso",
@@ -15358,6 +15679,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOMB3qIw",
+      "name": "Doubiiu/ToonCrafter",
+      "url": "https://github.com/Doubiiu/ToonCrafter",
+      "description": "[SIGGRAPH Asia 2024, Journal Track] ToonCrafter: Generative Cartoon Interpolation",
+      "category": "category_10",
+      "purpose": "[SIGGRAPH Asia 2024, Journal Track] ToonCrafter: Generative Cartoon Interpolation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[SIGGRAPH Asia 2024, Journal Track] ToonCrafter: Generative Cartoon Interpolation",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Doubiiu/ToonCrafter",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkxMzYwNjIyNDA=",
       "name": "DovAmir/awesome-design-patterns",
       "url": "https://github.com/DovAmir/awesome-design-patterns",
@@ -15464,6 +15804,33 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOK1bNkg",
+      "name": "dreammis/social-auto-upload",
+      "url": "https://github.com/dreammis/social-auto-upload",
+      "description": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
+      "category": "category_03",
+      "purpose": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
+      "keywords": [
+        "agent-skills",
+        "bilibili",
+        "douyin",
+        "tiktok",
+        "xiaohongshu",
+        "youtube",
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# social-auto-upload 是一个面向内容创作者和运营者的多平台发布工具，提供统一 CLI 和供 Codex、OpenClaw、Claude Code 等 Agent 使用的 Skill。 支持的视频、文章、图文发布平台及对应入口见下表。 CLI 命令按平台维护在 ，发布流程位于 。日常变更记录见 CHANGELOG.md ，稳定版本通过 GitHub Release 发布。 ## 💎 赞助商 Sublyx 是一家稳定高效的 AI API 聚合网关，支持 OpenAI、Claude、Gemini、Grok、gpt-image-2-2.6 等主流模型，一个 API Key 即可统一接入多模型服务，兼容 Claude Code、Codex、Dsh、Workbuddy、Trae 等常用工具，适合内容创作者、开发者、团队和 Agent 工作流使用。通过 链接注册 并使用优惠码 SAU",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/dreammis/social-auto-upload/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUiXqxw",
@@ -20407,6 +20774,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOU5KrOg",
+      "name": "genex-games/genex-desktop",
+      "url": "https://github.com/genex-games/genex-desktop",
+      "description": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.",
+      "category": "category_23",
+      "purpose": "Open-source desktop app for AI-native game dev",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/genex-games/genex-desktop",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTpHwCA",
       "name": "genspark-ai/genoffice",
       "url": "https://github.com/genspark-ai/genoffice",
@@ -21617,6 +22003,25 @@
       }
     },
     {
+      "id": "R_kgDOWhzeCQ",
+      "name": "gokayfem/conceptual-smooth-rigging",
+      "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+      "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+      "category": "category_23",
+      "purpose": "Blender rigging workflow, deformation checks and a worked orc parkour scene",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVVpJCw",
       "name": "gokayfem/gaussian-splat-to-blender-nodes",
       "url": "https://github.com/gokayfem/gaussian-splat-to-blender-nodes",
@@ -21883,6 +22288,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOH8K1DQ",
+      "name": "google-deepmind/mujoco_menagerie",
+      "url": "https://github.com/google-deepmind/mujoco_menagerie",
+      "description": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.",
+      "category": "category_24",
+      "purpose": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/google-deepmind/mujoco_menagerie",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONYjeNg",
       "name": "google-deepmind/mujoco_playground",
       "url": "https://github.com/google-deepmind/mujoco_playground",
@@ -21898,6 +22322,25 @@
       "evidence_url": "https://github.com/google-deepmind/mujoco_playground",
       "evidence_read_at": "2026-12-18",
       "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVQvlIg",
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "category": "category_03",
+      "purpose": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/google-gemini/demolab",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -23613,6 +24056,42 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk3ODg2OTQzMA==",
+      "name": "heroiclabs/nakama",
+      "url": "https://github.com/heroiclabs/nakama",
+      "description": "Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.",
+      "category": "category_23",
+      "purpose": "Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games",
+      "keywords": [
+        "backend",
+        "cpp",
+        "csharp",
+        "dotnet",
+        "game",
+        "game-backend",
+        "game-framework",
+        "gamedev",
+        "go",
+        "godot",
+        "javascript",
+        "lua",
+        "multiplayer",
+        "nakama",
+        "server",
+        "typescript"
+      ],
+      "review_required": false,
+      "evidence_quote": "<img src=\"",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/heroiclabs/nakama/blob/master/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzNjA1MjIxMTY=",
       "name": "heroui-inc/heroui",
       "url": "https://github.com/heroui-inc/heroui",
@@ -25061,6 +25540,25 @@
       "evidence_url": "https://github.com/hzwer/ECCV2022-RIFE",
       "evidence_read_at": "2026-12-20",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50693659109",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzNzczNzk5MDM=",
+      "name": "hzwer/Practical-RIFE",
+      "url": "https://github.com/hzwer/Practical-RIFE",
+      "description": "More practical frame interpolation approach.",
+      "category": "category_10",
+      "purpose": "More practical frame interpolation approach",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "More practical frame interpolation approach.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/hzwer/Practical-RIFE",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -26655,6 +27153,25 @@
       }
     },
     {
+      "id": "R_kgDOVHCfHg",
+      "name": "jaisurya-dev-art/rigby2d",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "description": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
+      "category": "category_10",
+      "purpose": "Open-source 2D skeletal animation editor for games and film",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU-2ggw",
       "name": "Jakeschincariol/founder-skill",
       "url": "https://github.com/Jakeschincariol/founder-skill",
@@ -26991,6 +27508,25 @@
         },
         "date": "2026-12-14"
       }
+    },
+    {
+      "id": "R_kgDOV_9CMA",
+      "name": "JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "category": "category_10",
+      "purpose": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/JamesDimachkie/make-the-film",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOR65J7A",
@@ -29241,6 +29777,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk0Mzk3NTY3Mw==",
+      "name": "KDE/krita",
+      "url": "https://github.com/KDE/krita",
+      "description": "Krita is a free and open source cross-platform application that offers an end-to-end solution for creating digital art files from scratch built on the KDE and Qt frameworks.",
+      "category": "category_10",
+      "purpose": "Krita is a free and open source cross-platform application that offers an end-to-end solution for creating digital art files from scratch built on the KDE and Qt frameworks",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Krita is a free and open source cross-platform application that offers an end-to-end solution for creating digital art files from scratch built on the KDE and Qt frameworks.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/KDE/krita",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOAecfQ",
       "name": "keenthemes/reui",
       "url": "https://github.com/keenthemes/reui",
@@ -29567,6 +30122,25 @@
       "evidence_url": "https://github.com/KhronosGroup/glTF-Blender-IO",
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51928593543",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOJiVzWw",
+      "name": "KhronosGroup/glTF-Sample-Assets",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "description": "An assortment of assets that demonstrate features and capabilities of the glTF format",
+      "category": "category_23",
+      "purpose": "An assortment of assets that demonstrate features and capabilities of the glTF format",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An assortment of assets that demonstrate features and capabilities of the glTF format",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -30941,6 +31515,44 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDONwhj9Q",
+      "name": "LeCAR-Lab/ASAP",
+      "url": "https://github.com/LeCAR-Lab/ASAP",
+      "description": "[RSS 2025] \"ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills\"",
+      "category": "category_24",
+      "purpose": "[RSS 2025] \"ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills\"",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[RSS 2025] \"ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills\"",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/LeCAR-Lab/ASAP",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOM4r0uw",
+      "name": "LeCAR-Lab/human2humanoid",
+      "url": "https://github.com/LeCAR-Lab/human2humanoid",
+      "description": "[IROS 2024] Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation.                    [CoRL 2024] OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
+      "category": "category_24",
+      "purpose": "[IROS 2024] Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[IROS 2024] Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation.                    [CoRL 2024] OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/LeCAR-Lab/human2humanoid",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyMTg4NDQyMzc=",
       "name": "leehanchung/awesome-full-stack-machine-learning-courses",
       "url": "https://github.com/leehanchung/awesome-full-stack-machine-learning-courses",
@@ -30956,6 +31568,25 @@
       "evidence_url": "https://github.com/leehanchung/awesome-full-stack-machine-learning-courses",
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOGPHLkg",
+      "name": "leggedrobotics/legged_gym",
+      "url": "https://github.com/leggedrobotics/legged_gym",
+      "description": "Isaac Gym Environments for Legged Robots",
+      "category": "category_24",
+      "purpose": "Isaac Gym Environments for Legged Robots",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Isaac Gym Environments for Legged Robots",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/leggedrobotics/legged_gym",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -36266,6 +36897,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyNTAxMjE4OQ==",
+      "name": "mirror/x264",
+      "url": "https://github.com/mirror/x264",
+      "description": "x264 Git mirror",
+      "category": "category_10",
+      "purpose": "x264 Git mirror",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "x264 Git mirror",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mirror/x264",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWM1PLA",
       "name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
@@ -36585,6 +37235,25 @@
       "evidence_url": "https://github.com/mode-io/vllm-jev",
       "evidence_read_at": "2026-12-20",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50690502941",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOM2n80g",
+      "name": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "description": "The official Python SDK for Model Context Protocol servers and clients",
+      "category": "category_04",
+      "purpose": "The official Python SDK for Model Context Protocol servers and clients",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The official Python SDK for Model Context Protocol servers and clients",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/modelcontextprotocol/python-sdk",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -37223,6 +37892,25 @@
           "category": "category_12"
         }
       }
+    },
+    {
+      "id": "R_kgDOVXldzg",
+      "name": "Motionsites-AI/claude-skill",
+      "url": "https://github.com/Motionsites-AI/claude-skill",
+      "description": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 31 designs with their full prompts.",
+      "category": "category_12",
+      "purpose": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 31 designs with their full prompts.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Motionsites-AI/claude-skill",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk1NzYyMDE=",
@@ -39656,6 +40344,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk5MDg2MDc=",
+      "name": "numpy/numpy",
+      "url": "https://github.com/numpy/numpy",
+      "description": "The fundamental package for scientific computing with Python.",
+      "category": "category_22",
+      "purpose": "The fundamental package for scientific computing with Python",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The fundamental package for scientific computing with Python.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/numpy/numpy",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU3q_7Q",
       "name": "nuphos/nuphos",
       "url": "https://github.com/nuphos/nuphos",
@@ -39896,6 +40603,25 @@
       ],
       "evidence_url": "https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization",
       "evidence_read_at": "2026-11-15"
+    },
+    {
+      "id": "R_kgDOJYVSdg",
+      "name": "NVIDIA-NeMo/Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+      "category": "category_18",
+      "purpose": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSds9XQ",
@@ -40164,6 +40890,35 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOODrh6w",
+      "name": "NVIDIA/optix-dev",
+      "url": "https://github.com/NVIDIA/optix-dev",
+      "description": "OptiX SDK headers, everything needed to build & run OptiX applications. SDK samples not included.",
+      "category": "category_23",
+      "purpose": "OptiX SDK headers, everything needed to build & run OptiX applications",
+      "keywords": [
+        "cuda",
+        "gpu",
+        "gpu-acceleration",
+        "gpu-programming",
+        "nvidia",
+        "optix",
+        "ray-tracing",
+        "raytracing",
+        "C++"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OptiX Headers OptiX is an application framework for achieving optimal ray tracing performance on the GPU.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA/optix-dev/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTDcPlA",
       "name": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
@@ -40332,6 +41087,27 @@
           "category": "category_06"
         }
       }
+    },
+    {
+      "id": "R_kgDONfnaJg",
+      "name": "NVlabs/HOVER",
+      "url": "https://github.com/NVlabs/HOVER",
+      "description": "HOVER",
+      "category": "category_24",
+      "purpose": "HOVER",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# HOVER WBC # Table of Contents - HOVER WBC - Table of Contents - Overview - Installation - Training - Data Processing - AMASS dataset - Teacher Policy - Student Policy - General Remarks for Training - Generalist vs.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVlabs/HOVER/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWG-6lw",
@@ -42273,6 +43049,25 @@
       ]
     },
     {
+      "id": "R_kgDOLZpAvQ",
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "category": "category_17",
+      "purpose": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/opendatalab/MinerU",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOpEY6A",
       "name": "opendataloader-project/opendataloader-pdf",
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
@@ -42805,6 +43600,25 @@
       "evidence_url": "https://github.com/OpenSwiftUIProject/OpenSwiftUI",
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk1NDIyMTIzMg==",
+      "name": "opentoonz/opentoonz",
+      "url": "https://github.com/opentoonz/opentoonz",
+      "description": "OpenToonz - An open-source full-featured 2D animation creation software",
+      "category": "category_10",
+      "purpose": "OpenToonz - An open-source full-featured 2D animation creation software",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "OpenToonz - An open-source full-featured 2D animation creation software",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/opentoonz/opentoonz",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -43660,6 +44474,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNjIyOTYxMjI=",
+      "name": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "category": "category_17",
+      "purpose": "Turn any PDF or image document into structured data for your AI",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWY7l4g",
@@ -45237,6 +46070,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk0MTE5NDU4",
+      "name": "PixarAnimationStudios/OpenSubdiv",
+      "url": "https://github.com/PixarAnimationStudios/OpenSubdiv",
+      "description": "An Open-Source subdivision surface library.",
+      "category": "category_23",
+      "purpose": "An Open-Source subdivision surface library",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An Open-Source subdivision surface library.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/PixarAnimationStudios/OpenSubdiv",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk1ODE2ODE0Mw==",
       "name": "PixarAnimationStudios/OpenUSD",
       "url": "https://github.com/PixarAnimationStudios/OpenUSD",
@@ -45839,6 +46691,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzNTEwOTMwNjM=",
+      "name": "Poly-Haven/Public-API",
+      "url": "https://github.com/Poly-Haven/Public-API",
+      "description": "The public API used by polyhaven.com itself, as well as any third party applications.",
+      "category": "category_23",
+      "purpose": "The public API used by polyhaven.com itself, as well as any third party applications",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Poly Haven API The public API used by polyhaven.com itself, as well as any third party applications.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Poly-Haven/Public-API/blob/master/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOU9Kv9g",
@@ -46523,6 +47396,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOKAhByg",
+      "name": "protectai/llm-guard",
+      "url": "https://github.com/protectai/llm-guard",
+      "description": "The Security Toolkit for LLM Interactions",
+      "category": "category_18",
+      "purpose": "The Security Toolkit for LLM Interactions",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The Security Toolkit for LLM Interactions",
+      "evidence_status": "description_only",
+      "archived": true,
+      "fork": false,
+      "evidence_url": "https://github.com/protectai/llm-guard",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkzMzkzMzE0NzE=",
       "name": "protomaps/PMTiles",
       "url": "https://github.com/protomaps/PMTiles",
@@ -46752,6 +47644,25 @@
       "evidence_url": "https://github.com/pydantic/pydantic-ai",
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk4MTU5ODk2MQ==",
+      "name": "python/cpython",
+      "url": "https://github.com/python/cpython",
+      "description": "The Python programming language",
+      "category": "category_13",
+      "purpose": "The Python programming language",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The Python programming language",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/python/cpython",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -48929,6 +49840,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDONfSWnA",
+      "name": "robbyant-research/AniDoc",
+      "url": "https://github.com/robbyant-research/AniDoc",
+      "description": "[CVPR'25] Official Implementations for Paper - AniDoc: Animation Creation Made Easier",
+      "category": "category_10",
+      "purpose": "[CVPR'25] Official Implementations for Paper - AniDoc: Animation Creation Made Easier",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[CVPR'25] Official Implementations for Paper - AniDoc: Animation Creation Made Easier",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/robbyant-research/AniDoc",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSDnhmQ",
       "name": "Robbyant/lingbot-map",
       "url": "https://github.com/Robbyant/lingbot-map",
@@ -49006,6 +49936,31 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOJy0Zzg",
+      "name": "robfiras/loco-mujoco",
+      "url": "https://github.com/robfiras/loco-mujoco",
+      "description": "Imitation learning benchmark focusing on complex locomotion tasks using MuJoCo.",
+      "category": "category_24",
+      "purpose": "Imitation learning benchmark focusing on complex locomotion tasks using MuJoCo",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": true,
+      "evidence_quote": "> 🚀 **Latest News:** > A **new release (v1.2)** just dropped!",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/robfiras/loco-mujoco/blob/master/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_24",
+        "category_06"
+      ]
     },
     {
       "id": "R_kgDORCKeAQ",
@@ -49179,6 +50134,25 @@
       "evidence_read_at": "2026-12-19",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50491953273",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOLbRG8A",
+      "name": "roboterax/humanoid-gym",
+      "url": "https://github.com/roboterax/humanoid-gym",
+      "description": "Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer https://arxiv.org/abs/2404.05695",
+      "category": "category_24",
+      "purpose": "Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer https://arxiv.org/abs/2404.05695",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer https://arxiv.org/abs/2404.05695",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/roboterax/humanoid-gym",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
@@ -51330,6 +52304,25 @@
       "evidence_url": "https://github.com/SciML/DifferentialEquations.jl",
       "evidence_read_at": "2026-12-18",
       "classification_source": "jev:2026-12-18",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxNDYwMzg1",
+      "name": "scipy/scipy",
+      "url": "https://github.com/scipy/scipy",
+      "description": "SciPy library main repository",
+      "category": "category_22",
+      "purpose": "SciPy library main repository",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "SciPy library main repository",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/scipy/scipy",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -56575,6 +57568,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOQwisYw",
+      "name": "Tencent-Hunyuan/HY-Motion-1.0",
+      "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+      "description": "HY-Motion model for 3D human motion or 3D character animation generation. ",
+      "category": "category_23",
+      "purpose": "HY-Motion model for 3D human motion or 3D character animation generation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "HY-Motion model for 3D human motion or 3D character animation generation.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOR-zZlg",
       "name": "Tencent-Hunyuan/HY-World-2.0",
       "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
@@ -57350,6 +58362,39 @@
       "fork": false
     },
     {
+      "id": "R_kgDORUj52g",
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "category": "category_19",
+      "purpose": "📡 Your own AI-powered news radar",
+      "keywords": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "review_required": true,
+      "evidence_quote": "🌅 Horizon Enjoy the News itself.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_02",
+        "category_19"
+      ]
+    },
+    {
       "id": "R_kgDOWE4raA",
       "name": "tianlaiyinge/cinematic-video-master",
       "url": "https://github.com/tianlaiyinge/cinematic-video-master",
@@ -57767,6 +58812,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOPv94Nw",
+      "name": "ToDieOrNot/xiaohongshu-mcp-nodejs",
+      "url": "https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs",
+      "description": "企业级小红书MCP Node.js重构 - 支持多账号矩阵管理、反风控、数据采集与发布",
+      "category": "category_04",
+      "purpose": "企业级小红书MCP Node.js重构 - 支持多账号矩阵管理、反风控、数据采集与发布",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "企业级小红书MCP Node.js重构 - 支持多账号矩阵管理、反风控、数据采集与发布",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTXIGqA",
@@ -58898,6 +59962,46 @@
       }
     },
     {
+      "id": "R_kgDOKe0f4w",
+      "name": "unitreerobotics/unitree_rl_gym",
+      "url": "https://github.com/unitreerobotics/unitree_rl_gym",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Unitree RL GYM 🌎English | 🇨🇳中文 This is a repository for reinforcement learning implementation based on Unitree robots, supporting Unitree Go2, H1, H1_2, and G1.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/unitreerobotics/unitree_rl_gym/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOKW9lQw",
+      "name": "unitreerobotics/unitree_sdk2",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "description": "Unitree robot sdk version 2. https://support.unitree.com/home/zh/developer",
+      "category": "category_24",
+      "purpose": "Unitree robot sdk version 2",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Unitree robot sdk version 2. https://support.unitree.com/home/zh/developer",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/unitreerobotics/unitree_sdk2",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOV4nOrA",
       "name": "unkeyed/byname",
       "url": "https://github.com/unkeyed/byname",
@@ -59239,6 +60343,39 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51928593543",
       "classification_rounds": 1,
       "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk2NzY0MTk5Ng==",
+      "name": "uxlfoundation/oneTBB",
+      "url": "https://github.com/uxlfoundation/oneTBB",
+      "description": "oneAPI Threading Building Blocks (oneTBB)",
+      "category": "category_03",
+      "purpose": "oneAPI Threading Building Blocks (oneTBB)",
+      "keywords": [
+        "composability",
+        "flowgraph",
+        "oneapi",
+        "parallelism",
+        "taskparallelism",
+        "tbb",
+        "tbbmalloc",
+        "threading",
+        "C++"
+      ],
+      "review_required": true,
+      "evidence_quote": "# oneAPI Threading Building Blocks (oneTBB) oneTBB is a flexible C++ library that simplifies the work of adding parallelism to complex applications, even if you are not a threading expert.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/uxlfoundation/oneTBB/blob/master/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_03",
+        "category_11"
+      ]
     },
     {
       "id": "R_kgDOKehMrA",
@@ -62214,6 +63351,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk3NzE3OTcyNQ==",
+      "name": "wonderunit/storyboarder",
+      "url": "https://github.com/wonderunit/storyboarder",
+      "description": "✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures.",
+      "category": "category_10",
+      "purpose": "✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/wonderunit/storyboarder",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONYurpA",
       "name": "wonderwhy-er/DesktopCommanderMCP",
       "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
@@ -62889,6 +64045,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWY6wOA",
+      "name": "xirtus/Matsynth",
+      "url": "https://github.com/xirtus/Matsynth",
+      "description": "mathematically better textures",
+      "category": "category_23",
+      "purpose": "mathematically better textures",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Matsynth **Photoreal PBR materials grown from math.** A physically modelled synth fakes a piano by simulating the string and the soundboard instead of playing back recordings.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xirtus/Matsynth/blob/main/README.md",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWIH0iA",
       "name": "xirtus/soma",
       "url": "https://github.com/xirtus/soma",
@@ -62956,6 +64133,25 @@
       "evidence_url": "https://github.com/xkqin/SpatialRT",
       "evidence_read_at": "2026-12-17",
       "classification_source": "jev:2026-12-17",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOPXcYIQ",
+      "name": "xpzouying/xiaohongshu-mcp",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "description": "MCP for xiaohongshu.com",
+      "category": "category_04",
+      "purpose": "MCP for xiaohongshu.com",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "MCP for xiaohongshu.com",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -63175,6 +64371,44 @@
         "category_13",
         "category_23"
       ]
+    },
+    {
+      "id": "R_kgDOWfOuQw",
+      "name": "yandex-research/mmview",
+      "url": "https://github.com/yandex-research/mmview",
+      "description": "Multiview ensemble for multimodal tabular data",
+      "category": "category_06",
+      "purpose": "Multiview ensemble for multimodal tabular data",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Multiview ensemble for multimodal tabular data",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yandex-research/mmview",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOPXaO7A",
+      "name": "YanjieZe/GMR",
+      "url": "https://github.com/YanjieZe/GMR",
+      "description": "[ICRA 2026] GMR: General Motion Retargeting. Retarget human motions into diverse humanoid robots in real time on CPU. Retargeter for TWIST.",
+      "category": "category_06",
+      "purpose": "[ICRA 2026] GMR: General Motion Retargeting",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[ICRA 2026] GMR: General Motion Retargeting. Retarget human motions into diverse humanoid robots in real time on CPU. Retargeter for TWIST.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/YanjieZe/GMR",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOU5QEyQ",
@@ -63698,6 +64932,25 @@
       "evidence_url": "https://github.com/yusuftayman/porism",
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWhwcPQ",
+      "name": "yvescomputer/v8-blood",
+      "url": "https://github.com/yvescomputer/v8-blood",
+      "description": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps",
+      "category": "category_13",
+      "purpose": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yvescomputer/v8-blood",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -64338,6 +65591,25 @@
         },
         "date": "2026-12-23"
       }
+    },
+    {
+      "id": "R_kgDOKgrJEA",
+      "name": "ZhengyiLuo/PHC",
+      "url": "https://github.com/ZhengyiLuo/PHC",
+      "description": "Official Implementation of the ICCV 2023 paper:  Perpetual Humanoid Control for Real-time Simulated Avatars",
+      "category": "category_23",
+      "purpose": "Official Implementation of the ICCV 2023 paper: Perpetual Humanoid Control for Real-time Simulated Avatars",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Official Implementation of the ICCV 2023 paper:  Perpetual Humanoid Control for Real-time Simulated Avatars",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ZhengyiLuo/PHC",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOSMHFDQ",

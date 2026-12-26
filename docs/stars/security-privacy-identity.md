@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai): Your own uncensored AI on your computer or phone.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
+- [Azure/PyRIT](https://github.com/Azure/PyRIT) · archived: The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower security professionals and engineers to proactively identify risks in generative AI systems.
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system.
 - [baronunread/blood-oath](https://github.com/baronunread/blood-oath): Accounts and sign-in for Blood apps.
 - [bartan34/yardmaster](https://github.com/bartan34/yardmaster): Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets.
@@ -48,6 +49,7 @@
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&amp;CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF &amp; MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI &amp; 20+ platforms · 29 security domains · Apache 2.0.
 - [mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie): Your agent runs on a Mac that isn't your daily driver.
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra): Ghidra is a software reverse engineering (SRE) framework.
+- [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails): NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.
 - [NVIDIA/garak](https://github.com/NVIDIA/garak): the LLM vulnerability scanner.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector): Security scanner for AI agent skills.
 - [offense-research/compound-security-plugin](https://github.com/offense-research/compound-security-plugin): Security workflows for coding agents.
@@ -57,6 +59,7 @@
 - [perplexityai/bumblebee](https://github.com/perplexityai/bumblebee): Read-only developer endpoint scanner for on-disk package, extension, and developer-tool metadata, built to check exposure to known software supply-chain compromises.
 - [perplexityai/numbat](https://github.com/perplexityai/numbat): Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction.
 - [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy): Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
+- [protectai/llm-guard](https://github.com/protectai/llm-guard) · archived: The Security Toolkit for LLM Interactions.
 - [qazbnm456/awesome-web-security](https://github.com/qazbnm456/awesome-web-security): 🐶 A curated list of Web Security materials and resources.
 - [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal): OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.
 - [RedHatProductSecurity/prodsec-skills](https://github.com/RedHatProductSecurity/prodsec-skills): Security skills for AI coding assistants and agentic systems.

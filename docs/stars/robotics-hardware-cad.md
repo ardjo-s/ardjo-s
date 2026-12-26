@@ -2,16 +2,18 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**43 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
+- [amazon-far/holosoma](https://github.com/amazon-far/holosoma): Starred repository.
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
 - [BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit): Starred repository.
 - [CadQuery/cadquery](https://github.com/CadQuery/cadquery): A python parametric CAD scripting framework based on OCCT.
+- [carlosferrazza/humanoid-bench](https://github.com/carlosferrazza/humanoid-bench) · review needed · low confidence: Starred repository.
 - [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos): Dimensional is the agentic operating system for physical space.
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
@@ -20,24 +22,31 @@
 - [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills): Claude Code skills for parametric CAD with CadQuery (planning, codegen, assemblies, export, versioning).
 - [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world): Simulation platform for general-purpose robotics &amp; embodied AI learning.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
+- [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie): A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.
 - [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground): An open-source library for sim and real robot demos curated by the MuJoCo team.
 - [hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2): FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry.
 - [homeassistant-ai/skills](https://github.com/homeassistant-ai/skills): Home Assistant skills for agents.
 - [hridaya423/kelvin](https://github.com/hridaya423/kelvin): PCB design, reimagined.
 - [huggingface/lerobot](https://github.com/huggingface/lerobot): 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning.
 - [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab): Unified framework for robot learning with multi-physics/renderer support.
+- [LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP): [RSS 2025] "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills".
+- [LeCAR-Lab/human2humanoid](https://github.com/LeCAR-Lab/human2humanoid): [IROS 2024] Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation.
+- [leggedrobotics/legged_gym](https://github.com/leggedrobotics/legged_gym): Isaac Gym Environments for Legged Robots.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
 - [newton-physics/newton](https://github.com/newton-physics/newton): An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling.
 - [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos): NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
 - [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T): NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.
 - [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo): NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.
+- [NVlabs/HOVER](https://github.com/NVlabs/HOVER): HOVER.
 - [openvla/openvla](https://github.com/openvla/openvla) · fork: OpenVLA: An open-source vision-language-action model for robotic manipulation.
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
 - [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi): Starred repository.
 - [projectchrono/chrono](https://github.com/projectchrono/chrono) · review needed · low confidence: High-performance C++ library for multiphysics and multibody dynamics simulations.
 - [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot): PX4 Autopilot Software.
 - [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
+- [robfiras/loco-mujoco](https://github.com/robfiras/loco-mujoco) · review needed · low confidence: Imitation learning benchmark focusing on complex locomotion tasks using MuJoCo.
+- [roboterax/humanoid-gym](https://github.com/roboterax/humanoid-gym): Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer https://arxiv.org/abs/2404.05695.
 - [roboticsgroup/roboticsgroup_gazebo_plugins](https://github.com/roboticsgroup/roboticsgroup_gazebo_plugins): Collection of small gazebo plugins for ROS.
 - [RobotLocomotion/drake](https://github.com/RobotLocomotion/drake): Model-based design and verification for robotics.
 - [ros-controls/ros2_control](https://github.com/ros-controls/ros2_control): Generic and simple controls framework for ROS 2.
@@ -51,3 +60,5 @@
 - [TheRobotStudio/SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100): Standard Open Arm 100.
 - [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi): 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources.
 - [tonyzhaozh/aloha](https://github.com/tonyzhaozh/aloha): Starred repository.
+- [unitreerobotics/unitree_rl_gym](https://github.com/unitreerobotics/unitree_rl_gym): Starred repository.
+- [unitreerobotics/unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2): Unitree robot sdk version 2.
