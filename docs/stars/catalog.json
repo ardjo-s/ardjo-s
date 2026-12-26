@@ -17475,7 +17475,7 @@
       "id": "MDEwOlJlcG9zaXRvcnkyMjE0NTgxMzY=",
       "name": "Effect-TS/effect",
       "url": "https://github.com/Effect-TS/effect",
-      "description": "Build production-ready applications in TypeScript",
+      "description": "Production-ready TypeScript for the AI era.",
       "category": "category_12",
       "purpose": "Construire des applications TypeScript robustes avec erreurs typées et injection de dépendances.",
       "keywords": [
@@ -17493,7 +17493,13 @@
       "evidence_quote": "Effect is a library for building robust, maintainable, type-safe, and production grade applications in TypeScript. It helps you handle the hard problems at scale: typed errors, dependency injection, s",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Build production-ready applications in TypeScript"
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOVuxJVg",

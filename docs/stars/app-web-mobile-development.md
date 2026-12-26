@@ -37,7 +37,7 @@
 - [DioxusLabs/blitz](https://github.com/DioxusLabs/blitz): A radically modular HTML/CSS rendering engine.
 - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus): Fullstack app framework for web, desktop, and mobile.
 - [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps): :iphone: Collaborative List of Open-Source iOS Apps.
-- [Effect-TS/effect](https://github.com/Effect-TS/effect): Build production-ready applications in TypeScript.
+- [Effect-TS/effect](https://github.com/Effect-TS/effect): Production-ready TypeScript for the AI era.
 - [Effect-TS/ui](https://github.com/Effect-TS/ui) · archived: Starred repository.
 - [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice): Ely Office: offline-first desktop apps in Rust and GPUI.
 - [emdash-cms/emdash](https://github.com/emdash-cms/emdash): EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress.
