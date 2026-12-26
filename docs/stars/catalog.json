@@ -43192,6 +43192,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOS1pWhA",
+      "name": "niw/MobileAutomation",
+      "url": "https://github.com/niw/MobileAutomation",
+      "description": "An experimental project to run agent automation on iOS devices.",
+      "category": "category_04",
+      "purpose": "An experimental project to run agent automation on iOS devices",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An experimental project to run agent automation on iOS devices.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/niw/MobileAutomation",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOH4ZZeQ",
       "name": "nkaz001/hftbacktest",
       "url": "https://github.com/nkaz001/hftbacktest",
@@ -57733,6 +57752,25 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "jev:2026-12-16",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWid0lQ",
+      "name": "SiddDevZ/launch-video-skill",
+      "url": "https://github.com/SiddDevZ/launch-video-skill",
+      "description": "A skill that makes a cool launch video for your product. The logo stays still, everything else cuts around it.",
+      "category": "category_10",
+      "purpose": "A skill that makes a cool launch video for your product",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A skill that makes a cool launch video for your product. The logo stays still, everything else cuts around it.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/SiddDevZ/launch-video-skill",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51972134035",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {

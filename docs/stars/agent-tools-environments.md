@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**135 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -82,6 +82,7 @@
 - [nafisfaysal/OpenSkydive](https://github.com/nafisfaysal/OpenSkydive): An open-source alternative to OpenAI Skydive for macOS.
 - [newyorkcompute/chatgpt-x-plugin](https://github.com/newyorkcompute/chatgpt-x-plugin): DIY ChatGPT plugin for X via api.x.com/mcp — bookmarks, search, profiles.
 - [nhrbuilds/flashbrowse](https://github.com/nhrbuilds/flashbrowse): Token-compressed, AXTree-native headless browser controller and MCP server for AI agents.
+- [niw/MobileAutomation](https://github.com/niw/MobileAutomation): An experimental project to run agent automation on iOS devices.
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference.
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 - [openai/codex-universal](https://github.com/openai/codex-universal): Base docker image used in Codex environments.
