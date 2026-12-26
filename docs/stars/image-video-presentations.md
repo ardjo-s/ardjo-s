@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**305 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**306 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -255,6 +255,7 @@
 - [shang-zhu/violin](https://github.com/shang-zhu/violin): Open-source Video Translation Skill.
 - [sharbelxyz/motion-director](https://github.com/sharbelxyz/motion-director): Branded motion graphics from one prompt: launch films, B-roll and transparent overlays, rendered locally.
 - [ShivaBhattacharjee/Tokokino](https://github.com/ShivaBhattacharjee/Tokokino): Browser-based screenshot &amp; video beautifier — backgrounds, device frames, shadows, text and annotations, exported on-device as PNG, WebP, or MP4.
+- [SiddDevZ/launch-video-skill](https://github.com/SiddDevZ/launch-video-skill): A skill that makes a cool launch video for your product.
 - [smixs/visual-skills](https://github.com/smixs/visual-skills): AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.
 - [sozercan/kaset](https://github.com/sozercan/kaset): 📼 The missing YouTube and YouTube Music macOS app.
 - [storytold/artcraft](https://github.com/storytold/artcraft): ArtCraft is an intentional crafting engine for artists, designers, and filmmakers.
