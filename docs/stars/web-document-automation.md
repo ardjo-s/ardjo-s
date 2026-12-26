@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [getmaxun/maxun](https://github.com/getmaxun/maxun): Turn any website into a structured API.
 - [gocolly/colly](https://github.com/gocolly/colly): Elegant Scraper and Crawler Framework for Golang.
 - [google/langextract](https://github.com/google/langextract): A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper): Open-source Google Maps scraper for business listings.
 - [huginn/huginn](https://github.com/huginn/huginn): Create agents that monitor and act on your behalf.
 - [internetarchive/heritrix3](https://github.com/internetarchive/heritrix3): Heritrix is the Internet Archive's open-source, extensible, web-scale, archival-quality web crawler project.
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files.
@@ -46,6 +47,7 @@
 - [opendatalab/MinerU](https://github.com/opendatalab/MinerU): Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR): Turn any PDF or image document into structured data for your AI.
+- [PhialsBasement/LibreCrawl](https://github.com/PhialsBasement/LibreCrawl): Free desktop SEO crawler - open source alternative to Screaming Frog and similar tools.
 - [projectdiscovery/katana](https://github.com/projectdiscovery/katana): A next-generation crawling and spidering framework.
 - [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.

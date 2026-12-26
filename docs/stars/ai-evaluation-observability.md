@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [851-labs/tokenmaxxing](https://github.com/851-labs/tokenmaxxing): A local CLI, built on ccusage, that syncs your token usage with everyone else.
 - [adewale/skill-eval-harness](https://github.com/adewale/skill-eval-harness): Agent Skill evaluation harness for paired variants, trace artifacts, and runner adapters.
+- [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops): Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more.
 - [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills): Skills that guide AI coding agents to help you build product-specific AI evals.
 - [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix): AI Observability &amp; Evaluation.
 - [asdspal/relatetrace](https://github.com/asdspal/relatetrace): Starred repository.
@@ -40,9 +41,11 @@
 - [llm-as-a-verifier/llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier): LLM-as-a-Verifier is a general-purpose framework that provides fine-grained feedback for any agent without requiring additional training.
 - [lmnr-ai/lmnr](https://github.com/lmnr-ai/lmnr): Laminar - open-source observability platform purpose-built for AI agents.
 - [microsoft/waza](https://github.com/microsoft/waza): CLI for testing and evaluating AI agent workflows, custom agents, and skills with repeatable scenarios, graders, evidence, and CI integration.
+- [mlflow/mlflow](https://github.com/mlflow/mlflow): The open source AI engineering platform for agents, LLMs, and ML models.
 - [NVIDIA-NeMo/nemo-helix](https://github.com/NVIDIA-NeMo/nemo-helix): NeMo Helix: Make the agents you ship faster, more accurate, and safer.
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.
 - [open-telemetry/semantic-conventions-genai](https://github.com/open-telemetry/semantic-conventions-genai): Starred repository.
+- [openlit/openlit](https://github.com/openlit/openlit): Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent &amp; LLM observability with evals, guardrails, prompt management, cost &amp; GPU monitoring.
 - [phuryn/claude-usage](https://github.com/phuryn/claude-usage): A local dashboard for tracking your Claude Code token usage, costs, and session history.
 - [probabl-ai/skore](https://github.com/probabl-ai/skore): Track your Data Science.
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo): Test your prompts, agents, and RAGs.

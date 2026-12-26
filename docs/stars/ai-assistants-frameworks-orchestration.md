@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**151 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**158 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [0xSero/parchi](https://github.com/0xSero/parchi): Your AI friend right in your browser.
 - [666ghj/MiroFish](https://github.com/666ghj/MiroFish): A Simple and Universal Swarm Intelligence Engine, Predicting Anything.
+- [a2aproject/A2A](https://github.com/a2aproject/A2A): Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
 - [aaen-studios/loom](https://github.com/aaen-studios/loom): A self-hosted app for chatting with your own AI agents from your computer and phone.
 - [aaif-goose/goose](https://github.com/aaif-goose/goose): an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM.
 - [activepieces/activepieces](https://github.com/activepieces/activepieces): AI Agents &amp; MCPs &amp; AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows &amp; AI Agents • MCPs for AI Agents.
@@ -33,6 +34,8 @@
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow): An open-source long-horizon SuperAgent harness that researches, codes, and creates.
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) · archived: The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。.
+- [charles-grove/53-mcp](https://github.com/charles-grove/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
+- [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio): Open-source AI workspace for multi-model chat and workflow automation.
 - [cloudflare/agents](https://github.com/cloudflare/agents): Build and deploy AI Agents on Cloudflare.
 - [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack): Deploy your own always-on AI bots to Vercel with one command.
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit): The Frontend Stack for Agents &amp; Generative UI.
@@ -50,6 +53,7 @@
 - [earendil-works/pi](https://github.com/earendil-works/pi): AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI.
 - [elder-plinius/G0DM0D3](https://github.com/elder-plinius/G0DM0D3): LIBERATED AI CHAT.
 - [elie222/rakazo](https://github.com/elie222/rakazo): Open-source Grok Bot alternative.
+- [enricoros/big-AGI](https://github.com/enricoros/big-AGI): The AI workspace for experts.
 - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [farzaa/clicky](https://github.com/farzaa/clicky): The open-source project HeyClicky grew out of.
 - [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop): Desktop Companion for Hermes Agent.
@@ -60,7 +64,9 @@
 - [fonoster/answr](https://github.com/fonoster/answr): Ahead-of-Time compiler and runtime for Voice AI agents.
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob): An easier way to use AI on your own computer.
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything): RSI-Anything: Unlocking Recursive Self-Improvement with World Models.
+- [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli): An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [google-research/harness2](https://github.com/google-research/harness2): Starred repository.
+- [google/adk-python](https://github.com/google/adk-python): An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
 - [google/ax](https://github.com/google/ax): Agent Executor (AX) is Google's open agentic orchestration runtime.
 - [gptme/gptme](https://github.com/gptme/gptme): Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web.
 - [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext): a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task.
@@ -81,6 +87,7 @@
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow): Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 - [langgenius/dify](https://github.com/langgenius/dify): Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace.
 - [livekit/agents](https://github.com/livekit/agents): A framework for building realtime voice AI agents 🤖🎙️📹.
+- [lobehub/lobehub](https://github.com/lobehub/lobehub): 🤯 LobeHub - Super-Agents on Your Team.
 - [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent): Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption.
 - [manikv12/OpenAssist](https://github.com/manikv12/OpenAssist): OpenAssist is a voice-first personal AI assistant for macOS and iPhone.
 - [mastra-ai/mastra](https://github.com/mastra-ai/mastra): Mastra is the modern TypeScript framework for AI-powered applications and agents.

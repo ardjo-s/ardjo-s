@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**297 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**299 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -134,6 +134,7 @@
 - [jal-co/shieldcn](https://github.com/jal-co/shieldcn): Beautiful README badges, inspired by shields.io and styled like shadcn/ui.
 - [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film): Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief.
 - [jgraph/drawio](https://github.com/jgraph/drawio) · review needed · low confidence: draw.io is a JavaScript, client-side editor for general diagramming.
+- [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans): Translate the video from one language to another and embed dubbing &amp; subtitles.
 - [JJenglert1/video-production-workflow](https://github.com/JJenglert1/video-production-workflow): JJ's special video production workflow for programatic editing.
 - [jub0t/Concat](https://github.com/jub0t/Concat): The open-source CapCut alternative (with MCP).
 - [JuneYaooo/capsule-cinema](https://github.com/JuneYaooo/capsule-cinema): 把视频做成模版，一次配方无限视频 · Turn videos into templates.
@@ -152,6 +153,7 @@
 - [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi): Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code.
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar): A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic): Cinematic launch films and motion design from code, directed by your coding agent.
+- [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat): The open-source, self-hosted AI platform.
 - [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
 - [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2): Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.
 - [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video): Official repository for LTX-Video.

@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**41 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**44 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig): ⚙️🦀 Build modular and scalable LLM Applications in Rust.
 - [21st-dev/21st-sdk-examples](https://github.com/21st-dev/21st-sdk-examples): 21st sdk - cookbook.
+- [andrewyng/aisuite](https://github.com/andrewyng/aisuite): Simple, unified interface to multiple Generative AI providers.
 - [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python): Starred repository.
 - [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust): Anthropic's client library for the Claude API (public beta).
 - [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks): A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
@@ -22,6 +23,7 @@
 - [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe): 💻  Vibe Coding 101｜Your First Course For AI Product Builders.
 - [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration): Integrate the DeepSeek API into popular software.
 - [dimichgh/anthropic-sdk-rust](https://github.com/dimichgh/anthropic-sdk-rust): Unoffical Anthropic SDK for Rust.
+- [google-gemini/cookbook](https://github.com/google-gemini/cookbook): Examples and guides for using the Gemini API.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli): An (experimental) CLI for the Gemini API.
 - [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai): Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform.
 - [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book): Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai.
@@ -43,6 +45,7 @@
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering! Learn it.
 - [rudrankriyam/Foundation-Models-Framework-Lab](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab): A practical lab for building, testing, and evaluating apps with Apple's Foundation Models framework.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps): 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+- [simonw/llm](https://github.com/simonw/llm): Access large language models from the command-line.
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy): DSPy: The framework for programming—not prompting—language models.
 - [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai): A curated list of modern Generative Artificial Intelligence projects and services.
 - [Sumanth077/Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering): A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.

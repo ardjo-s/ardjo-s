@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**138 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,8 +26,10 @@
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun): Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
 - [Budibase/budibase](https://github.com/Budibase/budibase): AI agents, automations and apps that run your operations.
 - [buildzaku/zaku](https://github.com/buildzaku/zaku): Zaku is a native Rust, local-first, open-source API client engineered for speed and productivity.
+- [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti): 🎉 performant confetti animation in the browser.
 - [convex/convex-backend](https://github.com/convex/convex-backend): The open-source reactive database for app developers.
 - [Crowd-Volt/frostline](https://github.com/Crowd-Volt/frostline): The iOS simulator built for headless agents running on arm linux.
+- [Cuberto/mouse-follower](https://github.com/Cuberto/mouse-follower): A powerful javascript library to create amazing and smooth effects for the mouse cursor on your website.
 - [cullenwebber/wprs](https://github.com/cullenwebber/wprs): WPRS: a standalone native Rust CMS compiled into a single binary.
 - [daveebbelaar/bama](https://github.com/daveebbelaar/bama): BAMA: Build Any Mac App.
 - [davidvkimball/vaultcms](https://github.com/davidvkimball/vaultcms): Use Obsidian as a content management system for your Astro website.
@@ -99,6 +101,7 @@
 - [photon-hq/imessage-kit](https://github.com/photon-hq/imessage-kit) · archived: A type-safe, elegant iMessage SDK for macOS with zero dependencies.
 - [pmndrs/react-spring](https://github.com/pmndrs/react-spring): ✌️ A spring physics based React animation library.
 - [pmndrs/zustand](https://github.com/pmndrs/zustand): 🐻 Bear necessities for state management in React.
+- [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) · archived: Open Source realtime backend in 1 file.
 - [processing/p5.js](https://github.com/processing/p5.js): p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web.
 - [RapidNative/reactnative-run](https://github.com/RapidNative/reactnative-run): Run React Native in your browser.
 - [remix-run/remix](https://github.com/remix-run/remix): The fully-stacked web framework.
@@ -121,6 +124,7 @@
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri): Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
 - [thesysdev/openui](https://github.com/thesysdev/openui): The Open Standard for Generative UI.
 - [Thinkmill/keystatic](https://github.com/Thinkmill/keystatic): First class CMS experience, TypeScript API, Markdown &amp; YAML/JSON based, no DB.
+- [tholman/cursor-effects](https://github.com/tholman/cursor-effects): Old-school cursor effects for your browser built with modern JavaScript.
 - [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat): A batteries-included framework for building web apps.
 - [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet): Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents.
 - [trpc/trpc](https://github.com/trpc/trpc): 🧙‍♀️  Move Fast and Break Nothing.

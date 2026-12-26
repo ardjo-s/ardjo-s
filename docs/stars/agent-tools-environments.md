@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**133 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**134 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -114,6 +114,7 @@
 - [runtm-ai/runtm](https://github.com/runtm-ai/runtm): Open-source sandboxes where coding agents build and deploy.
 - [saadkamal/opensky](https://github.com/saadkamal/opensky): The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.
 - [scaleapi/agentenv-framework](https://github.com/scaleapi/agentenv-framework): Creating realistic RL environments requires collaboration between researchers, engineers, and domain experts across many dimensions: artifacts, environments tools, dynamism of the environment, reproducibility, and more.
+- [ServiceNow/BrowserGym](https://github.com/ServiceNow/BrowserGym): BrowserGym, a Gym environment for web task automation.
 - [shhivv/arc-cua](https://github.com/shhivv/arc-cua): Superfast action layer for computer-use agents, on MacOS.
 - [showlab/ShowUI-Aloha](https://github.com/showlab/ShowUI-Aloha): Human-taught Computer-use Agent Designed for Real Windows and MacOS Desktops.
 - [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S): Agent S: the state-of-the-art open source computer use agents.

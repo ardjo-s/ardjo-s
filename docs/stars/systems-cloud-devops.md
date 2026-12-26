@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**75 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -22,16 +22,19 @@
 - [BasisResearch/mosshi](https://github.com/BasisResearch/mosshi): An ssh replacement optimised for agents.
 - [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability): The Patterns of Scalable, Reliable, and Performant Large-Scale Systems.
 - [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101): Explain complex systems using visuals and simple terms.
+- [caddyserver/caddy](https://github.com/caddyserver/caddy): Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS.
 - [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared): Cloudflare Tunnel client.
 - [coollabsio/coolify](https://github.com/coollabsio/coolify): An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 - [coollabsio/owlee](https://github.com/coollabsio/owlee): The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog, grown into one self-hosted monitoring app.
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic): Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
 - [devopness/devopness](https://github.com/devopness/devopness): Devopness: AI DevOps on your cloud.
+- [Dokploy/dokploy](https://github.com/Dokploy/dokploy): Open Source Alternative to Vercel, Netlify and Heroku.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems.
 - [DsThakurRawat/Backend-from-first-Principle](https://github.com/DsThakurRawat/Backend-from-first-Principle): A comprehensive open-source reference for backend engineering  HTTP, concurrency, gRPC, distributed systems, observability, and cloud-native deployment.
 - [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker): Secure and fast microVMs for serverless computing.
 - [googleapis/release-please](https://github.com/googleapis/release-please): generate release PRs based on the conventionalcommits.org spec.
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli): A CLI for interacting with Google Colab runtimes.
+- [grafana/grafana](https://github.com/grafana/grafana): The open and composable observability and data visualization platform.
 - [grisetio/t3os-anywhere](https://github.com/grisetio/t3os-anywhere): Remote SSH installer for t3os with VPS networking, native snapshots, and automated verification.
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
@@ -40,6 +43,7 @@
 - [libracoder/kiri](https://github.com/libracoder/kiri): Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
 - [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma): A fancy self-hosted monitoring tool.
 - [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel): emulation to run macOS 26.6 in WASM.
 - [MapleTechLabs/maple](https://github.com/MapleTechLabs/maple): OpenTelemetry observability platform.
 - [Melvynx/portly](https://github.com/Melvynx/portly): One native macOS supervisor for every local development server.
@@ -58,6 +62,7 @@
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Unified CI routing for GitHub Action runners.
 - [replit/datacat](https://github.com/replit/datacat): Self-hosted observability: metrics, logs, traces, dashboards and alerts.
+- [restic/restic](https://github.com/restic/restic): Fast, secure, efficient backup program.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust.
 - [Ryoku-dev/ryoku](https://github.com/Ryoku-dev/ryoku): Opinionated premium Arch workstation for powerful desktops and laptops.

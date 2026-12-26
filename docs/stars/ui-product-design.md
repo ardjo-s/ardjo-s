@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**230 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**238 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -50,6 +50,7 @@
 - [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit): The modern toolkit for building drag and drop interfaces.
 - [cloudflare/kumo](https://github.com/cloudflare/kumo): Cloudflare's component library for building modern web applications.
 - [cocopon/tweakpane](https://github.com/cocopon/tweakpane): :control_knobs: Compact GUI for fine-tuning parameters and monitoring value changes.
+- [codrops/MagneticButtons](https://github.com/codrops/MagneticButtons): A set of buttons with a magnetic interaction and a hover effect.
 - [codse/animata](https://github.com/codse/animata): Bring your site to life with easy to use animation &amp; interaction code.
 - [CopilotKit/shadify](https://github.com/CopilotKit/shadify): Stream AI generated Shadcn components, not just text.
 - [cradiy/rovar](https://github.com/cradiy/rovar): A desktop design editor built with Rust.
@@ -66,6 +67,7 @@
 - [dip/cmdk](https://github.com/dip/cmdk): Fast, unstyled command menu React component.
 - [doop-design/doop](https://github.com/doop-design/doop): The open-source alternative to Paper.design.
 - [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui): React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent screens.
+- [educlopez/smoothui](https://github.com/educlopez/smoothui): SmoothUI is a collection of beautifully designed components with smooth animations built with React, Tailwind CSS, Shadcn/ui and Motion.
 - [emilkowalski/skills](https://github.com/emilkowalski/skills): Skills for Designers and Engineers.
 - [emilkowalski/sonner](https://github.com/emilkowalski/sonner): An opinionated toast component for React.
 - [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios): A list of developer portfolios for your inspiration.
@@ -98,6 +100,7 @@
 - [heydamir/unslop](https://github.com/heydamir/unslop): A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
 - [heyfabrika/styleui](https://github.com/heyfabrika/styleui): Starred repository.
 - [hunvreus/basecoat](https://github.com/hunvreus/basecoat): A components library built with Tailwind CSS that works with any web stack.
+- [IanLunn/Hover](https://github.com/IanLunn/Hover): A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on.
 - [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives): UI kit to make beautiful, animated interfaces, faster.
 - [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Skills for Design Engineers.
 - [iduuck/systomic](https://github.com/iduuck/systomic): Oxlint rules (JS plugin) that turn your design system into fixed rules.
@@ -184,6 +187,7 @@
 - [raphaelsalaja/web-kits](https://github.com/raphaelsalaja/web-kits): Interface kits for the web.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui): A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs.
 - [raycanvas-ai/paneloui](https://github.com/raycanvas-ai/paneloui): React components, charts and dashboard pages built on Vercel's UI SDK, made for AI agents to operate.
+- [rcaferati/react-awesome-button](https://github.com/rcaferati/react-awesome-button): React button component.
 - [recharts/recharts](https://github.com/recharts/recharts): Redefined chart library built with React and D3.
 - [resend/react-email](https://github.com/resend/react-email): 💌 Build and send emails using React.
 - [ricocc/ricoui-blocks](https://github.com/ricocc/ricoui-blocks): RICOUI -  Animated React/HTML components、blocks、Templates.
@@ -213,6 +217,7 @@
 - [software-mansion/enriched-markdown](https://github.com/software-mansion/enriched-markdown): Multiplatform Markdown-Based Rich Text Solution.
 - [southleft/figma-console-mcp](https://github.com/southleft/figma-console-mcp): Your design system as an API.
 - [starc007/ui-components](https://github.com/starc007/ui-components): Free animated components for React, Next.js and React Native.
+- [stephenscaff/react-animated-cursor](https://github.com/stephenscaff/react-animated-cursor): An animated custom cursor React component.
 - [storybookjs/storybook](https://github.com/storybookjs/storybook): Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation.
 - [storytold/figcraft](https://github.com/storytold/figcraft): FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust.
 - [Subhan-code/Amicro--Micro-transitions-](https://github.com/Subhan-code/Amicro--Micro-transitions-): Starred repository.
@@ -227,10 +232,13 @@
 - [timhanlon/fluid-functionalism-foldkit](https://github.com/timhanlon/fluid-functionalism-foldkit): Effect UI components adapted from Fluid Functionalism.
 - [tsparticles/tsparticles](https://github.com/tsparticles/tsparticles): tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website.
 - [tuan3w/linearapp_clone](https://github.com/tuan3w/linearapp_clone): A Linear App clone with React and Tailwind CSS.
+- [ui-layouts/cursify](https://github.com/ui-layouts/cursify): Cursor Animation Library for React &amp; Next.js.
+- [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy): The largest Open-Source UI Library! Community-made and free to use.
 - [vansh-nagar/Pixel-Perfect](https://github.com/vansh-nagar/Pixel-Perfect): Pixel Perfect UI is a precision-crafted UI library built for developers and designers who care about details.
 - [vercel-labs/ui](https://github.com/vercel-labs/ui): A library of behaviors for agents to build and drive the next generation of user interfaces.
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md): A collection of DESIGN.md files analysis by popular brand design systems.
 - [vora-aryan/Prestige-UI](https://github.com/vora-aryan/Prestige-UI): Animated React components and blocks for Tailwind CSS and Motion.
+- [wandb/openui](https://github.com/wandb/openui): OpenUI let's you describe UI using your imagination, then see it rendered live.
 - [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui): A curated list of awesome Android UI/UX libraries.
 - [xandemon/developer-icons](https://github.com/xandemon/developer-icons): A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.
 - [xxtomm/spell-ui](https://github.com/xxtomm/spell-ui): A large collection of high-quality React components that you can copy and paste into any project.

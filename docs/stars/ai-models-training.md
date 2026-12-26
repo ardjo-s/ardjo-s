@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**77 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**79 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -21,6 +21,7 @@
 - [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2): [NeurIPS 2024] Depth Anything V2.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers): Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
 - [eloialonso/diamond](https://github.com/eloialonso/diamond): DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model.
+- [eslazarev/purged-cross-validation](https://github.com/eslazarev/purged-cross-validation): scikit-learn-compatible time-series cross-validation: purging, embargo, combinatorial purged CV, and deflated Sharpe ratios.
 - [facebookresearch/dinov3](https://github.com/facebookresearch/dinov3): Reference PyTorch implementation and models for DINOv3.
 - [facebookresearch/vggt](https://github.com/facebookresearch/vggt): [CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer.
 - [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): A straightforward method for training your LLM, from downloading data to generating text.
@@ -29,6 +30,7 @@
 - [geohot0199/JEPA-2.0](https://github.com/geohot0199/JEPA-2.0): Starred repository.
 - [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills): Skills for the Gemma and model/agent interactions.
 - [google-research/timesfm](https://github.com/google-research/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
+- [google/magika](https://github.com/google/magika): Fast and accurate AI powered file content types detection.
 - [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory): Unified Efficient Fine-Tuning of 100+ LLMs &amp; VLMs (ACL 2024).
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
 - [huggingface/gym-hil](https://github.com/huggingface/gym-hil): Human in the loop Reinforcement Learning suite.

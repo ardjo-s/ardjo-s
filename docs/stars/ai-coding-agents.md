@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**124 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**126 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [bastani-inc/atomic](https://github.com/bastani-inc/atomic): The verifiable coding agent runtime.
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi): ⌥ Coding agent with the IDE wired in.
 - [cathrynlavery/codex-build](https://github.com/cathrynlavery/codex-build): Orchestrator drives, Codex codes — execute an approved plan one task at a time with a test gate before every commit and exactly one PR at the end.
+- [charmbracelet/crush](https://github.com/charmbracelet/crush): Glamourous agentic coding for all 💘.
 - [checkfu/kira](https://github.com/checkfu/kira): The last software for small teams optimizing for agents.
 - [Cjbuilds/Codex-Orchestration](https://github.com/Cjbuilds/Codex-Orchestration): Bring any model to Codex, assign them any role, use them in /goal or any workflow.
 - [cline/cline](https://github.com/cline/cline): Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
@@ -26,6 +27,7 @@
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant.
 - [coleam00/Archon](https://github.com/coleam00/Archon): The first open-source harness builder for AI coding.
 - [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public): Collaborator is a place to create with agents.
+- [continuedev/continue](https://github.com/continuedev/continue): open-source coding agent.
 - [convex/chef](https://github.com/convex/chef): The only AI app builder that knows backend.
 - [cyberpapiii/chipotlai-max](https://github.com/cyberpapiii/chipotlai-max): The AI coding agent that runs on stolen Chipotle compute 🌯 Fork of OpenCode with Pepper AI as default model.
 - [dario-codes/dario](https://github.com/dario-codes/dario): Drop-in Claude Code CLI in Rust.

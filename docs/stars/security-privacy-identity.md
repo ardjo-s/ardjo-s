@@ -2,13 +2,14 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [0sec-labs/0security](https://github.com/0sec-labs/0security): The open-source framework to test, improve and secure code, AI applications and agents.
+- [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai): HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research.
 - [1Password/for-open-source](https://github.com/1Password/for-open-source): Get a 1Password team account for free to support your open source initiatives!.
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai): Your own uncensored AI on your computer or phone.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
@@ -40,6 +41,7 @@
 - [JamesANZ/learn-solidity-with-examples](https://github.com/JamesANZ/learn-solidity-with-examples): Learn solidity with examples.
 - [laurent22/joplin](https://github.com/laurent22/joplin): Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist): 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026.
+- [matomo-org/matomo](https://github.com/matomo-org/matomo): Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy.
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive): Protect your SSH keys with your Mac's Secure Enclave.
 - [maxktz/opensec](https://github.com/maxktz/opensec): Donate your spare AI usage for Open Source security.
 - [megadose/holehe](https://github.com/megadose/holehe): holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
@@ -48,6 +50,7 @@
 - [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research): Starred repository.
 - [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering): Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills): 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&amp;CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF &amp; MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI &amp; 20+ platforms · 29 security domains · Apache 2.0.
+- [mukul975/BHUSA-Anthropic-CyberSecurity-Skills](https://github.com/mukul975/BHUSA-Anthropic-CyberSecurity-Skills): Starred repository.
 - [mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie): Your agent runs on a Mac that isn't your daily driver.
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra): Ghidra is a software reverse engineering (SRE) framework.
 - [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails): NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.

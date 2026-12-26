@@ -2,12 +2,13 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**85 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [apache/superset](https://github.com/apache/superset): Apache Superset is a Data Visualization and Data Exploration Platform.
 - [artembobkin/ImmersiveMapWeb](https://github.com/artembobkin/ImmersiveMapWeb): ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly.
 - [ashayas/icloud-s3](https://github.com/ashayas/icloud-s3): An S3-compatible object store backed by iCloud Shared Photo Albums.
 - [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com): ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
@@ -24,11 +25,13 @@
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql): Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
 - [duckdb/duckdb](https://github.com/duckdb/duckdb): DuckDB is a high-performance analytical database system.
 - [every-app/open-analytics](https://github.com/every-app/open-analytics): Web analytics for your sites.
+- [evidence-dev/evidence](https://github.com/evidence-dev/evidence): Business intelligence as code: build fast, interactive data visualizations in SQL and markdown.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies): Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [founderdata/founderdata](https://github.com/founderdata/founderdata): Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.
 - [gboeing/osmnx](https://github.com/gboeing/osmnx): Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap.
 - [geopandas/geopandas](https://github.com/geopandas/geopandas): Python tools for geographic data.
 - [getnao/nao](https://github.com/getnao/nao): 👾 nao is the #1 open source agentic BI.
+- [getredash/redash](https://github.com/getredash/redash): Make Your Company Data Driven.
 - [gnurio/tufte-vdqi-plugin](https://github.com/gnurio/tufte-vdqi-plugin): Give your AI agents the skill of visualizing data the way Edward Tufte intended.
 - [graphhopper/graphhopper](https://github.com/graphhopper/graphhopper): Open source routing engine for OpenStreetMap.
 - [HelixDB/helix-db](https://github.com/HelixDB/helix-db): HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.
@@ -46,6 +49,7 @@
 - [maplibre/martin](https://github.com/maplibre/martin): Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling.
 - [marceloprates/prettymaps](https://github.com/marceloprates/prettymaps): Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely.
 - [mddanishyusuf/traffic-source](https://github.com/mddanishyusuf/traffic-source): Open-source web analytics you deploy in one click.
+- [metabase/metabase](https://github.com/metabase/metabase): The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:.
 - [microsoft/data-formulator](https://github.com/microsoft/data-formulator): 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data.
 - [microsoft/Ontology-Playground](https://github.com/microsoft/Ontology-Playground): Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
 - [milos-agathon/forge3d](https://github.com/milos-agathon/forge3d): Rust‑first, cross‑platform wgpu/WebGPU renderer exposed to Python for fast, headless 3D rendering.
@@ -65,6 +69,7 @@
 - [osmcode/osmium-tool](https://github.com/osmcode/osmium-tool): Command line tool for working with OpenStreetMap data based on the Osmium library.
 - [osmcode/pyosmium](https://github.com/osmcode/pyosmium): Python bindings for libosmium.
 - [osmlab/awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap): 😎 Curated list of awesome OpenSteetMap-projects.
+- [pathwaycom/pathway](https://github.com/pathwaycom/pathway): Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.
 - [pgrundev/pgbot](https://github.com/pgrundev/pgbot): Postgres intelligence for ai agents.
 - [pgrundev/pgterm](https://github.com/pgrundev/pgterm): Modern Postgres Terminal.
 - [philrenaud/practical-data](https://github.com/philrenaud/practical-data): Chrome extension: conditional formatting for every web table, with the better direction figured out by a decision model.
