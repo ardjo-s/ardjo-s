@@ -20,8 +20,9 @@ on:
       - .github/workflows/sync-github-stars.yml
       - .github/workflows/classify-github-stars.yml
   schedule:
-    # Requested cadence only; GitHub can delay scheduled runs.
-    - cron: "*/10 * * * *"
+    # Daily safety net. Kody profile-stars dispatches extra syncs when needed.
+    # GitHub can delay scheduled runs.
+    - cron: "20 5 * * *"
   workflow_dispatch:
 
 permissions:

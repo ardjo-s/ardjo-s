@@ -25,7 +25,7 @@ GitHub profile README for [ardjo-s](https://github.com/ardjo-s). This repository
 
 `docs/stars/catalog.json` stores one category per classified repository, matched by GitHub node ID. The live export uses current public stars and metadata. Removed stars remain only in catalog history. Unknown stars enter Unsorted until classified; name collisions can require human resolution.
 
-The sync workflow requests a run every ten minutes on Celesto Micro. Scheduling delays are possible. The classifier workflow validates and merges its guarded rolling PR when needed, then reconciles native lists using the owner's credential. See [the maintainer guide](scripts/README-stars.md) for the full procedure and exceptions.
+The sync workflow requests a daily safety-net run on `ubuntu-latest`. Kody's `profile-stars` job dispatches extra syncs when needed. Scheduling delays are possible. The classifier workflow validates and merges its guarded rolling PR when needed, then reconciles native lists after a classification merge or when `force_native_sync` is set. See [the maintainer guide](scripts/README-stars.md) for the full procedure and exceptions.
 
 ```sh
 # Fast agentic lookup over the current public star index
@@ -55,7 +55,7 @@ Never edit the README between `<!-- starred-repos-start -->` and `<!-- starred-r
 
 Follow [the classification procedure](scripts/README-stars.md#classify-new-repositories). Keep human labels and evidence intact. Uncertain picks remain marked for review. A name reused by another repository node ID stays Unsorted until resolved.
 
-Only `.github/workflows/classify-github-stars.yml` may squash-merge the rolling `auto/classify-stars` PR after checking its branch, paths, head SHA, tests, and export. The workflow never enables GitHub auto-merge. Owner-authenticated native list synchronization runs after that step or when no classification is pending. It preserves private memberships and never changes stars.
+Only `.github/workflows/classify-github-stars.yml` may squash-merge the rolling `auto/classify-stars` PR after checking its branch, paths, head SHA, tests, and export. The workflow never enables GitHub auto-merge. Owner-authenticated native list synchronization runs after that merge, or on `workflow_dispatch` with `force_native_sync`. It preserves private memberships and never changes stars.
 
 If PR creation uses `GITHUB_TOKEN`, the repository must allow GitHub Actions to create pull requests. `GH_STARS_TOKEN` needs repository write permissions for the rolling PR. A separate owner credential, `GH_LISTS_TOKEN` with the `user` scope, can authorize native list mutations. Do not change Tokscale secrets or branch protection.
 

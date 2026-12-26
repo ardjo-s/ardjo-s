@@ -4,12 +4,12 @@ on:
   workflow_run:
     workflows: ["Sync GitHub stars"]
     types: [completed]
-  push:
-    branches: [main]
-    paths:
-      - docs/stars/unsorted.md
-      - docs/stars/catalog.json
   workflow_dispatch:
+    inputs:
+      force_native_sync:
+        description: Force a full native GitHub list resync even when nothing is unsorted
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,7 +25,6 @@ jobs:
   classify:
     if: >
       github.event_name == 'workflow_dispatch' ||
-      github.event_name == 'push' ||
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event != 'pull_request' &&
@@ -41,6 +40,9 @@ jobs:
 
       - name: Skip when there is nothing new to classify
         id: pending
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE_NATIVE_INPUT: ${{ inputs.force_native_sync }}
         run: |
           set -euo pipefail
           skip=false
@@ -50,9 +52,16 @@ jobs:
           else
             echo "New unsorted stars to classify."
           fi
+          force_native=false
+          if [ "${EVENT_NAME}" = "workflow_dispatch" ] && [ "${FORCE_NATIVE_INPUT}" = "true" ]; then
+            force_native=true
+            echo "Native list resync requested via workflow_dispatch."
+          fi
           echo "skip=${skip}" >> "$GITHUB_OUTPUT"
+          echo "force_native=${force_native}" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
+        if: steps.pending.outputs.skip != 'true' || steps.pending.outputs.force_native == 'true'
         with:
           python-version: '3.12'
 
@@ -67,11 +76,12 @@ jobs:
         uses: actions/cache@v4
         with:
           path: docs/stars/.classify-jev-cache.json
-          key: classify-jev-cache-v1
+          key: classify-jev-cache-v2-${{ github.run_id }}
           restore-keys: |
-            classify-jev-cache-
+            classify-jev-cache-v2-
 
       - name: Ensure GitHub CLI
+        if: steps.pending.outputs.skip != 'true'
         run: |
           set -euo pipefail
           if command -v gh >/dev/null 2>&1; then
@@ -192,7 +202,9 @@ jobs:
           echo "Squash-merged rolling PR #${pr} at ${sha}"
 
       - name: Synchronize native star lists from the reviewed catalog
-        if: github.ref == 'refs/heads/main'
+        if: >
+          github.ref == 'refs/heads/main' &&
+          (steps.classify.outputs.ready == 'true' || steps.pending.outputs.force_native == 'true')
         env:
           GH_TOKEN: ${{ secrets.GH_STARS_TOKEN }}
           GH_LISTS_TOKEN: ${{ secrets.GH_LISTS_TOKEN }}

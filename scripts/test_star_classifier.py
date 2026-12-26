@@ -280,6 +280,70 @@ class StarClassifierTest(unittest.TestCase):
         self.assertEqual(decision['category'], 'category_03')
         self.assertIn('generic agent skills pack', decision['reason'])
 
+    def test_mobile_sim_requires_a_mobile_platform(self):
+        rule = next(item for item in classify.DOMAIN_RULES if item['id'] == 'mobile-sim')
+        physics = {
+            'description': 'A general purpose physics simulator for multi-joint robot dynamics.',
+            'topics': ['physics', 'robotics', 'simulator'],
+            'language': '',
+            'readme': '',
+        }
+        self.assertFalse(
+            classify.rule_matches(rule, classify.title_token_set('google-deepmind/mujoco', physics)),
+        )
+        protocol = {
+            'description': 'A network protocol simulator for distributed systems research.',
+            'topics': ['simulator', 'networking'],
+            'language': '',
+            'readme': '',
+        }
+        self.assertFalse(
+            classify.rule_matches(rule, classify.title_token_set('owner/net-sim', protocol)),
+        )
+        mobile = {
+            'description': 'Run more iOS simulators on one Mac by disabling background daemons a simulator does not need',
+            'topics': [],
+            'language': '',
+            'readme': '',
+        }
+        self.assertTrue(
+            classify.rule_matches(rule, classify.title_token_set('MobAI-App/simslim', mobile)),
+        )
+
+    def test_generic_agent_skills_requires_a_generic_pack(self):
+        rule = next(item for item in classify.DOMAIN_RULES if item['id'] == 'generic-agent-skills')
+        support = {
+            'description': 'A customer support agent that learns conversation skills.',
+            'topics': ['agent', 'skills'],
+            'language': '',
+            'readme': '',
+        }
+        self.assertFalse(
+            classify.rule_matches(rule, classify.title_token_set('owner/support-agent', support)),
+        )
+        seo = {
+            'description': 'A pack of generic agent skills for SEO and ads campaigns.',
+            'topics': ['agent-skills', 'seo'],
+            'language': '',
+            'readme': '',
+        }
+        self.assertFalse(
+            classify.rule_matches(rule, classify.title_token_set('owner/seo-skills', seo), 'owner/seo-skills'),
+        )
+        canonical = {
+            'description': 'Give your agents the power of the Hugging Face ecosystem',
+            'topics': [],
+            'language': '',
+            'readme': '',
+        }
+        self.assertTrue(
+            classify.rule_matches(
+                rule,
+                classify.title_token_set('huggingface/skills', canonical),
+                'huggingface/skills',
+            ),
+        )
+
     def test_generic_agent_skills_rule_yields_to_domain_skill(self):
         features = self.features['arjun988/blender-skills']
         title = classify.title_token_set('arjun988/blender-skills', features)
@@ -564,7 +628,13 @@ class StarClassifierTest(unittest.TestCase):
         self.assertIn('Classify unsorted stars and refresh the rolling PR', workflow)
         self.assertIn('actions/cache@v4', workflow)
         self.assertIn('docs/stars/.classify-jev-cache.json', workflow)
-        self.assertIn('classify-jev-cache-v1', workflow)
+        self.assertIn('classify-jev-cache-v2-${{ github.run_id }}', workflow)
+        self.assertIn('classify-jev-cache-v2-', workflow)
+        self.assertNotIn('classify-jev-cache-v1', workflow)
+        self.assertIn('force_native_sync', workflow)
+        self.assertIn('force_native', workflow)
+        self.assertIn("steps.classify.outputs.ready == 'true'", workflow)
+        self.assertNotIn('    branches: [main]\n    paths:', workflow)
         gitignore = (ROOT / '.gitignore').read_text()
         self.assertIn('docs/stars/.classify-jev-cache.json', gitignore)
         self.assertNotIn('Only à trancher rows remain', workflow)
@@ -583,7 +653,8 @@ class StarClassifierTest(unittest.TestCase):
         self.assertIn('classify-github-stars.py', sync)
         self.assertIn('test_star_classifier.py', sync)
         self.assertNotIn('TYPESAFE_API_KEY', sync)
-        self.assertIn('*/10 * * * *', sync)
+        self.assertIn('20 5 * * *', sync)
+        self.assertNotIn('*/10 * * * *', sync)
         self.assertIn('concurrency:', sync)
         self.assertIn('cancel-in-progress: false', sync)
         self.assertIn('GitHub stars export unchanged.', sync)
@@ -1074,6 +1145,12 @@ class StarJevGateTest(unittest.TestCase):
             classify.member_weight(catalog['repositories'][2]),
             classify.member_weight(catalog['repositories'][1]),
         )
+        low = {
+            **catalog['repositories'][0],
+            'classification_confidence': 'low',
+        }
+        self.assertEqual(classify.member_weight(low), 0.0)
+        self.assertGreater(classify.member_weight(catalog['repositories'][0]), classify.member_weight(low))
         index = classify.CatalogIndex(catalog)
         features = {
             'description': 'sharedtoken blender rig for games and 3D scenes',
@@ -1090,6 +1167,46 @@ class StarJevGateTest(unittest.TestCase):
         self.assertTrue(examples)
         self.assertTrue(any(row['name'] == 'human/shared-tokens' for row in examples))
         self.assertTrue(any(row['corrected'] for row in examples))
+
+    def test_low_confidence_neighbours_are_excluded_from_nearest_neighbour_scores(self):
+        catalog = copy.deepcopy(self.held)
+        poison = {
+            'id': 'LOW-POISON',
+            'name': 'bot/zxqv-poison-calendar',
+            'url': 'https://github.com/bot/zxqv-poison-calendar',
+            'description': 'zxqvpoisonunique token for a calendar notes app',
+            'category': 'category_11',
+            'purpose': 'misclassified UI',
+            'keywords': ['zxqvpoisonunique'],
+            'review_required': True,
+            'evidence_quote': 'zxqvpoisonunique calendar',
+            'evidence_status': 'description_only',
+            'archived': False,
+            'fork': False,
+            'classification_source': 'https://github.com/ardjo-s/ardjo-s/actions/runs/1',
+            'classification_confidence': 'low',
+        }
+        others = [repo for repo in catalog['repositories'] if repo['category'] != 'category_11'][:8]
+        catalog['repositories'] = [poison] + others
+        low_index = classify.CatalogIndex(catalog)
+        high_catalog = copy.deepcopy(catalog)
+        high_catalog['repositories'][0]['classification_confidence'] = 'high'
+        high_index = classify.CatalogIndex(high_catalog)
+        features = {
+            'description': 'zxqvpoisonunique token for a calendar notes app',
+            'topics': ['zxqvpoisonunique'],
+            'language': '',
+            'readme': '',
+        }
+
+        def ui_row(index):
+            return next(row for row in index.score('owner/zxqv-query', features) if row['category'] == 'category_11')
+
+        low_reasons = ' '.join(ui_row(low_index)['reasons'])
+        high_reasons = ' '.join(ui_row(high_index)['reasons'])
+        self.assertNotIn('bot/zxqv-poison-calendar', low_reasons)
+        self.assertIn('bot/zxqv-poison-calendar', high_reasons)
+        self.assertGreater(ui_row(high_index)['score'], ui_row(low_index)['score'])
 
     def test_low_confidence_rows_are_published_and_tagged(self):
         catalog = copy.deepcopy(self.held)
@@ -1173,6 +1290,71 @@ class StarJevGateTest(unittest.TestCase):
         self.assertNotEqual(decisions[0].get('jev'), 'decided')
         self.assertEqual(records[0]['category'], first['category'])
         self.assertEqual(decisions[0]['classification_rounds'], 1)
+
+    def test_mobile_sim_rule_verify_uses_one_noul(self):
+        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        name = 'MobAI-App/simslim'
+        first = classify.classify_repo(
+            classify.CatalogIndex(self.held),
+            name,
+            classify.metadata_features(features[name]),
+        )
+        if first['review_required'] or 'mobile-sim' not in first.get('applied_rules', []):
+            self.skipTest('simslim is not a high-confidence mobile-sim pick in this catalog')
+        calls = []
+
+        def fake(payload, api_key, **kwargs):
+            calls.append(payload)
+            return jev_reply(payload, first['category_name'], 0.9)
+
+        snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-simslim')
+        decisions, records = classify.classify_unsorted(
+            copy.deepcopy(self.held),
+            snapshot,
+            features_by_name=features_by_name,
+            token='',
+            typesafe_api_key='test-key',
+            jev_request=fake,
+        )
+        self.assertEqual(len(calls), 1)
+        self.assertIn('confident', calls[0]['questions'])
+        self.assertNotIn('category', calls[0]['questions'])
+        self.assertFalse(decisions[0]['review_required'])
+        self.assertIn('rule verify agreed', decisions[0]['reason'])
+        self.assertEqual(records[0]['classification_confidence'], 'high')
+
+    def test_mobile_sim_rule_verify_reject_does_not_stay_high(self):
+        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        name = 'MobAI-App/simslim'
+        first = classify.classify_repo(
+            classify.CatalogIndex(self.held),
+            name,
+            classify.metadata_features(features[name]),
+        )
+        if first['review_required'] or 'mobile-sim' not in first.get('applied_rules', []):
+            self.skipTest('simslim is not a high-confidence mobile-sim pick in this catalog')
+        calls = []
+
+        def fake(payload, api_key, **kwargs):
+            calls.append(payload)
+            questions = payload.get('questions') or {}
+            if 'confident' in questions and 'category' not in questions:
+                return jev_noul_payload(0.2)
+            return jev_reply(payload, first['category_name'], 0.4)
+
+        snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-simslim')
+        decisions, records = classify.classify_unsorted(
+            copy.deepcopy(self.held),
+            snapshot,
+            features_by_name=features_by_name,
+            token='',
+            typesafe_api_key='test-key',
+            jev_request=fake,
+        )
+        self.assertGreaterEqual(len(calls), 1)
+        self.assertTrue(decisions[0]['review_required'])
+        self.assertEqual(records[0]['classification_confidence'], 'low')
+        self.assertIn('rule verify rejected', decisions[0]['reason'])
 
 
 class StarEnrichmentLoopTest(unittest.TestCase):
@@ -1324,6 +1506,39 @@ class StarEnrichmentLoopTest(unittest.TestCase):
             self.assertEqual(len(live_calls), first_count)
             self.assertEqual(first_decisions[0]['category'], second_decisions[0]['category'])
             self.assertEqual(first_decisions[0]['classification_rounds'], second_decisions[0]['classification_rounds'])
+
+    def test_jev_response_cache_does_not_store_none(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'jev-cache.json'
+            calls = []
+
+            def failing(payload, api_key, **kwargs):
+                calls.append(payload)
+                return None
+
+            cache = classify.JevResponseCache(path, failing)
+            self.assertIsNone(cache({'q': 1}, 'key'))
+            self.assertEqual(cache.misses, 1)
+            self.assertEqual(cache.data, {})
+            self.assertFalse(path.is_file())
+            self.assertIsNone(cache({'q': 1}, 'key'))
+            self.assertEqual(len(calls), 2)
+            key = classify.jev_cache_key({'q': 2})
+            path.write_text(
+                json.dumps({key: {'response': None, 'cached_at': '2026-01-01T00:00:00Z'}}),
+                encoding='utf-8',
+            )
+            recovered = []
+
+            def ok(payload, api_key, **kwargs):
+                recovered.append(payload)
+                return {'answers': {'ok': True}}
+
+            cache2 = classify.JevResponseCache(path, ok)
+            self.assertEqual(cache2({'q': 2}, 'key'), {'answers': {'ok': True}})
+            self.assertEqual(len(recovered), 1)
+            stored = json.loads(path.read_text(encoding='utf-8'))
+            self.assertIsNotNone(stored[key]['response'])
 
     def test_reclassify_replaces_auto_row_but_not_human(self):
         catalog = copy.deepcopy(self.held)
