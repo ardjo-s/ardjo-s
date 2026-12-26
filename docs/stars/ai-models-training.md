@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**74 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**77 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,8 +29,10 @@
 - [geohot0199/JEPA-2.0](https://github.com/geohot0199/JEPA-2.0): Starred repository.
 - [google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills): Skills for the Gemma and model/agent interactions.
 - [google-research/timesfm](https://github.com/google-research/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
+- [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory): Unified Efficient Fine-Tuning of 100+ LLMs &amp; VLMs (ACL 2024).
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
 - [huggingface/gym-hil](https://github.com/huggingface/gym-hil): Human in the loop Reinforcement Learning suite.
+- [huggingface/trl](https://github.com/huggingface/trl): Train transformer language models with reinforcement learning.
 - [Inception3D/AMoMo](https://github.com/Inception3D/AMoMo): AMoMo: The Future as a Query for World Motion Models.
 - [jianzongwu/DiffSensei](https://github.com/jianzongwu/DiffSensei): Implementation of [CVPR 2025] "DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation".
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
@@ -40,6 +42,7 @@
 - [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV): AgentENV (AENV) is a distributed platform for running agent environments at scale.
 - [lightly-ai/lightly](https://github.com/lightly-ai/lightly): A python library for self-supervised learning and latent world models on images.
 - [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet): Let us control diffusion models!.
+- [lutzroeder/netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning and machine learning models.
 - [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.
 - [maderix/ANE](https://github.com/maderix/ANE): Training neural networks on Apple Neural Engine via reverse-engineered private APIs.

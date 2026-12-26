@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**226 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**230 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code): Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue).
 - [AdityaKodez/trazo](https://github.com/AdityaKodez/trazo): Hand-drawn crayon sticker SVGs for React and the web.
 - [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold): Animated, interactive SVG avatars for React, RSC &amp; the web — drop-in boring-avatars replacement (163 characters, zero deps).
+- [agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design): A design skill for coding agents: research, a real moodboard, design tokens and platform rules — so the output does not read as AI-generated.
 - [airbnb/lottie-ios](https://github.com/airbnb/lottie-ios): An iOS library to natively render After Effects vector animations.
 - [airbnb/lottie-web](https://github.com/airbnb/lottie-web): Render After Effects animations natively on Web, Android and iOS, and React Native.
 - [alexburlis/glassyui](https://github.com/alexburlis/glassyui): Glass components for React and React Native.
@@ -76,6 +77,7 @@
 - [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide): A guide on how to use the Figma MCP server.
 - [finktheartist/sakuga-vfx](https://github.com/finktheartist/sakuga-vfx): Thirty-one ordinary UI controls that react like anime.
 - [flohoeller/affectui](https://github.com/flohoeller/affectui): UI for AI agents.
+- [formbricks/formbricks](https://github.com/formbricks/formbricks): The Open Source Qualtrics Alternative.
 - [franciscop/ola](https://github.com/franciscop/ola): 🌊 Smooth animation library for interpolating numbers.
 - [frappe/charts](https://github.com/frappe/charts): Simple, responsive, modern SVG Charts with zero dependencies.
 - [frappe/datatable](https://github.com/frappe/datatable): The Missing Javascript Datatable for the Web.
@@ -127,6 +129,7 @@
 - [krutikkkkkkkkk/creative-ui](https://github.com/krutikkkkkkkkk/creative-ui): React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/&lt;name&gt;.
 - [legions-developer/evilcharts](https://github.com/legions-developer/evilcharts): EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.
+- [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui): Spot buried actions and hard-to-scan tables in AI-generated UI.
 - [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas): Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.
 - [lochie/torph](https://github.com/lochie/torph): Dependency-free animated text component.
 - [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill): Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI.
@@ -174,6 +177,7 @@
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
 - [pqoqubbw/icons](https://github.com/pqoqubbw/icons): beautifully crafted animated icons.
+- [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop): A Claude skill that stops AI-generated design from looking like AI-generated design.
 - [productdevbook/hamur](https://github.com/productdevbook/hamur): Headless UI components and a full-stack web framework for Bun.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
 - [raphaelsalaja/userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki): A Living Manual for Better Interfaces.

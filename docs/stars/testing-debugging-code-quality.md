@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,7 @@
 - [millionco/react-doctor](https://github.com/millionco/react-doctor): Your agent writes bad React.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk): Review-first terminal diff viewer for agentic coders.
 - [nanoapi-io/napi](https://github.com/nanoapi-io/napi): Software architecture tooling for the AI age.
+- [openclaw/crabbox](https://github.com/openclaw/crabbox): Crabbox: warm a box, sync the diff, run the suite.
 - [openreplay/openreplay](https://github.com/openreplay/openreplay): Session replay, cobrowsing and product analytics you can self-host.
 - [pbakaus/agent-reviews](https://github.com/pbakaus/agent-reviews): Token efficient, automated Github review workflows and bug fixing.
 - [peteromallet/desloppify](https://github.com/peteromallet/desloppify): Agent harness to make your slop code well-engineered and beautiful.

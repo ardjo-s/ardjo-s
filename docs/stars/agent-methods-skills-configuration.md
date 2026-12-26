@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**195 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**198 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system.
 - [agentcompanies/agentcompanies](https://github.com/agentcompanies/agentcompanies): Starred repository.
 - [agentskills/agentskills](https://github.com/agentskills/agentskills): Specification and documentation for Agent Skills.
+- [agentsmd/agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — a simple, open format for guiding coding agents.
 - [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills): Codebase harness + loop engineer.
 - [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills): A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use.
 - [aicodeking/leanrea](https://github.com/aicodeking/leanrea): One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP.
@@ -58,6 +59,7 @@
 - [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll): A Hinge writing skill for Claude Code and Codex.
 - [diet103/claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase): Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room.
+- [Dimillian/Skills](https://github.com/Dimillian/Skills): My Codex Skills.
 - [dnnyngyen/kimi-agent-internals](https://github.com/dnnyngyen/kimi-agent-internals): Extracted artifacts from Kimi OK-Computer (and other agents) system for AI studies in agentic architecture.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer): STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [dontriskit/awesome-ai-software-engineering](https://github.com/dontriskit/awesome-ai-software-engineering): Starred repository.
@@ -117,6 +119,7 @@
 - [Leonxlnx/cook](https://github.com/Leonxlnx/cook): Give your agent a target, a bar and time, then let it cook.
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy): Anti-laziness skill for AI agents.
 - [lirantal/oss-factory](https://github.com/lirantal/oss-factory): OSS Maintainer Factory.
+- [lopopolo/harness-engineering](https://github.com/lopopolo/harness-engineering): 🐎 Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering.
 - [LouisShark/chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt): A collection of GPT system prompts and various prompt injection/leaking knowledge.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Skills for Real Engineers.
 - [maxrave-dev/kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns): Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentation.

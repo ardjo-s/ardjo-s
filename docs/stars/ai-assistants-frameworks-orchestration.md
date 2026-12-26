@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**151 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [666ghj/MiroFish](https://github.com/666ghj/MiroFish): A Simple and Universal Swarm Intelligence Engine, Predicting Anything.
 - [aaen-studios/loom](https://github.com/aaen-studios/loom): A self-hosted app for chatting with your own AI agents from your computer and phone.
 - [aaif-goose/goose](https://github.com/aaif-goose/goose): an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM.
+- [activepieces/activepieces](https://github.com/activepieces/activepieces): AI Agents &amp; MCPs &amp; AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows &amp; AI Agents • MCPs for AI Agents.
 - [AFK-surf/Comma](https://github.com/AFK-surf/Comma): Best free &amp; open source super agent.
 - [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield): Build, run and scale AI agents like API and microservices.
 - [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat): Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs.
@@ -30,6 +31,7 @@
 - [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native): Apps that adapt to every person.
 - [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control): Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow): An open-source long-horizon SuperAgent harness that researches, codes, and creates.
+- [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) · archived: The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。.
 - [cloudflare/agents](https://github.com/cloudflare/agents): Build and deploy AI Agents on Cloudflare.
 - [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack): Deploy your own always-on AI bots to Vercel with one command.
@@ -60,11 +62,13 @@
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything): RSI-Anything: Unlocking Recursive Self-Improvement with World Models.
 - [google-research/harness2](https://github.com/google-research/harness2): Starred repository.
 - [google/ax](https://github.com/google/ax): Agent Executor (AX) is Google's open agentic orchestration runtime.
+- [gptme/gptme](https://github.com/gptme/gptme): Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web.
 - [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext): a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task.
 - [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm): AutoSwarm: Unify All Your Agents.
 - [huggingface/smolagents](https://github.com/huggingface/smolagents): 🤗 smolagents: a barebones library for agents that think in code.
 - [iii-hq/iii](https://github.com/iii-hq/iii): Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [instrument-org/instrument](https://github.com/instrument-org/instrument): The best AI workspace for everyday work.
+- [janhq/jan](https://github.com/janhq/jan): Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 - [jasonkneen/openclicky](https://github.com/jasonkneen/openclicky): openclicky -- the open source version of clicky.
 - [JessWeng18/out-of-context](https://github.com/JessWeng18/out-of-context): A short escape game that teaches you about LangChain's Deep Agents Harness.
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf): Before I go to bed, I tell my agents: good night, have fun.
@@ -85,8 +89,11 @@
 - [microsoft/autogen](https://github.com/microsoft/autogen) · archived: A programming framework for agentic AI.
 - [mikesmullin/chat](https://github.com/mikesmullin/chat): Agentic group chat with factory, embedded in single binary.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot): Open-source Grok Bot alternative with a virtual machine that bots can use.
+- [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Stop renting your intelligence.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n): Fair-code workflow automation platform with native AI capabilities.
 - [nearai/ironclaw](https://github.com/nearai/ironclaw): IronClaw is an Agent OS focused on privacy, security and extensibility.
 - [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui): Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!.
+- [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all): GPT4All: Run Local LLMs on Any Device.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent): The agent that grows with you.
 - [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw): Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig.
 - [nuphos/nuphos](https://github.com/nuphos/nuphos): Open-source Grok Bot alternative for teams.
@@ -95,6 +102,7 @@
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent): Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 - [open-software-network/os-clovy](https://github.com/open-software-network/os-clovy): Private AI on your Mac.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui): User-friendly AI Interface (Supports Ollama, OpenAI API, ...).
+- [openai/openai-agents-js](https://github.com/openai/openai-agents-js): A lightweight, powerful framework for multi-agent workflows and voice agents.
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python): A lightweight, powerful framework for multi-agent workflows.
 - [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun): OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application.
 - [openclaw/openclaw](https://github.com/openclaw/openclaw): The AI that really does things.
@@ -146,6 +154,7 @@
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall): The #1 open-source alternative to OpenAI Skydive.
 - [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch): A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
 - [whirlchat/whirl](https://github.com/whirlchat/whirl): The AI chat app that sweats the details.
+- [windmill-labs/windmill](https://github.com/windmill-labs/windmill): Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal).
 - [xark-argo/argo](https://github.com/xark-argo/argo): ARGO is an open-source AI Agent platform that brings Local Manus to your desktop.
 - [yc-software/qm](https://github.com/yc-software/qm): Multiplayer agent harness for teams.
 - [yicheng47/runner](https://github.com/yicheng47/runner): Where terminal agents work together.

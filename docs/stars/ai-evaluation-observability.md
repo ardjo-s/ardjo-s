@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -23,6 +23,7 @@
 - [DavidSunok/CLEAR-LeWM](https://github.com/DavidSunok/CLEAR-LeWM): An auditable and reproducible evaluation suite for LeWM-compatible latent world models, with official-compatible and difficulty-controlled protocols.
 - [doop-design/design-evals](https://github.com/doop-design/design-evals): Evals for visual design quality: web UI and marketing assets.
 - [dosu-ai/seshi](https://github.com/dosu-ai/seshi): Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions.
+- [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness): A framework for few-shot evaluation of language models.
 - [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Understand Your Agents.
 - [Entelligence-AI/agentplay](https://github.com/Entelligence-AI/agentplay): Replay your coding agent sessions as a map and a timeline.
 - [evidentlyai/evidently](https://github.com/evidentlyai/evidently): Evidently is ​​an open-source ML and LLM observability framework.

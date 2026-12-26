@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -38,6 +38,7 @@
 - [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app): Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc.
 - [Infisical/agent-vault](https://github.com/Infisical/agent-vault): A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
 - [JamesANZ/learn-solidity-with-examples](https://github.com/JamesANZ/learn-solidity-with-examples): Learn solidity with examples.
+- [laurent22/joplin](https://github.com/laurent22/joplin): Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist): 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026.
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive): Protect your SSH keys with your Mac's Secure Enclave.
 - [maxktz/opensec](https://github.com/maxktz/opensec): Donate your spare AI usage for Open Source security.
@@ -69,6 +70,7 @@
 - [starc007/dotsafe](https://github.com/starc007/dotsafe): Local-first, zero-knowledge secret manager for developers.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
 - [theoephraim/sshush](https://github.com/theoephraim/sshush): manage ssh keys behind biometric unlock (secure enclave) and smart session logic.
+- [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE): There can be more than Notion and Miro.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection.
 - [usestrix/strix](https://github.com/usestrix/strix): Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [vercel-labs/deepsec](https://github.com/vercel-labs/deepsec): Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents.

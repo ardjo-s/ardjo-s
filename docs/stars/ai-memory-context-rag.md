@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,7 +34,9 @@
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.
+- [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG): [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation.
 - [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph): Build and query versioned context graphs for AI agents, with any graph database.
+- [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane): Vane is an AI-powered answering engine.
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): Starred repository.
 - [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template): Starred repository.
@@ -54,6 +56,7 @@
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx): Open Source AI Platform - AI Chat with advanced features that works with every LLM.
 - [oplane/lean-ctx](https://github.com/oplane/lean-ctx) · fork: The Context OS for AI Development.
 - [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing): stupid simple persistent memory and skill improvement.
+- [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent): Agent framework and applications built upon Qwen&gt;=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.
 - [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context): A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): #1 Persistent memory for AI coding agents based on real-world benchmarks.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands.
