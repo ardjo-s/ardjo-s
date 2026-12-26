@@ -21,21 +21,21 @@ Unknown stars enter **Unsorted / to classify**. An empty inventory fails without
 
 `--check` verifies the generated pages against the committed `stars.json` membership and catalog. It detects duplicate entries, inconsistent counts, stale generated files, and broken category links. It does not fetch current GitHub membership. Run the live refresh before claiming the export is current.
 
-The sync workflow requests a run every ten minutes. GitHub can delay schedules. Both star workflows use Celesto Micro. An unchanged export produces no commit. The sync concurrency group serializes writes from sync runs on `main`. If another workflow moves `main` during the export, the job rebases and retries the push.
+The sync workflow runs on `ubuntu-latest`. Its schedule is a daily safety net. Kody's `profile-stars` job dispatches extra syncs when needed. GitHub can delay schedules. An unchanged export produces no commit. The sync concurrency group serializes writes from sync runs on `main`. If another workflow moves `main` during the export, the job rebases and retries the push.
 
 Use `--offline` only to preview the full catalog without GitHub access. It includes historical records and stored catalog metadata, so its output is not a current public-star inventory.
 
 ## Classify new repositories
 
-The classifier uses classified neighbours and domain rules. Rules match repository names, descriptions, or topics, not unrelated README text. Domain-specific skills follow their domain. Generic agent skill packs belong to Agent Methods, Skills & Configuration. Curated `awesome-*` lists follow their subject. Human labels receive extra weight and are not overwritten automatically.
+The classifier uses classified neighbours and domain rules. Rules match repository names, descriptions, or topics, not unrelated README text. Low-confidence catalog rows are excluded from nearest-neighbour scoring so they do not poison later picks. Domain-specific skills follow their domain. Generic agent skill packs belong to Agent Methods, Skills & Configuration. Curated `awesome-*` lists follow their subject. Human labels receive extra weight and are not overwritten automatically.
 
-1. Round 1 scores the name and description. Below-threshold picks can use Jev when `TYPESAFE_API_KEY` is configured.
+1. Round 1 scores the name and description. Below-threshold picks can use Jev when `TYPESAFE_API_KEY` is configured. High-confidence `mobile-sim` and `generic-agent-skills` rule picks get one Jev noul before they stay high.
 2. Round 2 adds available README text, topics, language, and homepage. The classifier runs again before optional Jev enrichment.
 3. Round 3 supplies category definitions and available human examples to Jev. Acceptance requires three agreeing votes at or above the duel threshold.
 
-The loop stops when a gate accepts a pick. If the available rounds are exhausted, it publishes a valid stored Jev choice when available, otherwise the classifier's choice. The row retains `review_required`, `classification_confidence: low`, and its last enrichment stage. Missing Jev credentials do not prevent deterministic classification. Identical Jev requests can reuse the local cache; the workflow restores its cache before classification.
+The loop stops when a gate accepts a pick. If the available rounds are exhausted, it publishes a valid stored Jev choice when available, otherwise the classifier's choice. The row retains `review_required`, `classification_confidence: low`, and its last enrichment stage. Missing Jev credentials do not prevent deterministic classification. Identical successful Jev requests can reuse the local cache; failed responses are not stored. The workflow restores a rolling cache before classification.
 
-The classifier workflow runs after a successful main sync, a main push affecting the catalog or Unsorted page, or manual dispatch on `main`. With pending rows, it refreshes the catalog and export. A file diff opens or updates the rolling `auto/classify-stars` PR. The workflow verifies its branch, allowed paths, exact head SHA, tests, and export before squash-merging it. It then synchronizes native lists, including runs with no new classification.
+The classifier workflow runs on `ubuntu-latest` after a successful main sync, a `main` push of `docs/stars/catalog.json` that is not a classify squash-merge, or manual dispatch. With pending rows, it refreshes the catalog and export. A file diff opens or updates the rolling `auto/classify-stars` PR. The workflow verifies its branch, allowed paths, exact head SHA, tests, and export before squash-merging it. Native list synchronization runs in that same job after a classification merge, after a human catalog.json push, or when `workflow_dispatch` sets `force_native_sync`. Classify squash-merges do not start a second job. Idle `workflow_run` jobs with nothing unsorted skip native list sync, Python setup, and the Jev cache restore.
 
 A live repository with a new node ID but an already catalogued name stays in Unsorted for human resolution. Such conflicts are reported in the PR and can remain after a merge. Native list synchronization refuses incomplete classification instead of publishing a guessed membership.
 
@@ -47,7 +47,7 @@ env -u TYPESAFE_API_KEY python3 scripts/classify-github-stars.py --output-dir do
 
 The classifier needs `--apply` to write the catalog and export. `--offline` alone disables GitHub access, not Jev requests.
 
-For a manual correction, read the public repository evidence, choose an existing category, record the reason and provenance, and retain uncertainty when evidence is weak. Preserve prior evidence when replacing a reviewed assignment. Refresh the live export and run the tests. Do not edit generated Markdown or `stars.json` by hand.
+For a manual correction, read the public repository evidence, choose an existing category, record the reason and provenance, and retain uncertainty when evidence is weak. Preserve prior evidence when replacing a reviewed assignment. Refresh the live export and run the tests. A `main` push of `docs/stars/catalog.json` reconcilies native lists. You can also dispatch the classifier with `force_native_sync`. Do not edit generated Markdown or `stars.json` by hand.
 
 ## Synchronize native GitHub lists
 

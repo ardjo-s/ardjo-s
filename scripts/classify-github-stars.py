@@ -61,6 +61,9 @@ DEFAULT_JEV_CACHE = Path('docs/stars/.classify-jev-cache.json')
 HUMAN_MEMBER_WEIGHT = 3.0
 HUMAN_CORRECTION_WEIGHT = 4.0
 BOT_MEMBER_WEIGHT = 1.0
+LOW_CONFIDENCE_MEMBER_WEIGHT = 0.0
+VERIFY_RULE_IDS = frozenset({'mobile-sim', 'generic-agent-skills'})
+JEV_RULE_VERIFY_MIN = JEV_AGREE_MIN
 JEV_CATEGORY_INSTRUCTIONS = (
     'Which existing catalog category is the primary useful outcome of this repository? '
     'Domain-specific skills follow their domain. '
@@ -127,7 +130,11 @@ DOMAIN_RULES = (
     },
     {
         'id': 'mobile-sim',
-        'any': {'simulator', 'simulators', 'react_native', 'expo', 'xcode', 'simslim'},
+        'any': {'simulator', 'simulators', 'emulator', 'emulators', 'simslim', 'simctl'},
+        'also': {
+            'ios', 'android', 'iphone', 'ipad', 'mobile', 'react_native', 'expo',
+            'xcode', 'tvos', 'watchos', 'visionos', 'apple',
+        },
         'category': 'category_12',
         'boost': 0.22,
         'down': {'category_25': 0.08},
@@ -248,12 +255,17 @@ DOMAIN_RULES = (
     },
     {
         'id': 'generic-agent-skills',
-        'any': {'skill', 'skills', 'agent_skills', 'agent-skills', 'claude_skills', 'claude-skills'},
-        'also': {'agent', 'agents'},
+        'any': {
+            'agent_skills', 'agent-skills', 'claude_skills', 'claude-skills',
+            'codex_skills', 'cursor_skills', 'generic_agent',
+        },
+        'also': {'pack', 'packs', 'generic', 'reusable', 'collection', 'catalog'},
+        'name_any': {'skills', 'agent-skills', 'claude-skills', 'codex-skills', 'cursor-skills'},
         'forbid': {
             'blender', 'unreal', 'unity', 'godot', 'game_development', '3d_models', 'gaussian_splat',
             'video', 'image', 'presentation', 'slides', 'deck', 'poster', 'magazine', 'motion',
             'animation', 'audio', 'music', 'voice', 'voices',
+            'seo', 'ads', 'advertising', 'marketing', 'lighthouse', 'evals', 'swiftui', 'threejs',
         },
         'category': 'category_03',
         'boost': 0.24,
@@ -375,12 +387,17 @@ def title_token_set(name: str, features: dict) -> set[str]:
     return set(bag)
 
 
-def rule_matches(rule: dict, token_set: set[str]) -> bool:
+def rule_matches(rule: dict, token_set: set[str], name: str | None = None) -> bool:
+    if rule.get('forbid') and (rule['forbid'] & token_set):
+        return False
+    if name and rule.get('name_any'):
+        repo = fold(name.split('/')[-1]).replace('_', '-')
+        aliases = {fold(item).replace('_', '-') for item in rule['name_any']}
+        if repo in aliases and ({'agent', 'agents'} & token_set):
+            return True
     if not (rule['any'] & token_set):
         return False
     if 'also' in rule and not (rule['also'] & token_set):
-        return False
-    if rule.get('forbid') and (rule['forbid'] & token_set):
         return False
     return True
 
@@ -470,7 +487,10 @@ class CatalogIndex:
         }
         reasons: dict[str, list[str]] = {cid: [] for cid in scores}
         neighbours: dict[str, list[tuple[float, str, float]]] = defaultdict(list)
+        applied_rules: dict[str, list[str]] = defaultdict(list)
         for cid, repo_name, vector, weight, _repo in self.member_vectors:
+            if weight <= 0:
+                continue
             neighbours[cid].append((cosine(query_vec, vector), repo_name, weight))
         for cid, pairs in neighbours.items():
             pairs.sort(key=lambda item: item[0], reverse=True)
@@ -486,7 +506,7 @@ class CatalogIndex:
                 continue
             if rule['id'] == 'generic-agent-skills' and any(item.endswith('-skill') for item in applied):
                 continue
-            if not rule_matches(rule, title):
+            if not rule_matches(rule, title, name):
                 continue
             if rule['category'] not in scores:
                 continue
@@ -496,6 +516,7 @@ class CatalogIndex:
                 if cid in scores:
                     scores[cid] -= penalty
             applied.add(rule['id'])
+            applied_rules[rule['category']].append(rule['id'])
             # A more specific skill rule replaces the generic same-domain rule.
             if rule['id'].endswith('-skill'):
                 applied.add(rule['id'].removesuffix('-skill'))
@@ -514,6 +535,7 @@ class CatalogIndex:
                 'name': self.categories[cid]['name'],
                 'score': score,
                 'reasons': reasons[cid],
+                'applied_rules': list(applied_rules.get(cid, [])),
             }
             for cid, score in ranked
         ]
@@ -592,6 +614,8 @@ def member_weight(repo: dict) -> float:
         return HUMAN_CORRECTION_WEIGHT
     if is_human_label(repo):
         return HUMAN_MEMBER_WEIGHT
+    if repo.get('classification_confidence') == 'low':
+        return LOW_CONFIDENCE_MEMBER_WEIGHT
     return BOT_MEMBER_WEIGHT
 
 
@@ -619,6 +643,7 @@ def classify_repo(index: CatalogIndex, name: str, features: dict) -> dict:
         'review_candidate_names': [top['name'], runner_up['name']] if review_required else [],
         'reason': '; '.join(reason_parts),
         'neighbour_reason': next((part for part in top['reasons'] if part.startswith('nearest')), ''),
+        'applied_rules': list(top.get('applied_rules') or []),
         'ranked': [
             {'category': row['category'], 'name': row['name'], 'score': row['score']}
             for row in ranked[:3]
@@ -1168,7 +1193,7 @@ def jev_cache_key(payload: dict) -> str:
 
 
 class JevResponseCache:
-    """Persist Jev answers so a 10-minute re-run does not repeat the same calls."""
+    """Persist Jev answers so a later re-run does not repeat the same calls."""
 
     def __init__(self, path: Path | None, post):
         self.path = Path(path) if path else None
@@ -1187,11 +1212,13 @@ class JevResponseCache:
     def __call__(self, payload: dict, api_key: str, *, timeout: float = JEV_TIMEOUT):
         key = jev_cache_key(payload)
         entry = self.data.get(key)
-        if isinstance(entry, dict) and 'response' in entry:
+        if isinstance(entry, dict) and entry.get('response') is not None:
             self.hits += 1
-            return entry.get('response')
+            return entry['response']
         self.misses += 1
         result = self.post(payload, api_key, timeout=timeout)
+        if result is None:
+            return None
         self.data[key] = {
             'response': result,
             'cached_at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
@@ -1358,6 +1385,76 @@ def mark_accepted(decision: dict, round_n: int) -> None:
         decision['confidence'] = 'high'
 
 
+def needs_rule_verify(decision: dict) -> bool:
+    return bool(VERIFY_RULE_IDS.intersection(decision.get('applied_rules') or []))
+
+
+def attach_review_candidates(decision: dict) -> None:
+    """Drop a high-confidence rule pick back into the enrichment loop."""
+    ranked = decision.get('ranked') or []
+    if len(ranked) >= 2:
+        decision['review_candidates'] = [ranked[0]['category'], ranked[1]['category']]
+        decision['review_candidate_names'] = [ranked[0]['name'], ranked[1]['name']]
+    decision['review_required'] = True
+    decision['confidence'] = 'low'
+
+
+def verify_rule_pick_with_jev(
+    features: dict,
+    decision: dict,
+    *,
+    id_to_category: dict[str, dict],
+    api_key: str,
+    post,
+) -> bool:
+    """One noul about the rule pick. Fail closed so a broad match cannot stay high."""
+    cat = id_to_category.get(decision['category'])
+    if not cat or not api_key:
+        attach_review_candidates(decision)
+        return False
+    payload = {
+        'state': jev_state(
+            decision['name'], features, decision,
+            readme_limit=0,
+            chosen={'name': cat['name'], 'description': cat.get('description') or ''},
+        ),
+        'model': JEV_MODEL,
+        'questions': jev_confident_questions(cat['name'], cat.get('description') or ''),
+    }
+    replies = _run_jev_calls([(decision['name'], payload)], api_key=api_key, post=post)
+    noul = parse_jev_noul(replies.get(decision['name']))
+    if noul is not None and noul >= JEV_RULE_VERIFY_MIN:
+        decision['reason'] = f"{decision['reason']}; rule verify agreed (confident {noul:.2f})"
+        return True
+    if noul is None:
+        decision['reason'] = f"{decision['reason']}; rule verify skipped (no Jev noul)"
+    else:
+        decision['reason'] = f"{decision['reason']}; rule verify rejected (confident {noul:.2f})"
+    attach_review_candidates(decision)
+    return False
+
+
+def accept_or_verify_rule(
+    decision: dict,
+    features: dict,
+    round_n: int,
+    *,
+    api_key: str,
+    id_to_category: dict[str, dict],
+    post,
+) -> bool:
+    """Accept a high-confidence pick, with a single Jev noul when a broad rule fired."""
+    if decision.get('review_required'):
+        return False
+    if api_key and needs_rule_verify(decision):
+        if not verify_rule_pick_with_jev(
+            features, decision, id_to_category=id_to_category, api_key=api_key, post=post,
+        ):
+            return False
+    mark_accepted(decision, round_n)
+    return True
+
+
 def classify_with_enrichment(
     index: CatalogIndex,
     row: dict,
@@ -1378,8 +1475,10 @@ def classify_with_enrichment(
 
     # Round 1: name + description.
     decision = begin_round(index, name, metadata_features(features), None, 1)
-    if not decision['review_required']:
-        mark_accepted(decision, 1)
+    if accept_or_verify_rule(
+        decision, metadata_features(features), 1,
+        api_key=api_key, id_to_category=id_to_category, post=post,
+    ):
         return decision, used
     if api_key:
         apply_jev_second_pass(
@@ -1403,8 +1502,10 @@ def classify_with_enrichment(
         features = ensure_enriched_features(name, token, features, row)
     used = enriched_features(features)
     decision = begin_round(index, name, used, decision, 2)
-    if not decision['review_required']:
-        mark_accepted(decision, 2)
+    if accept_or_verify_rule(
+        decision, used, 2,
+        api_key=api_key, id_to_category=id_to_category, post=post,
+    ):
         return decision, used
     if api_key:
         apply_jev_second_pass(
@@ -1737,11 +1838,11 @@ def render_pr_body(decisions: list[dict], *, source: str, conflicts: list[dict] 
     needs_review = [row for row in decisions if row.get('review_required') and not row.get('skipped')]
     lines.extend([
         '',
-        'Each below-threshold row can use up to three enrichment rounds before a pick is published. Jev auto-accepts on classifier agreement (`confident >= 0.65`) or a high override (`>= 0.8`); otherwise a top-2 finalists duel runs (`>= 0.7`). Round 3 accepts only when three Jev votes agree on an existing category and each meets the duel threshold. If every round fails, the best available existing category is still published (Jev duel winner if Jev answered, otherwise the classifier top-1) and tagged `classification_confidence: low` for later review. `classification_rounds` records how far the loop ran. Human labels always win over automatic picks. No new category is created. Jev is called only for new or explicitly reclassified unsorted rows; identical requests are cached so a 10-minute re-run does not repeat them.',
+        'Each below-threshold row can use up to three enrichment rounds before a pick is published. Jev auto-accepts on classifier agreement (`confident >= 0.65`) or a high override (`>= 0.8`); otherwise a top-2 finalists duel runs (`>= 0.7`). Round 3 accepts only when three Jev votes agree on an existing category and each meets the duel threshold. High-confidence `mobile-sim` and `generic-agent-skills` rule picks get one extra Jev noul before they stay high. If every round fails, the best available existing category is still published (Jev duel winner if Jev answered, otherwise the classifier top-1) and tagged `classification_confidence: low` for later review. `classification_rounds` records how far the loop ran. Human labels always win over automatic picks. No new category is created. Jev is called only for new or explicitly reclassified unsorted rows; identical successful requests are cached so a later re-run does not repeat them.',
         '',
         '## Enrichment loop',
         '',
-        'Only below-threshold `star-catalog-nn-v2` rows are sent to TypeSafe System One. Jev cannot create a category. A missing `TYPESAFE_API_KEY` or API error still publishes the best available pick at low confidence after the classifier enrichment rounds.',
+        'Below-threshold `star-catalog-nn-v2` rows, plus high-confidence picks from the broad `mobile-sim` and `generic-agent-skills` rules, are sent to TypeSafe System One. Jev cannot create a category. A missing `TYPESAFE_API_KEY` or API error still publishes the best available pick at low confidence after the classifier enrichment rounds.',
         '',
         f'- Jev decided (review cleared): {len(decided)}',
         f'- Published with low confidence (needs review): {len(needs_review)}',
