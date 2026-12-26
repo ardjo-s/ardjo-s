@@ -23197,7 +23197,7 @@
       "id": "R_kgDOWXsuXQ",
       "name": "gmidave/ai-motion-studio",
       "url": "https://github.com/gmidave/ai-motion-studio",
-      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "description": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
       "category": "category_10",
       "purpose": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents",
       "keywords": [],
@@ -23210,7 +23210,13 @@
       "evidence_read_at": "2026-12-21",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50785555096",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDORsynJA",
