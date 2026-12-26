@@ -42300,7 +42300,7 @@
       "id": "R_kgDOP5foHw",
       "name": "Nexvyn/Nexvyn-ui",
       "url": "https://github.com/Nexvyn/Nexvyn-ui",
-      "description": "",
+      "description": "Thoughtfully crafted UI components and interactions, ready to use in your next project.",
       "category": "category_11",
       "purpose": "Auto-classified as UI & Product Design.",
       "keywords": [
@@ -42315,7 +42315,13 @@
       "evidence_read_at": "2026-11-22",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/45075199093",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": ""
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOLu-4mQ",

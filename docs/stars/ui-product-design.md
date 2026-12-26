@@ -156,7 +156,7 @@
 - [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft): An agent skill for building premium, immersive, scroll-driven websites.
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 - [nexu-io/open-design](https://github.com/nexu-io/open-design): The 1st Collaborative AI Design Agent Workspace.
-- [Nexvyn/Nexvyn-ui](https://github.com/Nexvyn/Nexvyn-ui): Starred repository.
+- [Nexvyn/Nexvyn-ui](https://github.com/Nexvyn/Nexvyn-ui): Thoughtfully crafted UI components and interactions, ready to use in your next project.
 - [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate): A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
 - [nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui): Animated components for design engineers.
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark): Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
