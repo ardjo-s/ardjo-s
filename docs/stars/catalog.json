@@ -12737,9 +12737,9 @@
     },
     {
       "id": "R_kgDORncwyg",
-      "name": "collabs-inc/collab-public",
-      "url": "https://github.com/collabs-inc/collab-public",
-      "description": "Collaborator is a place to create with agents.",
+      "name": "collabs-inc/collab-canvas",
+      "url": "https://github.com/collabs-inc/collab-canvas",
+      "description": "Collab Canvas is a place to create with agents.",
       "category": "category_01",
       "purpose": "Organiser terminaux, contexte et applications d’agents sur un canevas de développement.",
       "keywords": [
@@ -12756,7 +12756,15 @@
       "evidence_quote": "Collaborator is an end-to-end environment for agentic development. Terminals, context files, and running code — all arranged on an infinite canvas in one place. No context switching, no tab hunting. Just your agents and your work, side by s",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "name": "collabs-inc/collab-public",
+          "url": "https://github.com/collabs-inc/collab-public",
+          "description": "Collaborator is a place to create with agents."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyMzAwNzQxNw==",

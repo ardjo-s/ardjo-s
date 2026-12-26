@@ -27,7 +27,7 @@
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent): OmO: Just type "mass ulw" keyword with your prompt.
 - [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant.
 - [coleam00/Archon](https://github.com/coleam00/Archon): The first open-source harness builder for AI coding.
-- [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public): Collaborator is a place to create with agents.
+- [collabs-inc/collab-canvas](https://github.com/collabs-inc/collab-canvas): Collab Canvas is a place to create with agents.
 - [continuedev/continue](https://github.com/continuedev/continue): open-source coding agent.
 - [convex/chef](https://github.com/convex/chef): The only AI app builder that knows backend.
 - [cyberpapiii/chipotlai-max](https://github.com/cyberpapiii/chipotlai-max): The AI coding agent that runs on stolen Chipotle compute 🌯 Fork of OpenCode with Pepper AI as default model.
