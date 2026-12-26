@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**57 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [NVlabs/HOVER](https://github.com/NVlabs/HOVER): HOVER.
 - [openai/openai-live-esp32](https://github.com/openai/openai-live-esp32): Experimental Live API SDK for ESP32-S3 with a Waveshare voice app.
 - [openvla/openvla](https://github.com/openvla/openvla) · fork: OpenVLA: An open-source vision-language-action model for robotic manipulation.
+- [Pan-Chera/Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD): MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute.
 - [pascalorg/editor](https://github.com/pascalorg/editor): Open-source 3D architecture software for AECO, scan-to-BIM.
 - [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi): Starred repository.
 - [projectchrono/chrono](https://github.com/projectchrono/chrono) · review needed · low confidence: High-performance C++ library for multiphysics and multibody dynamics simulations.
