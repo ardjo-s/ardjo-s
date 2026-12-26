@@ -40,10 +40,41 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - name: Check if unsorted stars exist before checkout
+        id: preflight
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE_NATIVE_INPUT: ${{ inputs.force_native_sync }}
+          GITHUB_TOKEN: ${{ secrets.GH_STARS_TOKEN || github.token }}
+        run: |
+          set -euo pipefail
+          force_native=false
+          if [ "${EVENT_NAME}" = "workflow_dispatch" ] && [ "${FORCE_NATIVE_INPUT}" = "true" ]; then
+            force_native=true
+          elif [ "${EVENT_NAME}" = "push" ]; then
+            force_native=true
+          fi
+          skip=false
+          if [ "${EVENT_NAME}" = "workflow_run" ] && [ "${force_native}" = "false" ]; then
+            if body="$(curl -fsSL --connect-timeout 10 --max-time 20 \
+              -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+              -H "Accept: application/vnd.github.raw+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/docs/stars/unsorted.md?ref=main" 2>/dev/null)"; then
+              if ! printf '%s\n' "${body}" | grep -q '^- \['; then
+                skip=true
+                echo "No unsorted public stars; nothing to propose."
+              fi
+            fi
+          fi
+          echo "skip=${skip}" >> "$GITHUB_OUTPUT"
+          echo "force_native=${force_native}" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v4
+        if: steps.preflight.outputs.skip != 'true' || steps.preflight.outputs.force_native == 'true'
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 1
           token: ${{ secrets.GH_STARS_TOKEN || github.token }}
 
       - name: Skip when there is nothing new to classify
@@ -51,8 +82,14 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
           FORCE_NATIVE_INPUT: ${{ inputs.force_native_sync }}
+          PREFLIGHT_SKIP: ${{ steps.preflight.outputs.skip }}
         run: |
           set -euo pipefail
+          if [ "${PREFLIGHT_SKIP}" = "true" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "force_native=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           skip=false
           if [ ! -f docs/stars/unsorted.md ] || ! grep -q '^- \[' docs/stars/unsorted.md; then
             skip=true
@@ -164,12 +201,11 @@ jobs:
           sha="${{ steps.classify.outputs.sha }}"
           test -n "${pr}" || { echo "Missing rolling PR number" >&2; exit 1; }
           test -n "${sha}" || { echo "Missing rolling PR head SHA" >&2; exit 1; }
-          head_ref="$(gh pr view "${pr}" --json headRefName --jq .headRefName)"
+          IFS=$'\t' read -r head_ref head_sha < <(gh pr view "${pr}" --json headRefName,headRefOid --jq '[.headRefName, .headRefOid] | @tsv')
           if [ "${head_ref}" != "auto/classify-stars" ]; then
             echo "Refusing to merge PR #${pr}: head is '${head_ref}', not auto/classify-stars" >&2
             exit 1
           fi
-          head_sha="$(gh pr view "${pr}" --json headRefOid --jq .headRefOid)"
           if [ "${head_sha}" != "${sha}" ] || [ "$(git rev-parse HEAD)" != "${sha}" ]; then
             echo "Refusing to merge PR #${pr}: head SHA mismatch (pr=${head_sha} local=$(git rev-parse HEAD) expected=${sha})" >&2
             exit 1

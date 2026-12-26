@@ -12,6 +12,7 @@ import math
 import os
 import re
 import sys
+import threading
 import unicodedata
 import urllib.error
 import urllib.request
@@ -301,20 +302,42 @@ def load_stars_module():
 stars = load_stars_module()
 
 
+_RE_CODE_BLOCK = re.compile(r'```.*?```', re.S)
+_RE_INLINE_CODE = re.compile(r'`[^`]+`')
+_RE_IMAGE = re.compile(r'!\[[^\]]*\]\([^)]*\)')
+_RE_LINK = re.compile(r'\[([^\]]*)\]\([^)]*\)')
+_RE_HTML_TAG = re.compile(r'<[^>]+>')
+_RE_URL = re.compile(r'https?://\S+')
+_RE_ENTITY = re.compile(r'&[a-z]+;', re.I)
+
+
 def fold(text: str) -> str:
-    text = unicodedata.normalize('NFKD', text or '')
+    if not text:
+        return ''
+    if text.isascii():
+        return text.lower()
+    text = unicodedata.normalize('NFKD', text)
     return ''.join(ch for ch in text if not unicodedata.combining(ch)).lower()
 
 
 def strip_markup(text: str) -> str:
-    text = text or ''
-    text = re.sub(r'```.*?```', ' ', text, flags=re.S)
-    text = re.sub(r'`[^`]+`', ' ', text)
-    text = re.sub(r'!\[[^\]]*\]\([^)]*\)', ' ', text)
-    text = re.sub(r'\[([^\]]*)\]\([^)]*\)', r' \1 ', text)
-    text = re.sub(r'<[^>]+>', ' ', text)
-    text = re.sub(r'https?://\S+', ' ', text)
-    text = re.sub(r'&[a-z]+;', ' ', text, flags=re.I)
+    if not text:
+        return ''
+    if '`' in text:
+        if '```' in text:
+            text = _RE_CODE_BLOCK.sub(' ', text)
+        if '`' in text:
+            text = _RE_INLINE_CODE.sub(' ', text)
+    if '[' in text:
+        if '![' in text:
+            text = _RE_IMAGE.sub(' ', text)
+        text = _RE_LINK.sub(r' \1 ', text)
+    if '<' in text:
+        text = _RE_HTML_TAG.sub(' ', text)
+    if 'http' in text:
+        text = _RE_URL.sub(' ', text)
+    if '&' in text:
+        text = _RE_ENTITY.sub(' ', text)
     return text
 
 
@@ -332,9 +355,19 @@ def tokens(text: str) -> list[str]:
     return words + bigrams + compounds
 
 
+def _unit_vector(vec: dict[str, float]) -> dict[str, float]:
+    norm = math.sqrt(sum(value * value for value in vec.values())) or 1.0
+    inv = 1.0 / norm
+    return {key: value * inv for key, value in vec.items()}
+
+
 def cosine(left: dict[str, float], right: dict[str, float]) -> float:
-    keys = set(left) & set(right)
-    numerator = sum(left[key] * right[key] for key in keys)
+    if not left or not right:
+        return 0.0
+    smaller, larger = (left, right) if len(left) <= len(right) else (right, left)
+    numerator = sum(val * larger[key] for key, val in smaller.items() if key in larger)
+    if not numerator:
+        return 0.0
     norm_l = math.sqrt(sum(value * value for value in left.values())) or 1.0
     norm_r = math.sqrt(sum(value * value for value in right.values())) or 1.0
     return numerator / (norm_l * norm_r)
@@ -458,6 +491,32 @@ class CatalogIndex:
         self.human_members = [
             item for item in self.member_vectors if is_human_label(item[4])
         ]
+        self._unit_category_vectors = {
+            cid: _unit_vector(vector) for cid, vector in self.category_vectors.items()
+        }
+        self._positive_members: list[tuple[str, str, float, int]] = []
+        self._member_postings: dict[str, list[tuple[int, float]]] = defaultdict(list)
+        self._first_k_positive: dict[str, list[tuple[int, str, float]]] = defaultdict(list)
+        cat_pos: Counter[str] = Counter()
+        for cid, repo_name, vector, weight, _repo in self.member_vectors:
+            if weight <= 0:
+                continue
+            member_idx = len(self._positive_members)
+            pos = cat_pos[cid]
+            cat_pos[cid] = pos + 1
+            self._positive_members.append((cid, repo_name, weight, pos))
+            if pos < NEIGHBOUR_K:
+                self._first_k_positive[cid].append((member_idx, repo_name, weight))
+            unit = _unit_vector(vector)
+            for tok, uval in unit.items():
+                self._member_postings[tok].append((member_idx, uval))
+        self._human_unit_vectors = [
+            (cid, repo_name, _unit_vector(vector), repo)
+            for cid, repo_name, vector, _weight, repo in self.human_members
+        ]
+        self._human_unit_by_cat: dict[str, list[tuple[str, str, dict[str, float], dict]]] = defaultdict(list)
+        for item in self._human_unit_vectors:
+            self._human_unit_by_cat[item[0]].append(item)
 
     def _category_bag(self, category_id: str) -> list[str]:
         category = self.categories[category_id]
@@ -480,23 +539,38 @@ class CatalogIndex:
     def score(self, name: str, features: dict) -> list[dict]:
         query = query_document(name, features)
         query_vec = weighted(query, self.idf)
+        query_unit = _unit_vector(query_vec)
         title = title_token_set(name, features)
         scores = {
-            cid: cosine(query_vec, vector)
-            for cid, vector in self.category_vectors.items()
+            cid: sum(qval * uvec[tok] for tok, qval in query_unit.items() if tok in uvec)
+            for cid, uvec in self._unit_category_vectors.items()
         }
         reasons: dict[str, list[str]] = {cid: [] for cid in scores}
-        neighbours: dict[str, list[tuple[float, str, float]]] = defaultdict(list)
         applied_rules: dict[str, list[str]] = defaultdict(list)
-        for cid, repo_name, vector, weight, _repo in self.member_vectors:
-            if weight <= 0:
-                continue
-            neighbours[cid].append((cosine(query_vec, vector), repo_name, weight))
-        for cid, pairs in neighbours.items():
-            pairs.sort(key=lambda item: item[0], reverse=True)
-            top = pairs[:NEIGHBOUR_K]
-            if not top:
-                continue
+        dots: dict[int, float] = {}
+        postings = self._member_postings
+        for tok, qval in query_unit.items():
+            for member_idx, mval in postings.get(tok, ()):
+                dots[member_idx] = dots.get(member_idx, 0.0) + qval * mval
+        hits_by_cat: dict[str, list[tuple[float, int, str, float, int]]] = defaultdict(list)
+        positive_members = self._positive_members
+        for member_idx, sim in dots.items():
+            cid, repo_name, weight, pos = positive_members[member_idx]
+            hits_by_cat[cid].append((sim, pos, repo_name, weight, member_idx))
+        for cid, fallbacks in self._first_k_positive.items():
+            cat_hits = hits_by_cat.get(cid)
+            if cat_hits:
+                cat_hits.sort(key=lambda item: (-item[0], item[1]))
+                top = [(item[0], item[2], item[3]) for item in cat_hits[:NEIGHBOUR_K]]
+                if len(top) < NEIGHBOUR_K:
+                    hit_ids = {item[4] for item in cat_hits}
+                    for m_idx, r_name, weight in fallbacks:
+                        if m_idx not in hit_ids:
+                            top.append((0.0, r_name, weight))
+                            if len(top) >= NEIGHBOUR_K:
+                                break
+            else:
+                top = [(0.0, r_name, weight) for _m_idx, r_name, weight in fallbacks]
             total_w = sum(item[2] for item in top) or 1.0
             scores[cid] += NEIGHBOUR_WEIGHT * (sum(item[0] * item[2] for item in top) / total_w)
             reasons[cid].append(f'nearest classified neighbour {top[0][1]}')
@@ -542,12 +616,13 @@ class CatalogIndex:
 
     def human_examples(self, name: str, features: dict, k: int = JEV_FEW_SHOT) -> list[dict]:
         """Closest human-labelled rows, preferring human corrections when they are near."""
-        if not self.human_members:
+        if not self._human_unit_vectors:
             return []
-        query_vec = weighted(query_document(name, features), self.idf)
+        query_unit = _unit_vector(weighted(query_document(name, features), self.idf))
         ranked = []
-        for cid, repo_name, vector, _weight, repo in self.human_members:
-            ranked.append((cosine(query_vec, vector), repo_name, cid, repo))
+        for cid, repo_name, uvec, repo in self._human_unit_vectors:
+            sim = sum(qval * uvec[tok] for tok, qval in query_unit.items() if tok in uvec)
+            ranked.append((sim, repo_name, cid, repo))
         ranked.sort(key=lambda item: (-item[0], item[1]))
         corrections = [item for item in ranked if is_human_correction(item[3])]
         others = [item for item in ranked if not is_human_correction(item[3])]
@@ -571,17 +646,15 @@ class CatalogIndex:
         self, name: str, features: dict, category_ids: list[str], k: int = JEV_FEW_SHOT,
     ) -> list[dict]:
         """Closest human-labelled rows in each requested category."""
-        if not self.human_members or not category_ids:
+        if not self._human_unit_vectors or not category_ids:
             return []
-        query_vec = weighted(query_document(name, features), self.idf)
-        wanted = set(category_ids)
+        query_unit = _unit_vector(weighted(query_document(name, features), self.idf))
         out = []
         for cid in category_ids:
             ranked = []
-            for member_cid, repo_name, vector, _weight, repo in self.human_members:
-                if member_cid != cid:
-                    continue
-                ranked.append((cosine(query_vec, vector), repo_name, cid, repo))
+            for member_cid, repo_name, uvec, repo in self._human_unit_by_cat.get(cid, ()):
+                sim = sum(qval * uvec[tok] for tok, qval in query_unit.items() if tok in uvec)
+                ranked.append((sim, repo_name, member_cid, repo))
             ranked.sort(key=lambda item: (-item[0], item[1]))
             taken = 0
             for _sim, repo_name, member_cid, repo in ranked:
@@ -1201,6 +1274,7 @@ class JevResponseCache:
         self.hits = 0
         self.misses = 0
         self.data: dict[str, dict] = {}
+        self._lock = threading.Lock()
         if self.path and self.path.is_file():
             try:
                 loaded = json.loads(self.path.read_text(encoding='utf-8'))
@@ -1211,26 +1285,28 @@ class JevResponseCache:
 
     def __call__(self, payload: dict, api_key: str, *, timeout: float = JEV_TIMEOUT):
         key = jev_cache_key(payload)
-        entry = self.data.get(key)
-        if isinstance(entry, dict) and entry.get('response') is not None:
-            self.hits += 1
-            return entry['response']
-        self.misses += 1
+        with self._lock:
+            entry = self.data.get(key)
+            if isinstance(entry, dict) and entry.get('response') is not None:
+                self.hits += 1
+                return entry['response']
+            self.misses += 1
         result = self.post(payload, api_key, timeout=timeout)
         if result is None:
             return None
-        self.data[key] = {
-            'response': result,
-            'cached_at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-        }
-        self.save()
+        with self._lock:
+            self.data[key] = {
+                'response': result,
+                'cached_at': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+            }
+            self.save()
         return result
 
     def save(self) -> None:
         if not self.path:
             return
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = self.path.with_suffix(self.path.suffix + '.tmp')
+        tmp = self.path.with_suffix(f'{self.path.suffix}.{threading.get_ident()}.tmp')
         tmp.write_text(json.dumps(self.data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         tmp.replace(self.path)
 
@@ -1294,43 +1370,63 @@ def run_jev_votes(
         examples = index.human_examples_for_categories(
             decision['name'], features, [c['id'] for c in finalists], k=JEV_FEW_SHOT,
         )
-    votes: list[dict | None] = []
+    allowed_ids = {c['id'] for c in finalists}
+    choice_questions = jev_questions(finalists, instructions=JEV_DUEL_INSTRUCTIONS)
+    base_state = jev_state(
+        decision['name'], features, decision,
+        readme_limit=JEV_ENRICHED_README_CHARS, examples=examples,
+    )
+    base_state['category_definitions'] = definitions
+    if examples:
+        base_state['human_examples'] = examples
+    choice_jobs = []
     for vote_i in range(JEV_VOTE_COUNT):
-        def stamped(payload: dict, api_key: str, timeout: float = JEV_TIMEOUT, *, _vote=vote_i):
-            payload = dict(payload)
-            state = dict(payload.get('state') or {})
-            state['vote'] = _vote + 1
-            state['category_definitions'] = definitions
-            if examples:
-                state['human_examples'] = examples
-            payload['state'] = state
-            return post(payload, api_key, timeout=timeout)
+        state = dict(base_state)
+        state['vote'] = vote_i + 1
+        choice_jobs.append((f'vote:{vote_i}', {
+            'state': state,
+            'model': JEV_MODEL,
+            'questions': choice_questions,
+        }))
+    choice_replies = _run_jev_calls(choice_jobs, api_key=api_key, post=post)
+    budget -= len(choice_jobs)
 
-        items = [(features, decision)]
-        verdicts, budget, ran = run_choice_then_noul(
-            items,
-            choice_categories=finalists,
-            instructions=JEV_DUEL_INSTRUCTIONS,
-            readme_limit=JEV_ENRICHED_README_CHARS,
-            budget=budget,
-            api_key=api_key,
-            post=stamped,
-            index=None,
-            name_to_id=name_to_id,
-            id_to_category=id_to_category,
-            allowed_ids={c['id'] for c in finalists},
+    noul_jobs = []
+    picked: dict[int, str] = {}
+    verdicts: list[dict | None] = [None] * JEV_VOTE_COUNT
+    for vote_i in range(JEV_VOTE_COUNT):
+        jev_name = parse_jev_choice(choice_replies.get(f'vote:{vote_i}'))
+        if not jev_name:
+            continue
+        jev_id = name_to_id.get(jev_name)
+        if jev_id is None or jev_id not in allowed_ids:
+            verdicts[vote_i] = {'category_name': jev_name, 'noul': None, 'examples': examples}
+            continue
+        cat = id_to_category[jev_id]
+        picked[vote_i] = jev_name
+        state = jev_state(
+            decision['name'], features, decision,
+            readme_limit=JEV_ENRICHED_README_CHARS, examples=examples,
+            chosen={'name': cat['name'], 'description': cat['description']},
         )
-        # Inject examples into the first call via a one-off: run_choice_then_noul
-        # uses index.human_examples when index is set. We already baked examples
-        # into state through stamped() but also attach them now for the record.
-        if decision['name'] not in ran:
-            decision['reason'] = f"{decision['reason']}; round 3 vote {vote_i + 1} cap reached"
-            return budget
-        verdict = verdicts.get(decision['name'])
-        if verdict:
-            verdict = dict(verdict)
-            verdict['examples'] = examples
-        votes.append(verdict)
+        state['vote'] = vote_i + 1
+        state['category_definitions'] = definitions
+        if examples:
+            state['human_examples'] = examples
+        noul_jobs.append((f'vote:{vote_i}', {
+            'state': state,
+            'model': JEV_MODEL,
+            'questions': jev_confident_questions(cat['name'], cat['description']),
+        }))
+    noul_jobs = noul_jobs[: max(0, budget)]
+    noul_replies = _run_jev_calls(noul_jobs, api_key=api_key, post=post)
+    budget -= len(noul_jobs)
+    sent_noul = {key for key, _payload in noul_jobs}
+    for vote_i, jev_name in picked.items():
+        key = f'vote:{vote_i}'
+        noul = parse_jev_noul(noul_replies.get(key)) if key in sent_noul else None
+        verdicts[vote_i] = {'category_name': jev_name, 'noul': noul, 'examples': examples}
+    votes = verdicts
     accepted = agreed_jev_votes(votes, decision, name_to_id)
     if accepted:
         accept_jev_pick(
@@ -1922,21 +2018,30 @@ def classify_unsorted(
     jev_request=None,
     jev_cache_path: Path | None = None,
     reclassify_names: set[str] | None = None,
+    index: CatalogIndex | None = None,
 ) -> tuple[list[dict], list[dict]]:
     rows = unsorted_rows(snapshot, catalog, reclassify_names=reclassify_names)
+    if not rows:
+        return [], []
     held = set(hold_out or [])
     held.update(row['name'] for row in rows)
     held.update(row['id'] for row in rows if row.get('id'))
-    index = CatalogIndex(catalog, hold_out=held)
-    decisions = []
-    classified: list[tuple[dict, dict, dict]] = []
+    if index is not None and any(
+        repo['name'] in held or repo['id'] in held
+        for repos in index.members.values()
+        for repo in repos
+    ):
+        index = None
+    if index is None:
+        index = CatalogIndex(catalog, hold_out=held)
     source = classification_source()
     evidence_date = os.environ.get('EVIDENCE_DATE') or dt.date.today().isoformat()
     api_key = typesafe_api_key if typesafe_api_key is not None else (os.environ.get('TYPESAFE_API_KEY') or '')
     post = jev_request or request_jev
     if jev_cache_path is not None:
         post = JevResponseCache(jev_cache_path, post)
-    for row in rows:
+
+    def classify_one(row: dict) -> tuple[dict, tuple[dict, dict, dict] | None]:
         name = row['name']
         features = (features_by_name or {}).get(name)
         if features is None:
@@ -1951,7 +2056,7 @@ def classify_unsorted(
                 merged['description'] = row.get('description') or ''
             features = merged
         if features.get('private'):
-            decisions.append({
+            return {
                 'name': name,
                 'category': '',
                 'category_name': '',
@@ -1963,8 +2068,7 @@ def classify_unsorted(
                 'review_candidate_names': [],
                 'reason': 'repository is private; not written to the public catalog',
                 'skipped': True,
-            })
-            continue
+            }, None
         decision, used_features = classify_with_enrichment(
             index,
             row,
@@ -1977,8 +2081,24 @@ def classify_unsorted(
         )
         if decision['category'] not in index.categories:
             raise ValueError(f"classifier invented category {decision['category']}")
+        return decision, (row, used_features, decision)
+
+    try:
+        if len(rows) > 1:
+            with ThreadPoolExecutor(max_workers=min(4, len(rows))) as pool:
+                outcomes = list(pool.map(classify_one, rows))
+        else:
+            outcomes = [classify_one(row) for row in rows]
+    finally:
+        if token:
+            stars._close_http_connections()
+
+    decisions = []
+    classified: list[tuple[dict, dict, dict]] = []
+    for decision, item in outcomes:
         decisions.append(decision)
-        classified.append((row, used_features, decision))
+        if item is not None:
+            classified.append(item)
     records = []
     for row, features, decision in classified:
         if decision['category'] not in index.categories:

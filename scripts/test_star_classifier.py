@@ -719,6 +719,10 @@ class StarJevGateTest(unittest.TestCase):
         cls.catalog = json.loads((ROOT / 'docs/stars/catalog.json').read_text())
         cls.category_names = {category['name'] for category in cls.catalog['categories']}
         cls.held = copy.deepcopy(cls.catalog)
+        cls.index = classify.CatalogIndex(cls.held)
+        cls.pr14_features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        cls.index_without_simslim = classify.CatalogIndex(cls.held, hold_out={'MobAI-App/simslim'})
+        cls.index_without_blender = classify.CatalogIndex(cls.held, hold_out={'arjun988/blender-skills'})
 
     def _unsorted(self, name='owner/generic', features=None, node_id='UNSORTED-generic'):
         features = features or GENERIC_FEATURES
@@ -735,18 +739,18 @@ class StarJevGateTest(unittest.TestCase):
         return snapshot, {name: features}
 
     def _classify(self, *, api_key='test-key', jev_request=None, snapshot=None, features=None, name='owner/generic'):
-        catalog = copy.deepcopy(self.held)
         if snapshot is None:
             snapshot, features_by_name = self._unsorted(name, features)
         else:
             features_by_name = features
         return classify.classify_unsorted(
-            catalog,
+            self.held,
             snapshot,
             features_by_name=features_by_name,
             token='',
             typesafe_api_key=api_key,
             jev_request=jev_request,
+            index=self.index if self.held is self.__class__.held else None,
         )
 
     def test_jev_choice_and_noul_are_separate_question_sets(self):
@@ -764,7 +768,7 @@ class StarJevGateTest(unittest.TestCase):
 
     def test_jev_confident_accepts_and_clears_review(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         self.assertTrue(first['review_required'])
         calls = []
@@ -876,7 +880,7 @@ class StarJevGateTest(unittest.TestCase):
             'readme': ('Hello world notes. ' * 400),
         }
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held),
+            self.index,
             'owner/generic',
             classify.metadata_features(features),
         )
@@ -924,7 +928,7 @@ class StarJevGateTest(unittest.TestCase):
 
     def test_jev_finalists_duel_reject_publishes_best_available(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         calls = []
 
@@ -960,7 +964,7 @@ class StarJevGateTest(unittest.TestCase):
 
     def test_jev_unknown_category_rejected(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
 
         calls = []
@@ -987,7 +991,7 @@ class StarJevGateTest(unittest.TestCase):
 
     def test_jev_missing_key_falls_back(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
 
         def boom(*args, **kwargs):
@@ -1008,7 +1012,7 @@ class StarJevGateTest(unittest.TestCase):
 
     def test_jev_api_error_falls_back(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
 
         def explode(payload, api_key, **kwargs):
@@ -1219,6 +1223,7 @@ class StarJevGateTest(unittest.TestCase):
             features_by_name=features_by_name,
             token='',
             typesafe_api_key='',
+            index=self.index,
         )
         self.assertEqual(len(records), 1)
         self.assertTrue(decisions[0]['review_required'])
@@ -1270,9 +1275,9 @@ class StarJevGateTest(unittest.TestCase):
         self.assertNotIn('## À trancher', body)
 
     def test_jev_skips_high_confidence_first_pass(self):
-        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        features = self.pr14_features
         name = 'arjun988/blender-skills'
-        first = classify.classify_repo(classify.CatalogIndex(self.held), name, features[name])
+        first = classify.classify_repo(self.index, name, features[name])
         if first['review_required']:
             self.skipTest('blender-skills fixture is low-confidence in this catalog')
 
@@ -1281,12 +1286,13 @@ class StarJevGateTest(unittest.TestCase):
 
         snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-blender')
         decisions, records = classify.classify_unsorted(
-            copy.deepcopy(self.held),
+            self.held,
             snapshot,
             features_by_name=features_by_name,
             token='',
             typesafe_api_key='test-key',
             jev_request=boom,
+            index=self.index_without_blender,
         )
         self.assertFalse(decisions[0]['review_required'])
         self.assertNotEqual(decisions[0].get('jev'), 'decided')
@@ -1294,10 +1300,10 @@ class StarJevGateTest(unittest.TestCase):
         self.assertEqual(decisions[0]['classification_rounds'], 1)
 
     def test_mobile_sim_rule_verify_uses_one_noul(self):
-        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        features = self.pr14_features
         name = 'MobAI-App/simslim'
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held),
+            self.index,
             name,
             classify.metadata_features(features[name]),
         )
@@ -1311,12 +1317,13 @@ class StarJevGateTest(unittest.TestCase):
 
         snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-simslim')
         decisions, records = classify.classify_unsorted(
-            copy.deepcopy(self.held),
+            self.held,
             snapshot,
             features_by_name=features_by_name,
             token='',
             typesafe_api_key='test-key',
             jev_request=fake,
+            index=self.index_without_simslim,
         )
         self.assertEqual(len(calls), 1)
         self.assertIn('confident', calls[0]['questions'])
@@ -1326,10 +1333,10 @@ class StarJevGateTest(unittest.TestCase):
         self.assertEqual(records[0]['classification_confidence'], 'high')
 
     def test_mobile_sim_rule_verify_reject_does_not_stay_high(self):
-        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        features = self.pr14_features
         name = 'MobAI-App/simslim'
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held),
+            self.index,
             name,
             classify.metadata_features(features[name]),
         )
@@ -1346,12 +1353,13 @@ class StarJevGateTest(unittest.TestCase):
 
         snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-simslim')
         decisions, records = classify.classify_unsorted(
-            copy.deepcopy(self.held),
+            self.held,
             snapshot,
             features_by_name=features_by_name,
             token='',
             typesafe_api_key='test-key',
             jev_request=fake,
+            index=self.index_without_simslim,
         )
         self.assertGreaterEqual(len(calls), 1)
         self.assertTrue(decisions[0]['review_required'])
@@ -1359,10 +1367,10 @@ class StarJevGateTest(unittest.TestCase):
         self.assertIn('rule verify rejected', decisions[0]['reason'])
 
     def test_rule_verify_swallows_jev_transport_errors(self):
-        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        features = self.pr14_features
         name = 'MobAI-App/simslim'
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held),
+            self.index,
             name,
             classify.metadata_features(features[name]),
         )
@@ -1374,12 +1382,13 @@ class StarJevGateTest(unittest.TestCase):
 
         snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-simslim')
         decisions, records = classify.classify_unsorted(
-            copy.deepcopy(self.held),
+            self.held,
             snapshot,
             features_by_name=features_by_name,
             token='',
             typesafe_api_key='test-key',
             jev_request=boom,
+            index=self.index_without_simslim,
         )
         self.assertEqual(len(decisions), 1)
         self.assertTrue(decisions[0]['review_required'])
@@ -1387,7 +1396,7 @@ class StarJevGateTest(unittest.TestCase):
         self.assertIn('rule verify skipped', decisions[0]['reason'])
 
     def test_broad_rule_on_runner_up_does_not_verify_winner(self):
-        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        features = self.pr14_features
         name = 'arjun988/blender-skills'
         mixed = dict(features[name])
         mixed['description'] = (
@@ -1395,13 +1404,13 @@ class StarJevGateTest(unittest.TestCase):
             + ' Also tested on an Android emulator.'
         )
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held),
+            self.index,
             name,
             classify.metadata_features(mixed),
         )
         self.assertEqual(first['category'], 'category_23')
         self.assertNotIn('mobile-sim', first.get('applied_rules') or [])
-        ranked = {row['category']: row for row in classify.CatalogIndex(self.held).score(
+        ranked = {row['category']: row for row in self.index.score(
             name, classify.metadata_features(mixed),
         )}
         self.assertIn('mobile-sim', ranked['category_12'].get('applied_rules') or [])
@@ -1413,12 +1422,13 @@ class StarJevGateTest(unittest.TestCase):
 
         snapshot, features_by_name = self._unsorted(name, mixed, node_id='UNSORTED-blender-emu')
         decisions, records = classify.classify_unsorted(
-            copy.deepcopy(self.held),
+            self.held,
             snapshot,
             features_by_name=features_by_name,
             token='',
             typesafe_api_key='test-key',
             jev_request=boom,
+            index=self.index_without_blender,
         )
         self.assertFalse(decisions[0]['review_required'])
         self.assertEqual(records[0]['category'], 'category_23')
@@ -1430,6 +1440,7 @@ class StarEnrichmentLoopTest(unittest.TestCase):
     def setUpClass(cls):
         cls.catalog = json.loads((ROOT / 'docs/stars/catalog.json').read_text())
         cls.held = copy.deepcopy(cls.catalog)
+        cls.index = classify.CatalogIndex(cls.held)
 
     def _run(self, *, features=None, jev_request=None, api_key='test-key', cache_path=None):
         features = features or GENERIC_FEATURES
@@ -1444,21 +1455,22 @@ class StarEnrichmentLoopTest(unittest.TestCase):
             'fork': False,
         }]}
         return classify.classify_unsorted(
-            copy.deepcopy(self.held),
+            self.held,
             snapshot,
             features_by_name={'owner/generic': features},
             token='',
             typesafe_api_key=api_key,
             jev_request=jev_request,
             jev_cache_path=cache_path,
+            index=self.index,
         )
 
     def test_round_one_metadata_omits_readme_and_topics(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', classify.metadata_features(GENERIC_FEATURES),
+            self.index, 'owner/generic', classify.metadata_features(GENERIC_FEATURES),
         )
         full = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         self.assertTrue(first['review_required'])
         stripped = classify.metadata_features(GENERIC_FEATURES)
@@ -1482,7 +1494,7 @@ class StarEnrichmentLoopTest(unittest.TestCase):
 
     def test_round_two_accepts_without_running_votes(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         calls = []
 
@@ -1505,7 +1517,7 @@ class StarEnrichmentLoopTest(unittest.TestCase):
 
     def test_round_three_votes_agree_and_accept(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         pick = first['review_candidate_names'][0]
         calls = []
@@ -1531,7 +1543,7 @@ class StarEnrichmentLoopTest(unittest.TestCase):
 
     def test_round_three_votes_disagree_stay_low(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         names = first['review_candidate_names']
         calls = []
@@ -1554,7 +1566,7 @@ class StarEnrichmentLoopTest(unittest.TestCase):
 
     def test_jev_cache_skips_identical_requests(self):
         first = classify.classify_repo(
-            classify.CatalogIndex(self.held), 'owner/generic', GENERIC_FEATURES,
+            self.index, 'owner/generic', GENERIC_FEATURES,
         )
         live_calls = []
 
@@ -1639,6 +1651,26 @@ class StarEnrichmentLoopTest(unittest.TestCase):
         stayed = next(repo for repo in catalog['repositories'] if repo['id'] == human['id'])
         self.assertEqual(stayed['category'], before)
         self.assertTrue(classify.is_human_label(stayed))
+
+    def test_inverted_index_score_matches_brute_force_cosine(self):
+        features = {'description': 'zxqvuniqueonlyonehit', 'topics': [], 'language': '', 'readme': ''}
+        indexed = self.index.score('owner/zxqv-equivalence', features)
+        query_vec = classify.weighted(classify.query_document('owner/zxqv-equivalence', features), self.index.idf)
+        for row in indexed:
+            cid = row['category']
+            expected_score = classify.cosine(query_vec, self.index.category_vectors[cid])
+            pairs = [
+                (classify.cosine(query_vec, vec), rname, w)
+                for mcid, rname, vec, w, _repo in self.index.member_vectors
+                if mcid == cid and w > 0
+            ]
+            pairs.sort(key=lambda item: item[0], reverse=True)
+            top = pairs[:classify.NEIGHBOUR_K]
+            if top:
+                total_w = sum(item[2] for item in top) or 1.0
+                expected_score += classify.NEIGHBOUR_WEIGHT * (sum(item[0] * item[2] for item in top) / total_w)
+                self.assertIn(f'nearest classified neighbour {top[0][1]}', row['reasons'])
+            self.assertAlmostEqual(row['score'], expected_score, places=12)
 
 
 

@@ -17,8 +17,12 @@ spec.loader.exec_module(stars)
 
 
 class StarsTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls._catalog = json.loads((ROOT / 'docs/stars/catalog.json').read_text())
+
     def setUp(self):
-        self.catalog = json.loads((ROOT / 'docs/stars/catalog.json').read_text())
+        self.catalog = self._catalog
 
     def test_snapshot_is_complete_and_unique(self):
         stars.validate_catalog(self.catalog)
@@ -296,6 +300,39 @@ class StarsTest(unittest.TestCase):
         messages = stderr.getvalue()
         self.assertIn('Leonxlnx/procedural-fire', messages)
         self.assertIn('Re-fetching', messages)
+
+    def test_parallel_link_pagination_dedupes_and_probes_tail_page(self):
+        def repo(node, name, private=False):
+            return {
+                'node_id': node,
+                'full_name': name,
+                'html_url': f'https://github.com/{name}',
+                'private': private,
+                'description': name,
+            }
+
+        page2_full = [repo(f'P2-{i}', f'owner/p2-{i}') for i in range(100)]
+        pages = {
+            'page=1': ([repo('A', 'owner/alpha'), repo('PRIV', 'owner/secret', private=True)],
+                       {'link': '<https://api.github.com/user/starred?per_page=100&page=2>; rel="last"'}),
+            'page=2': (page2_full, {}),
+            'page=3': ([repo('A', 'owner/alpha'), repo('TAIL', 'owner/tail')], {}),
+            'page=4': ([], {}),
+        }
+
+        def fake_request(url, token):
+            for key, value in pages.items():
+                if url.endswith(key):
+                    return value
+            return [], {}
+
+        with patch.object(stars, '_request_json_with_headers', side_effect=fake_request):
+            items, duplicates = stars.paginate_starred('test-token')
+        self.assertEqual(len(items), 102)
+        self.assertEqual(items[0]['name'], 'owner/alpha')
+        self.assertEqual(items[-1]['name'], 'owner/tail')
+        self.assertNotIn('owner/secret', {row['name'] for row in items})
+        self.assertEqual(duplicates, ['owner/alpha'])
 
     def test_group_stars_skips_duplicate_live_ids(self):
         known = self.catalog['repositories'][0]
