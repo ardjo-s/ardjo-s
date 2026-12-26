@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**138 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -78,6 +78,7 @@
 - [leptos-rs/leptos](https://github.com/leptos-rs/leptos): Build fast web applications with Rust.
 - [longbridge/gpui-fast](https://github.com/longbridge/gpui-fast): GPUI extracted from the Zed monorepo as a standalone workspace, with the layout engine reworked to keep what did not change between frames.
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit): Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [longbridge/nsh](https://github.com/longbridge/nsh): Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 - [lukeed/clsx](https://github.com/lukeed/clsx): A tiny (239B) utility for constructing `className` strings conditionally.
 - [magicx-ai/intent-1-openui-starter](https://github.com/magicx-ai/intent-1-openui-starter): Starter chat box where Intent-1 decides what to ask next and a model draws each question as an OpenUI picker.
 - [margelo/nitro-ui](https://github.com/margelo/nitro-ui): Build native iOS and Android apps with React and TypeScript.

@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -23,6 +23,7 @@
 - [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio): Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs): Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust.
 - [hexgrad/kokoro](https://github.com/hexgrad/kokoro): https://hf.co/hexgrad/Kokoro-82M.
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot): ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
 - [hummingbird-player/hummingbird](https://github.com/hummingbird-player/hummingbird): [mirror] Modern music player written in Rust using GPUI with a focus on design and performance.

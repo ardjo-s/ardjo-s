@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**287 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**288 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -44,6 +44,7 @@
 - [Awesome3DGS/3D-Gaussian-Splatting-Papers](https://github.com/Awesome3DGS/3D-Gaussian-Splatting-Papers): 3D高斯论文，持续更新，欢迎交流讨论。.
 - [azakhary/humanoit](https://github.com/azakhary/humanoit): Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js): Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
+- [bevyengine/bevy](https://github.com/bevyengine/bevy): A refreshingly simple data-driven game engine built in Rust.
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
 - [blender/cycles](https://github.com/blender/cycles): The Cycles Render Engine - official mirror.
 - [blendi-remade/dioramas](https://github.com/blendi-remade/dioramas): A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal).

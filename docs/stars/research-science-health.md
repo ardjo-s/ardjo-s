@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -22,6 +22,7 @@
 - [facebookresearch/tribev2](https://github.com/facebookresearch/tribev2): This repository contains the code to train and evaluate TRIBE v2, a multimodal model for brain response prediction.
 - [google-deepmind/alphafold3](https://github.com/google-deepmind/alphafold3): AlphaFold 3 inference pipeline.
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra): PaperOrchestra is a multi-agent framework for automated AI research paper writing.
+- [google/or-tools](https://github.com/google/or-tools) · review needed · low confidence: Google's Operations Research tools:.
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills): Academic Research Skills for Claude Code: research → write → review → revise → finalize.
 - [Institute-for-Progress/checkpoint-forensics-verification-public](https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public): Independent GPU replay of published checkpoint forensics results.
 - [InterfazeAI/deep-research](https://github.com/InterfazeAI/deep-research): An OpenSource Deep Research library with reasoning.

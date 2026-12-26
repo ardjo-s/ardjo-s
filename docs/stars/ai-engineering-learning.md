@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**45 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**46 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,6 +26,7 @@
 - [dimichgh/anthropic-sdk-rust](https://github.com/dimichgh/anthropic-sdk-rust): Unoffical Anthropic SDK for Rust.
 - [google-gemini/cookbook](https://github.com/google-gemini/cookbook): Examples and guides for using the Gemini API.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli): An (experimental) CLI for the Gemini API.
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills): Skills for the Gemini API, SDK and model/agent interactions.
 - [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai): Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform.
 - [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book): Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai.
 - [huggingface/agents-course](https://github.com/huggingface/agents-course): This repository contains the Hugging Face Agents Course.

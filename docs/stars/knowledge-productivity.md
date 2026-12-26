@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**154 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**155 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -141,6 +141,7 @@
 - [Shpigford/clearly](https://github.com/Shpigford/clearly): Markdown editor for Mac, iOS and iPadOS.
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones].
 - [sophiamyang/ai-weekly-reads](https://github.com/sophiamyang/ai-weekly-reads): Starred repository.
+- [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) · review needed · low confidence: All-in-one Mail &amp; Collaboration server.
 - [szmichalczyk/focus-app](https://github.com/szmichalczyk/focus-app): A calm, local time tracker for macOS that also shows you what you actually did: apps, windows, tabs and Claude Code sessions next to your logged time.
 - [TfTHacker/group-enhancer-for-bases](https://github.com/TfTHacker/group-enhancer-for-bases): Enhances the base functionality of bases group features.
 - [theoephraim/awesome-cloudflare-selfhosted](https://github.com/theoephraim/awesome-cloudflare-selfhosted): 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account.

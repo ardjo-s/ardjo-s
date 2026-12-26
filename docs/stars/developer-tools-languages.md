@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**166 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**169 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -100,6 +100,7 @@
 - [mattt/plonge](https://github.com/mattt/plonge): Clean up after mise en place: find and safely delete developer caches.
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk): Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows.
 - [messense/cargo-portable](https://github.com/messense/cargo-portable): Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.
+- [metalsharp/mast](https://github.com/metalsharp/mast) · review needed · low confidence: Windows Programs on Apple Silicon, Faster Than Wine.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): A comprehensive list of books on Software Architecture.
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript): TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 - [mirror/wget](https://github.com/mirror/wget): Wget Git mirror.
@@ -139,8 +140,10 @@
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
 - [rtzll/sap](https://github.com/rtzll/sap): Lightweight Git worktrees for Apple Silicon Macs.
+- [rust-lang/rust](https://github.com/rust-lang/rust): Empowering everyone to build reliable and efficient software.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [sahaj-b/cursor-shaders](https://github.com/sahaj-b/cursor-shaders): Custom cursor shaders for ghostty &amp; kitty terminals (trails and ripple/pulse effects).
+- [serde-rs/serde](https://github.com/serde-rs/serde): Serialization framework for Rust.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
 - [skylot/jadx](https://github.com/skylot/jadx): Dex to Java decompiler.

@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -62,6 +62,7 @@
 - [romangojiberryAI/gojiberryai-sales-os](https://github.com/romangojiberryAI/gojiberryai-sales-os): GojiberryAI Sales OS: a full AI outbound team for Grok Bot, powered by the GojiberryAI MCP.
 - [santmun/forja](https://github.com/santmun/forja): Chatbot de IA self-hosted para WhatsApp, Instagram y Telegram en tu propia Cloudflare.
 - [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills): AI agent skills for social media research.
+- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills): Claude skills for LinkedIn.
 - [Shudesu/x-harness-oss](https://github.com/Shudesu/x-harness-oss): X Harness — self-hosted X (Twitter) scheduling, DM and analytics on Cloudflare Workers, with MCP and TypeScript SDK.
 - [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy): Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt &amp; BDJobs.
 - [superdesigndev/openclay](https://github.com/superdesigndev/openclay): OpenSource Clay alternative, built on top of EveryApp &amp; Treg.to.

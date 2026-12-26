@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**238 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**239 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -245,4 +245,5 @@
 - [YusufCeng1z/ding](https://github.com/YusufCeng1z/ding): Toasts with real spring physics.
 - [zanwei/design-dna](https://github.com/zanwei/design-dna): Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.
 - [zerostaticthemes/square-ui](https://github.com/zerostaticthemes/square-ui): Collection of beautifully crafted open-source layouts UI built with shadcn/ui.
+- [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio): OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes.
 - [zzzzshawn/matrix](https://github.com/zzzzshawn/matrix): Starred repository.

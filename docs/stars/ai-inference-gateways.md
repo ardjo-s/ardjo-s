@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**95 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -30,6 +30,7 @@
 - [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang): Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR.
 - [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve): Native LLM inference server for Apple Silicon.
 - [decolua/9router](https://github.com/decolua/9router): Unlimited FREE AI coding.
+- [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS): A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer): DeepInfer: High-performance, large-scale inference framework for DeepSeek models.
 - [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe): Starred repository.
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model): 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择.
@@ -40,12 +41,14 @@
 - [facebookresearch/sam2](https://github.com/facebookresearch/sam2): The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [facebookresearch/sam3](https://github.com/facebookresearch/sam3): The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [floneum/kalosm](https://github.com/floneum/kalosm): Instant, controllable, local pre-trained AI models in Rust.
+- [future-agi/future-agi](https://github.com/future-agi/future-agi): Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.
 - [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals): Run many AI agents at once on your Mac, up to 3x faster.
 - [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp): LLM inference in C/C++.
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) · review needed · low confidence: Cross-platform, customizable ML solutions for live and streaming media.
 - [gpustack/gguf-parser-go](https://github.com/gpustack/gguf-parser-go): Review/Check GGUF files and estimate the memory usage and maximum tokens per second.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood): llama.cpp, rebuilt in Blood — Apple Metal &amp; NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &amp; Anthropic APIs.
+- [jesdga95/basalt](https://github.com/jesdga95/basalt): Local inference engine optimized for NVIDIA Blackwell.
 - [JINO-ROHIT/ml-systems-notes](https://github.com/JINO-ROHIT/ml-systems-notes) · review needed · low confidence: a personal collection of my notes for ml sys.
 - [JINO-ROHIT/tachyon](https://github.com/JINO-ROHIT/tachyon): a LLM inference engine to run on consumer hardware.
 - [jundot/omlx](https://github.com/jundot/omlx): LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar.
@@ -54,6 +57,7 @@
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex): Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code.
 - [LMCache/LMCache](https://github.com/LMCache/LMCache): LMCache: Supercharge Your LLM with the Fastest KV Cache Layer.
 - [m1guelpf/cog-rust](https://github.com/m1guelpf/cog-rust): Rust containers for machine learning.
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs.
 - [maximhq/bifrost](https://github.com/maximhq/bifrost): Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway.
 - [meshapplied/goethe](https://github.com/meshapplied/goethe): Serve your models fast on your own infra in 3 steps.
 - [meta-llama/llama](https://github.com/meta-llama/llama): Inference code for Llama models.
