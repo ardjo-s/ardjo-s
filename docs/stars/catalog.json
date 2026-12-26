@@ -40418,7 +40418,7 @@
       "id": "R_kgDOVXldzg",
       "name": "Motionsites-AI/claude-skill",
       "url": "https://github.com/Motionsites-AI/claude-skill",
-      "description": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 31 designs with their full prompts.",
+      "description": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 32 designs with their full prompts.",
       "category": "category_12",
       "purpose": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie",
       "keywords": [],
@@ -40431,7 +40431,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 31 designs with their full prompts."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk1NzYyMDE=",
