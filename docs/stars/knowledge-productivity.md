@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**150 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**151 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme](https://github.com/A-LA-FRENCH/dictionnaire-amoureux-du-franco-maximalisme): Dépôt de code du "Dictionnaire amoureux du franco maximalisme technologique".
 - [aboard-io/tinylittleoffice](https://github.com/aboard-io/tinylittleoffice): A free office suite where your document is inside the link and easy to share.
 - [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) · archived: 🖥 📊 🕹 🛠 A curated list of command line apps.
+- [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Self-organizing AI second brain for Obsidian + Claude Code.
 - [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku): Manga reading app for iOS, iPadOS, and macOS.
 - [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer): Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence.
 - [analogdotnow/Analog](https://github.com/analogdotnow/Analog): Meet the calendar that changes everything.

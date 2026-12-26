@@ -2,23 +2,27 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**80 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [0xSero/deepseek-v4-flash-0731-spark-sparkinfer](https://github.com/0xSero/deepseek-v4-flash-0731-spark-sparkinfer): Pinned one-DGX-Spark Docker recipe for DeepSeek V4 Flash with EXL3, SparkInfer, and 262K NVFP4 MLA KV cache.
+- [0xSero/reap-expert-swap](https://github.com/0xSero/reap-expert-swap): How much experts do we need to serve a model?.
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash): ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.
 - [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Next Generation Agentic Proxy for AI Agents and MCP servers.
+- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo): A Datacenter Scale Distributed Inference Serving Framework.
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm): Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
 - [allenai/RobotDLSS](https://github.com/allenai/RobotDLSS): RobotDLSS: Sim-to-Real Rendering from Reference Images (inference code).
+- [antirez/ds4](https://github.com/antirez/ds4): DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm.
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
 - [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
 - [bentoml/BentoML](https://github.com/bentoml/BentoML): The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!.
 - [BerriAI/litellm](https://github.com/BerriAI/litellm): The fastest, litest AI Gateway.
+- [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap): An LLM-as-a-judge HTTP proxy to secure agents in production.
 - [brunoqgalvao/claude-cache-keepalive](https://github.com/brunoqgalvao/claude-cache-keepalive): Claude Code plugin that keeps your chats' prompt cache warm while you're away, by prediction, no arming.
 - [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): ~11.8B free tokens a month.
@@ -39,6 +43,8 @@
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) · review needed · low confidence: Cross-platform, customizable ML solutions for live and streaming media.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood): Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access).
+- [JINO-ROHIT/ml-systems-notes](https://github.com/JINO-ROHIT/ml-systems-notes) · review needed · low confidence: a personal collection of my notes for ml sys.
+- [JINO-ROHIT/tachyon](https://github.com/JINO-ROHIT/tachyon): a LLM inference engine to run on consumer hardware.
 - [katanemo/plano](https://github.com/katanemo/plano): Plano is an AI-native proxy server and data plane for agentic apps.
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex): Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code.
 - [m1guelpf/cog-rust](https://github.com/m1guelpf/cog-rust): Rust containers for machine learning.
@@ -58,6 +64,7 @@
 - [omacom/omarchy-local-ai](https://github.com/omacom/omarchy-local-ai): Local model catalog for Omarchy agent use.
 - [OnlyTerp/UltraCode-Shim](https://github.com/OnlyTerp/UltraCode-Shim): Give Claude Code's ultracode mode to ANY model you already pay for.
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino): OpenVINO™ is an open source toolkit for optimizing and deploying AI inference.
+- [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway): A blazing fast AI Gateway with integrated guardrails.
 - [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center): This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring.
 - [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI): Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API.
 - [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI): A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.

@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**116 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**121 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [Crowd-Volt/frostline](https://github.com/Crowd-Volt/frostline): The iOS simulator built for headless agents running on arm linux.
 - [cullenwebber/wprs](https://github.com/cullenwebber/wprs): WPRS: a standalone native Rust CMS compiled into a single binary.
 - [daveebbelaar/bama](https://github.com/daveebbelaar/bama): BAMA: Build Any Mac App.
+- [davidvkimball/vaultcms](https://github.com/davidvkimball/vaultcms): Use Obsidian as a content management system for your Astro website.
 - [DioxusLabs/awesome-dioxus](https://github.com/DioxusLabs/awesome-dioxus): An awesome list of Dioxus-related content and resources.
 - [DioxusLabs/blitz](https://github.com/DioxusLabs/blitz): A radically modular HTML/CSS rendering engine.
 - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus): Fullstack app framework for web, desktop, and mobile.
@@ -62,11 +63,13 @@
 - [jasonzh0/blocked-by-theo](https://github.com/jasonzh0/blocked-by-theo): Read-only X block check, live wall and personalized share cards built with Cloudflare Workers and D1.
 - [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty): The fastest TypeScript animation engine on the web.
 - [jonobr1/two.js](https://github.com/jonobr1/two.js): A renderer agnostic two-dimensional drawing api for the web.
+- [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server): A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue &amp; React Native.
 - [jquery/jquery](https://github.com/jquery/jquery): jQuery JavaScript Library.
 - [justrach/nanoui](https://github.com/justrach/nanoui): Desktop apps in Zig, with native UI drawn on the GPU or a web frontend.
 - [kargulstudio/workflow-editor](https://github.com/kargulstudio/workflow-editor): Starred repository.
 - [KeyboardKit/KeyboardKit](https://github.com/KeyboardKit/KeyboardKit): Create custom iOS keyboards with Swift &amp; SwiftUI.
 - [konvajs/konva](https://github.com/konvajs/konva): Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams.
+- [Leonxlnx/tutorialnexora](https://github.com/Leonxlnx/tutorialnexora): Open-source Nexora AI product studio landing page built with Next.js and React.
 - [leptos-rs/leptos](https://github.com/leptos-rs/leptos): Build fast web applications with Rust.
 - [longbridge/gpui-fast](https://github.com/longbridge/gpui-fast): GPUI extracted from the Zed monorepo as a standalone workspace, with the layout engine reworked to keep what did not change between frames.
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit): Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
@@ -117,10 +120,12 @@
 - [tw93/Pake](https://github.com/tw93/Pake): Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill): SwiftUI agent skill for Claude Code, Codex, and other AI tools.
 - [utopyin/effect-gpui](https://github.com/utopyin/effect-gpui): A native GPUI Shell renderer for Effect UI and Effect Atom.
+- [uuvsimulator/uuv_simulator](https://github.com/uuvsimulator/uuv_simulator) · archived: Gazebo/ROS packages for underwater robotics simulation.
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render): The Generative UI framework.
 - [vercel/examples](https://github.com/vercel/examples): Enjoy our curated collection of examples and solutions.
 - [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios): A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects.
 - [vuejs/core](https://github.com/vuejs/core): 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
+- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas): A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma).
 - [whiskerrs/whisker](https://github.com/whiskerrs/whisker): Build native iOS, Android, web and desktop apps in Rust.
 - [zats/permiso](https://github.com/zats/permiso): Permission dialog for accessibility settings as seen in Codex Computer Use https://x.com/lexrus/status/2044929029334245819.
 - [zed-industries/gpui](https://github.com/zed-industries/gpui): A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes.

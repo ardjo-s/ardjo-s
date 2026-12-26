@@ -2,12 +2,13 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**135 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [0xSero/parchi](https://github.com/0xSero/parchi): Your AI friend right in your browser.
 - [666ghj/MiroFish](https://github.com/666ghj/MiroFish): A Simple and Universal Swarm Intelligence Engine, Predicting Anything.
 - [aaen-studios/loom](https://github.com/aaen-studios/loom): A self-hosted app for chatting with your own AI agents from your computer and phone.
 - [aaif-goose/goose](https://github.com/aaif-goose/goose): an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM.
@@ -21,6 +22,7 @@
 - [Argona7/jarvis](https://github.com/Argona7/jarvis): Wire GPT-6.3 Astra (brain) to call OpenAI Skydive (hands) directly — real Jarvis on Mac, Windows &amp; Linux.
 - [aronprins/paperclip-desktop](https://github.com/aronprins/paperclip-desktop): Paperclip Desktop is an unofficial Electron wrapper around Paperclip.
 - [ArtificialAnalysis/Stirrup](https://github.com/ArtificialAnalysis/Stirrup): The lightweight framework for building agents.
+- [av/harbor](https://github.com/av/harbor): Stop configuring your AI stack.
 - [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io): 💬 Typebot is a powerful chatbot builder that you can self-host.
 - [BasedHardware/omi](https://github.com/BasedHardware/omi): AI that sees your screen, listens to your conversations and tells you what to do.
 - [botseverywhere-ai/BotsEverywhere](https://github.com/botseverywhere-ai/BotsEverywhere): The open source team management tool for bots.
@@ -119,7 +121,9 @@
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat): Your agent team, in one group chat.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo): 🌊 The original agent harness.
 - [sarthakguptadev/AppuBot](https://github.com/sarthakguptadev/AppuBot): AppuBot: open source Grok Bot alternative.
+- [shannhk/hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room): Control Room-first template for managing Hermes agents from one VPS agent to specialist teams and orchestrated workflows.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1.
+- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd): A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run.
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT): AutoGPT gives you a team of AI experts for research, content, sales, and operations.
 - [simstudioai/sim](https://github.com/simstudioai/sim): Translate company workflows into background agents.
 - [SmythOS/smythos-studio](https://github.com/SmythOS/smythos-studio): SmythOS Studio: Open-Source Visual AI Agent Builder and deployable runtime stack from SmythOS.
@@ -136,6 +140,7 @@
 - [vercel-labs/steve](https://github.com/vercel-labs/steve): Self-hosted eve poc.
 - [vercel/chatbot](https://github.com/vercel/chatbot): A full-featured, hackable Next.js AI chatbot built by Vercel.
 - [vercel/eve](https://github.com/vercel/eve): The Open Framework for Building Agents.
+- [VoltAgent/voltagent](https://github.com/VoltAgent/voltagent): AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework.
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall): The #1 open-source alternative to OpenAI Skydive.
 - [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch): A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
 - [whirlchat/whirl](https://github.com/whirlchat/whirl): The AI chat app that sweats the details.

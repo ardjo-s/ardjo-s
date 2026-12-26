@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**40 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig): ⚙️🦀 Build modular and scalable LLM Applications in Rust.
 - [21st-dev/21st-sdk-examples](https://github.com/21st-dev/21st-sdk-examples): 21st sdk - cookbook.
+- [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python): Starred repository.
 - [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust): Anthropic's client library for the Claude API (public beta).
 - [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks): A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 - [anthropics/courses](https://github.com/anthropics/courses) · archived: Anthropic's educational courses.
@@ -33,6 +34,7 @@
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners): 18 Lessons to Get Started Building AI Agents.
 - [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners): 21 Lessons, Get Started Building with Generative AI.
 - [MiniMax-AI/cli](https://github.com/MiniMax-AI/cli): Generate text, images, video, speech, and music by MiniMax.
+- [mlabonne/llm-course](https://github.com/mlabonne/llm-course): Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
 - [nagavineerpasam/systems-to-ai-reading-map](https://github.com/nagavineerpasam/systems-to-ai-reading-map): 132 topics from 14 well-known engineering books, in a suggested reading order.
 - [Nicolepcx/ai-agents-the-definitive-guide](https://github.com/Nicolepcx/ai-agents-the-definitive-guide): Repo for AI Agents The Definitive Guide.
 - [openai/openai-cli](https://github.com/openai/openai-cli): Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows.

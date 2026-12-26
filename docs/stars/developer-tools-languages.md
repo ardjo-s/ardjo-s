@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**158 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,11 +11,13 @@
 - [1Password/typeshare](https://github.com/1Password/typeshare): Typeshare is the ultimate tool for synchronizing your type definitions between Rust and other languages for seamless FFI.
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus): GitNexus: The Zero-Server Code Intelligence Engine.
 - [adithya-s-k/GitVizz](https://github.com/adithya-s-k/GitVizz): Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
+- [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering): Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
 - [alienlang/alien](https://github.com/alienlang/alien): Starred repository.
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
 - [Aniket-508/effectpress](https://github.com/Aniket-508/effectpress): The beautiful &amp; flexible Effect docs framework.
 - [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything.
 - [anthropics/rattle](https://github.com/anthropics/rattle): Starred repository.
+- [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep): ⚡A CLI tool for code structural search, lint and rewriting.
 - [astral-sh/uv](https://github.com/astral-sh/uv): An extremely fast Python package and project manager, written in Rust.
 - [Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem): Semantic version control =&gt; entity-level diffs, blame, and impact analysis on top of git.
 - [Ataraxy-Labs/weave](https://github.com/Ataraxy-Labs/weave): Entity-level git merge driver.
@@ -33,6 +35,7 @@
 - [CodeBoarding/CodeBoarding](https://github.com/CodeBoarding/CodeBoarding): Interactive architecture diagrams for codebases.
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
 - [decocereus/blood-code](https://github.com/decocereus/blood-code): Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
+- [dedene/zentty](https://github.com/dedene/zentty): A native macOS terminal for agent-driven development, built on Ghostty.
 - [denoland/deno](https://github.com/denoland/deno): A modern runtime for JavaScript and TypeScript.
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering): 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
 - [dmtrKovalenko/fff](https://github.com/dmtrKovalenko/fff): The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS.
@@ -65,6 +68,7 @@
 - [heynickc/awesome-ddd](https://github.com/heynickc/awesome-ddd): A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources.
 - [hjunhuh/awesome-rust](https://github.com/hjunhuh/awesome-rust) · fork: A curated list of Rust code and resources.
 - [hound-search/hound](https://github.com/hound-search/hound): Lightning fast code searching made easy.
+- [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy): .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&amp;more) - cross-platform!.
 - [indexable-inc/blaze](https://github.com/indexable-inc/blaze): A programming system for machines that write code.
 - [jbee37142/Interview_Question_for_Beginner](https://github.com/jbee37142/Interview_Question_for_Beginner): :boy: :girl: Technical-Interview guidelines written for those who started studying programming.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington): A build cache for Rust.
@@ -82,6 +86,7 @@
 - [Kristories/awesome-guidelines](https://github.com/Kristories/awesome-guidelines): Programming style, best practices, and coding conventions.
 - [kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes): git push no-mistakes.
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache): Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more.
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki): OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
 - [leostera/cargo-gc](https://github.com/leostera/cargo-gc): Autocompactable ./target dir for cargo projects.
 - [lewagon/setup](https://github.com/lewagon/setup): Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp.
 - [linuz90/gists.sh](https://github.com/linuz90/gists.sh): Starred repository.
@@ -111,6 +116,7 @@
 - [OpenModelica/OpenModelica](https://github.com/OpenModelica/OpenModelica): OpenModelica is an open-source Modelica-based modeling and simulation environment intended for industrial and academic usage.
 - [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!.
 - [oven-sh/bun](https://github.com/oven-sh/bun): Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.
+- [oxc-project/oxc](https://github.com/oxc-project/oxc): ⚓ A collection of high-performance JavaScript tools.
 - [oxc-project/tsrs](https://github.com/oxc-project/tsrs): Rust port of the TypeScript 7 type checker.
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love): Papers from the computer science community to read and discuss.
 - [PaulSolt/DocSetQuery](https://github.com/PaulSolt/DocSetQuery): Tooling for Agents to Create Markdown Documentation from DocSet Bundles.
@@ -132,6 +138,7 @@
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
+- [skylot/jadx](https://github.com/skylot/jadx): Dex to Java decompiler.
 - [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs): Turn code into clarity.
 - [steipete/ReleaseBar](https://github.com/steipete/ReleaseBar): Release freshness dashboard for open source maintainers.
 - [steipete/RepoBar](https://github.com/steipete/RepoBar): Show status of GitHub Repos right in your menu bar and terminal: CI, Issues, Pull Requests, Latest Release.
@@ -140,6 +147,7 @@
 - [t3dotgg/v8-rattle](https://github.com/t3dotgg/v8-rattle): ⚠️ EXPERIMENTAL, DO NOT USE.
 - [taichi-dev/taichi](https://github.com/taichi-dev/taichi): Productive, portable, and performant GPU programming in Python.
 - [tellus-rs/tellus](https://github.com/tellus-rs/tellus): An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering.
+- [termux/termux-app](https://github.com/termux/termux-app): Termux - a terminal emulator application for Android OS extendible by variety of packages.
 - [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet): A list of cool features of Git and GitHub.
 - [tmux/tmux](https://github.com/tmux/tmux): tmux source code.
 - [tobi/try](https://github.com/tobi/try): fresh directories for every vibe.
@@ -151,6 +159,7 @@
 - [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite): ⚡️ A curated list of awesome things related to Vite.js.
 - [wired-layer-co-labs/uv-blood](https://github.com/wired-layer-co-labs/uv-blood): Rewrite of uv in Blood.
 - [wlsdks/ontology-atlas](https://github.com/wlsdks/ontology-atlas): A desktop app for work you hand to AI agents.
+- [xdevplatform/xurl](https://github.com/xdevplatform/xurl): The official CLI for the X API.
 - [xevrion/peek-a-repo](https://github.com/xevrion/peek-a-repo): Peek inside GitHub files and folders without clicking.
 - [y-s-z/Arcforge](https://github.com/y-s-z/Arcforge): Open source Architecture design IDE for building and visualizing backend logic.
 - [zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course): A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.

@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -22,6 +22,7 @@
 - [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio): Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
+- [hexgrad/kokoro](https://github.com/hexgrad/kokoro): https://hf.co/hexgrad/Kokoro-82M.
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot): ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
 - [hummingbird-player/hummingbird](https://github.com/hummingbird-player/hummingbird): [mirror] Modern music player written in Rust using GPUI with a focus on design and performance.
 - [IndyWH/music-box-tracker](https://github.com/IndyWH/music-box-tracker): Starred repository.
@@ -43,6 +44,7 @@
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice): Open-Source Frontier Voice AI.
 - [mirli-ai/soundbox](https://github.com/mirli-ai/soundbox): Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models.
 - [Muesli-HQ/muesli](https://github.com/Muesli-HQ/muesli): Muesli: agent-native private meeting transcription + dictation for macOS (Granola + WisprFlow + Littlebird/Screenpipe alternative).
+- [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE): YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.
 - [native-bond-lab/Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction): Full-duplex voice for coding agents: talk to Claude Code and DeepSeek Harness out loud.
 - [noahdevkagan/meetmouse](https://github.com/noahdevkagan/meetmouse): MeetMouse — a private macOS meeting coach with on-device transcription and local AI.
 - [NVIDIA-AI-Blueprints/pdf-to-podcast](https://github.com/NVIDIA-AI-Blueprints/pdf-to-podcast): Transform PDFs into AI podcasts for engaging on-the-go audio content.
@@ -69,6 +71,7 @@
 - [Vaibhavs10/insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper): Starred repository.
 - [vleerapp/vleer](https://github.com/vleerapp/vleer): Music, but without the subscription.
 - [webville-dev/timbre-blood](https://github.com/webville-dev/timbre-blood): A native Spotify player for Linux, written in Blood.
+- [williamzujkowski/live-coding-music-mcp](https://github.com/williamzujkowski/live-coding-music-mcp): A Model Context Protocol (MCP) server that gives Claude direct control over Strudel.cc for AI-assisted music generation and live coding.
 - [wrong-nebula/glide](https://github.com/wrong-nebula/glide): Fast, local-first native Swift 6 macOS voice &amp; desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror.
 - [xikhar/persona](https://github.com/xikhar/persona): Bringing real-time voice to life.
 - [ygivenx/freeWispr](https://github.com/ygivenx/freeWispr): Free, local, privacy-first dictation for macOS — like Wispr but open source.

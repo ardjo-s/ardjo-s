@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**48 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -35,7 +35,9 @@
 - [leostera/lintbook](https://github.com/leostera/lintbook): :book: a fast, reproducible, flexible multi-language linter for the ai age.
 - [mapbox/pixelmatch](https://github.com/mapbox/pixelmatch): The smallest, simplest and fastest JavaScript pixel-level image comparison library.
 - [mattzcarey/everystate](https://github.com/mattzcarey/everystate): lightning fast, formal verification engine.
+- [MG1937/ASC](https://github.com/MG1937/ASC): ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.
 - [microsoft/playwright](https://github.com/microsoft/playwright): Playwright is a framework for Web Testing and Automation.
+- [millionco/react-doctor](https://github.com/millionco/react-doctor): Your agent writes bad React.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk): Review-first terminal diff viewer for agentic coders.
 - [nanoapi-io/napi](https://github.com/nanoapi-io/napi): Software architecture tooling for the AI age.
 - [openreplay/openreplay](https://github.com/openreplay/openreplay): Session replay, cobrowsing and product analytics you can self-host.
@@ -48,11 +50,14 @@
 - [RevylAI/greenlight](https://github.com/RevylAI/greenlight): Pre-submission compliance scanner for the Apple App Store and Google Play.
 - [rust-lang/rust-clippy](https://github.com/rust-lang/rust-clippy): A bunch of lints to catch common mistakes and improve your Rust code.
 - [shadcn-ui/lint](https://github.com/shadcn-ui/lint): An agent-first linter for Tailwind design systems.
+- [sidwebworks/nit](https://github.com/sidwebworks/nit): Code review for power users: go to definition and search across the repository in any pull request, from the keyboard.
 - [subsy/gardener](https://github.com/subsy/gardener): Starred repository.
+- [sverweij/dependency-cruiser](https://github.com/sverweij/dependency-cruiser): Validate and visualize dependencies.
 - [TheOrcDev/shadscan](https://github.com/TheOrcDev/shadscan): Deterministic UI audits for shadcn apps, built for your terminal, your CI, and your AI agent.
 - [tns-research/counterpoint](https://github.com/tns-research/counterpoint): A producer-critic loop inside Claude Code: Claude Opus and OpenAI Codex cross-check each other before a turn ships.
 - [vercel-labs/dev3000](https://github.com/vercel-labs/dev3000): Captures your web app's complete development timeline - server logs, browser events, console messages, network requests, and automatic screenshots - in a unified, timestamped feed for AI debugging.
 - [vercel-labs/emulate](https://github.com/vercel-labs/emulate): API emulators for local dev, CI and sandboxes.
 - [vitest-dev/vitest](https://github.com/vitest-dev/vitest): Next generation testing framework powered by Vite.
+- [webpro-nl/knip](https://github.com/webpro-nl/knip): ✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects.
 - [whiskerrs/benchmarks](https://github.com/whiskerrs/benchmarks): The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone.
 - [yusuftayman/porism](https://github.com/yusuftayman/porism): Coding agents model your code's rules with TLA+ and Lean, then pin them to your own tests as known violations.

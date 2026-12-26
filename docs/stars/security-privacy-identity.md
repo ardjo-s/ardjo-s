@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai): Your own uncensored AI on your computer or phone.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system.
 - [baronunread/blood-oath](https://github.com/baronunread/blood-oath): Accounts and sign-in for Blood apps.
 - [bartan34/yardmaster](https://github.com/bartan34/yardmaster): Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets.
 - [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step.
@@ -20,10 +21,13 @@
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon): Autonomous Hacking Agent for Red Team.
 - [clawvisor/clawvisor](https://github.com/clawvisor/clawvisor): API gateway for purpose-based authorization for AI agents.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.
+- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden): Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
 - [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio): An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data.
 - [ente/ente](https://github.com/ente/ente): 💚 End-to-end encrypted cloud for everything.
 - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything): Find the holes before someone else does.
+- [frida/frida](https://github.com/frida/frida): Main repo for hosting release binaries.
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks): Find secrets with Gitleaks 🔑.
+- [gojue/ecapture](https://github.com/gojue/ecapture): Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation.
 - [google/mantis](https://github.com/google/mantis): A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.
 - [google/oss-fuzz](https://github.com/google/oss-fuzz): OSS-Fuzz - continuous fuzzing for open source software.
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover): A privacy-first app that strips AI watermarks from content you own.
@@ -35,6 +39,7 @@
 - [JamesANZ/learn-solidity-with-examples](https://github.com/JamesANZ/learn-solidity-with-examples): Learn solidity with examples.
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist): 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026.
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive): Protect your SSH keys with your Mac's Secure Enclave.
+- [maxktz/opensec](https://github.com/maxktz/opensec): Donate your spare AI usage for Open Source security.
 - [megadose/holehe](https://github.com/megadose/holehe): holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
 - [Michaelliv/psst](https://github.com/Michaelliv/psst): 🤫 AI-native secrets manager.
 - [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit): AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents.

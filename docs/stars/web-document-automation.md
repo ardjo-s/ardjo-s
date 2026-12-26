@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**49 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,11 +27,13 @@
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
 - [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector): Fast Rust library for PDF inspection, classification, and text extraction.
+- [getmaxun/maxun](https://github.com/getmaxun/maxun): Turn any website into a structured API.
 - [gocolly/colly](https://github.com/gocolly/colly): Elegant Scraper and Crawler Framework for Golang.
 - [google/langextract](https://github.com/google/langextract): A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.
 - [internetarchive/heritrix3](https://github.com/internetarchive/heritrix3): Heritrix is the Internet Archive's open-source, extensible, web-scale, archival-quality web crawler project.
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files.
 - [jkrup/jeveryword](https://github.com/jkrup/jeveryword): Text extraction with Jev: field extraction, PII detection and exact quotes, built on TypeSafe's Jev.
+- [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser): Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping.
 - [kha-white/manga-ocr](https://github.com/kha-white/manga-ocr): Optical character recognition for Japanese text, with the main focus being Japanese manga.
 - [Kozea/WeasyPrint](https://github.com/Kozea/WeasyPrint): The awesome document factory.
 - [lawkitt/mdoc](https://github.com/lawkitt/mdoc): Prepare sensitive documents for AI.
@@ -43,6 +45,7 @@
 - [projectdiscovery/katana](https://github.com/projectdiscovery/katana): A next-generation crawling and spidering framework.
 - [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
+- [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai): Python scraper based on AI.
 - [scrapy/scrapy](https://github.com/scrapy/scrapy): Scrapy, a fast high-level web crawling &amp; scraping framework for Python.
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
