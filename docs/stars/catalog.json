@@ -18842,7 +18842,7 @@
       "id": "R_kgDORvZ3aQ",
       "name": "eugeniughelbur/obsidian-second-brain",
       "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
-      "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
+      "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
       "category": "category_05",
       "purpose": "Conserver la mémoire des agents dans un coffre Obsidian en Markdown.",
       "keywords": [
@@ -18865,7 +18865,13 @@
       "evidence_quote": "persistent memory for Claude Code, Codex, Cursor and Grok Bot",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents."
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOSQOgGQ",
