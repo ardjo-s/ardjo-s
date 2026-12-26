@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**31 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**34 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [1337isnot1337/solved-conjectures](https://github.com/1337isnot1337/solved-conjectures): math drop, curated by OpenAI Codex and Cinna Davis.
 - [adidshaft/atria](https://github.com/adidshaft/atria): Open-source, local-first iOS companion for compatible WHOOP straps.
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Fully autonomous &amp; self-evolving research from idea to paper.
+- [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch): Turn your coding agents into research agents.
 - [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity): Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization.
 - [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr): Self-hosted workout tracker that's fun to come back to.
 - [celltype/celltype-agent](https://github.com/celltype/celltype-agent): Starred repository.
@@ -30,10 +31,12 @@
 - [mattzh72/articraft](https://github.com/mattzh72/articraft): Reference code for the articraft paper.
 - [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed): Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill): The #1 agentic social search engine.
+- [numpy/numpy](https://github.com/numpy/numpy): The fundamental package for scientific computing with Python.
 - [openai/math](https://github.com/openai/math): Starred repository.
 - [ryanbr/noop](https://github.com/ryanbr/noop) · fork: Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device.
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl): Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components.
+- [scipy/scipy](https://github.com/scipy/scipy): SciPy library main repository.
 - [Stellarium/stellarium](https://github.com/Stellarium/stellarium): Stellarium is a free GPL software which renders realistic skies in real time with OpenGL.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [tinyhumansai/problems-of-life](https://github.com/tinyhumansai/problems-of-life): Solve any problem in life.

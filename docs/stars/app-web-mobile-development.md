@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**121 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**122 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -84,6 +84,7 @@
 - [MiniMax-AI/skills](https://github.com/MiniMax-AI/skills): Starred repository.
 - [mintlify/starter](https://github.com/mintlify/starter): The starter kit for your mintlify project.
 - [MobAI-App/simslim](https://github.com/MobAI-App/simslim): Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need.
+- [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill): MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie.
 - [nativewind/nativewind](https://github.com/nativewind/nativewind): The utility-first workflow you love from Tailwind CSS in your React Native applications.
 - [nellavio/nellavio](https://github.com/nellavio/nellavio): 🚀 Next.js dashboard starter with auth, i18n, RBAC, 18 pages and 90+ UI components.
 - [ooolzhas/annotatekit](https://github.com/ooolzhas/annotatekit): Visual feedback for iOS apps for coding agents (SwiftUI, UIKit, React Native, Expo).

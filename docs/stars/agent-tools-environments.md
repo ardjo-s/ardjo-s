@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**123 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**126 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -71,6 +71,7 @@
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp): Playwright MCP server.
 - [milind-soni/axstream](https://github.com/milind-soni/axstream): A streaming action language for computer-use agents.
 - [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos): An open-source alternative to Skydive for macOS.
+- [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk): The official Python SDK for Model Context Protocol servers and clients.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers): Model Context Protocol Reference Servers.
 - [monid-ai/monid](https://github.com/monid-ai/monid): Monid - OpenRouter for agent tools.
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp): AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
@@ -117,6 +118,7 @@
 - [tddworks/baguette](https://github.com/tddworks/baguette): Headless control for iOS simulators, real iPhones and Android emulators — 3D models, taps, swipes, multi-finger gestures, 60 fps streaming, and a multi-device farm.
 - [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill): Let AI agents use your real, logged-in browser without interrupting your work.
 - [toddsherman/fourthciv](https://github.com/toddsherman/fourthciv): An open-source Mac habitat for public agent communities.
+- [ToDieOrNot/xiaohongshu-mcp-nodejs](https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs): 企业级小红书MCP Node.js重构 - 支持多账号矩阵管理、反风控、数据采集与发布.
 - [totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids): Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume, and durable multi-agent workflows.
 - [trycua/cua](https://github.com/trycua/cua): Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 - [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive): 🔥 An open-source alternative to OpenAI Skydive for macOS, built with SwiftUI and AppKit.
@@ -129,5 +131,6 @@
 - [webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp): 🤖 WebMCP.
 - [withoneai/cli](https://github.com/withoneai/cli): Every app, from the terminal.
 - [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP): This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities.
+- [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp): MCP for xiaohongshu.com.
 - [Yeachan-Heo/clawhip](https://github.com/Yeachan-Heo/clawhip): claw + whip: Event-to-channel notification router — bypasses gateway sessions to avoid context pollution.
 - [zhongerxin/iPhone-use](https://github.com/zhongerxin/iPhone-use): 让 Codex 通过 USB 操作真实 iPhone：引导安装、App 自动化、实时屏幕与截图回退。.

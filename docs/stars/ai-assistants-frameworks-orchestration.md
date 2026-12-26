@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -30,6 +30,7 @@
 - [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native): Apps that adapt to every person.
 - [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control): Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow): An open-source long-horizon SuperAgent harness that researches, codes, and creates.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。.
 - [cloudflare/agents](https://github.com/cloudflare/agents): Build and deploy AI Agents on Cloudflare.
 - [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack): Deploy your own always-on AI bots to Vercel with one command.
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit): The Frontend Stack for Agents &amp; Generative UI.

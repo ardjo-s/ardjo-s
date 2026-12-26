@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -75,5 +75,7 @@
 - [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike): Starred repository.
 - [WeiminWu2000/Genome_JEPA](https://github.com/WeiminWu2000/Genome_JEPA): Genome-JEPA: Can JEPA improve DNA sequence design?.
 - [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm): Algorithm powering the For You feed on X.
+- [yandex-research/mmview](https://github.com/yandex-research/mmview): Multiview ensemble for multimodal tabular data.
+- [YanjieZe/GMR](https://github.com/YanjieZe/GMR): [ICRA 2026] GMR: General Motion Retargeting.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA): INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
 - [zyddnys/manga-image-translator](https://github.com/zyddnys/manga-image-translator) · review needed · low confidence: Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ https://greasyfork.org/en/scripts/437569-cotrans-manga-image-translator-regular-edition.
