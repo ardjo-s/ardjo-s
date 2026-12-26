@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**126 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -102,6 +102,7 @@
 - [QwenLM/Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins): Make any agent harness multimodal-native.
 - [reason-machines/reason-network](https://github.com/reason-machines/reason-network): Reason Network: your team's coding agents, talking to each other.
 - [rebel0789/codexpro](https://github.com/rebel0789/codexpro): Use ChatGPT Developer Mode as a local coding agent for your repo through MCP.
+- [receptron/mulmoterminal](https://github.com/receptron/mulmoterminal): Run multiple Claude Code and Codex sessions in parallel — a browser terminal grid that shows which agent needs you.
 - [remorses/playwriter](https://github.com/remorses/playwriter): Chrome extension &amp; CLI to let agents control your browser.
 - [ronadin2002/jev-cua](https://github.com/ronadin2002/jev-cua): Voice and text control for macOS.
 - [runtm-ai/runtm](https://github.com/runtm-ai/runtm): Open-source sandboxes where coding agents build and deploy.

@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**117 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**120 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -56,10 +56,12 @@
 - [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer): multiplayer coding agent workspace.
 - [iamlukethedev/Claw3D](https://github.com/iamlukethedev/Claw3D): Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications.
 - [icons8/hub](https://github.com/icons8/hub): Hub: run 100 Claude Code or Codex sessions like 5.
+- [imbue-ai/sculptor](https://github.com/imbue-ai/sculptor): Build product with grounded, parallel coding agents.
 - [inferstep/ATLAS](https://github.com/inferstep/ATLAS): Adaptive Test-time Learning and Autonomous Specialization.
 - [jarrodwatts/claude-delegator](https://github.com/jarrodwatts/claude-delegator) · archived: Delegate tasks to Codex and Gemini directly from within Claude Code.
 - [jasonkneen/r3code](https://github.com/jasonkneen/r3code): A rust-based implementation of T3-Code.
 - [jeremymcs/patchdeck](https://github.com/jeremymcs/patchdeck): Autonomous GitHub PR/Issue babysitter — watches repos, triages Issues &amp; PR review feedback, and dispatches local AI agents to fix code.
+- [kbwo/ccmanager](https://github.com/kbwo/ccmanager): Coding Agent Session Manager for Claude Code / Gemini CLI / Codex CLI / Cursor Agent / Copilot CLI / Cline CLI / OpenCode / Kimi CLI.
 - [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate): Talk to one agent.
 - [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe): An Open-Source Asynchronous Coding Agent.
 - [lassejlv/pi-rs](https://github.com/lassejlv/pi-rs): Starred repository.
@@ -78,6 +80,7 @@
 - [MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) · archived: [Archived] Legacy Python Kimi CLI, no longer maintained.
 - [multica-ai/multica](https://github.com/multica-ai/multica): The team workspace for coding agents.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig): Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
+- [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst): Nimbalyst - The open-source visual workspace for Claude Code, Codex, and OpenCode.
 - [open-inspect/background-agents](https://github.com/open-inspect/background-agents): An open-source background agents coding system.
 - [openai/codex](https://github.com/openai/codex): Coding agent that runs in your terminal.
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc): Use Codex from Claude Code to review code or delegate tasks.

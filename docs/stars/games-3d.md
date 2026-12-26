@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**276 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**281 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -49,6 +49,7 @@
 - [Bndrwe/bob](https://github.com/Bndrwe/bob): A 3D modeling, lighting and rendering engine for AI agents.
 - [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD): An AI agent skill for interior LiDAR scans.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows.
+- [BradyAJohnston/MolecularNodes](https://github.com/BradyAJohnston/MolecularNodes): Toolbox for molecular animations in Blender, powered by Geometry Nodes.
 - [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3): Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3): Depth Anything 3.
 - [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot): A curated list of free/libre plugins, scripts and add-ons for Godot.
@@ -102,11 +103,14 @@
 - [gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt): Turn one image of anything into a 3D sculpt measured against that image: registered views, map-fitting passes, Blender replay and timelapse.
 - [gokayfem/reference-to-game](https://github.com/gokayfem/reference-to-game): Input-agnostic reference-to-game skill: preserve style and colors while building playable games.
 - [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills): Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2.
+- [gokayfem/silverscreen](https://github.com/gokayfem/silverscreen): Fifty 30-second landscape films rendered live in WebGL 2 and Three.js.
+- [gokayfem/spectral](https://github.com/gokayfem/spectral): Edit Gaussian splats with GLSL in the browser.
 - [gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender): Turn a reference video, image or idea into an editable procedural Blender node system: a coding-agent skill with a tested Geometry/Shader/compositor node-group library.
 - [gokayfem/video-to-physics](https://github.com/gokayfem/video-to-physics): Turn a reference video, image or idea into a verified physics reconstruction in Blender: measure the clip, solve and benchmark the real physics, verify it independently, render it in the same scene.
 - [google/GNM](https://github.com/google/GNM): An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - [google/model-viewer](https://github.com/google/model-viewer): Easily display interactive 3D models on the web and in AR!.
 - [google/vrooom](https://github.com/google/vrooom): Starred repository.
+- [graphdeco-inria/gaussian-splatting](https://github.com/graphdeco-inria/gaussian-splatting): Original reference implementation of "3D Gaussian Splatting for Real-Time Radiance Field Rendering".
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
@@ -243,6 +247,7 @@
 - [SummerEngine/summer](https://github.com/SummerEngine/summer): The game engine built for AI.
 - [SwitchRECOMP-Dev/SwitchRECOMP](https://github.com/SwitchRECOMP-Dev/SwitchRECOMP): Static recompiler for Nintendo Switch games.
 - [takram-design-engineering/three-geospatial](https://github.com/takram-design-engineering/three-geospatial): Geospatial Rendering in Three.js.
+- [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2): High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models.
 - [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1): From Images to High-Fidelity 3D Assets with Production-Ready PBR Material.
 - [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0): Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels with Hunyuan3D World Model.
 - [Tencent-Hunyuan/HY-Motion-1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0): HY-Motion model for 3D human motion or 3D character animation generation.

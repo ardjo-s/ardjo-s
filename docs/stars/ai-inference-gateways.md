@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**80 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -56,6 +56,7 @@
 - [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V): Lightweight Image Video Action Generation Inference Framework.
 - [morphic-lang/morphic](https://github.com/morphic-lang/morphic): Pure functional programming with whole-program mutability inference.
 - [MrMarciaOng/composer-api](https://github.com/MrMarciaOng/composer-api): Starred repository.
+- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router): One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
 - [mw00/project-maya](https://github.com/mw00/project-maya): Run 26B-748B open MoE models locally across VRAM, RAM &amp; NVMe on NVIDIA, AMD &amp; Intel Arc (from 8 GB VRAM).
 - [navaneethkrishnansuresh/Inference-Engineering](https://github.com/navaneethkrishnansuresh/Inference-Engineering): Starred repository.
 - [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm): MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.

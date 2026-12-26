@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**284 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**285 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -212,6 +212,7 @@
 - [PKU-YuanGroup/Helios](https://github.com/PKU-YuanGroup/Helios): [TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model.
 - [PopostAI/popost](https://github.com/PopostAI/popost): Remake viral videos and image posts with AI agents.
 - [posts-design/mcp](https://github.com/posts-design/mcp): Hosted MCP server for posts.design: real social posts, OG images and launch-video breakdowns from top brands, for your design agent.
+- [pradeepxkapoor/mechanical-evolution](https://github.com/pradeepxkapoor/mechanical-evolution): A short animated film rendered entirely from code: a tiny machine that rebuilds itself to survive.
 - [prajvis/creative-plugins](https://github.com/prajvis/creative-plugins): Creative Work Plugins.
 - [presenton/presenton](https://github.com/presenton/presenton): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative).
 - [qhy991/Scientific-Figure-Design](https://github.com/qhy991/Scientific-Figure-Design): Starred repository.
