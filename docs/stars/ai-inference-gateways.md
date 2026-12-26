@@ -42,7 +42,7 @@
 - [Generated-Computers/Locals](https://github.com/Generated-Computers/Locals): Run many AI agents at once on your Mac, up to 3x faster.
 - [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) · review needed · low confidence: Cross-platform, customizable ML solutions for live and streaming media.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
-- [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood): Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access).
+- [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood): llama.cpp, rebuilt in Blood — Apple Metal &amp; NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &amp; Anthropic APIs.
 - [JINO-ROHIT/ml-systems-notes](https://github.com/JINO-ROHIT/ml-systems-notes) · review needed · low confidence: a personal collection of my notes for ml sys.
 - [JINO-ROHIT/tachyon](https://github.com/JINO-ROHIT/tachyon): a LLM inference engine to run on consumer hardware.
 - [katanemo/plano](https://github.com/katanemo/plano): Plano is an AI-native proxy server and data plane for agentic apps.

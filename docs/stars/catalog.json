@@ -23539,7 +23539,7 @@
       "id": "R_kgDOWhUtrw",
       "name": "Heman10x-NGU/llama.blood",
       "url": "https://github.com/Heman10x-NGU/llama.blood",
-      "description": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
+      "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
       "category": "category_07",
       "purpose": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
       "keywords": [],
@@ -23556,9 +23556,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "Heman10x-NGU/blood.cpp",
-          "url": "https://github.com/Heman10x-NGU/blood.cpp"
+          "url": "https://github.com/Heman10x-NGU/blood.cpp",
+          "description": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)"
         },
-        "date": "2026-12-25"
+        "date": "2026-12-26"
       }
     },
     {
