@@ -8,7 +8,7 @@
 
 ## Stars
 
-- [847850277/postman-gpui](https://github.com/847850277/postman-gpui): A native cross-platform HTTP client built with Rust and GPUI, plus postman-g, a Git-native CLI and MCP server for HTTP and SQL end-to-end testing.
+- [847850277/postman-gpui](https://github.com/847850277/postman-gpui): Native Rust + GPUI HTTP client and single-binary CLI/MCP server for Git-native HTTP + SQL (SQLite/MySQL) end-to-end API testing.
 - [9ced176/ceramic-releases](https://github.com/9ced176/ceramic-releases): Ceramic for macOS · downloads and software updates.
 - [a-funk/open-appleremote](https://github.com/a-funk/open-appleremote): Use the first-gen Apple Siri Remote (A1513/A1962) on Linux: unlock it, decode touch and buttons, tvOS-style gestures, a virtual keyboard.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.

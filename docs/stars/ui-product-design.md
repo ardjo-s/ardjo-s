@@ -193,7 +193,7 @@
 - [ricocc/ricoui-blocks](https://github.com/ricocc/ricoui-blocks): RICOUI -  Animated React/HTML components、blocks、Templates.
 - [rit3zh/expandable-bottom-tabs](https://github.com/rit3zh/expandable-bottom-tabs): 🏓 Expandable Liquid Glass tab bar.
 - [rivo/tview](https://github.com/rivo/tview): Terminal UI library with rich, interactive widgets — written in Golang.
-- [Runeicons/runeicons](https://github.com/Runeicons/runeicons): Open-source icon library: 350+ icons in 900+ variants across five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and packages for React, Vue, Svelte, Astro, React Native, Flutter, Figma, VS Code and MCP.
+- [Runeicons/runeicons](https://github.com/Runeicons/runeicons): An open-source icon library with five distinct styles, a built-in SVG editor, and brand logos.
 - [rust-ui/ui](https://github.com/rust-ui/ui): A Shadcn-inspired component registry for Rust.
 - [ruucm/shadergradient](https://github.com/ruucm/shadergradient): Create beautiful moving gradients on Framer, Figma and React.
 - [s0xDk/refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill): A Claude Code skill that applies the concrete design rules from the book Refactoring UI (Wathan &amp; Schoger) — constrained spacing/type/color/shadow scales, hierarchy through weight and color, and depth through emulated light — to building and fixing interfaces.
