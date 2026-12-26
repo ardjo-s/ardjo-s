@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**200 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**201 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -32,6 +32,7 @@
 - [Atharvsinh-codez/REA-Web](https://github.com/Atharvsinh-codez/REA-Web): reverse engineer any website.
 - [awesome-busabase/awsome-busabase](https://github.com/awesome-busabase/awsome-busabase): A curated list of plugins, adapters, and integrations for Busabase.
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin): A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表.
+- [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows): AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd): A skill to stop your coding agent from burying the answer.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator): The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [benjitaylor/skills](https://github.com/benjitaylor/skills): Skills for AI coding agents.

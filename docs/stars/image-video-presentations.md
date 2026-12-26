@@ -2,12 +2,13 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**299 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**303 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) · review needed · low confidence: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [0xpratzyy/dissect](https://github.com/0xpratzyy/dissect): Let Claude watch and analyze any video (YouTube, TikTok, Reels, X): get a frame-accurate blueprint you can rebuild from.
 - [3b1b/manim](https://github.com/3b1b/manim): Animation engine for explanatory math videos.
 - [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library): Open collection of 312 live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.
@@ -95,6 +96,7 @@
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.
 - [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli): gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.
 - [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo): Make videos on the computer you already own.
+- [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager): Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.
 - [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet): Scarlet is an AI video editor for macOS and Windows.
 - [full-aigc-plugins/artcraft-plugin](https://github.com/full-aigc-plugins/artcraft-plugin): Orchestrate VectorCraft, PhotoCraft, EffectCraft, and FilmCraft projects from one brief.
 - [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF): Edit PDF files with Nano Banana.
@@ -257,6 +259,7 @@
 - [sozercan/kaset](https://github.com/sozercan/kaset): 📼 The missing YouTube and YouTube Music macOS app.
 - [storytold/artcraft](https://github.com/storytold/artcraft): ArtCraft is an intentional crafting engine for artists, designers, and filmmakers.
 - [storytold/effectcraft](https://github.com/storytold/effectcraft): EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.
+- [storytold/lightcraft](https://github.com/storytold/lightcraft): LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust.
 - [storytold/photocraft](https://github.com/storytold/photocraft): PhotoCraft: An open-source photo editor written from scratch in pure Rust.
 - [tacyan/AffinityMCP](https://github.com/tacyan/AffinityMCP): Starred repository.
 - [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing): Looksmaxxing for motion graphics.
@@ -304,6 +307,7 @@
 - [zai-org/CogVideo](https://github.com/zai-org/CogVideo): text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023).
 - [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides): Create beautiful slides on the web using a coding agent's frontend skills.
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演.
+- [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip): AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions.
 - [zhoy0409-debug/polish-sci-figures](https://github.com/zhoy0409-debug/polish-sci-figures): Scientific figure toolkit and Figure Studio: editable templates, local statistics, multi-panel editing and SVG/PNG/TIFF export, with skills for Codex and Claude.
 - [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) · review needed · low confidence: Starred repository.
 - [Zulko/moviepy](https://github.com/Zulko/moviepy): Video editing with Python.

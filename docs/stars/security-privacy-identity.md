@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,6 +25,7 @@
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden): Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
 - [data-privacy-stack/presidio](https://github.com/data-privacy-stack/presidio): An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [ente/ente](https://github.com/ente/ente): 💚 End-to-end encrypted cloud for everything.
 - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything): Find the holes before someone else does.
 - [frida/frida](https://github.com/frida/frida): Main repo for hosting release binaries.

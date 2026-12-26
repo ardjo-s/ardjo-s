@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**88 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**89 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -16,6 +16,7 @@
 - [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
+- [ardia-browser/ardia](https://github.com/ardia-browser/ardia): Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents.
 - [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client): Unofficial Firefox VPN client for Android, Windows, macOS, and Linux.
 - [asadm/mechpad](https://github.com/asadm/mechpad): Simulate mechanical keyboard sounds through your MacBook's Force Touch trackpad (no speakers).
 - [aspauldingcode/macwmfx](https://github.com/aspauldingcode/macwmfx): mac window manager effects.

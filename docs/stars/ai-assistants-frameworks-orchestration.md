@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**158 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**160 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -80,6 +80,7 @@
 - [kunchenguid/gnhf](https://github.com/kunchenguid/gnhf): Before I go to bed, I tell my agents: good night, have fun.
 - [kyegomez/swarms](https://github.com/kyegomez/swarms): The Enterprise-Grade Multi-Agent Orchestration Framework.
 - [Kylejeong2/fusion](https://github.com/Kylejeong2/fusion): Reference implementation of Devin Fusion.
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot): AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g.
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents): The batteries-included agent harness.
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain): The agent engineering platform.
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph): Build resilient agents.
@@ -119,6 +120,7 @@
 - [openwaka/openwaka](https://github.com/openwaka/openwaka): Open Source AI employee: Not a chatbot.
 - [openwizdev/OpenWiz](https://github.com/openwizdev/OpenWiz): OpenWiz: the open source kernel for agent factories.
 - [oritera/Cairn](https://github.com/oritera/Cairn): Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
+- [osailabs/ReiShI](https://github.com/osailabs/ReiShI): Autonomous Recursive Self-Improvement (RSI) &amp; LLM pretraining research harness with 60 MCP agent controls, Parquet/DuckDB telemetry, and Archive-as-Baseline scaling.
 - [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus): Own your AI.
 - [OskarGroth/superspace](https://github.com/OskarGroth/superspace): The space for superintelligence — an open-source, local-first workspace for Claude Code, Codex, and Antigravity.
 - [osolmaz/switch](https://github.com/osolmaz/switch): A framework for building decision-model harnesses for any kind of task.

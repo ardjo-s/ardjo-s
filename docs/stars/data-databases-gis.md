@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -61,6 +61,7 @@
 - [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector): A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data.
 - [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata): The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre): A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data.
+- [opengeos/RustGIS](https://github.com/opengeos/RustGIS): A fast, free and open-source GIS in pure Rust.
 - [opengeos/terrio](https://github.com/opengeos/terrio): Pure-Rust geospatial raster and vector data I/O.
 - [openinframap/openinframap](https://github.com/openinframap/openinframap): Open Infrastructure Map, a view of infrastructure data in OpenStreetMap.
 - [openlayers/openlayers](https://github.com/openlayers/openlayers): OpenLayers.
