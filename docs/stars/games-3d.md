@@ -285,7 +285,7 @@
 - [xikhar/playbanana3](https://github.com/xikhar/playbanana3): Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene.
 - [xikhar/spiderbench](https://github.com/xikhar/spiderbench): Anyone can make games.
 - [xikhar/terrabanana](https://github.com/xikhar/terrabanana): Paint a layout, let Nano Banana 3 turn it into 3D terrain.
-- [xirtus/Matsynth](https://github.com/xirtus/Matsynth): mathematically better textures.
+- [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth): mathematically better textures.
 - [xkqin/SpatialRT](https://github.com/xkqin/SpatialRT): SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation.
 - [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed · low confidence: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.

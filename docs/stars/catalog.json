@@ -68544,8 +68544,8 @@
     },
     {
       "id": "R_kgDOWY6wOA",
-      "name": "xirtus/Matsynth",
-      "url": "https://github.com/xirtus/Matsynth",
+      "name": "xirtus/Mapsynth",
+      "url": "https://github.com/xirtus/Mapsynth",
       "description": "mathematically better textures",
       "category": "category_23",
       "purpose": "mathematically better textures",
@@ -68561,7 +68561,14 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "xirtus/Matsynth",
+          "url": "https://github.com/xirtus/Matsynth"
+        },
+        "date": "2026-12-26"
+      }
     },
     {
       "id": "R_kgDOWIH0iA",
