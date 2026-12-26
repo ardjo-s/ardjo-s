@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**163 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**166 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -140,10 +140,12 @@
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
 - [rtzll/sap](https://github.com/rtzll/sap): Lightweight Git worktrees for Apple Silicon Macs.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
+- [sahaj-b/cursor-shaders](https://github.com/sahaj-b/cursor-shaders): Custom cursor shaders for ghostty &amp; kitty terminals (trails and ripple/pulse effects).
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
 - [skylot/jadx](https://github.com/skylot/jadx): Dex to Java decompiler.
 - [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs): Turn code into clarity.
+- [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt): Fast trigram based code search.
 - [steipete/ReleaseBar](https://github.com/steipete/ReleaseBar): Release freshness dashboard for open source maintainers.
 - [steipete/RepoBar](https://github.com/steipete/RepoBar): Show status of GitHub Repos right in your menu bar and terminal: CI, Issues, Pull Requests, Latest Release.
 - [stencil-hq/dquickts](https://github.com/stencil-hq/dquickts): QuickJS with durable execution: suspend running JS, snapshot the whole heap, resume it in another process.
@@ -155,6 +157,7 @@
 - [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet): A list of cool features of Git and GitHub.
 - [tmux/tmux](https://github.com/tmux/tmux): tmux source code.
 - [tobi/try](https://github.com/tobi/try): fresh directories for every vibe.
+- [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter): An incremental parsing system for programming tools.
 - [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs.
 - [vercel-labs/issue-graph](https://github.com/vercel-labs/issue-graph): Find related issues, competing changes, and unresolved follow-ups before you start work.
 - [vercel-labs/opensrc](https://github.com/vercel-labs/opensrc): Fetch source code for npm packages to give AI coding agents deeper context.

@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,12 +25,14 @@
 - [dcostenco/prism-coder](https://github.com/dcostenco/prism-coder): Persistent session memory for AI coding agents — local-first, with on-device inference, associative recall, and drift detection.
 - [DecapodLabs/memoria](https://github.com/DecapodLabs/memoria): memoria.
 - [deeplethe/utopia](https://github.com/deeplethe/utopia): World's first open-source enterprise world model.
+- [deepset-ai/haystack](https://github.com/deepset-ai/haystack): Open-source AI orchestration framework for building context-engineered, production-ready LLM applications.
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp): Local code intelligence for developers and AI agents.
 - [Einsia/OpenChronicle](https://github.com/Einsia/OpenChronicle): Starred repository.
 - [ethanplusai/anywhere](https://github.com/ethanplusai/anywhere): Every agent, one memory: shared project pages that Claude, ChatGPT, Claude Code and Codex all read and write, over MCP.
 - [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain): Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault.
 - [garrytan/gbrain](https://github.com/garrytan/gbrain): Garry's Opinionated OpenClaw/Hermes Agent Brain.
 - [gethrbr/harbor](https://github.com/gethrbr/harbor): Memory and guardrails for AI coding agents.
+- [getzep/graphiti](https://github.com/getzep/graphiti): Build Real-Time Knowledge Graphs for AI Agents.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.

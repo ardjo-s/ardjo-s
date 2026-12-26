@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**153 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**154 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [element-hq/element-x-ios](https://github.com/element-hq/element-x-ios): Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.
 - [elie222/inbox-zero](https://github.com/elie222/inbox-zero): The world's best AI personal assistant for email.
 - [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo): Self-hosted, sharable kanban for humans and agents.
+- [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird): Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan.
 - [every-app/open-mail](https://github.com/every-app/open-mail): A team inbox with an AI agent that reads, drafts and sends email on your domain.
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master): An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.

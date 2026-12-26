@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**198 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**200 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [cursor/cookbook](https://github.com/cursor/cookbook): Starred repository.
 - [cursor/plugins](https://github.com/cursor/plugins): Cursor plugin specification and official plugins.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
+- [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric): Fabric is an open-source framework for augmenting humans using AI.
 - [danielwh2/ply2d](https://github.com/danielwh2/ply2d): ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.
 - [DannyMac180/skills](https://github.com/DannyMac180/skills): AI agent skills created by me: Dan McAteer.
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor): Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
@@ -201,6 +202,7 @@
 - [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills): Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 - [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering): Harness engineering beginner tutorial, from 0 to 1.
 - [willdphan/willphan-skills](https://github.com/willdphan/willphan-skills): Agent skills for making and showing interface work.
+- [wondelai/skills](https://github.com/wondelai/skills): Solve business, design and code problems with the methods of well-known books.
 - [wquguru/harness-books](https://github.com/wquguru/harness-books): Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex.
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0.
 - [xikhar/pixelcore](https://github.com/xikhar/pixelcore): An Agent Skill for making pixel art games and animations.

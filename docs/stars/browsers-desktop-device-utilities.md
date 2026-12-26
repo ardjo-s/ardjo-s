@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**84 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**87 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -23,6 +23,7 @@
 - [bgub/frostlight](https://github.com/bgub/frostlight): Screen sharing from macOS to Wayland.
 - [blitzreels/blitzclean](https://github.com/blitzreels/blitzclean): Native macOS menu-bar monitor for CPU, memory, and disk, with reviewed cleanup for caches, builds, simulators, and AI agents.
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens): Remote desktop for Mac, iPhone and iPad.
+- [CatsJuice/ipad-cursor](https://github.com/CatsJuice/ipad-cursor): ● Mouse effect of iPad in browser that can be used in any framework.
 - [claration/feather](https://github.com/claration/feather): Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.
 - [cmacrae/spacebar](https://github.com/cmacrae/spacebar) · archived: Unmaintained: see kantan, its successor.
 - [codemode-studio/monodrive](https://github.com/codemode-studio/monodrive): A fast file manager built with Rust + GPUI.
@@ -34,6 +35,7 @@
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
 - [fursonek/smooth](https://github.com/fursonek/smooth): A bar, home panel, Start and window switcher for Windows 11, written in Rust.
 - [gaauwe/fast-forward](https://github.com/gaauwe/fast-forward): A window switcher for macOS built in Rust using the gpui framework.
+- [gethomepage/homepage](https://github.com/gethomepage/homepage) · review needed · low confidence: A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.
 - [ggaabe/vibe-controller](https://github.com/ggaabe/vibe-controller): Use an Xbox controller as a customizable macOS desktop input device.
 - [govijr/fix-storage](https://github.com/govijr/fix-storage): A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.
 - [govijr/terminal-mac](https://github.com/govijr/terminal-mac): Entire MacOS running in your terminal.
@@ -79,6 +81,7 @@
 - [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd): Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI.
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
 - [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm): Doriterm: your devices, one terminal.
+- [syncthing/syncthing](https://github.com/syncthing/syncthing): Open Source Continuous File Synchronization.
 - [tahayvr/omarchist](https://github.com/tahayvr/omarchist): A GUI app for Omarchy Linux.
 - [termux/termux-x11](https://github.com/termux/termux-x11): Termux X-server add-on.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.

@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -54,6 +54,7 @@
 - [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex): Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code.
 - [LMCache/LMCache](https://github.com/LMCache/LMCache): LMCache: Supercharge Your LLM with the Fastest KV Cache Layer.
 - [m1guelpf/cog-rust](https://github.com/m1guelpf/cog-rust): Rust containers for machine learning.
+- [maximhq/bifrost](https://github.com/maximhq/bifrost): Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway.
 - [meshapplied/goethe](https://github.com/meshapplied/goethe): Serve your models fast on your own infra in 3 steps.
 - [meta-llama/llama](https://github.com/meta-llama/llama): Inference code for Llama models.
 - [microsoft/BitNet](https://github.com/microsoft/BitNet): Official inference framework for 1-bit LLMs.

@@ -2,18 +2,22 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [51bodila/engineer-virality](https://github.com/51bodila/engineer-virality): Every way to get your product seen and paid, with a prompt for each.
+- [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills): 120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE · CORE-EEAT · CITE · ECHO · SEND · ROAS · STAR · RAMP.
 - [AdityaUmale/rea-brand](https://github.com/AdityaUmale/rea-brand): Reverse-engineer anyone's personal brand: when they grew, what content wins, how they make money, and 10 plays to copy.
 - [adkit/ads-skills](https://github.com/adkit/ads-skills): Claude skills to run ads: advertising &amp; marketing strategy, campaign structure, targeting, creative, and budgets for Google Ads, Meta Ads, TikTok &amp; more.
+- [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads): Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code.
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search): The job search that runs on your machine.
 - [AienTech/dossier](https://github.com/AienTech/dossier): A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
 - [alexeygrigorev/ai-engineering-field-guide](https://github.com/alexeygrigorev/ai-engineering-field-guide): Research into AI engineering interview assignments, take-home challenges, and hiring practices from 2026.
+- [appeeky/aso-skills](https://github.com/appeeky/aso-skills): AI agent skills for App Store Optimization (ASO) and app marketing.
 - [appeeky/ua-skills](https://github.com/appeeky/ua-skills): Agent skills for mobile app paid growth powered by real-time data with APPEEKY MCP.
 - [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills): 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack.
 - [brainstormity/LightPost](https://github.com/brainstormity/LightPost): A lightweight system to automate posting to all of your socials from one dashboard.
@@ -48,6 +52,7 @@
 - [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job): A curated list of awesome remote jobs and resources.
 - [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm): A full-featured CRM built with React, shadcn/ui, and Supabase.
 - [mautic/mautic](https://github.com/mautic/mautic): Mautic: Open Source Marketing Automation Software.
+- [mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup): Compiled list of links from "Ask HN: Where can I post my startup to get beta users?".
 - [noamseg/interview-coach-skill](https://github.com/noamseg/interview-coach-skill): Starred repository.
 - [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions): Daily updated list of Tech Company OAs and Interview Problems.
 - [posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV): :page_facing_up: Awesome CV is LaTeX template for your outstanding job application.
@@ -74,3 +79,4 @@
 - [whoisyurii/checkmygit](https://github.com/whoisyurii/checkmygit): Visualize and share your Github profile in seconds!.
 - [zammad/zammad](https://github.com/zammad/zammad) · review needed · low confidence: Zammad is a web based open source helpdesk/customer support system.
 - [zernio-dev/madison](https://github.com/zernio-dev/madison): Madison is an open source AI agent for your Google and Meta ads.
+- [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude): GEO-first SEO skill for Claude Code.
