@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**288 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**289 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -291,6 +291,7 @@
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.
 - [Zaneris/passenger](https://github.com/Zaneris/passenger): A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 - [Zate/cc-godot](https://github.com/Zate/cc-godot): Starred repository.
+- [zenstory-ai/novel-to-game](https://github.com/zenstory-ai/novel-to-game): 小说改游戏 Agent 技能包：通读拆书、玩法与美术策划、代码构建与盲玩验收，支持网页、互动影游与微信/抖音/TapTap 小游戏 ｜ Agent skills for adapting novels into playable games.
 - [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer): Mesh optimization library that makes meshes smaller and faster to render.
 - [ZhengyiLuo/PHC](https://github.com/ZhengyiLuo/PHC): Official Implementation of the ICCV 2023 paper:  Perpetual Humanoid Control for Real-time Simulated Avatars.
 - [ZiYang-xie/WorldGen](https://github.com/ZiYang-xie/WorldGen): 🌍 WorldGen - Generate Any 3D Scene in Seconds.
