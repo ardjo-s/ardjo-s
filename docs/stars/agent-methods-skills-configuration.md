@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**201 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**202 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -208,4 +208,5 @@
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools): FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0.
 - [xikhar/pixelcore](https://github.com/xikhar/pixelcore): An Agent Skill for making pixel art games and animations.
 - [yikart/AiToEarn](https://github.com/yikart/AiToEarn): Let's use AI to Earn!.
+- [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story): 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels.
 - [zurfyx/jev-browser-skill](https://github.com/zurfyx/jev-browser-skill): Let Jev, TypeSafe's ~100ms decision model, drive your browser.
