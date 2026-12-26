@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**44 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**45 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig): ⚙️🦀 Build modular and scalable LLM Applications in Rust.
 - [21st-dev/21st-sdk-examples](https://github.com/21st-dev/21st-sdk-examples): 21st sdk - cookbook.
+- [567-labs/instructor](https://github.com/567-labs/instructor): structured outputs for llms.
 - [andrewyng/aisuite](https://github.com/andrewyng/aisuite): Simple, unified interface to multiple Generative AI providers.
 - [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python): Starred repository.
 - [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust): Anthropic's client library for the Claude API (public beta).

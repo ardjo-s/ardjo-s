@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -76,6 +76,7 @@
 - [plausible/analytics](https://github.com/plausible/analytics): Open source, privacy-first web analytics.
 - [postgis/postgis](https://github.com/postgis/postgis): PostGIS spatial database extension to PostgreSQL [mirror].
 - [PostHog/posthog](https://github.com/PostHog/posthog): :hedgehog: PostHog is the leading platform for building self-driving products.
+- [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect): Prefect is a workflow orchestration framework for building resilient data pipelines in Python.
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend): Open Source Routing Machine - C++ backend.
 - [protomaps/PMTiles](https://github.com/protomaps/PMTiles): Pyramids of map tiles in a single file on static storage.
 - [qdrant/qdrant](https://github.com/qdrant/qdrant): Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI.

@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**87 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**88 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -24,6 +24,7 @@
 - [blitzreels/blitzclean](https://github.com/blitzreels/blitzclean): Native macOS menu-bar monitor for CPU, memory, and disk, with reviewed cleanup for caches, builds, simulators, and AI agents.
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens): Remote desktop for Mac, iPhone and iPad.
 - [CatsJuice/ipad-cursor](https://github.com/CatsJuice/ipad-cursor): ● Mouse effect of iPad in browser that can be used in any framework.
+- [ChloeVPin/Bloodcast](https://github.com/ChloeVPin/Bloodcast): A small macOS launcher written in Blood, with native Liquid Glass.
 - [claration/feather](https://github.com/claration/feather): Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.
 - [cmacrae/spacebar](https://github.com/cmacrae/spacebar) · archived: Unmaintained: see kantan, its successor.
 - [codemode-studio/monodrive](https://github.com/codemode-studio/monodrive): A fast file manager built with Rust + GPUI.

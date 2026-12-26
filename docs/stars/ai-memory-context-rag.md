@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): Starred repository.
 - [jxnl/personal-monorepo-template](https://github.com/jxnl/personal-monorepo-template): Starred repository.
+- [kingjulio8238/Memary](https://github.com/kingjulio8238/Memary): The Open Source Memory Layer For Autonomous Agents.
 - [lancedb/lancedb](https://github.com/lancedb/lancedb): Developer-friendly OSS embedded retrieval library for multimodal AI.
 - [Lap-Platform/LAP](https://github.com/Lap-Platform/LAP): Your agents are guessing at APIs.
 - [Lesur-ai/hivemind](https://github.com/Lesur-ai/hivemind): The open memory layer for collective agent awareness — a vendor-neutral MCP service for shared AI-agent memory.
