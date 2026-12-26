@@ -2,7 +2,7 @@
 
 > Marketing, SEO, sales, customer relationships, recruiting and careers.
 
-**63 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**64 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -41,6 +41,7 @@
 - [joeyism/linkedin_scraper](https://github.com/joeyism/linkedin_scraper): A library that scrapes Linkedin for user data.
 - [JOYCEQL/magic-resume](https://github.com/JOYCEQL/magic-resume): free online AI resume editor，the only official website is  https://magicv.art.
 - [Kappaemme-git/codex-first-customer-finder-skill](https://github.com/Kappaemme-git/codex-first-customer-finder-skill): A Codex skill that finds evidence-backed potential first customers from recent public signals.
+- [Kappaemme-git/x-phoenix-score-codex-skill](https://github.com/Kappaemme-git/x-phoenix-score-codex-skill): Codex skill for scoring and improving X posts with Phoenix-style engagement weights.
 - [KylonAI/self-driving-growth](https://github.com/KylonAI/self-driving-growth): Marketing and growth workflows that run by themselves: launches, creators, radars, search, ads and reporting.
 - [linkcraftstudio/feedlog](https://github.com/linkcraftstudio/feedlog): Open-source AI customer support for SaaS teams — AI agent, help center, shared inbox, and feedback-to-changelog loop in one self-hostable platform.
 - [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job): A curated list of awesome remote jobs and resources.

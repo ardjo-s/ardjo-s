@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**83 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
 - [feigeCode/navop](https://github.com/feigeCode/navop): Native desktop workspace for databases, servers, and AI — built with Rust and GPUI.
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
+- [fursonek/smooth](https://github.com/fursonek/smooth): A bar, home panel, Start and window switcher for Windows 11, written in Rust.
 - [gaauwe/fast-forward](https://github.com/gaauwe/fast-forward): A window switcher for macOS built in Rust using the gpui framework.
 - [ggaabe/vibe-controller](https://github.com/ggaabe/vibe-controller): Use an Xbox controller as a customizable macOS desktop input device.
 - [govijr/fix-storage](https://github.com/govijr/fix-storage): A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.

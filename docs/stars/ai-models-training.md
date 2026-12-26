@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -55,6 +55,7 @@
 - [openai/gpt-oss](https://github.com/openai/gpt-oss): gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI.
 - [OpenDCAI/OpenWorldLib](https://github.com/OpenDCAI/OpenWorldLib): Unified Codebase for Advanced World Models.
 - [OpenMOSS/Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM): A curated collection of papers, explainers, and resources on World Action Models for embodied AI.
+- [ornith-ai/Ornith-1](https://github.com/ornith-ai/Ornith-1): Starred repository.
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) · archived: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more.
 - [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan): This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project.
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer): Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization.
