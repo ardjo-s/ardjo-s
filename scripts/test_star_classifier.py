@@ -634,7 +634,9 @@ class StarClassifierTest(unittest.TestCase):
         self.assertIn('force_native_sync', workflow)
         self.assertIn('force_native', workflow)
         self.assertIn("steps.classify.outputs.ready == 'true'", workflow)
-        self.assertNotIn('    branches: [main]\n    paths:', workflow)
+        self.assertIn('docs/stars/catalog.json', workflow)
+        self.assertIn("!startsWith(github.event.head_commit.message, 'Classify unsorted GitHub stars')", workflow)
+        self.assertIn("!startsWith(github.event.head_commit.message, 'chore: classify unsorted')", workflow)
         gitignore = (ROOT / '.gitignore').read_text()
         self.assertIn('docs/stars/.classify-jev-cache.json', gitignore)
         self.assertNotIn('Only à trancher rows remain', workflow)
@@ -1355,6 +1357,72 @@ class StarJevGateTest(unittest.TestCase):
         self.assertTrue(decisions[0]['review_required'])
         self.assertEqual(records[0]['classification_confidence'], 'low')
         self.assertIn('rule verify rejected', decisions[0]['reason'])
+
+    def test_rule_verify_swallows_jev_transport_errors(self):
+        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        name = 'MobAI-App/simslim'
+        first = classify.classify_repo(
+            classify.CatalogIndex(self.held),
+            name,
+            classify.metadata_features(features[name]),
+        )
+        if first['review_required'] or 'mobile-sim' not in first.get('applied_rules', []):
+            self.skipTest('simslim is not a high-confidence mobile-sim pick in this catalog')
+
+        def boom(payload, api_key, **kwargs):
+            raise urllib.error.URLError('truncated')
+
+        snapshot, features_by_name = self._unsorted(name, features[name], node_id='UNSORTED-simslim')
+        decisions, records = classify.classify_unsorted(
+            copy.deepcopy(self.held),
+            snapshot,
+            features_by_name=features_by_name,
+            token='',
+            typesafe_api_key='test-key',
+            jev_request=boom,
+        )
+        self.assertEqual(len(decisions), 1)
+        self.assertTrue(decisions[0]['review_required'])
+        self.assertEqual(records[0]['classification_confidence'], 'low')
+        self.assertIn('rule verify skipped', decisions[0]['reason'])
+
+    def test_broad_rule_on_runner_up_does_not_verify_winner(self):
+        features = json.loads((ROOT / 'scripts/testdata/pr14_classify_fixtures.json').read_text())
+        name = 'arjun988/blender-skills'
+        mixed = dict(features[name])
+        mixed['description'] = (
+            (features[name].get('description') or '')
+            + ' Also tested on an Android emulator.'
+        )
+        first = classify.classify_repo(
+            classify.CatalogIndex(self.held),
+            name,
+            classify.metadata_features(mixed),
+        )
+        self.assertEqual(first['category'], 'category_23')
+        self.assertNotIn('mobile-sim', first.get('applied_rules') or [])
+        ranked = {row['category']: row for row in classify.CatalogIndex(self.held).score(
+            name, classify.metadata_features(mixed),
+        )}
+        self.assertIn('mobile-sim', ranked['category_12'].get('applied_rules') or [])
+        if first['review_required']:
+            self.skipTest('blender-skills is not high-confidence with an emulator mention')
+
+        def boom(*args, **kwargs):
+            self.fail('winner without a broad rule must not call Jev')
+
+        snapshot, features_by_name = self._unsorted(name, mixed, node_id='UNSORTED-blender-emu')
+        decisions, records = classify.classify_unsorted(
+            copy.deepcopy(self.held),
+            snapshot,
+            features_by_name=features_by_name,
+            token='',
+            typesafe_api_key='test-key',
+            jev_request=boom,
+        )
+        self.assertFalse(decisions[0]['review_required'])
+        self.assertEqual(records[0]['category'], 'category_23')
+        self.assertEqual(decisions[0]['classification_rounds'], 1)
 
 
 class StarEnrichmentLoopTest(unittest.TestCase):

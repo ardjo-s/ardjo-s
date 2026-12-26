@@ -35,7 +35,7 @@ The classifier uses classified neighbours and domain rules. Rules match reposito
 
 The loop stops when a gate accepts a pick. If the available rounds are exhausted, it publishes a valid stored Jev choice when available, otherwise the classifier's choice. The row retains `review_required`, `classification_confidence: low`, and its last enrichment stage. Missing Jev credentials do not prevent deterministic classification. Identical successful Jev requests can reuse the local cache; failed responses are not stored. The workflow restores a rolling cache before classification.
 
-The classifier workflow runs on `ubuntu-latest` after a successful main sync, or on manual dispatch. With pending rows, it refreshes the catalog and export. A file diff opens or updates the rolling `auto/classify-stars` PR. The workflow verifies its branch, allowed paths, exact head SHA, tests, and export before squash-merging it. Native list synchronization runs in that same job after a classification merge, or when `workflow_dispatch` sets `force_native_sync`. Idle runs with nothing unsorted skip native list sync, Python setup, and the Jev cache restore.
+The classifier workflow runs on `ubuntu-latest` after a successful main sync, a `main` push of `docs/stars/catalog.json` that is not a classify squash-merge, or manual dispatch. With pending rows, it refreshes the catalog and export. A file diff opens or updates the rolling `auto/classify-stars` PR. The workflow verifies its branch, allowed paths, exact head SHA, tests, and export before squash-merging it. Native list synchronization runs in that same job after a classification merge, after a human catalog.json push, or when `workflow_dispatch` sets `force_native_sync`. Classify squash-merges do not start a second job. Idle `workflow_run` jobs with nothing unsorted skip native list sync, Python setup, and the Jev cache restore.
 
 A live repository with a new node ID but an already catalogued name stays in Unsorted for human resolution. Such conflicts are reported in the PR and can remain after a merge. Native list synchronization refuses incomplete classification instead of publishing a guessed membership.
 
@@ -47,7 +47,7 @@ env -u TYPESAFE_API_KEY python3 scripts/classify-github-stars.py --output-dir do
 
 The classifier needs `--apply` to write the catalog and export. `--offline` alone disables GitHub access, not Jev requests.
 
-For a manual correction, read the public repository evidence, choose an existing category, record the reason and provenance, and retain uncertainty when evidence is weak. Preserve prior evidence when replacing a reviewed assignment. Refresh the live export and run the tests. Do not edit generated Markdown or `stars.json` by hand.
+For a manual correction, read the public repository evidence, choose an existing category, record the reason and provenance, and retain uncertainty when evidence is weak. Preserve prior evidence when replacing a reviewed assignment. Refresh the live export and run the tests. A `main` push of `docs/stars/catalog.json` reconcilies native lists. You can also dispatch the classifier with `force_native_sync`. Do not edit generated Markdown or `stars.json` by hand.
 
 ## Synchronize native GitHub lists
 

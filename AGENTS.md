@@ -55,7 +55,7 @@ Never edit the README between `<!-- starred-repos-start -->` and `<!-- starred-r
 
 Follow [the classification procedure](scripts/README-stars.md#classify-new-repositories). Keep human labels and evidence intact. Uncertain picks remain marked for review. A name reused by another repository node ID stays Unsorted until resolved.
 
-Only `.github/workflows/classify-github-stars.yml` may squash-merge the rolling `auto/classify-stars` PR after checking its branch, paths, head SHA, tests, and export. The workflow never enables GitHub auto-merge. Owner-authenticated native list synchronization runs after that merge, or on `workflow_dispatch` with `force_native_sync`. It preserves private memberships and never changes stars.
+Only `.github/workflows/classify-github-stars.yml` may squash-merge the rolling `auto/classify-stars` PR after checking its branch, paths, head SHA, tests, and export. The workflow never enables GitHub auto-merge. Owner-authenticated native list synchronization runs after that merge, after a `main` push of `docs/stars/catalog.json` that is not a classify squash-merge, or on `workflow_dispatch` with `force_native_sync`. It preserves private memberships and never changes stars.
 
 If PR creation uses `GITHUB_TOKEN`, the repository must allow GitHub Actions to create pull requests. `GH_STARS_TOKEN` needs repository write permissions for the rolling PR. A separate owner credential, `GH_LISTS_TOKEN` with the `user` scope, can authorize native list mutations. Do not change Tokscale secrets or branch protection.
 

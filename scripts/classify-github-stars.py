@@ -487,7 +487,7 @@ class CatalogIndex:
         }
         reasons: dict[str, list[str]] = {cid: [] for cid in scores}
         neighbours: dict[str, list[tuple[float, str, float]]] = defaultdict(list)
-        applied_rules: list[str] = []
+        applied_rules: dict[str, list[str]] = defaultdict(list)
         for cid, repo_name, vector, weight, _repo in self.member_vectors:
             if weight <= 0:
                 continue
@@ -516,7 +516,7 @@ class CatalogIndex:
                 if cid in scores:
                     scores[cid] -= penalty
             applied.add(rule['id'])
-            applied_rules.append(rule['id'])
+            applied_rules[rule['category']].append(rule['id'])
             # A more specific skill rule replaces the generic same-domain rule.
             if rule['id'].endswith('-skill'):
                 applied.add(rule['id'].removesuffix('-skill'))
@@ -535,7 +535,7 @@ class CatalogIndex:
                 'name': self.categories[cid]['name'],
                 'score': score,
                 'reasons': reasons[cid],
-                'applied_rules': list(applied_rules),
+                'applied_rules': list(applied_rules.get(cid, [])),
             }
             for cid, score in ranked
         ]
@@ -1421,7 +1421,8 @@ def verify_rule_pick_with_jev(
         'model': JEV_MODEL,
         'questions': jev_confident_questions(cat['name'], cat.get('description') or ''),
     }
-    noul = parse_jev_noul(post(payload, api_key))
+    replies = _run_jev_calls([(decision['name'], payload)], api_key=api_key, post=post)
+    noul = parse_jev_noul(replies.get(decision['name']))
     if noul is not None and noul >= JEV_RULE_VERIFY_MIN:
         decision['reason'] = f"{decision['reason']}; rule verify agreed (confident {noul:.2f})"
         return True

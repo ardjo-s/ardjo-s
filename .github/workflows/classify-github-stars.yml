@@ -4,6 +4,10 @@ on:
   workflow_run:
     workflows: ["Sync GitHub stars"]
     types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - docs/stars/catalog.json
   workflow_dispatch:
     inputs:
       force_native_sync:
@@ -25,6 +29,10 @@ jobs:
   classify:
     if: >
       github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'push' &&
+       github.event.head_commit &&
+       !startsWith(github.event.head_commit.message, 'Classify unsorted GitHub stars') &&
+       !startsWith(github.event.head_commit.message, 'chore: classify unsorted')) ||
       (github.event_name == 'workflow_run' &&
        github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event != 'pull_request' &&
@@ -56,6 +64,9 @@ jobs:
           if [ "${EVENT_NAME}" = "workflow_dispatch" ] && [ "${FORCE_NATIVE_INPUT}" = "true" ]; then
             force_native=true
             echo "Native list resync requested via workflow_dispatch."
+          elif [ "${EVENT_NAME}" = "push" ]; then
+            force_native=true
+            echo "Native list resync after a catalog.json push."
           fi
           echo "skip=${skip}" >> "$GITHUB_OUTPUT"
           echo "force_native=${force_native}" >> "$GITHUB_OUTPUT"
