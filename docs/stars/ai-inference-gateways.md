@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**95 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -48,6 +48,7 @@
 - [gpustack/gguf-parser-go](https://github.com/gpustack/gguf-parser-go): Review/Check GGUF files and estimate the memory usage and maximum tokens per second.
 - [harrrshall/tinyrouter](https://github.com/harrrshall/tinyrouter): A tiny ~10K-parameter LLM router that learns which open-source model (deepseek-v4-pro / glm-5p2 / kimi-k2p6 via Fireworks) should answer each question and in what role, trained by evolution (sep-CMA-ES).
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood): llama.cpp, rebuilt in Blood — Apple Metal &amp; NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &amp; Anthropic APIs.
+- [jayleaton/qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark): Native Blood (v0.0.19) + sm_121a CUDA inference engine for Qwen4-35B-A3B EXL3 on NVIDIA DGX Spark (GB10).
 - [jesdga95/basalt](https://github.com/jesdga95/basalt): Local inference engine optimized for NVIDIA Blackwell.
 - [JINO-ROHIT/ml-systems-notes](https://github.com/JINO-ROHIT/ml-systems-notes) · review needed · low confidence: a personal collection of my notes for ml sys.
 - [JINO-ROHIT/tachyon](https://github.com/JINO-ROHIT/tachyon): a LLM inference engine to run on consumer hardware.
