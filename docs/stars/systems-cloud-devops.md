@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**76 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,7 +15,9 @@
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy): Infrastructure as Effects.
 - [alchemy-run/alchemy-async](https://github.com/alchemy-run/alchemy-async): Infrastructure as TypeScript.
 - [alchemy-run/distilled](https://github.com/alchemy-run/distilled): Effect-native SDKs for cloud providers.
+- [anthropics/oncall-kit](https://github.com/anthropics/oncall-kit): Starter kit for a Claude-assisted on-call: mines your incident history into triage playbooks, sets up through human-approved gates, and runs read-only in your Slack channel — humans deploy every fix.
 - [apple/container](https://github.com/apple/container): A tool for creating and running Linux containers using lightweight virtual machines on a Mac.
+- [argoproj/argo-cd](https://github.com/argoproj/argo-cd): Declarative Continuous Deployment for Kubernetes.
 - [AshishKumar4/armada](https://github.com/AshishKumar4/armada): Fast, mappable compute on Cloudflare Containers.
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources): Learn System Design concepts and prepare for interviews using free resources.
 - [awesome-foss/awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin): A curated list of amazingly awesome open-source sysadmin resources.
@@ -41,6 +43,7 @@
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
 - [kestra-io/kestra](https://github.com/kestra-io/kestra): Orchestrate everything, everywhere.
+- [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes): Production-Grade Container Scheduling and Management.
 - [libracoder/kiri](https://github.com/libracoder/kiri): Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
 - [linear/linear-release](https://github.com/linear/linear-release): CLI to automatically track releases in Linear.
 - [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes): Notes of the book System Desgin Interview - An Insider's Guide.
@@ -61,6 +64,7 @@
 - [Osmantic/ODS](https://github.com/Osmantic/ODS): Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
+- [prometheus/prometheus](https://github.com/prometheus/prometheus): The Prometheus monitoring system and time series database.
 - [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Unified CI routing for GitHub Action runners.
 - [replit/datacat](https://github.com/replit/datacat): Self-hosted observability: metrics, logs, traces, dashboards and alerts.
 - [restic/restic](https://github.com/restic/restic): Fast, secure, efficient backup program.
@@ -80,6 +84,7 @@
 - [TerseAI/durable-actors](https://github.com/TerseAI/durable-actors): Stateful Serverless Functions.
 - [torvalds/linux](https://github.com/torvalds/linux): Linux kernel source tree.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre): The open-source agent for CI/CD reliability.
+- [traefik/traefik](https://github.com/traefik/traefik): The Cloud Native Application Proxy.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
 - [vercel-labs/portless](https://github.com/vercel-labs/portless): Replace port numbers with stable, named local URLs.
 - [wieandteduard/port-menu](https://github.com/wieandteduard/port-menu): A tiny macOS menu bar app that tracks your dev servers across projects.

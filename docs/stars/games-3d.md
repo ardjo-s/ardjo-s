@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**297 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**302 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -98,12 +98,15 @@
 - [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects): SAM 3D Objects.
 - [fastgs/FastGS](https://github.com/fastgs/FastGS): [CVPR 2026 Highlight, the CVPR Compute Gold Star] Offical code for "FastGS: Training 3D Gaussian Splatting in 100 Seconds".
 - [fedesanchez0/shader-lab](https://github.com/fedesanchez0/shader-lab): A playground for live Metal shaders on iPhone, iPad, iPhone Duo, Apple TV, Apple Vision Pro and Apple Watch.
+- [felippeomgt/mymeshy](https://github.com/felippeomgt/mymeshy): Local-first AI 3D asset generator - text/image to 3D, mesh texturing, PBR baking, multi-format export, and an MCP server for coding agents.
 - [FishWoWater/Open3DStudio](https://github.com/FishWoWater/Open3DStudio): A self-hosted cross-platform 3DAIGC software.
 - [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed · low confidence: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.
+- [freemocap/freemocap](https://github.com/freemocap/freemocap): 💀✨ Free Motion Capture for Everyone.
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
 - [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop): Open-source desktop app for AI-native game dev.
+- [GenOrca/sound-factory](https://github.com/GenOrca/sound-factory): AI-powered sound asset production tool for game development — generates SFX, ambience, and character voices through a Streamlit web interface with automated pipelines.
 - [georgevibing/raysynapse](https://github.com/georgevibing/raysynapse): A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.
 - [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer): Path tracing renderer and utilities for three.js built on top of three-mesh-bvh.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
@@ -169,11 +172,13 @@
 - [markaren/threepp](https://github.com/markaren/threepp): A cross-platform C++20 3D library with Python bindings and the high-level API of three.js.
 - [martin226/vibe-draw](https://github.com/martin226/vibe-draw): 🎨 Turn your roughest sketches into stunning 3D worlds by vibe drawing.
 - [maximeraafat/BlenderNeRF](https://github.com/maximeraafat/BlenderNeRF): Easy NeRF synthetic dataset creation within Blender.
+- [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app): Import a 3D Model and automatically assign and export animations.
 - [MeshInspector/MeshLib](https://github.com/MeshInspector/MeshLib): 3D geometry processing SDK: fast mesh boolean, mesh repair, decimation, remeshing, offset, point cloud triangulation and ICP registration.
 - [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead): Talking Head (3D): A JavaScript class for real-time lip-sync using full-body 3D avatars.
 - [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2): Native and Compact Structured Latents for 3D Generation.
 - [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and interactive Three.js demos.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio): LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
+- [mitsuba-renderer/mitsuba3](https://github.com/mitsuba-renderer/mitsuba3): Mitsuba 3: A Retargetable Forward and Inverse Renderer.
 - [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app): AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting.
 - [mkkellogg/GaussianSplats3D](https://github.com/mkkellogg/GaussianSplats3D): Three.js-based implementation of 3D Gaussian splatting.
 - [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill): Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.

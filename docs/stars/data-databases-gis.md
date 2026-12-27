@@ -2,12 +2,13 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [apache/kafka](https://github.com/apache/kafka): Apache Kafka - A distributed event streaming platform.
 - [apache/superset](https://github.com/apache/superset): Apache Superset is a Data Visualization and Data Exploration Platform.
 - [artembobkin/ImmersiveMapWeb](https://github.com/artembobkin/ImmersiveMapWeb): ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly.
 - [ashayas/icloud-s3](https://github.com/ashayas/icloud-s3): An S3-compatible object store backed by iCloud Shared Photo Albums.
@@ -24,6 +25,7 @@
 - [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp): Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql): Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
 - [duckdb/duckdb](https://github.com/duckdb/duckdb): DuckDB is a high-performance analytical database system.
+- [etcd-io/etcd](https://github.com/etcd-io/etcd): Distributed reliable key-value store for the most critical data of a distributed system.
 - [every-app/open-analytics](https://github.com/every-app/open-analytics): Web analytics for your sites.
 - [evidence-dev/evidence](https://github.com/evidence-dev/evidence): Business intelligence as code: build fast, interactive data visualizations in SQL and markdown.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies): Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
@@ -76,12 +78,14 @@
 - [philrenaud/practical-data](https://github.com/philrenaud/practical-data): Chrome extension: conditional formatting for every web table, with the better direction figured out by a decision model.
 - [plausible/analytics](https://github.com/plausible/analytics): Open source, privacy-first web analytics.
 - [postgis/postgis](https://github.com/postgis/postgis): PostGIS spatial database extension to PostgreSQL [mirror].
+- [postgres/postgres](https://github.com/postgres/postgres): Mirror of the official PostgreSQL GIT repository.
 - [PostHog/posthog](https://github.com/PostHog/posthog): :hedgehog: PostHog is the leading platform for building self-driving products.
 - [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect): Prefect is a workflow orchestration framework for building resilient data pipelines in Python.
 - [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend): Open Source Routing Machine - C++ backend.
 - [protomaps/PMTiles](https://github.com/protomaps/PMTiles): Pyramids of map tiles in a single file on static storage.
 - [qdrant/qdrant](https://github.com/qdrant/qdrant): Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI.
 - [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare): A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
+- [redis/redis](https://github.com/redis/redis): For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
 - [RexaDB/RexaDB](https://github.com/RexaDB/RexaDB): Modern database studio for teams who ship.
 - [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings.
 - [SaeedKhan36/liverow](https://github.com/SaeedKhan36/liverow): Keep every screen in sync with your database.
@@ -89,6 +93,7 @@
 - [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve): Fast and lightweight DB Client made in Rust and GPUI.
 - [shivamanupadi/traks](https://github.com/shivamanupadi/traks): Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes.
 - [sshuair/awesome-gis](https://github.com/sshuair/awesome-gis): 😎Awesome GIS is a collection of geospatial related sources, including cartographic tools, geoanalysis tools, developer tools, data, conference &amp; communities, news, massive open online course, some amazing map sites, and more.
+- [StrandedKitty/streets-gl](https://github.com/StrandedKitty/streets-gl): 🗺 OpenStreetMap 3D renderer powered by WebGL2.
 - [surendrapandar/minilytics](https://github.com/surendrapandar/minilytics): Opensource Revenue-first analytics for indie hackers &amp; solo founders.
 - [tartini-ai/agent-traffic-analytics](https://github.com/tartini-ai/agent-traffic-analytics): AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.
 - [tordanik/OSM2World](https://github.com/tordanik/OSM2World): converter that creates three-dimensional models of the world from OpenStreetMap data.

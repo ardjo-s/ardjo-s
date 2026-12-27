@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**67 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker): If you can describe it, you can make it.
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
+- [allenai/molmoact2](https://github.com/allenai/molmoact2): Official Repository for MolmoAct2.
 - [amazon-far/holosoma](https://github.com/amazon-far/holosoma): Starred repository.
 - [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot): ArduPlane, ArduCopter, ArduRover, ArduSub source.
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
@@ -24,12 +25,14 @@
 - [gAmUssA/cadquery-skills](https://github.com/gAmUssA/cadquery-skills): Claude Code skills for parametric CAD with CadQuery (planning, codegen, assemblies, export, versioning).
 - [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world): Simulation platform for general-purpose robotics &amp; embodied AI learning.
 - [ghbalf/freecad-ai](https://github.com/ghbalf/freecad-ai): AI-powered assistant workbench for FreeCAD — generate 3D models from natural language.
+- [google-deepmind/gemini-robotics-sdk](https://github.com/google-deepmind/gemini-robotics-sdk): Starred repository.
 - [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie): A collection of high-quality models for the MuJoCo physics engine, curated by Google DeepMind.
 - [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground): An open-source library for sim and real robot demos curated by the MuJoCo team.
 - [hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2): FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry.
 - [homeassistant-ai/skills](https://github.com/homeassistant-ai/skills): Home Assistant skills for agents.
 - [hridaya423/kelvin](https://github.com/hridaya423/kelvin): PCB design, reimagined.
 - [huggingface/lerobot](https://github.com/huggingface/lerobot): 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning.
+- [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell): Open source IFC library and geometry engine.
 - [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab): Unified framework for robot learning with multi-physics/renderer support.
 - [LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP): [RSS 2025] "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills".
 - [LeCAR-Lab/human2humanoid](https://github.com/LeCAR-Lab/human2humanoid): [IROS 2024] Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation.
@@ -41,6 +44,7 @@
 - [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T): NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.
 - [NVlabs/alpamayo](https://github.com/NVlabs/alpamayo): NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.
 - [NVlabs/HOVER](https://github.com/NVlabs/HOVER): HOVER.
+- [octo-models/octo](https://github.com/octo-models/octo): Octo is a transformer-based robot policy trained on a diverse mix of 800k robot trajectories.
 - [openai/openai-live-esp32](https://github.com/openai/openai-live-esp32): Experimental Live API SDK for ESP32-S3 with a Waveshare voice app.
 - [openvla/openvla](https://github.com/openvla/openvla) · fork: OpenVLA: An open-source vision-language-action model for robotic manipulation.
 - [Pan-Chera/Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD): MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute.
@@ -65,6 +69,9 @@
 - [stack-of-tasks/pinocchio](https://github.com/stack-of-tasks/pinocchio): A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives.
 - [TheRobotStudio/SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100): Standard Open Arm 100.
 - [thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi): 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources.
+- [thu-ml/RoboticsDiffusionTransformer](https://github.com/thu-ml/RoboticsDiffusionTransformer): RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation.
 - [tonyzhaozh/aloha](https://github.com/tonyzhaozh/aloha): Starred repository.
+- [unitreerobotics/unifolm-vla](https://github.com/unitreerobotics/unifolm-vla): Starred repository.
 - [unitreerobotics/unitree_rl_gym](https://github.com/unitreerobotics/unitree_rl_gym): Starred repository.
 - [unitreerobotics/unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2): Unitree robot sdk version 2.
+- [X-Square-Robot/wall-x](https://github.com/X-Square-Robot/wall-x): Building General-Purpose Robots Based on Embodied Foundation Model.

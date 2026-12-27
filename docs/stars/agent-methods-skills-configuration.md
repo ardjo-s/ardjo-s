@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**203 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**210 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -24,8 +24,12 @@
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills): 410 Claude Code skills &amp; agent skills &amp; plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial &amp; finance, and your daily productivity skills.
 - [AlpacaLabsLLC/skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects): Open source AI skills for architects and designers.
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Official, Anthropic-managed directory of high quality Claude Code Plugins.
+- [anthropics/code-migration-kit-with-claude-code](https://github.com/anthropics/code-migration-kit-with-claude-code): Prompts, templates, and scripts for running large-scale language migrations with Claude Code.
+- [anthropics/cwc-long-running-agents](https://github.com/anthropics/cwc-long-running-agents): Starred repository.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins): Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork.
+- [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent): Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a v0, launch in their own account, grade it, iterate, and schedule it.
 - [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial): Anthropic's Interactive Prompt Engineering Tutorial.
+- [anthropics/single-agent-loop-kit](https://github.com/anthropics/single-agent-loop-kit): Starred repository.
 - [anthropics/skills](https://github.com/anthropics/skills): Public repository for Agent Skills.
 - [arjanchaudharyy/wellmade](https://github.com/arjanchaudharyy/wellmade): Skills that make coding agents build software that looks made, not generated.
 - [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks): Leaked system prompts of ChatGPT, Claude, Gemini and more.
@@ -86,6 +90,7 @@
 - [garrytan/gstack](https://github.com/garrytan/gstack): Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [gepa-ai/gepa](https://github.com/gepa-ai/gepa): Optimize prompts, code, and more with AI-powered Reflective Optimization.
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+- [github/gh-aw](https://github.com/github/gh-aw): GitHub Agentic Workflows.
 - [github/spec-kit](https://github.com/github/spec-kit): 💫 Toolkit to help you get started with SDD or any other process!.
 - [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit): PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.
 - [google-gemini/demolab](https://github.com/google-gemini/demolab): Skills, prompts, and scripts used to build and reproduce Gemini model demos.
@@ -106,6 +111,7 @@
 - [jakubkrehel/skills](https://github.com/jakubkrehel/skills): A collection of agent skills that help you build great interfaces.
 - [janestreet/agent_skills](https://github.com/janestreet/agent_skills): Agent skills.
 - [jarrodwatts/long-running-agent-skill](https://github.com/jarrodwatts/long-running-agent-skill): Starred repository.
+- [jasonbitsmith/muse-skills](https://github.com/jasonbitsmith/muse-skills): 300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用.
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template): Clone any website with one command using AI coding agents.
 - [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris): Iris · The art of scientific visualization.
 - [jmdarre-v/claude-multiprofile](https://github.com/jmdarre-v/claude-multiprofile): Run multiple Claude Desktop and Claude Code accounts side by side on macOS.
@@ -114,6 +120,7 @@
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer): Reverse engineer any website into a typed API client.
 - [kitze/council](https://github.com/kitze/council): 🏛 Agent skill: your coding agent must convene the other agent CLIs on your machine and deliberate for X turns before giving you a plan.
 - [kitze/skillbox](https://github.com/kitze/skillbox): Self-hosted, versioned skills library for AI agents.
+- [krishamaze/skills](https://github.com/krishamaze/skills): Starred repository.
 - [ksimback/looper](https://github.com/ksimback/looper): Design visual, review-gated agent loops for Claude Code before you run them.
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons): An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents.
 - [kunchenguid/axi](https://github.com/kunchenguid/axi): Design principles for agent ergonomics.

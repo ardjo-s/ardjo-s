@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**137 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [ajanraj/agent-screens](https://github.com/ajanraj/agent-screens): Give every Claude Code and Codex session its own private screen on your Linux PC.
 - [alibaba/page-agent](https://github.com/alibaba/page-agent): JavaScript in-page GUI agent.
 - [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript): A confined JavaScript runtime for programs that call schema-described tools.
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime): A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 - [antopilo/Loom](https://github.com/antopilo/Loom): A customizable organic harness.
 - [aralroca/gui-agent](https://github.com/aralroca/gui-agent): GUI agent using WebMCP polyfill.
 - [ArcadeAI/arcade-mcp](https://github.com/ArcadeAI/arcade-mcp): MCP Server Framework and Tool Development library for building custom capabilities into agents.
@@ -40,12 +41,15 @@
 - [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.
 - [danielealbano/android-remote-control-mcp](https://github.com/danielealbano/android-remote-control-mcp): An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).
 - [daytonaio/daytona](https://github.com/daytonaio/daytona) · archived: Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code.
+- [diivi/aseprite-mcp](https://github.com/diivi/aseprite-mcp): MCP server for interacting with the Aseprite API.
 - [droidrun/mobilerun](https://github.com/droidrun/mobilerun): Open-source mobile automation framework for Android and iOS.
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd): Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL.
 - [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs.
 - [e2b-dev/E2B](https://github.com/e2b-dev/E2B): Open-source, secure environment with real-world tools for enterprise-grade agents.
 - [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive): The #1 fully local, free and open source alternative to OpenAI Skydive.
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim): The `npx serve` of Apple Simulators.
+- [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server): Exa MCP for web search and web crawling!.
+- [EynaExp/reva](https://github.com/EynaExp/reva): REVA — Reverse Anything.
 - [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui): Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser.
 - [getsentry/toolkit](https://github.com/getsentry/toolkit): Agentic tooling for Sentry.
 - [github/github-mcp-server](https://github.com/github/github-mcp-server): GitHub's official MCP Server.

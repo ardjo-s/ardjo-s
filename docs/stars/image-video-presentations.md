@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**309 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**316 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,7 @@
 - [AcademySoftwareFoundation/OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO): Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications.
 - [Acly/krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion): Streamlined interface for generating images with AI in Krita.
 - [advimman/lama](https://github.com/advimman/lama): 🦙  LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022.
+- [agbelemi/google-flow-scripting-skill](https://github.com/agbelemi/google-flow-scripting-skill): Google Flow Prompt Guide: Veo Character Consistency, Storyboarding and Continuity.
 - [agentnativeinc/v2](https://github.com/agentnativeinc/v2): Version control for video projects made with coding agents.
 - [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude): AI image generation skill for Claude Code - Creative Director powered by Gemini.
 - [AhmedAburady/imagine-cli](https://github.com/AhmedAburady/imagine-cli): One CLI.
@@ -88,6 +89,7 @@
 - [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic): Open-source AI video style cloning for 2D animation.
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot): Create Reddit Videos with just✨ one command ✨.
 - [enonforetsam/lukis-community](https://github.com/enonforetsam/lukis-community): An open-source design editor built with Rust and WebAssembly.
+- [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) · review needed · low confidence: Find a film or a show, press Play, and watch it while it comes in.
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) · review needed · low confidence: Virtual whiteboard for sketching hand-drawn like diagrams.
 - [facebookresearch/co-tracker](https://github.com/facebookresearch/co-tracker): CoTracker is a model for tracking any point (pixel) on a video.
 - [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills): Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.
@@ -100,6 +102,7 @@
 - [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet): Scarlet is an AI video editor for macOS and Windows.
 - [full-aigc-plugins/artcraft-plugin](https://github.com/full-aigc-plugins/artcraft-plugin): Orchestrate VectorCraft, PhotoCraft, EffectCraft, and FilmCraft projects from one brief.
 - [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF): Edit PDF files with Nano Banana.
+- [GeekatplayStudio/ComfyUI-Geekatplay-Apple3D](https://github.com/GeekatplayStudio/ComfyUI-Geekatplay-Apple3D): Starred repository.
 - [gemini-cli-extensions/nanobanana](https://github.com/gemini-cli-extensions/nanobanana): Starred repository.
 - [givemotion/givemotion](https://github.com/givemotion/givemotion): givemotion is a free, open-source (MIT) video engine that lets AI agents like Claude Code, Codex and Cursor make motion graphics and render them to MP4.
 - [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions): The open collection of GL Transitions.
@@ -199,6 +202,7 @@
 - [nickvasilescu/parallax](https://github.com/nickvasilescu/parallax): Open-source AI image, video and audio studio, with an agent chat you can run on your own Hermes agent on Orgo.
 - [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer): Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps.
 - [nikopueringer/CorridorKey](https://github.com/nikopueringer/CorridorKey): Perfect Green Screen Keys.
+- [nikopueringer/CorridorKey2.0](https://github.com/nikopueringer/CorridorKey2.0): Corridor Key 2.0 for all your green and blue screen needs.
 - [nkieswetter/ashen-engine](https://github.com/nkieswetter/ashen-engine): Make 3D films with your AI on a Windows PC.
 - [ntsc-rs/ntsc-rs](https://github.com/ntsc-rs/ntsc-rs): Free, open-source VHS effect.
 - [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization): NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting.
@@ -214,6 +218,7 @@
 - [openfilm/openfilm](https://github.com/openfilm/openfilm): The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): Create and edit videos with AI agents.
 - [opennookorg/screenshot-studio](https://github.com/opennookorg/screenshot-studio): A free, browser-based editor for creating stunning screenshots and visuals.
+- [OpenShot/openshot-qt](https://github.com/OpenShot/openshot-qt): OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.
 - [openstory-so/openstory](https://github.com/openstory-so/openstory): Open-source AI-powered video sequence platform built with TanStack Start.
 - [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz): OpenToonz - An open-source full-featured 2D animation creation software.
 - [originalankur/maptoposter](https://github.com/originalankur/maptoposter): Transform your favorite cities into beautiful, minimalist designs.
@@ -234,6 +239,7 @@
 - [qhy991/Scientific-Figure-Design](https://github.com/qhy991/Scientific-Figure-Design): Starred repository.
 - [rabidgremlin/affinity-scripting](https://github.com/rabidgremlin/affinity-scripting): Some scripts to interact with the Affinity MCP and scriping.
 - [raph651/open-source-canvas](https://github.com/raph651/open-source-canvas): Open Source Canvas: an open-source node canvas that runs ComfyUI workflows.
+- [raphaelbgr/ai-video-prompting](https://github.com/raphaelbgr/ai-video-prompting): Field-tested prompting skills and playbooks for AI video generation: Google Veo 3.1, Gemini Omni Flash, ByteDance Seedance and Alibaba Wan 3.0.
 - [rassul-red/napkin-canvas](https://github.com/rassul-red/napkin-canvas): A Mac app that shows the designs your coding agent makes: slides, web pages and app screens on one live board.
 - [rauchg/xeet](https://github.com/rauchg/xeet): X posts rendered to PNG without a browser, in safe Rust and WebAssembly.
 - [Remocn/remocn](https://github.com/Remocn/remocn): Production-ready animations, transitions, backgrounds, and scenes for Remotion.
@@ -279,6 +285,7 @@
 - [timsoret/deckard-ffmpeg](https://github.com/timsoret/deckard-ffmpeg): Performance-optimized, strictly LGPL-2.1+ fork of FFmpeg built for instant cold open, fast 4K AV1 scrubbing, and 8K ProRes playback.
 - [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk): MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting.
 - [UfukNode/Noustiny](https://github.com/UfukNode/Noustiny): An agent native video creation pipeline that runs on top of Hermes Agent.
+- [uniqaiapp/video-director](https://github.com/uniqaiapp/video-director): Free AI video prompt builder for Kling 3.0, Veo 3, Wan, Seedance and Runway: one-line idea to timed storyboard to model-ready prompt.
 - [upscayl/upscayl](https://github.com/upscayl/upscayl): 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
 - [vecyang1/colab-plugin-minimax-h3-studio](https://github.com/vecyang1/colab-plugin-minimax-h3-studio): Colab Playground plugin (api = 1): MiniMax H3 30s seamless &amp; multi-shot batch video studio (:8189), ComfyUI (:8188), and cloud GPU 2K/4K upscaling (FlashVSR v1.1 / SeedVR2).
 - [veedstudio/open-edit](https://github.com/veedstudio/open-edit): Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.

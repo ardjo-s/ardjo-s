@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**65 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [adewale/skill-eval-harness](https://github.com/adewale/skill-eval-harness): Agent Skill evaluation harness for paired variants, trace artifacts, and runner adapters.
 - [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops): Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more.
 - [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills): Skills that guide AI coding agents to help you build product-specific AI evals.
+- [anthropics/claude-code-monitoring-guide](https://github.com/anthropics/claude-code-monitoring-guide): Starred repository.
 - [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix): AI Observability &amp; Evaluation.
 - [asdspal/relatetrace](https://github.com/asdspal/relatetrace): Starred repository.
 - [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals): A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks.
