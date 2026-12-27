@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**58 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -11,6 +11,7 @@
 - [afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker): If you can describe it, you can make it.
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
 - [amazon-far/holosoma](https://github.com/amazon-far/holosoma): Starred repository.
+- [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot): ArduPlane, ArduCopter, ArduRover, ArduSub source.
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
 - [BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit): Starred repository.
 - [CadQuery/cadquery](https://github.com/CadQuery/cadquery): A python parametric CAD scripting framework based on OCCT.
@@ -48,6 +49,7 @@
 - [projectchrono/chrono](https://github.com/projectchrono/chrono) · review needed · low confidence: High-performance C++ library for multiphysics and multibody dynamics simulations.
 - [prusa3d/PrusaSlicer](https://github.com/prusa3d/PrusaSlicer): G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.).
 - [PX4/PX4-Autopilot](https://github.com/PX4/PX4-Autopilot): PX4 Autopilot Software.
+- [raspberrypi/pico-sdk](https://github.com/raspberrypi/pico-sdk): Starred repository.
 - [rerun-io/rerun](https://github.com/rerun-io/rerun): The interface to robotics data.
 - [robfiras/loco-mujoco](https://github.com/robfiras/loco-mujoco) · review needed · low confidence: Imitation learning benchmark focusing on complex locomotion tasks using MuJoCo.
 - [roboterax/humanoid-gym](https://github.com/roboterax/humanoid-gym): Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer https://arxiv.org/abs/2404.05695.
