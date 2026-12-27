@@ -71994,6 +71994,31 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOS6KS_w",
+      "name": "yappologistic/Unmuze",
+      "url": "https://github.com/yappologistic/Unmuze",
+      "description": "Local desktop app for saving permitted YouTube and SoundCloud media.",
+      "category": "category_25",
+      "purpose": "Local desktop app for saving permitted YouTube and SoundCloud media",
+      "keywords": [
+        "desktop-app",
+        "soundcloud",
+        "typescript",
+        "youtube",
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "Unmuze Paste a link, choose a format, keep a copy.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yappologistic/Unmuze/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU5QEyQ",
       "name": "ybouane/flashraw",
       "url": "https://github.com/ybouane/flashraw",

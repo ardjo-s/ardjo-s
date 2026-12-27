@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -95,6 +95,7 @@
 - [weihyo/ropy](https://github.com/weihyo/ropy): Cross-platform, lightweight clipboard manager written in Rust and GPUI.
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex): 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip): HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only.
+- [yappologistic/Unmuze](https://github.com/yappologistic/Unmuze): Local desktop app for saving permitted YouTube and SoundCloud media.
 - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab): Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion.
 - [zacharytgray/HyprMac](https://github.com/zacharytgray/HyprMac): Hyprland-style tiling window manager for macOS: automatic dwindle (BSP) layout, 10 workspaces, keyboard-first, SIP stays on.
 - [Zesty0wl/mac-performance-monitor](https://github.com/Zesty0wl/mac-performance-monitor): A diagnostic performance logging utility for macOS: logs CPU, memory, GPU, network, and battery from the menu bar to help detect and diagnose performance issues.
