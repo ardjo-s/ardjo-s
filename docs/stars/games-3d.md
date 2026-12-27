@@ -291,7 +291,7 @@
 - [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig): [SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig.
 - [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair): Mesh to hair.
 - [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM): Gaussian-SLAM: Photo-realistic Dense SLAM with Gaussian Splatting.
-- [voyager-so/physika](https://github.com/voyager-so/physika): Physics engine for AI agents.
+- [voyager-so/physika](https://github.com/voyager-so/physika): Open-source physics engine for AI agents, starting in Blender.
 - [voyager-so/vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine for AI agents.
 - [vvoovv/blosm](https://github.com/vvoovv/blosm): Blosm addon for Blender.
 - [wgsxm/PartCrafter](https://github.com/wgsxm/PartCrafter): [NeurIPS 2025] PartCrafter: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers.

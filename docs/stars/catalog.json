@@ -69148,7 +69148,7 @@
       "id": "R_kgDOWVaHjg",
       "name": "voyager-so/physika",
       "url": "https://github.com/voyager-so/physika",
-      "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "description": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep your Blender scene and press Bake, or write it in Python.",
       "category": "category_23",
       "purpose": "Physics engine for AI agents",
       "keywords": [],
@@ -69161,7 +69161,13 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49932327408",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOVkho6Q",
