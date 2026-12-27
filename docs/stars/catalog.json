@@ -29938,6 +29938,27 @@
       }
     },
     {
+      "id": "R_kgDOVyJJDw",
+      "name": "intel/tsnc",
+      "url": "https://github.com/intel/tsnc",
+      "description": "Intel(R) Texture Set Neural Compression SDK",
+      "category": "category_23",
+      "purpose": "Intel(R) Texture Set Neural Compression SDK",
+      "keywords": [
+        "C++"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Texture Set Neural Compression (TSNC) SDK # Development ## Setting up environment (Windows) - Visual Studio 2022 with the following packages from the installer options: - Workloads - **Desktop Development for C++** - Individual Components - SDKs, libraries, and frameworks - **Windows 11 SDK (10.0.22621.0) for Desktop C++ x86 and x64** - CMake 4.0+ - Latest GPU drivers with Shader Model 6.10 supp",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/intel/tsnc/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk3NDA1ODk5NQ==",
       "name": "InteractiveComputerGraphics/SPlisHSPlasH",
       "url": "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
