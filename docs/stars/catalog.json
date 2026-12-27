@@ -24899,8 +24899,8 @@
     },
     {
       "id": "R_kgDOU-uHag",
-      "name": "grapedjuice/ytm-rs",
-      "url": "https://github.com/grapedjuice/ytm-rs",
+      "name": "grapedjuice/aeri",
+      "url": "https://github.com/grapedjuice/aeri",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "category": "category_09",
       "purpose": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust",
@@ -24914,7 +24914,14 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "grapedjuice/ytm-rs",
+          "url": "https://github.com/grapedjuice/ytm-rs"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOJ3XBig",
