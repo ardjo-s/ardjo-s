@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**304 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**307 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -91,6 +91,7 @@
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer): Starred repository.
 - [egeozin/open-scenes](https://github.com/egeozin/open-scenes): One image.
 - [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [Enderfga/PixRenderer](https://github.com/Enderfga/PixRenderer): VAE-free streaming generative reference rendering.
 - [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin): Starred repository.
 - [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh): Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame.
@@ -120,6 +121,7 @@
 - [gokayfem/spectral](https://github.com/gokayfem/spectral): Edit Gaussian splats with GLSL in the browser.
 - [gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender): Turn a reference video, image or idea into an editable procedural Blender node system: a coding-agent skill with a tested Geometry/Shader/compositor node-group library.
 - [gokayfem/video-to-physics](https://github.com/gokayfem/video-to-physics): Turn a reference video, image or idea into a verified physics reconstruction in Blender: measure the clip, solve and benchmark the real physics, verify it independently, render it in the same scene.
+- [google/filament](https://github.com/google/filament): Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2.
 - [google/GNM](https://github.com/google/GNM): An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - [google/model-viewer](https://github.com/google/model-viewer): Easily display interactive 3D models on the web and in AR!.
 - [google/vrooom](https://github.com/google/vrooom): Starred repository.
@@ -140,6 +142,7 @@
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
 - [isl-org/Open3D](https://github.com/isl-org/Open3D): Open3D: A Modern Library for 3D Data Processing.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
+- [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio): Spiffy Asset Studio (formerly Game Asset Studio): free, open-source local AI 2D game art.
 - [JDhruv14/glyphform](https://github.com/JDhruv14/glyphform): Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [JSBSim-Team/jsbsim](https://github.com/JSBSim-Team/jsbsim): An open source flight dynamics &amp; control software library.

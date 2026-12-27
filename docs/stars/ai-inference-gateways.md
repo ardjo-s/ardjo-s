@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**98 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -80,6 +80,7 @@
 - [ollama/ollama](https://github.com/ollama/ollama): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [omacom/omarchy-local-ai](https://github.com/omacom/omarchy-local-ai): Local model catalog for Omarchy agent use.
 - [OnlyTerp/UltraCode-Shim](https://github.com/OnlyTerp/UltraCode-Shim): Give Claude Code's ultracode mode to ANY model you already pay for.
+- [OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2): Fast inference engine for Transformer models.
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino): OpenVINO™ is an open source toolkit for optimizing and deploying AI inference.
 - [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway): A blazing fast AI Gateway with integrated guardrails.
 - [router-for-me/Cli-Proxy-API-Management-Center](https://github.com/router-for-me/Cli-Proxy-API-Management-Center): This is a WebUI interface based on CLI-Proxy-API, designed to simplify configuration modifications and runtime status monitoring.

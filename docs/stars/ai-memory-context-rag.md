@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**72 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -38,6 +38,7 @@
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.
 - [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG): [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation.
 - [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph): Build and query versioned context graphs for AI agents, with any graph database.
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow): RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
 - [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane): Vane is an AI-powered answering engine.
 - [jamwithai/beginner-local-rag-system](https://github.com/jamwithai/beginner-local-rag-system): Starred repository.
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course): Starred repository.

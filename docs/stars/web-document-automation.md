@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**59 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [opendatalab/MinerU](https://github.com/opendatalab/MinerU): Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf): PDF Parser for AI-ready data.
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR): Turn any PDF or image document into structured data for your AI.
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx): A community-supported open-source document management system: scan, index and archive all your documents.
 - [PhialsBasement/LibreCrawl](https://github.com/PhialsBasement/LibreCrawl): Free desktop SEO crawler - open source alternative to Screaming Frog and similar tools.
 - [projectdiscovery/katana](https://github.com/projectdiscovery/katana): A next-generation crawling and spidering framework.
 - [ritz078/transform](https://github.com/ritz078/transform): A polyglot web converter.
