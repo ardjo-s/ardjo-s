@@ -60255,7 +60255,7 @@
       "id": "R_kgDOWjmo1w",
       "name": "simciudev/blood-mail",
       "url": "https://github.com/simciudev/blood-mail",
-      "description": "Email for Blood: 11 providers, SMTP and HTML",
+      "description": "Email library for the Blood programming language. Send plain text and HTML email with attachments via SMTP or 11 APIs including Resend, SendGrid and Amazon SES.",
       "category": "category_19",
       "purpose": "Email for Blood: 11 providers, SMTP and HTML",
       "keywords": [],
@@ -60268,7 +60268,13 @@
       "evidence_read_at": "2026-12-27",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52136248494",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Email for Blood: 11 providers, SMTP and HTML"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOWeOGYQ",

@@ -139,7 +139,7 @@
 - [schmayterling/hibi](https://github.com/schmayterling/hibi): the one app for everything you write.
 - [scopeclient/scope](https://github.com/scopeclient/scope): discord client for power users.
 - [Shpigford/clearly](https://github.com/Shpigford/clearly): Markdown editor for Mac, iOS and iPadOS.
-- [simciudev/blood-mail](https://github.com/simciudev/blood-mail): Email for Blood: 11 providers, SMTP and HTML.
+- [simciudev/blood-mail](https://github.com/simciudev/blood-mail): Email library for the Blood programming language.
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome): 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones].
 - [sophiamyang/ai-weekly-reads](https://github.com/sophiamyang/ai-weekly-reads): Starred repository.
 - [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) · review needed · low confidence: All-in-one Mail &amp; Collaboration server.
