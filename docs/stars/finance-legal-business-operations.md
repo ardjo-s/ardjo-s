@@ -2,7 +2,7 @@
 
 > Finance, payments, legal work and business operations.
 
-**52 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -33,6 +33,7 @@
 - [lucasdidier/thrive](https://github.com/lucasdidier/thrive): A self-hosted workspace for independent businesses.
 - [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit): Formal consistency check of Swiss Federal Law (Fedlex) &amp; all 26 cantons (846,244 articles, 572 Lean 4 proofs, DE/FR/IT contradictions).
 - [michaelshimeles/terminal](https://github.com/michaelshimeles/terminal): Bloomberg-style trading terminal in Rust with GPU charts and congressional trades.
+- [microsoft/qlib](https://github.com/microsoft/qlib): Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions.
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader): Production-grade Rust-native trading engine with deterministic event-driven architecture.
 - [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest): Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books(Level-2 and Level-3), with real-world crypto trading examples for Binance and Bybit.
 - [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc): Open-source document signature platform.
