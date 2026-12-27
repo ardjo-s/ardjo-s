@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3146,
+  "repository_count": 3147,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":164},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":67},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -2014,6 +2015,7 @@
     {"id":"MDEwOlJlcG9zaXRvcnkyMjE3ODcyODI=","name":"NVIDIAGameWorks/kaolin","url":"https://github.com/NVIDIAGameWorks/kaolin","description":"A PyTorch Library for Accelerating 3D Deep Learning Research","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"A PyTorch Library for Accelerating 3D Deep Learning Research","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkzMjM5NjE5","name":"nvkelso/natural-earth-vector","url":"https://github.com/nvkelso/natural-earth-vector","description":"A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data.","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQYm-QA","name":"NVlabs/alpamayo","url":"https://github.com/NVlabs/alpamayo","description":"NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning.","category":"Robotics, Hardware & CAD","category_id":"category_24","archived":false,"fork":false,"purpose":"NVIDIA Alpamayo 1 Nano is an open 10B reasoning VLA model for autonomous vehicles that pairs driving trajectories with Chain-of-Causation reasoning","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOK5Cfzw","name":"NVlabs/FoundationPose","url":"https://github.com/NVlabs/FoundationPose","description":"[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDONfnaJg","name":"NVlabs/HOVER","url":"https://github.com/NVlabs/HOVER","description":"HOVER","category":"Robotics, Hardware & CAD","category_id":"category_24","archived":false,"fork":false,"purpose":"HOVER","keywords":["Python"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOWG-6lw","name":"NVlabs/nanolize","url":"https://github.com/NVlabs/nanolize","description":"Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Start nano","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOM_AHpw","name":"NVlabs/Sana","url":"https://github.com/NVlabs/Sana","description":"SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics ","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics","classification_confidence":"high","classification_rounds":1},
