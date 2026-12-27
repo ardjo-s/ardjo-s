@@ -3130,6 +3130,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyMzM1OTQxMzM=",
+      "name": "aimclub/FEDOT",
+      "url": "https://github.com/aimclub/FEDOT",
+      "description": "Automated modeling and machine learning framework FEDOT",
+      "category": "category_06",
+      "purpose": "Automated modeling and machine learning framework FEDOT",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Automated modeling and machine learning framework FEDOT",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aimclub/FEDOT",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORnWLww",
       "name": "aiming-lab/AutoResearchClaw",
       "url": "https://github.com/aiming-lab/AutoResearchClaw",
