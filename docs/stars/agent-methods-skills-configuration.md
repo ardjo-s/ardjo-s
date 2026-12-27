@@ -16,7 +16,7 @@
 - [agentskills/agentskills](https://github.com/agentskills/agentskills): Specification and documentation for Agent Skills.
 - [agentsmd/agents.md](https://github.com/agentsmd/agents.md): AGENTS.md — a simple, open format for guiding coding agents.
 - [AI-Builder-Club/skills](https://github.com/AI-Builder-Club/skills): Codebase harness + loop engineer.
-- [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills): 3,485 agent skills for Muse and other AI agents — 950 originals + 2,535 curated imports in portable SKILL.md format.
+- [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills): 3,485 agent skills for Muse &amp; other AI agents — 950 originals + 2,535 curated in SKILL.md.
 - [aicodeking/leanrea](https://github.com/aicodeking/leanrea): One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP.
 - [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill): 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 - [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered): Don't reverse engineer it twice.
