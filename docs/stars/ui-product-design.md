@@ -20,7 +20,7 @@
 - [airbnb/lottie-web](https://github.com/airbnb/lottie-web): Render After Effects animations natively on Web, Android and iOS, and React Native.
 - [alexburlis/glassyui](https://github.com/alexburlis/glassyui): Glass components for React and React Native.
 - [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems): 💅🏻 ⚒ A collection of awesome design systems.
-- [alibey-10/deft](https://github.com/alibey-10/deft): Agent skills for tasteful UI.
+- [alibey-10/deft](https://github.com/alibey-10/deft): Design skills for tasteful UI.
 - [aloksivastava1025-prog/cue-foundations](https://github.com/aloksivastava1025-prog/cue-foundations): Open-source foundational components with code and  AI prompts — from Cue's curated library.
 - [aniftyco/awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss): 😎 Awesome things related to Tailwind CSS.
 - [anishfn/shapeshift](https://github.com/anishfn/shapeshift): An input that becomes what you mean: one text box that morphs into the right UI as you type.

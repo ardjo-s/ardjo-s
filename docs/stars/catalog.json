@@ -4025,7 +4025,7 @@
       "id": "R_kgDOVlOqow",
       "name": "alibey-10/deft",
       "url": "https://github.com/alibey-10/deft",
-      "description": "Agent skills for tasteful UI",
+      "description": "Design skills for tasteful UI",
       "category": "category_11",
       "purpose": "Agent skills for tasteful UI",
       "keywords": [],
@@ -4050,6 +4050,12 @@
         "previous": {
           "category": "category_03"
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Agent skills for tasteful UI"
+        },
+        "date": "2026-12-27"
       }
     },
     {
