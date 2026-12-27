@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**240 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**241 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -179,6 +179,7 @@
 - [pixel-point/toolcraft](https://github.com/pixel-point/toolcraft): Build your own design apps with AI.
 - [plannotator/effective-html](https://github.com/plannotator/effective-html): Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
+- [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI): HeroUI v3 design system built on Blood (pkg/ui).
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
 - [pqoqubbw/icons](https://github.com/pqoqubbw/icons): beautifully crafted animated icons.
 - [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop): A Claude skill that stops AI-generated design from looking like AI-generated design.

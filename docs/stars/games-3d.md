@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**303 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**304 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -203,6 +203,7 @@
 - [NVIDIA-RTX/Whitepapers](https://github.com/NVIDIA-RTX/Whitepapers): The location for longer form whitepapers and other interesting documentation.
 - [NVIDIA/asset-harvester](https://github.com/NVIDIA/asset-harvester): NVIDIA Asset Harvester is a generative AI model for autonomous vehicle simulation that extracts reusable 3D Gaussian assets directly from captured driving scenes, even from partial or obstructed views.
 - [NVIDIA/optix-dev](https://github.com/NVIDIA/optix-dev): OptiX SDK headers, everything needed to build &amp; run OptiX applications.
+- [NVIDIA/warp](https://github.com/NVIDIA/warp) · review needed · low confidence: A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
