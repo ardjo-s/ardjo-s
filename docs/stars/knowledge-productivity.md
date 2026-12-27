@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**156 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**157 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -135,6 +135,7 @@
 - [Rohithgilla12/open-mind](https://github.com/Rohithgilla12/open-mind): Starred repository.
 - [RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives): Awesome list of open-source startup alternatives to well-known SaaS products 🚀.
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md): Quiet — beautiful, lightweight, high-performance local notes, built in Rust.
+- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office): Native desktop office suite — Writer, Calc, and Slides — written in the Blood programming language.
 - [SamisLife/OnlyWriter](https://github.com/SamisLife/OnlyWriter): X (Twitter) without the feed.
 - [schmayterling/hibi](https://github.com/schmayterling/hibi): the one app for everything you write.
 - [scopeclient/scope](https://github.com/scopeclient/scope): discord client for power users.

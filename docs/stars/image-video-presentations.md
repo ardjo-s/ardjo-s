@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**318 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**320 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -108,7 +108,9 @@
 - [givemotion/givemotion](https://github.com/givemotion/givemotion): givemotion is a free, open-source (MIT) video engine that lets AI agents like Claude Code, Codex and Cursor make motion graphics and render them to MP4.
 - [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions): The open collection of GL Transitions.
 - [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio): all-in-one AI motion graphics &amp; 3D studio toolkit; 38 open-source video, 3D, CAD, voice &amp; audio tools wired for coding agents.
+- [gokayfem/sdr-hdr](https://github.com/gokayfem/sdr-hdr): Convert SDR video to HDR10 or 16-bit OpenEXR in linear BT.2020 or ACEScg.
 - [gokayfem/the-invisible-planet](https://github.com/gokayfem/the-invisible-planet): A five-minute film drawn in Metal shaders from ocean acoustics, bird radar, satellite measurements and atmospheric pressure data.
+- [gokayfem/video-light-transfer](https://github.com/gokayfem/video-light-transfer): Light one moving scene with another.
 - [grinich/replay](https://github.com/grinich/replay): A beautiful offline video queue for macOS.
 - [guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff): Official implementation of AnimateDiff.
 - [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image.

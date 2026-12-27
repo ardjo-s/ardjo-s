@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**89 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**90 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -44,6 +44,7 @@
 - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet): Comfortably monitor your network traffic 🕵️‍♂️.
 - [heyderekj/binky](https://github.com/heyderekj/binky): Binky sorts your files.
 - [heyglide/glide](https://github.com/heyglide/glide): A fast, native macOS screen assistant that clicks, draws on your screen, and explains in 3D—in under two seconds.
+- [homieyangg/muse-auto-approve](https://github.com/homieyangg/muse-auto-approve): Chrome extension that clicks Allow on muse.ai approval cards for you.
 - [hungryfoolishwork/mosaic](https://github.com/hungryfoolishwork/mosaic): Starred repository.
 - [hyprwm/Hyprland](https://github.com/hyprwm/Hyprland): Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
 - [ianyh/Amethyst](https://github.com/ianyh/Amethyst): Automatic tiling window manager for macOS à la xmonad.

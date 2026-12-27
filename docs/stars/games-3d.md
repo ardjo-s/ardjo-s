@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**310 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**317 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [azakhary/humanoit](https://github.com/azakhary/humanoit): Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js): Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 - [bevyengine/bevy](https://github.com/bevyengine/bevy): A refreshingly simple data-driven game engine built in Rust.
+- [bitwes/Gut](https://github.com/bitwes/Gut): Godot Unit Test.
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
 - [blender/cycles](https://github.com/blender/cycles): The Cycles Render Engine - official mirror.
 - [blendi-remade/dioramas](https://github.com/blendi-remade/dioramas): A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal).
@@ -88,6 +89,7 @@
 - [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform): glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat): 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.
 - [drawcall/Proton](https://github.com/drawcall/Proton): Javascript particle animation library.
+- [EddizEge/nobody](https://github.com/EddizEge/nobody): A man who does not exist, drawn live in your browser.
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer): Starred repository.
 - [egeozin/open-scenes](https://github.com/egeozin/open-scenes): One image.
 - [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
@@ -102,6 +104,7 @@
 - [felippeomgt/mymeshy](https://github.com/felippeomgt/mymeshy): Local-first AI 3D asset generator - text/image to 3D, mesh texturing, PBR baking, multi-format export, and an MCP server for coding agents.
 - [FishWoWater/Open3DStudio](https://github.com/FishWoWater/Open3DStudio): A self-hosted cross-platform 3DAIGC software.
 - [fmartingr/switch-games-json](https://github.com/fmartingr/switch-games-json) · archived · review needed · low confidence: List of Nintendo Switch games in JSON format, containing the encrypted Title ID used for Switch Screenshots.
+- [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx): Game VFX for Godot 4, written as JSON that compiles to GLSL.
 - [freemocap/freemocap](https://github.com/freemocap/freemocap): 💀✨ Free Motion Capture for Everyone.
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more.
@@ -145,6 +148,7 @@
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
 - [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio): Spiffy Asset Studio (formerly Game Asset Studio): free, open-source local AI 2D game art.
 - [JDhruv14/glyphform](https://github.com/JDhruv14/glyphform): Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).
+- [Jeh3no/Godot-simple-FPS-weapon-system](https://github.com/Jeh3no/Godot-simple-FPS-weapon-system): A simple yet complete FPS weapon system asset made in Godot 4.
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics): A multi core friendly rigid body physics and collision detection library.
 - [JSBSim-Team/jsbsim](https://github.com/JSBSim-Team/jsbsim): An open source flight dynamics &amp; control software library.
 - [Jumpat/SegAnyGAussians](https://github.com/Jumpat/SegAnyGAussians): The official implementation of Segment Any 3D GAussians (AAAI-25).
@@ -162,6 +166,7 @@
 - [Leonxlnx/escapement](https://github.com/Leonxlnx/escapement): A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 headless from Python.
 - [Leonxlnx/procedural-fire](https://github.com/Leonxlnx/procedural-fire): A fully procedural, physically based campfire in WebGPU: 3D combustion sim, blackbody rendering and synthesized sound.
 - [lightningpixel/modly](https://github.com/lightningpixel/modly): Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU.
+- [limbonaut/limboai](https://github.com/limbonaut/limboai): LimboAI - Behavior Trees and State Machines for Godot 4.
 - [Linketic/CityGaussian](https://github.com/Linketic/CityGaussian): [ECCV`24&amp;ICLR`25] CityGaussian Series for High-quality Large-Scale Scene Reconstruction with Gaussians.
 - [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple): Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal.
 - [louis-e/arnis](https://github.com/louis-e/arnis): Generate any location from the real world in Minecraft with a high level of detail.
@@ -279,8 +284,10 @@
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
 - [thecuvii/solaris](https://github.com/thecuvii/solaris): Starred repository.
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything): Film a place on your phone, get it back in Blender at real size.
+- [TokisanGames/Sky3D](https://github.com/TokisanGames/Sky3D): Atmospheric Day/Night Cycle for Godot 4.
 - [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D): A high performance, editable terrain system for Godot 4.
 - [trenbolone1122/the-life-of-a-bee](https://github.com/trenbolone1122/the-life-of-a-bee): A procedural honeybee short in C++ and CUDA.
+- [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp): MCP server for full Godot 4.x engine control: 162 tools for AI-driven game development (GDScript and C#/.NET).
 - [tum-pbs/mantaflow](https://github.com/tum-pbs/mantaflow) · fork · review needed · low confidence: mantaflow is an open-source framework targeted at fluid simulation research in Computer Graphics and Machine Learning.
 - [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint): Ucupaint is Blender addon to manage texture layers for Eevee and Cycles renderer.
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp): Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer.
