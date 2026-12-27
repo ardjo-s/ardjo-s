@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**136 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**137 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf): Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall): Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android.
 - [ComposioHQ/composio](https://github.com/ComposioHQ/composio): The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.
 - [danielealbano/android-remote-control-mcp](https://github.com/danielealbano/android-remote-control-mcp): An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).
 - [daytonaio/daytona](https://github.com/daytonaio/daytona) · archived: Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code.
 - [droidrun/mobilerun](https://github.com/droidrun/mobilerun): Open-source mobile automation framework for Android and iOS.
