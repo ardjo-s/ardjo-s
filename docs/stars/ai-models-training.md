@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**94 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**95 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -84,6 +84,7 @@
 - [real-stanford/diffusion_policy](https://github.com/real-stanford/diffusion_policy): [RSS 2023] Diffusion Policy Visuomotor Policy Learning via Action Diffusion.
 - [rllm-org/rllm](https://github.com/rllm-org/rllm): Democratizing Reinforcement Learning for LLMs.
 - [Robbyant/lingbot-world](https://github.com/Robbyant/lingbot-world): Advancing Open-source World Models.
+- [scikit-learn-contrib/metric-learn](https://github.com/scikit-learn-contrib/metric-learn): Metric learning algorithms in Python.
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn): scikit-learn: machine learning in Python.
 - [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL): SkyRL: A Modular Full-stack RL Library for LLMs.
 - [sous-labs/songe](https://github.com/sous-labs/songe): A training engine for your local model, using your idle compute.
