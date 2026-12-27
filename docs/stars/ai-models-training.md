@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**95 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -69,6 +69,7 @@
 - [nik-55/world-models](https://github.com/nik-55/world-models): A curated list of research and projects on world models.
 - [nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo): Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
 - [NVIDIA-NeMo/ProRL-Agent-Server](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server): Agentic RL on Any Harness at Scale.
+- [NVlabs/FoundationPose](https://github.com/NVlabs/FoundationPose): [CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects.
 - [open-mmlab/mmpose](https://github.com/open-mmlab/mmpose): OpenMMLab Pose Estimation Toolbox and Benchmark.
 - [openai/gpt-oss](https://github.com/openai/gpt-oss): gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI.
 - [OpenDCAI/OpenWorldLib](https://github.com/OpenDCAI/OpenWorldLib): Unified Codebase for Advanced World Models.
