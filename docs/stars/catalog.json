@@ -18547,6 +18547,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOG6ePEA",
+      "name": "EricGuo5513/HumanML3D",
+      "url": "https://github.com/EricGuo5513/HumanML3D",
+      "description": "HumanML3D: A large and diverse 3d human motion-language dataset.",
+      "category": "category_06",
+      "purpose": "HumanML3D: A large and diverse 3d human motion-language dataset",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "HumanML3D: A large and diverse 3d human motion-language dataset.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/EricGuo5513/HumanML3D",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLYZHzg",
       "name": "EricLBuehler/mistral.rs",
       "url": "https://github.com/EricLBuehler/mistral.rs",
@@ -25316,6 +25335,25 @@
       "evidence_url": "https://github.com/guoyww/AnimateDiff",
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOIF7J9Q",
+      "name": "GuyTevet/motion-diffusion-model",
+      "url": "https://github.com/GuyTevet/motion-diffusion-model",
+      "description": "The official PyTorch implementation of the paper \"Human Motion Diffusion Model\"",
+      "category": "category_06",
+      "purpose": "The official PyTorch implementation of the paper \"Human Motion Diffusion Model\"",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The official PyTorch implementation of the paper \"Human Motion Diffusion Model\"",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/GuyTevet/motion-diffusion-model",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -45473,6 +45511,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNzgwMDM2NDU=",
+      "name": "open-mmlab/mmpose",
+      "url": "https://github.com/open-mmlab/mmpose",
+      "description": "OpenMMLab Pose Estimation Toolbox and Benchmark.",
+      "category": "category_06",
+      "purpose": "OpenMMLab Pose Estimation Toolbox and Benchmark",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "OpenMMLab Pose Estimation Toolbox and Benchmark.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/open-mmlab/mmpose",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORaWc5Q",
@@ -69430,6 +69487,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOK3RIrw",
+      "name": "yohanshin/WHAM",
+      "url": "https://github.com/yohanshin/WHAM",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion ## Introduction This repository is the official Pytorch implementation of WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/yohanshin/WHAM/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTlV7Kw",
