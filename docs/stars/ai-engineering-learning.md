@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**46 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**49 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,7 +14,9 @@
 - [andrewyng/aisuite](https://github.com/andrewyng/aisuite): Simple, unified interface to multiple Generative AI providers.
 - [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python): Starred repository.
 - [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust): Anthropic's client library for the Claude API (public beta).
+- [anthropics/claude-agent-sdk-demos](https://github.com/anthropics/claude-agent-sdk-demos): Claude Code SDK Demos.
 - [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks): A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
+- [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts): A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API.
 - [anthropics/courses](https://github.com/anthropics/courses) · archived: Anthropic's educational courses.
 - [Arindam200/awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps): A collection of projects showcasing RAG, agents, workflows, and other AI use cases.
 - [bryanyzhu/agentic-ai-system-course](https://github.com/bryanyzhu/agentic-ai-system-course): Use agent to learn agent - A skeleton course on how to design, build, and operate production AI agents.
@@ -41,6 +43,7 @@
 - [mlabonne/llm-course](https://github.com/mlabonne/llm-course): Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
 - [nagavineerpasam/systems-to-ai-reading-map](https://github.com/nagavineerpasam/systems-to-ai-reading-map): 132 topics from 14 well-known engineering books, in a suggested reading order.
 - [Nicolepcx/ai-agents-the-definitive-guide](https://github.com/Nicolepcx/ai-agents-the-definitive-guide): Repo for AI Agents The Definitive Guide.
+- [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator): Scalable data pre processing and curation toolkit for LLMs.
 - [openai/openai-cli](https://github.com/openai/openai-cli): Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows.
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook): Examples and guides for using the OpenAI API.
 - [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub): In-depth tutorials on LLMs, RAGs and real-world AI agent applications.

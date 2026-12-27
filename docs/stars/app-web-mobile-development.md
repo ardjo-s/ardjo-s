@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -95,6 +95,7 @@
 - [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill): MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie.
 - [nativewind/nativewind](https://github.com/nativewind/nativewind): The utility-first workflow you love from Tailwind CSS in your React Native applications.
 - [nellavio/nellavio](https://github.com/nellavio/nellavio): 🚀 Next.js dashboard starter with auth, i18n, RBAC, 18 pages and 90+ UI components.
+- [nerfies/nerfies.github.io](https://github.com/nerfies/nerfies.github.io): Starred repository.
 - [ooolzhas/annotatekit](https://github.com/ooolzhas/annotatekit): Visual feedback for iOS apps for coding agents (SwiftUI, UIKit, React Native, Expo).
 - [OpenSwiftUIProject/OpenSwiftUI](https://github.com/OpenSwiftUIProject/OpenSwiftUI): Open source implementation of Apple's SwiftUI.
 - [oxidezap/whatsapp-rust](https://github.com/oxidezap/whatsapp-rust): Whatsapp client written purely in Rust.
@@ -118,6 +119,7 @@
 - [shshaw/Splitting](https://github.com/shshaw/Splitting): JavaScript microlibrary to split an element by words, characters, children and more, populated with CSS variables!.
 - [sindresorhus/awesome-electron](https://github.com/sindresorhus/awesome-electron): Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE I'M TIRED OF REVIEWING LOW-QUALITY STUFF].
 - [sitepins/sitepins](https://github.com/sitepins/sitepins): The open-source Git-based headless CMS you've been looking for.
+- [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot): Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.
 - [strapi/strapi](https://github.com/strapi/strapi): 🚀 Strapi is the leading open-source headless CMS.
 - [supabase/supabase](https://github.com/supabase/supabase): The Postgres development platform.
 - [SurfacePHP/surface](https://github.com/SurfacePHP/surface): Framework-agnostic PHP SDK for desktop and mobile apps.

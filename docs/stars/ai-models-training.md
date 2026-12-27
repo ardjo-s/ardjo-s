@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,14 +17,17 @@
 - [ChristosChristofidis/awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning): A curated list of awesome Deep Learning tutorials, projects and communities.
 - [Contrastive-LM/CLM](https://github.com/Contrastive-LM/CLM): Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.
 - [danijar/dreamerv3](https://github.com/danijar/dreamerv3): Mastering Diverse Domains through World Models.
+- [ddangelov/Top2Vec](https://github.com/ddangelov/Top2Vec): Top2Vec learns jointly embedded topic, document and word vectors.
 - [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3): Starred repository.
 - [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2): [NeurIPS 2024] Depth Anything V2.
+- [DhruboSaha/PhysCast](https://github.com/DhruboSaha/PhysCast) · review needed · low confidence: The generated datasets and all the codes will be uploaded here after the paper is accepted.
 - [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers): Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) &amp; Banach Fixed-Point Alignment for Looped MoE Transformers.
 - [eloialonso/diamond](https://github.com/eloialonso/diamond): DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model.
 - [EricGuo5513/HumanML3D](https://github.com/EricGuo5513/HumanML3D): HumanML3D: A large and diverse 3d human motion-language dataset.
 - [eslazarev/purged-cross-validation](https://github.com/eslazarev/purged-cross-validation): scikit-learn-compatible time-series cross-validation: purging, embargo, combinatorial purged CV, and deflated Sharpe ratios.
 - [facebookresearch/dinov3](https://github.com/facebookresearch/dinov3): Reference PyTorch implementation and models for DINOv3.
 - [facebookresearch/vggt](https://github.com/facebookresearch/vggt): [CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer.
+- [facebookresearch/vjepa2](https://github.com/facebookresearch/vjepa2): PyTorch code and models for VJEPA2 self-supervised learning from video.
 - [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): A straightforward method for training your LLM, from downloading data to generating text.
 - [Gen-Verse/JEPA-Anything](https://github.com/Gen-Verse/JEPA-Anything): JEPA-Anything: Learning Predictive Models across Different Worlds.
 - [geohot0199/JEPA](https://github.com/geohot0199/JEPA): Here is it what you need.
@@ -41,6 +44,8 @@
 - [jianzongwu/DiffSensei](https://github.com/jianzongwu/DiffSensei): Implementation of [CVPR 2025] "DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation".
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch): AI agents running research on single-GPU nanochat training automatically.
+- [karpathy/micrograd](https://github.com/karpathy/micrograd): A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API.
+- [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT): The simplest, fastest repository for training/finetuning medium-sized GPTs.
 - [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Neural Networks: Zero to Hero.
 - [knightnemo/Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models): A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.
 - [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV): AgentENV (AENV) is a distributed platform for running agent environments at scale.
@@ -50,10 +55,12 @@
 - [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.
 - [maderix/ANE](https://github.com/maderix/ANE): Training neural networks on Apple Neural Engine via reverse-engineered private APIs.
+- [manycore-research/SpatialLM](https://github.com/manycore-research/SpatialLM): [NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling.
 - [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning): The absolute trainer to light up AI agents.
 - [microsoft/echo-rl](https://github.com/microsoft/echo-rl): Starred repository.
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners): 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.
 - [microsoft/Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic): Orchard-Agentic is a collection of open-source work on agentic modeling.
+- [moojink/openvla-oft](https://github.com/moojink/openvla-oft) · fork: Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success.
 - [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2): Kimi K2 is the large language model series developed by Moonshot AI team.
 - [MoonshotAI/Kimi-VL](https://github.com/MoonshotAI/Kimi-VL): Kimi-VL: Mixture-of-Experts Vision-Language Model for Multimodal Reasoning, Long-Context Understanding, and Strong Agent Capabilities.
 - [MoonshotAI/MoonEP](https://github.com/MoonshotAI/MoonEP): MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts.
@@ -78,6 +85,7 @@
 - [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL): SkyRL: A Modular Full-stack RL Library for LLMs.
 - [sous-labs/songe](https://github.com/sous-labs/songe): A training engine for your local model, using your idle compute.
 - [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models): Generative Models by Stability AI.
+- [starVLA/starVLA](https://github.com/starVLA/starVLA): StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing.
 - [timkosters/weekend-tinker-starter](https://github.com/timkosters/weekend-tinker-starter): Weekend starter kit for fine-tuning and preference-tuning your own writing model on Tinker (hand it straight to your coding agent).
 - [tonyzhaozh/act](https://github.com/tonyzhaozh/act): Starred repository.
 - [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics): Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking.
@@ -86,6 +94,7 @@
 - [WeiminWu2000/Genome_JEPA](https://github.com/WeiminWu2000/Genome_JEPA): Genome-JEPA: Can JEPA improve DNA sequence design?.
 - [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm): Algorithm powering the For You feed on X.
 - [yandex-research/mmview](https://github.com/yandex-research/mmview): Multiview ensemble for multimodal tabular data.
+- [YanjieZe/3D-Diffusion-Policy](https://github.com/YanjieZe/3D-Diffusion-Policy): [RSS 2024] 3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations.
 - [YanjieZe/GMR](https://github.com/YanjieZe/GMR): [ICRA 2026] GMR: General Motion Retargeting.
 - [zju3dv/INTACT-JEPA](https://github.com/zju3dv/INTACT-JEPA): INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.
 - [zou-group/textgrad](https://github.com/zou-group/textgrad): TextGrad: Automatic ''Differentiation'' via Text -- using large language models to backpropagate textual gradients.

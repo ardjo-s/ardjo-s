@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**175 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**179 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
 - [Aniket-508/effectpress](https://github.com/Aniket-508/effectpress): The beautiful &amp; flexible Effect docs framework.
 - [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything.
+- [anthropics/claudes-c-compiler](https://github.com/anthropics/claudes-c-compiler): Claude Opus 4.6 wrote a dependency-free C compiler in Rust, with backends targeting x86 (64- and 32-bit), ARM, and RISC-V, capable of compiling a booting Linux kernel.
 - [anthropics/rattle](https://github.com/anthropics/rattle): Starred repository.
 - [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep): ⚡A CLI tool for code structural search, lint and rewriting.
 - [astral-sh/uv](https://github.com/astral-sh/uv): An extremely fast Python package and project manager, written in Rust.
@@ -106,12 +107,14 @@
 - [metalsharp/mast](https://github.com/metalsharp/mast) · review needed · low confidence: Windows Programs on Apple Silicon, Faster Than Wine.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): A comprehensive list of books on Software Architecture.
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript): TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+- [microsoft/vscode](https://github.com/microsoft/vscode): Visual Studio Code.
 - [mirror/wget](https://github.com/mirror/wget): Wget Git mirror.
 - [mohi-devhub/antivibe](https://github.com/mohi-devhub/antivibe): Learn what AI writes, not just accept it.
 - [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust): Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config.
 - [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything, Reimagine everything.
 - [morphic-lang/criterion.rs](https://github.com/morphic-lang/criterion.rs) · fork: Statistics-driven benchmarking library for Rust.
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners): A list of awesome beginners-friendly projects.
+- [neovim/neovim](https://github.com/neovim/neovim): Vim-fork focused on extensibility and usability.
 - [networkx/networkx](https://github.com/networkx/networkx) · review needed · low confidence: Network Analysis in Python.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - [nkzw-tech/codiff](https://github.com/nkzw-tech/codiff): a fast local diff viewer.
@@ -146,6 +149,7 @@
 - [rtzll/sap](https://github.com/rtzll/sap): Lightweight Git worktrees for Apple Silicon Macs.
 - [rust-lang/rust](https://github.com/rust-lang/rust): Empowering everyone to build reliable and efficient software.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
+- [rysana-os/ftlc](https://github.com/rysana-os/ftlc): FTLC is a C and C++ compiler.
 - [sahaj-b/cursor-shaders](https://github.com/sahaj-b/cursor-shaders): Custom cursor shaders for ghostty &amp; kitty terminals (trails and ripple/pulse effects).
 - [serde-rs/serde](https://github.com/serde-rs/serde): Serialization framework for Rust.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.

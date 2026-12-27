@@ -2,7 +2,7 @@
 
 > Authentication, identity, secrets, privacy and security assessment.
 
-**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**78 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,8 @@
 - [1Password/for-open-source](https://github.com/1Password/for-open-source): Get a 1Password team account for free to support your open source initiatives!.
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai): Your own uncensored AI on your computer or phone.
 - [alvaroinckot/identity-engineering-roadmap](https://github.com/alvaroinckot/identity-engineering-roadmap): A roadmap.sh-style map of identity engineering in the AI era.
+- [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review): An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
+- [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness): Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize.
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy): Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more.
 - [Azure/PyRIT](https://github.com/Azure/PyRIT) · archived: The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower security professionals and engineers to proactively identify risks in generative AI systems.
@@ -36,12 +38,14 @@
 - [google/oss-fuzz](https://github.com/google/oss-fuzz): OSS-Fuzz - continuous fuzzing for open source software.
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover): A privacy-first app that strips AI watermarks from content you own.
 - [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking): A collection of various awesome lists for hackers, pentesters and security researchers.
+- [hackerspider1/hexbrainai.com](https://github.com/hackerspider1/hexbrainai.com): Starred repository.
 - [heycupola/relic](https://github.com/heycupola/relic): End-to-end encrypted secret manager for developers and AI coding agents.
 - [heyderekj/slinky](https://github.com/heyderekj/slinky): Slinky keeps secrets out of files.
 - [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app): Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc.
 - [Infisical/agent-vault](https://github.com/Infisical/agent-vault): A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
 - [JamesANZ/learn-solidity-with-examples](https://github.com/JamesANZ/learn-solidity-with-examples): Learn solidity with examples.
 - [laurent22/joplin](https://github.com/laurent22/joplin): Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
+- [Limbo0x01/osm](https://github.com/Limbo0x01/osm): AI bug bounty agent for your terminal (bugbounty, pentesting, CTF).
 - [lissy93/personal-security-checklist](https://github.com/lissy93/personal-security-checklist): 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026.
 - [matomo-org/matomo](https://github.com/matomo-org/matomo): Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy.
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive): Protect your SSH keys with your Mac's Secure Enclave.
@@ -72,6 +76,7 @@
 - [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak): Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP.
 - [sai2fast/zword](https://github.com/sai2fast/zword): The reverse engineering engine built for AI agents.
 - [soxoj/maigret](https://github.com/soxoj/maigret): 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
+- [spring-projects/spring-security](https://github.com/spring-projects/spring-security): Spring Security.
 - [starc007/dotsafe](https://github.com/starc007/dotsafe): Local-first, zero-knowledge secret manager for developers.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
 - [theoephraim/sshush](https://github.com/theoephraim/sshush): manage ssh keys behind biometric unlock (secure enclave) and smart session logic.
