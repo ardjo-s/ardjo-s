@@ -10939,8 +10939,8 @@
     },
     {
       "id": "R_kgDOWRV4YQ",
-      "name": "cayden970207/nb3-pixel-character-craft",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "name": "cayden970207/nb3-pixel-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-craft",
       "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
       "category": "category_03",
       "purpose": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler",
@@ -10954,7 +10954,14 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50622395293",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "cayden970207/nb3-pixel-character-craft",
+          "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOVWlZiw",

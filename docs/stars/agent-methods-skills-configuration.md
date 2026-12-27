@@ -42,7 +42,7 @@
 - [breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio): CC Workflow Studio.
 - [BuilderIO/skills](https://github.com/BuilderIO/skills): Skills for agents.
 - [caldoai/skills](https://github.com/caldoai/skills): Caldo's skills.
-- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.
+- [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric &amp; 4-dir Top-Down mannequins + lossless grid extractor &amp; auto-mirror sheet assembler.
 - [ccheever/llp](https://github.com/ccheever/llp): Linked Literate Programming.
 - [Chisiki1/muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit): An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline, and lifecycle management for operating mechanisms, enforced by mechanical gates — with reference-implementation scripts included.
 - [CL-ML/open-collider](https://github.com/CL-ML/open-collider): A semantic collision engine for non-trivial LLM idea generation.
