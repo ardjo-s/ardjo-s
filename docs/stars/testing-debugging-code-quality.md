@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -39,6 +39,7 @@
 - [MG1937/ASC](https://github.com/MG1937/ASC): ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.
 - [microsoft/playwright](https://github.com/microsoft/playwright): Playwright is a framework for Web Testing and Automation.
 - [millionco/react-doctor](https://github.com/millionco/react-doctor): Your agent writes bad React.
+- [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro): Painless E2E Automation for Mobile and Web.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk): Review-first terminal diff viewer for agentic coders.
 - [nanoapi-io/napi](https://github.com/nanoapi-io/napi): Software architecture tooling for the AI age.
 - [openclaw/crabbox](https://github.com/openclaw/crabbox): Crabbox: warm a box, sync the diff, run the suite.
@@ -51,11 +52,14 @@
 - [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog): 🐶 Automated code review tool integrated with any code analysis tools regardless of programming language.
 - [RevylAI/greenlight](https://github.com/RevylAI/greenlight): Pre-submission compliance scanner for the Apple App Store and Google Play.
 - [rust-lang/rust-clippy](https://github.com/rust-lang/rust-clippy): A bunch of lints to catch common mistakes and improve your Rust code.
+- [schemathesis/schemathesis](https://github.com/schemathesis/schemathesis): Catch API bugs before your users do.
 - [semgrep/semgrep](https://github.com/semgrep/semgrep): Lightweight static analysis for many languages.
 - [shadcn-ui/lint](https://github.com/shadcn-ui/lint): An agent-first linter for Tailwind design systems.
 - [sidwebworks/nit](https://github.com/sidwebworks/nit): Code review for power users: go to definition and search across the repository in any pull request, from the keyboard.
+- [stryker-mutator/stryker-js](https://github.com/stryker-mutator/stryker-js): Mutation testing for JavaScript and friends.
 - [subsy/gardener](https://github.com/subsy/gardener): Starred repository.
 - [sverweij/dependency-cruiser](https://github.com/sverweij/dependency-cruiser): Validate and visualize dependencies.
+- [testcontainers/testcontainers-java](https://github.com/testcontainers/testcontainers-java): Testcontainers is a Java library that supports JUnit tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.
 - [TheOrcDev/shadscan](https://github.com/TheOrcDev/shadscan): Deterministic UI audits for shadcn apps, built for your terminal, your CI, and your AI agent.
 - [tns-research/counterpoint](https://github.com/tns-research/counterpoint): A producer-critic loop inside Claude Code: Claude Opus and OpenAI Codex cross-check each other before a turn ships.
 - [vercel-labs/dev3000](https://github.com/vercel-labs/dev3000): Captures your web app's complete development timeline - server logs, browser events, console messages, network requests, and automatic screenshots - in a unified, timestamped feed for AI debugging.
