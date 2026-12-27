@@ -32458,7 +32458,7 @@
       "id": "R_kgDOWf8cXw",
       "name": "justianbuilds/OpenPersonGS",
       "url": "https://github.com/justianbuilds/OpenPersonGS",
-      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer.",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
       "category": "category_23",
       "purpose": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090)",
       "keywords": [],
@@ -32471,7 +32471,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for a single GPU (RTX 3090/4090/5090). Turn 1 image into a 1.63M-splat 60fps 3D human — includes Codex/Claude skill, QA sweep & offline WebGL viewer."
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDORn6hNg",
