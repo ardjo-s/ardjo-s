@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**169 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**172 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [adithya-s-k/GitVizz](https://github.com/adithya-s-k/GitVizz): Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
 - [AFK-surf/pion](https://github.com/AFK-surf/pion): Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting.
 - [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering): Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
+- [aintoniodev/ts-blood](https://github.com/aintoniodev/ts-blood): High-performance TypeScript compiler and type checker ported from tsrs to Blood.
 - [alienlang/alien](https://github.com/alienlang/alien): Starred repository.
 - [AllThingsSmitty/css-protips](https://github.com/AllThingsSmitty/css-protips): A collection of tips to help take your CSS skills pro.
 - [Aniket-508/effectpress](https://github.com/Aniket-508/effectpress): The beautiful &amp; flexible Effect docs framework.
@@ -145,8 +146,10 @@
 - [sahaj-b/cursor-shaders](https://github.com/sahaj-b/cursor-shaders): Custom cursor shaders for ghostty &amp; kitty terminals (trails and ripple/pulse effects).
 - [serde-rs/serde](https://github.com/serde-rs/serde): Serialization framework for Rust.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.
+- [simon-marcus/ts-blood](https://github.com/simon-marcus/ts-blood): The TypeScript 7 compiler, designed for and written in Blood (experimental).
 - [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs): :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY].
 - [skylot/jadx](https://github.com/skylot/jadx): Dex to Java decompiler.
+- [smolcars/bloody-tsc](https://github.com/smolcars/bloody-tsc): The TypeScript 7 compiler, ported to Blood (experimental).
 - [sopaco/deepwiki-rs](https://github.com/sopaco/deepwiki-rs): Turn code into clarity.
 - [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt): Fast trigram based code search.
 - [steipete/ReleaseBar](https://github.com/steipete/ReleaseBar): Release freshness dashboard for open source maintainers.
