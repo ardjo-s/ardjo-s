@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**135 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**136 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -59,6 +59,7 @@
 - [jasonkneen/n3code](https://github.com/jasonkneen/n3code) · fork: The best way to control Claude Code, Codex and more from any computer or phone.
 - [khadgi-sujan/retune](https://github.com/khadgi-sujan/retune): The visual layer for vibe coding.
 - [kody-hq/kody](https://github.com/kody-hq/kody): 🐨 The cloud for your team's agents.
+- [krishhgg/t3-watch](https://github.com/krishhgg/t3-watch): Zero-token watcher that wakes the right agent when T3 Code, Claude Code, or Codex threads finish or need input.
 - [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox): agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).
 - [kunchenguid/treehouse](https://github.com/kunchenguid/treehouse): Manage worktrees without managing worktrees.
 - [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP): MCP Server for Ghidra.

@@ -32959,6 +32959,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVow_rw",
+      "name": "krishhgg/t3-watch",
+      "url": "https://github.com/krishhgg/t3-watch",
+      "description": "Zero-token watcher that wakes the right agent when T3 Code, Claude Code, or Codex threads finish or need input",
+      "category": "category_04",
+      "purpose": "Zero-token watcher that wakes the right agent when T3 Code, Claude Code, or Codex threads finish or need input",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "# t3-watch t3-watch wakes your agent when a T3 Code , Codex or Claude Code thread finishes, fails or needs input.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/krishhgg/t3-watch/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPLO_3A",
       "name": "krishnassh/gophertube",
       "url": "https://github.com/krishnassh/gophertube",
