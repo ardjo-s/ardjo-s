@@ -55577,6 +55577,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWYs7Zg",
+      "name": "RitOnchain/llm-inference-engineering",
+      "url": "https://github.com/RitOnchain/llm-inference-engineering",
+      "description": "LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quantization, speculative decoding, CUDA kernels, MoE clusters and unit economics.",
+      "category": "category_07",
+      "purpose": "LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quantization, speculative decoding, CUDA kernels, MoE clusters and unit economics",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quantization, speculative decoding, CUDA kernels, MoE clusters and unit economics.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/RitOnchain/llm-inference-engineering",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52134365546",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWZ6V-A",
       "name": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
