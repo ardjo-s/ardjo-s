@@ -63,7 +63,7 @@
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF): #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents.
 - [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured): Convert documents to structured data effortlessly.
-- [weavon/weavon](https://github.com/weavon/weavon): Drop-in Pandoc 3.14 replacement in safe Rust.
+- [weavon/weavon](https://github.com/weavon/weavon): Drop-in Pandoc 3.15 replacement in safe Rust.
 - [xevrion/gyotaku](https://github.com/xevrion/gyotaku): search every screenshot you've ever taken by the text inside it.
 - [xroche/httrack](https://github.com/xroche/httrack): HTTrack Website Copier, copy websites to your computer (Official repository).
 - [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR): GLM-OCR: Accurate ×  Fast × Comprehensive.

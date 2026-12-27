@@ -67250,7 +67250,7 @@
       "id": "R_kgDOVom8mg",
       "name": "weavon/weavon",
       "url": "https://github.com/weavon/weavon",
-      "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+      "description": "Drop-in Pandoc 3.15 replacement in safe Rust. 67 input and 86 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
       "category": "category_17",
       "purpose": "Drop-in Pandoc 3.13 replacement in safe Rust",
       "keywords": [],
@@ -67268,7 +67268,7 @@
         "previous": {
           "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly."
         },
-        "date": "2026-12-07"
+        "date": "2026-12-27"
       }
     },
     {
