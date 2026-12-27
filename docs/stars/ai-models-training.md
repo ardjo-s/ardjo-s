@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@
 - [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV): AgentENV (AENV) is a distributed platform for running agent environments at scale.
 - [lightly-ai/lightly](https://github.com/lightly-ai/lightly): A python library for self-supervised learning and latent world models on images.
 - [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet): Let us control diffusion models!.
+- [lucidrains/vit-pytorch](https://github.com/lucidrains/vit-pytorch): Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch.
 - [lutzroeder/netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning and machine learning models.
 - [m87-labs/moondream](https://github.com/m87-labs/moondream): tiny vision language model.
 - [macrodata-labs/refiner](https://github.com/macrodata-labs/refiner): Refiner by Macrodata Labs, a data processing framework for Machine Learning large scale datasets.

@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**76 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**77 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [anomalyco/hex](https://github.com/anomalyco/hex): Local voice dictation for mac, windows and linux.
 - [asteroid-team/asteroid](https://github.com/asteroid-team/asteroid): The PyTorch-based audio source separation toolkit for researchers.
 - [AustinAWay/Darian-Voice](https://github.com/AustinAWay/Darian-Voice): Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices.
+- [awesamarth/bloodify](https://github.com/awesamarth/bloodify): Spotify, rebuilt from scratch in Blood.
 - [barronlroth/localwhisper](https://github.com/barronlroth/localwhisper): Private, self-hosted Wispr Flow-style iOS dictation keyboard backed by local NVIDIA Parakeet MLX on Apple Silicon over Tailscale — with zero app-switching.
 - [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS): 1 min voice data can also be used to train a good TTS model! (few shot voice cloning).
 - [cathrynlavery/voice-memo-organizer](https://github.com/cathrynlavery/voice-memo-organizer): Claude Code skill that organizes hundreds of Apple Voice Memos into a searchable archive with transcriptions, summaries, and key quotes.
