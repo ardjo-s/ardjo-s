@@ -2903,7 +2903,7 @@
       "id": "R_kgDOUsdd3A",
       "name": "aicodedecode/awesome-muse-skills",
       "url": "https://github.com/aicodedecode/awesome-muse-skills",
-      "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents. ",
+      "description": "3,485 agent skills for Muse and other AI agents — 950 originals + 2,535 curated imports in portable SKILL.md format. Works with Muse, Claude, ChatGPT, Grok, Antigravity and more. Safety-reviewed and free, by Abhit Tomar · museaicodes.com",
       "category": "category_03",
       "purpose": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use",
       "keywords": [],
@@ -2916,7 +2916,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51944765857",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents. "
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOVM98OA",
