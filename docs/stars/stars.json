@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3011,
+  "repository_count": 3012,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":127},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":160},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":52},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":58},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1437,6 +1438,7 @@
     {"id":"MDEwOlJlcG9zaXRvcnkyNTA3NjEyNA==","name":"kovacsv/Online3DViewer","url":"https://github.com/kovacsv/Online3DViewer","description":"A solution to visualize and explore 3D models in your browser.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"A solution to visualize and explore 3D models in your browser","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOWf8aEw","name":"kovalang-org/kjq","url":"https://github.com/kovalang-org/kjq","description":"jq in pure Kova, 7x faster than the original, with a C ABI.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"jq in pure Kova, 7x faster than the original, with a C ABI","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkyMTc5NTcy","name":"Kozea/WeasyPrint","url":"https://github.com/Kozea/WeasyPrint","description":"The awesome document factory","category":"Web & Document Automation","category_id":"category_17","archived":false,"fork":false,"purpose":"Moteur de génération de documents PDF depuis des pages HTML.","keywords":["PDF","jeux","python","css","pdf","html","converter","weasyprint"]},
+    {"id":"R_kgDOVow_rw","name":"krishhgg/t3-watch","url":"https://github.com/krishhgg/t3-watch","description":"Zero-token watcher that wakes the right agent when T3 Code, Claude Code, or Codex threads finish or need input","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOPLO_3A","name":"krishnassh/gophertube","url":"https://github.com/krishnassh/gophertube","description":"A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"A modern terminal user interface for searching and watching YouTube videos using mpv and chafa","keywords":["chafa","go","golang","terminal-based","terminal-ui","youtube","youtube-dl"],"review_candidate_names":["Image, Video & Presentations","UI & Product Design"],"classification_confidence":"low","classification_rounds":3},
     {"id":"R_kgDOWZD_cQ","name":"kristoferlund/windowz","url":"https://github.com/kristoferlund/windowz","description":"Zero to desktop. Six apps and a window manager in 8,455 bytes of hand-written WebAssembly.","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Zero to desktop","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnk5NzA1NDk3NQ==","name":"Kristories/awesome-guidelines","url":"https://github.com/Kristories/awesome-guidelines","description":"Programming style, best practices, and coding conventions.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Recenser conventions et styles de programmation."},
