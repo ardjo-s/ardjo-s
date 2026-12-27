@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**73 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**75 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon): The cross-harness, self-improving memory layer for AI agents.
 - [busabase/busabase](https://github.com/busabase/busabase): Open-source database &amp; workspace for AI agents: a database, knowledge base, apps library and skills hub your team and its agents share.
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin): Deepseek Harness Plugin for Busabase.
+- [chroma-core/chroma](https://github.com/chroma-core/chroma): Search infrastructure for AI.
 - [ClaudioDrews/memory-os](https://github.com/ClaudioDrews/memory-os): A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection.
 - [claudioemmanuel/squeez](https://github.com/claudioemmanuel/squeez): Hook-based token compressor for 7 AI CLI hosts (Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI, Pi, Hermes).
 - [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex): Incremental engine for long horizon agents 🌟 Star if you like it!.
@@ -56,6 +57,7 @@
 - [mksglu/context-mode](https://github.com/mksglu/context-mode): Free, local plugin that keeps tool output out of your coding agent's context window.
 - [nduckmink/arkon](https://github.com/nduckmink/arkon): Arkon: Enterprise AI Knowledge Hub &amp; MCP Server.
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology): Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data.
+- [NVIDIA/NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever): NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice.
 - [okyssta/Ariadne](https://github.com/okyssta/Ariadne) · archived: Next-generation AI memory system — sub-millisecond search across 100K memories.
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx): Open Source AI Platform - AI Chat with advanced features that works with every LLM.
 - [oplane/lean-ctx](https://github.com/oplane/lean-ctx) · fork: The Context OS for AI Development.

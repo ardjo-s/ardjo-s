@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**307 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**309 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -220,6 +220,7 @@
 - [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD): Universal Scene Description.
 - [pixijs/pixijs](https://github.com/pixijs/pixijs): The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.
 - [pixiv/three-vrm](https://github.com/pixiv/three-vrm): Use VRM on Three.js.
+- [pk-code-pk/flyaroundbkk](https://github.com/pk-code-pk/flyaroundbkk): Starred repository.
 - [playcanvas/awesome-playcanvas](https://github.com/playcanvas/awesome-playcanvas): A curated list of awesome PlayCanvas assets, resources, and more.
 - [playcanvas/create-playcanvas](https://github.com/playcanvas/create-playcanvas): Quickly scaffold a PlayCanvas project.
 - [playcanvas/engine](https://github.com/playcanvas/engine): Open-source web graphics engine built on WebGPU and WebGL2.
@@ -314,4 +315,5 @@
 - [ZhengyiLuo/PHC](https://github.com/ZhengyiLuo/PHC): Official Implementation of the ICCV 2023 paper:  Perpetual Humanoid Control for Real-time Simulated Avatars.
 - [ZiYang-xie/WorldGen](https://github.com/ZiYang-xie/WorldGen): 🌍 WorldGen - Generate Any 3D Scene in Seconds.
 - [zju3dv/GVHMR](https://github.com/zju3dv/GVHMR): Code for "GVHMR: World-Grounded Human Motion Recovery via Gravity-View Coordinates", Siggraph Asia 2024, TPAMI 2026.
+- [zju3dv/street_gaussians](https://github.com/zju3dv/street_gaussians): [ECCV 2024] Street Gaussians: Modeling Dynamic Urban Scenes with Gaussian Splatting.
 - [Zylann/godot_voxel](https://github.com/Zylann/godot_voxel): Voxel module for Godot Engine.

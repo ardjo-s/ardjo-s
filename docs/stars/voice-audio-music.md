@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**75 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**76 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,7 @@
 - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot): Sound effects for coding agents: ask in plain words and earshot renders the sound in code.
 - [Lesur-ai/transkryptor](https://github.com/Lesur-ai/transkryptor): Transkryptor est une application web sophistiquée conçue pour faciliter la transcription de fichiers audio Apple M4A, l'analyse des transcriptions, et la génération de synthèses.
 - [librosa/librosa](https://github.com/librosa/librosa): Python library for audio and music analysis.
+- [linto-ai/whisper-timestamped](https://github.com/linto-ai/whisper-timestamped): Multilingual Automatic Speech Recognition with word-level timestamps and confidence.
 - [lucataco/superkeet](https://github.com/lucataco/superkeet): macOS app for voice-to-text.
 - [ludwieapp/releases](https://github.com/ludwieapp/releases): Downloads of ludwie: https://ludwie.com.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX): WhisperX:  Automatic Speech Recognition with Word-level Timestamps (&amp; Diarization).
