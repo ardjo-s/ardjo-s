@@ -11,7 +11,6 @@
 - [0xMassi/webclaw](https://github.com/0xMassi/webclaw): Fast, local-first web content extraction for LLMs.
 - [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper): A local Python web scraper for your terminal or AI assistant.
 - [Ademking/MD-This-Page](https://github.com/Ademking/MD-This-Page): Convert any web page to clean, readable Markdown with just one click.
-- [afizs/docnano](https://github.com/afizs/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano.
 - [alibaba/qz-browser-agent](https://github.com/alibaba/qz-browser-agent): Local-first AI agent for Chrome: browser automation, web research, and data extraction with your own model.
 - [apache/nutch](https://github.com/apache/nutch): Apache Nutch is an extensible and scalable web crawler.
 - [apache/stormcrawler](https://github.com/apache/stormcrawler): A scalable, mature and versatile web crawler based on Apache Storm.
@@ -24,6 +23,7 @@
 - [datalab-to/marker](https://github.com/datalab-to/marker): Convert PDF to markdown + JSON quickly with high accuracy.
 - [datalab-to/surya](https://github.com/datalab-to/surya): OCR, layout analysis, reading order, table recognition in 90+ languages.
 - [docling-project/docling](https://github.com/docling-project/docling): Get your documents ready for gen AI.
+- [docnano-ai/docnano](https://github.com/docnano-ai/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano.
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.

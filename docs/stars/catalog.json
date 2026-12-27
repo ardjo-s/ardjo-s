@@ -2076,31 +2076,6 @@
       "fork": false
     },
     {
-      "id": "R_kgDOWQ90NQ",
-      "name": "afizs/docnano",
-      "url": "https://github.com/afizs/docnano",
-      "description": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano",
-      "category": "category_17",
-      "purpose": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5",
-      "keywords": [],
-      "review_required": false,
-      "evidence_quote": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.",
-      "evidence_status": "description_only",
-      "archived": false,
-      "fork": false,
-      "evidence_url": "https://github.com/afizs/docnano",
-      "evidence_read_at": "2026-12-14",
-      "classification_source": "jev:2026-12-14",
-      "classification_rounds": 1,
-      "classification_confidence": "high",
-      "metadata_refresh": {
-        "previous": {
-          "description": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5."
-        },
-        "date": "2026-12-21"
-      }
-    },
-    {
       "id": "R_kgDOU0rHNQ",
       "name": "AFK-surf/Comma",
       "url": "https://github.com/AFK-surf/Comma",
@@ -17079,6 +17054,33 @@
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
       "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWQ90NQ",
+      "name": "docnano-ai/docnano",
+      "url": "https://github.com/docnano-ai/docnano",
+      "description": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano",
+      "category": "category_17",
+      "purpose": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/afizs/docnano",
+      "evidence_read_at": "2026-12-14",
+      "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano-1.5.",
+          "name": "afizs/docnano",
+          "url": "https://github.com/afizs/docnano"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOJInNkw",
