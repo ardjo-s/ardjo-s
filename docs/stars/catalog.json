@@ -3139,6 +3139,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWiQaSA",
+      "name": "aintoniodev/ts-blood",
+      "url": "https://github.com/aintoniodev/ts-blood",
+      "description": "High-performance TypeScript compiler and type checker ported from tsrs to Blood",
+      "category": "category_13",
+      "purpose": "High-performance TypeScript compiler and type checker ported from tsrs to Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "High-performance TypeScript compiler and type checker ported from tsrs to Blood",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aintoniodev/ts-blood",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk3MDE5ODY2NA==",
       "name": "airbnb/lottie-ios",
       "url": "https://github.com/airbnb/lottie-ios",
@@ -58010,6 +58029,25 @@
       }
     },
     {
+      "id": "R_kgDOWeOGYQ",
+      "name": "simon-marcus/ts-blood",
+      "url": "https://github.com/simon-marcus/ts-blood",
+      "description": "The TypeScript 7 compiler, designed for and written in Blood (experimental)",
+      "category": "category_13",
+      "purpose": "The TypeScript 7 compiler, designed for and written in Blood (experimental)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The TypeScript 7 compiler, designed for and written in Blood (experimental)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/simon-marcus/ts-blood",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOJRhX7A",
       "name": "simonw/llm",
       "url": "https://github.com/simonw/llm",
@@ -58464,6 +58502,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWd9uAA",
+      "name": "smolcars/bloody-tsc",
+      "url": "https://github.com/smolcars/bloody-tsc",
+      "description": "The TypeScript 7 compiler, ported to Blood (experimental)",
+      "category": "category_13",
+      "purpose": "The TypeScript 7 compiler, ported to Blood (experimental)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The TypeScript 7 compiler, ported to Blood (experimental)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/smolcars/bloody-tsc",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOPIWTJw",
