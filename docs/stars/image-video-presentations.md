@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**317 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**318 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -206,6 +206,7 @@
 - [nikopueringer/CorridorKey2.0](https://github.com/nikopueringer/CorridorKey2.0): Corridor Key 2.0 for all your green and blue screen needs.
 - [nkieswetter/ashen-engine](https://github.com/nkieswetter/ashen-engine): Make 3D films with your AI on a Windows PC.
 - [ntsc-rs/ntsc-rs](https://github.com/ntsc-rs/ntsc-rs): Free, open-source VHS effect.
+- [nv-tlabs/cosmos-transfer1-diffusion-renderer](https://github.com/nv-tlabs/cosmos-transfer1-diffusion-renderer): Cosmos-Transfer1-DiffusionRenderer: High-quality video de-lighting and re-lighting based on Cosmos video diffusion framework.
 - [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization): NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting.
 - [NVlabs/nanolize](https://github.com/NVlabs/nanolize): Start nano.
 - [NVlabs/Sana](https://github.com/NVlabs/Sana): SANA &amp; Sol: Efficient Generative Models and Full-Stack Training &amp; Inference Engines for Image, Video, World Modeling and Robotics.

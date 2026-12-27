@@ -45465,6 +45465,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOO42Kkw",
+      "name": "nv-tlabs/cosmos-transfer1-diffusion-renderer",
+      "url": "https://github.com/nv-tlabs/cosmos-transfer1-diffusion-renderer",
+      "description": "Cosmos-Transfer1-DiffusionRenderer: High-quality video de-lighting and re-lighting based on Cosmos video diffusion framework ",
+      "category": "category_10",
+      "purpose": "Cosmos-Transfer1-DiffusionRenderer: High-quality video de-lighting and re-lighting based on Cosmos video diffusion framework",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cosmos-Transfer1-DiffusionRenderer: High-quality video de-lighting and re-lighting based on Cosmos video diffusion framework",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/nv-tlabs/cosmos-transfer1-diffusion-renderer",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52165580141",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOf4pHw",
       "name": "nv-tlabs/Difix3D",
       "url": "https://github.com/nv-tlabs/Difix3D",
