@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**163 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**164 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -156,6 +156,7 @@
 - [TechyCSR/OpenCluely](https://github.com/TechyCSR/OpenCluely): OpenCluely V2 : Free, open-source invisible AI desktop copilot (Cluely alternative).
 - [thunlp/ProactiveAgent](https://github.com/thunlp/ProactiveAgent): A LLM-based Agent that predict its tasks proactively.
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman): The fastest, cheapest, most efficient open-source agent harness.
+- [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev): Trigger.dev – build and deploy durable AI agents and workflows.
 - [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent): Async-first agent harness.
 - [usezoes/zoes](https://github.com/usezoes/zoes): A native, open-source ADE for Claude Code, Codex, Cursor, OpenCode and more.
 - [vellum-ai/vellum-assistant](https://github.com/vellum-ai/vellum-assistant): An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.

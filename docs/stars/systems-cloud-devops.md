@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**83 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -63,6 +63,7 @@
 - [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
 - [Osmantic/ODS](https://github.com/Osmantic/ODS): Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
+- [postalserver/postal](https://github.com/postalserver/postal): 📮 A fully featured open source mail delivery platform for incoming &amp; outgoing e-mail.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [prometheus/prometheus](https://github.com/prometheus/prometheus): The Prometheus monitoring system and time series database.
 - [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Unified CI routing for GitHub Action runners.
@@ -74,6 +75,7 @@
 - [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
+- [SigNoz/signoz](https://github.com/SigNoz/signoz): SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents.
 - [sisyphuslabs/dori-releases](https://github.com/sisyphuslabs/dori-releases): dori.bot desktop releases and signed update feeds (published by dori-web's release-desktop.yml; no code here).
 - [stateright/stateright](https://github.com/stateright/stateright): A model checker for implementing distributed systems.
 - [superloglabs/photon](https://github.com/superloglabs/photon): Superlog Photon 1.0: a small open-weights model that finds anomalies in logs on one CPU core.

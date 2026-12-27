@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**141 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness): Let Claude Code, Codex or Cursor use your real Chrome, logged in as you.
 - [browser-use/browser-use](https://github.com/browser-use/browser-use): Stealth browser infrastructure for AI agents.
 - [browser-use/terminal](https://github.com/browser-use/terminal): Terminal UI to get stuff done in the browser.
+- [browserless/browserless](https://github.com/browserless/browserless): Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents.
 - [callstack/agent-device](https://github.com/callstack/agent-device): Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.
 - [CelestoAI/celesto](https://github.com/CelestoAI/celesto): Sandboxes for coding agents, CI runners and RL training.
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp): Chrome DevTools for coding agents.
