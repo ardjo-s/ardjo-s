@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3118,
+  "repository_count": 3119,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":163},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":52},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":67},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1772,6 +1773,7 @@
     {"id":"R_kgDOR-pCaQ","name":"microsoft/Orchard-Agentic","url":"https://github.com/microsoft/Orchard-Agentic","description":"Orchard-Agentic is a collection of open-source work on agentic modeling","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Collection de recherche sur modèles agentiques, données, entraînement et évaluation.","keywords":["retrouver des informations","données","entraînement","modèles IA","science"]},
     {"id":"MDEwOlJlcG9zaXRvcnkyMjE5ODE4OTE=","name":"microsoft/playwright","url":"https://github.com/microsoft/playwright","description":"Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ","category":"Testing, Debugging & Code Quality","category_id":"category_14","archived":false,"fork":false,"purpose":"Automatiser et tester Chromium, Firefox et WebKit avec une API commune.","keywords":["automatiser","navigateur","tests","playwright","testing","automation","webkit","firefox","e2e-testing","web","chrome"]},
     {"id":"R_kgDOOMjd8A","name":"microsoft/playwright-mcp","url":"https://github.com/microsoft/playwright-mcp","description":"Playwright MCP server","category":"Agent Tools & Environments","category_id":"category_04","archived":false,"fork":false,"purpose":"Playwright MCP server","classification_confidence":"high","classification_rounds":1},
+    {"id":"MDEwOlJlcG9zaXRvcnkyODc0NjM4MzA=","name":"microsoft/qlib","url":"https://github.com/microsoft/qlib","description":"Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOVG0zYA","name":"microsoft/TokenEconomizer","url":"https://github.com/microsoft/TokenEconomizer","description":"Experience-Driven Black-Box Cost Control for Coding Agents","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Réduire les coûts des agents de codage en réutilisant l’expérience des sessions passées.","keywords":["coder","agents","pilotage","sessions","modèles IA","Git","agentic-ai","agentic-coding","ai-coding","ai-coding-assistant","anthropic","artificial-intelligence","claude-code","codex"]},
     {"id":"R_kgDOQdV8Sw","name":"microsoft/TRELLIS.2","url":"https://github.com/microsoft/TRELLIS.2","description":"Native and Compact Structured Latents for 3D Generation","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Native and Compact Structured Latents for 3D Generation","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkyMDkyOTAyNQ==","name":"microsoft/TypeScript","url":"https://github.com/microsoft/TypeScript","description":"TypeScript is a superset of JavaScript that compiles to clean JavaScript output.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Développer en JavaScript typé puis compiler vers JavaScript standard.","keywords":["typescript","javascript","language","typechecker"]},
