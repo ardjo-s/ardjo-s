@@ -36493,6 +36493,25 @@
       }
     },
     {
+      "id": "R_kgDOWiurBw",
+      "name": "Mail-0/BloodUI",
+      "url": "https://github.com/Mail-0/BloodUI",
+      "description": "GPUI replicated in Bloodlang with full parity",
+      "category": "category_12",
+      "purpose": "GPUI replicated in Bloodlang with full parity",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "GPUI replicated in Bloodlang with full parity",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Mail-0/BloodUI",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOe-Hbg",
       "name": "maillab/cloud-mail",
       "url": "https://github.com/maillab/cloud-mail",

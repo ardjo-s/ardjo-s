@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**139 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**140 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -81,6 +81,7 @@
 - [longbridge/nsh](https://github.com/longbridge/nsh): Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 - [lukeed/clsx](https://github.com/lukeed/clsx): A tiny (239B) utility for constructing `className` strings conditionally.
 - [magicx-ai/intent-1-openui-starter](https://github.com/magicx-ai/intent-1-openui-starter): Starter chat box where Intent-1 decides what to ask next and a model draws each question as an OpenUI picker.
+- [Mail-0/BloodUI](https://github.com/Mail-0/BloodUI): GPUI replicated in Bloodlang with full parity.
 - [margelo/nitro-ui](https://github.com/margelo/nitro-ui): Build native iOS and Android apps with React and TypeScript.
 - [marselnenaj/tiny-maps](https://github.com/marselnenaj/tiny-maps): The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.
 - [matrix-org/matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk): Matrix Client-Server SDK for Rust.
