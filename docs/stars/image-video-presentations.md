@@ -49,7 +49,7 @@
 - [berlinify/motion-lab](https://github.com/berlinify/motion-lab): A lab for making videos in code.
 - [bilibili/ailab](https://github.com/bilibili/ailab): Starred repository.
 - [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana): Edit Banana: A framework for converting statistical formats into editable.
-- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) · review needed · low confidence: NVR with realtime local object detection for IP cameras.
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) · review needed · low confidence: Network video recorder (NVR) with realtime local object detection for IP cameras.
 - [bloc97/Anime4K](https://github.com/bloc97/Anime4K): A High-Quality Real Time Upscaler for Anime Video.
 - [Bndrwe/andrewframes](https://github.com/Bndrwe/andrewframes): HyperFrames rewritten in 100% Rattle.
 - [boona13/image-extender](https://github.com/boona13/image-extender): Seamlessly extend any image in any direction with AI.

@@ -9372,7 +9372,7 @@
       "id": "MDEwOlJlcG9zaXRvcnkxNjc2OTQxOTQ=",
       "name": "blakeblackshear/frigate",
       "url": "https://github.com/blakeblackshear/frigate",
-      "description": "NVR with realtime local object detection for IP cameras",
+      "description": "Network video recorder (NVR) with realtime local object detection for IP cameras",
       "category": "category_10",
       "purpose": "NVR with realtime local object detection for IP cameras",
       "keywords": [
@@ -9403,7 +9403,13 @@
       "review_candidates": [
         "category_10",
         "category_23"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "NVR with realtime local object detection for IP cameras"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOWgM-3A",
