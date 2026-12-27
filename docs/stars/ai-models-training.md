@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**94 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -75,6 +75,8 @@
 - [OpenMOSS/Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM): A curated collection of papers, explainers, and resources on World Action Models for embodied AI.
 - [ornith-ai/Ornith-1](https://github.com/ornith-ai/Ornith-1): Starred repository.
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) · archived: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more.
+- [pavlin-policar/openTSNE](https://github.com/pavlin-policar/openTSNE): Extensible, parallel implementations of t-SNE.
+- [PeterL1n/RobustVideoMatting](https://github.com/PeterL1n/RobustVideoMatting): Robust Video Matting in PyTorch, TensorFlow, TensorFlow.js, ONNX, CoreML!.
 - [PKU-YuanGroup/Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan): This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project.
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer): Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization.
 - [QwenLM/Qwen](https://github.com/QwenLM/Qwen): The official repo of Qwen (通义千问) chat &amp; pretrained large language model proposed by Alibaba Group.

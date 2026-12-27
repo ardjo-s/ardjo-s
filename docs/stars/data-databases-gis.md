@@ -2,12 +2,13 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
+- [airbytehq/airbyte](https://github.com/airbytehq/airbyte): Open-source data movement for ELT pipelines and AI agents — from APIs, databases &amp; files to warehouses, lakes, and AI applications.
 - [apache/kafka](https://github.com/apache/kafka): Apache Kafka - A distributed event streaming platform.
 - [apache/superset](https://github.com/apache/superset): Apache Superset is a Data Visualization and Data Exploration Platform.
 - [artembobkin/ImmersiveMapWeb](https://github.com/artembobkin/ImmersiveMapWeb): ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly.
@@ -24,6 +25,7 @@
 - [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook): This is a repo with links to everything you'd ever want to learn about data engineering.
 - [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp): Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.
 - [deeplethe/ontology2sql](https://github.com/deeplethe/ontology2sql): Ontology-grounded agentic Text-to-SQL for BIRD Mini-Dev.
+- [dlt-hub/dlt](https://github.com/dlt-hub/dlt): data load tool (dlt) is an open source Python library that makes data loading easy 🛠️.
 - [duckdb/duckdb](https://github.com/duckdb/duckdb): DuckDB is a high-performance analytical database system.
 - [etcd-io/etcd](https://github.com/etcd-io/etcd): Distributed reliable key-value store for the most critical data of a distributed system.
 - [every-app/open-analytics](https://github.com/every-app/open-analytics): Web analytics for your sites.
@@ -51,6 +53,7 @@
 - [maplibre/martin](https://github.com/maplibre/martin): Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling.
 - [marceloprates/prettymaps](https://github.com/marceloprates/prettymaps): Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely.
 - [mddanishyusuf/traffic-source](https://github.com/mddanishyusuf/traffic-source): Open-source web analytics you deploy in one click.
+- [meltano/meltano](https://github.com/meltano/meltano): Meltano: the declarative code-first data integration engine that powers your wildest data and ML-powered product ideas.
 - [metabase/metabase](https://github.com/metabase/metabase): The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:.
 - [microsoft/data-formulator](https://github.com/microsoft/data-formulator): 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data.
 - [microsoft/Ontology-Playground](https://github.com/microsoft/Ontology-Playground): Free, open-source web app for learning about ontologies and Microsoft Fabric IQ.
@@ -104,4 +107,5 @@
 - [valhalla/valhalla](https://github.com/valhalla/valhalla): Open Source Routing Engine for OpenStreetMap.
 - [valkey-io/valkey](https://github.com/valkey-io/valkey): A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 - [visgl/deck.gl](https://github.com/visgl/deck.gl): WebGL2 powered visualization framework.
+- [weaviate/weaviate](https://github.com/weaviate/weaviate): Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.
 - [william-wei-zhu/opencities](https://github.com/william-wei-zhu/opencities): Build our cities in 3D, together.

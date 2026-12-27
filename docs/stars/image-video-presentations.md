@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**316 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**317 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -77,6 +77,7 @@
 - [DaxPerera/after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp): MCP Server for Adobe After Effects.
 - [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles): 39 animation styles drawn in code with Remotion, as a Claude Code skill.
 - [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP) · fork: A fast AI Video Generator for the GPU Poor.
+- [DepthAnything/Video-Depth-Anything](https://github.com/DepthAnything/Video-Depth-Anything): [CVPR 2025 Highlight] Video Depth Anything: Consistent Depth Estimation for Super-Long Videos.
 - [different-ai/trail](https://github.com/different-ai/trail): Short-term screen memory for your agent.
 - [dmMaze/BallonsTranslator](https://github.com/dmMaze/BallonsTranslator) · review needed · low confidence: 深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 | Yet another computer-aided comic/manga translation tool powered by deeplearning.
 - [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes): programmatic video rendering framework that is actually fast.
