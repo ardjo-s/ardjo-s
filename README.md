@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,042 public repositories · 26 categories · 20 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,042 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -45,22 +45,21 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [⚡ AI Inference & Gateways](docs/stars/ai-inference-gateways.md) | 96 | Inference runtimes, model servers, API gateways and request routing. |
 | [📏 AI Evaluation & Observability](docs/stars/ai-evaluation-observability.md) | 65 | AI evaluations, traces, diagnostics, token usage, costs and quotas. |
 | [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 46 | AI application SDKs, structured outputs, examples and engineering courses. |
-| [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 72 | Speech, dictation, transcription, audio processing and music. |
-| [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 306 | Image and video creation, capture, editing, animation and presentations. |
+| [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 74 | Speech, dictation, transcription, audio processing and music. |
+| [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 309 | Image and video creation, capture, editing, animation and presentations. |
 | [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 239 | UI components, design systems, typography, prototyping and product design. |
-| [🎮 Games & 3D](docs/stars/games-3d.md) | 290 | Games, rendering, geometry, avatars and interactive 3D worlds. |
+| [🎮 Games & 3D](docs/stars/games-3d.md) | 297 | Games, rendering, geometry, avatars and interactive 3D worlds. |
 | [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 140 | Web, backend, native and mobile frameworks for building applications. |
-| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 172 | Languages, editors, terminals, Git tools and general developer resources. |
-| [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 54 | Software testing, debugging, code review and technical quality checks. |
+| [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 175 | Languages, editors, terminals, Git tools and general developer resources. |
+| [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 56 | Software testing, debugging, code review and technical quality checks. |
 | [🚀 Systems, Cloud & DevOps](docs/stars/systems-cloud-devops.md) | 76 | Operating systems, networking, deployment, cloud infrastructure and DevOps. |
 | [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 92 | Databases, data pipelines, analytics, visualization and geospatial tools. |
 | [⚙️ Web & Document Automation](docs/stars/web-document-automation.md) | 59 | Web extraction, scraping, OCR, document conversion and automation. |
-| [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 72 | Authentication, identity, secrets, privacy and security assessment. |
+| [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 73 | Authentication, identity, secrets, privacy and security assessment. |
 | [🗂 Knowledge & Productivity](docs/stars/knowledge-productivity.md) | 155 | Notes, writing, reading, tasks, calendars and collaboration. |
 | [📈 Marketing, Sales & Careers](docs/stars/marketing-sales-careers.md) | 73 | Marketing, SEO, sales, customer relationships, recruiting and careers. |
 | [💼 Finance, Legal & Business Operations](docs/stars/finance-legal-business-operations.md) | 52 | Finance, payments, legal work and business operations. |
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 35 | Research, source discovery, science, health and fitness. |
-| [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 58 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
+| [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 60 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 89 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 20 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

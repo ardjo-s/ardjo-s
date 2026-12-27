@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**306 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**309 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -150,6 +150,7 @@
 - [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman): Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark.
 - [kijai/ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper): Starred repository.
 - [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code): Every frame is code: an Agent Skill for Claude Code, Codex and ChatGPT that makes motion graphics, 3D scenes and games in HTML/JS and renders them to MP4 frame by frame.
+- [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait): Bring portraits to life!.
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) · review needed · low confidence: A modern terminal user interface for searching and watching  YouTube videos using mpv and chafa.
 - [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent): Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.
 - [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi): Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code.
@@ -254,6 +255,7 @@
 - [shadcn-labs/snapcn](https://github.com/shadcn-labs/snapcn): A shadcn registry of Remotion components for product demo videos.
 - [shang-zhu/violin](https://github.com/shang-zhu/violin): Open-source Video Translation Skill.
 - [sharbelxyz/motion-director](https://github.com/sharbelxyz/motion-director): Branded motion graphics from one prompt: launch films, B-roll and transparent overlays, rendered locally.
+- [shino369/live2d-from-image](https://github.com/shino369/live2d-from-image): An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA.
 - [ShivaBhattacharjee/Tokokino](https://github.com/ShivaBhattacharjee/Tokokino): Browser-based screenshot &amp; video beautifier — backgrounds, device frames, shadows, text and annotations, exported on-device as PNG, WebP, or MP4.
 - [SiddDevZ/launch-video-skill](https://github.com/SiddDevZ/launch-video-skill): A skill that makes a cool launch video for your product.
 - [smixs/visual-skills](https://github.com/smixs/visual-skills): AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.
@@ -262,6 +264,7 @@
 - [storytold/effectcraft](https://github.com/storytold/effectcraft): EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust.
 - [storytold/lightcraft](https://github.com/storytold/lightcraft): LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust.
 - [storytold/photocraft](https://github.com/storytold/photocraft): PhotoCraft: An open-source photo editor written from scratch in pure Rust.
+- [systoai-design/astra-animation](https://github.com/systoai-design/astra-animation): Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, checked renders.
 - [tacyan/AffinityMCP](https://github.com/tacyan/AffinityMCP): Starred repository.
 - [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing): Looksmaxxing for motion graphics.
 - [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo): HunyuanVideo: A Systematic Framework For Large Video Generation Model.

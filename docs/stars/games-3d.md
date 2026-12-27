@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**290 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**297 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -17,6 +17,8 @@
 - [achimala/dream-loop](https://github.com/achimala/dream-loop): Agent skill for impressive 3D visuals using Blender + image gen + subagent critic.
 - [achrefelouafi/Facade-crafter-threejs](https://github.com/achrefelouafi/Facade-crafter-threejs): Starred repository.
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender): Community plugin to control Blender 3D with any LLM of your choice.
+- [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments): A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art.
+- [Ajian-Motion/ajian-motion](https://github.com/Ajian-Motion/ajian-motion): Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.
 - [al1brn/geonodes](https://github.com/al1brn/geonodes): Create Blender geometry nodes with python script.
 - [alattanzio/Box3DUnreal](https://github.com/alattanzio/Box3DUnreal): Box3DUnreal: Box3D Physics for Unreal Engine.
 - [Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks): Three.quarks is a general purpose particle system /  VFX engine for three.js.
@@ -58,10 +60,12 @@
 - [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot): A curated list of free/libre plugins, scripts and add-ons for Godot.
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo): Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
 - [cdcseacave/openMVS](https://github.com/cdcseacave/openMVS): open Structure-fom-Motion and Multi-View Stereo reconstruction library.
+- [CharlieDreemur/Anyone3D](https://github.com/CharlieDreemur/Anyone3D): A portrait to an editable 3D head in Blender.
 - [chingswy/unrender](https://github.com/chingswy/unrender): Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles.
 - [ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp): EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects and more.
 - [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp): Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).
 - [city-super/Scaffold-GS](https://github.com/city-super/Scaffold-GS): [CVPR 2024 Highlight] Scaffold-GS: Structured 3D Gaussians for View-Adaptive Rendering.
+- [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills): Starred repository.
 - [cnr-isti-vclab/meshlab](https://github.com/cnr-isti-vclab/meshlab): The open source mesh processing system.
 - [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab): The open source mesh processing python library.
 - [codepawl/crucible](https://github.com/codepawl/crucible): An open optimized 3D engine you run in your own pages.
@@ -81,6 +85,7 @@
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
 - [domlysz/BlenderGIS](https://github.com/domlysz/BlenderGIS): Blender addons to make the bridge between Blender and geographic data.
 - [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
+- [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform): glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.
 - [donydchen/mvsplat](https://github.com/donydchen/mvsplat): 🌊 [ECCV'24 Oral] MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images.
 - [drawcall/Proton](https://github.com/drawcall/Proton): Javascript particle animation library.
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer): Starred repository.
@@ -143,6 +148,7 @@
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d): Starred repository.
 - [KhronosGroup/glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO): Blender glTF 2.0 importer and exporter.
 - [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets): An assortment of assets that demonstrate features and capabilities of the glTF format.
+- [KhronosGroup/glTF-Validator](https://github.com/KhronosGroup/glTF-Validator): Tool to validate glTF assets.
 - [Kiri-Innovation/3dgs-render-blender-addon](https://github.com/Kiri-Innovation/3dgs-render-blender-addon): 3DGS Render by KIRI Engine.
 - [kovacsv/Online3DViewer](https://github.com/kovacsv/Online3DViewer): A solution to visualize and explore 3D models in your browser.
 - [leigest519/OpenGame](https://github.com/leigest519/OpenGame): OpenGame: Open Agentic Coding for Games.
@@ -288,6 +294,7 @@
 - [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth): mathematically better textures.
 - [xkqin/SpatialRT](https://github.com/xkqin/SpatialRT): SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation.
 - [yamz8/awesome-astra](https://github.com/yamz8/awesome-astra) · review needed · low confidence: A curated list of tools, prompts, projects, and research for OpenAI’s GPT-6.3 Astra.
+- [ycwdjb599-hub/anime-character-studio](https://github.com/ycwdjb599-hub/anime-character-studio): A Codex skill for building editable Blender characters from artwork and turnarounds.
 - [yohanshin/WHAM](https://github.com/yohanshin/WHAM): Starred repository.
 - [yunfanye/openhouse-3d](https://github.com/yunfanye/openhouse-3d): Turn real-estate listing photos into a 3D house model and a cinematic walkthrough video.
 - [Zaneris/passenger](https://github.com/Zaneris/passenger): A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.

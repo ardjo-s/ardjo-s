@@ -3139,6 +3139,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWfwb-A",
+      "name": "aimrdy/dotta-experiments",
+      "url": "https://github.com/aimrdy/dotta-experiments",
+      "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+      "category": "category_23",
+      "purpose": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aimrdy/dotta-experiments",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWiQaSA",
       "name": "aintoniodev/ts-blood",
       "url": "https://github.com/aintoniodev/ts-blood",
@@ -3266,6 +3285,25 @@
       "evidence_url": "https://github.com/ajanraj/agent-screens",
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWgIVuQ",
+      "name": "Ajian-Motion/ajian-motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "description": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
+      "category": "category_23",
+      "purpose": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Ajian-Motion/ajian-motion",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -5913,6 +5951,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxODA2ODc2MjQ=",
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "category": "category_18",
+      "purpose": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/aquasecurity/trivy",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOR610vA",
       "name": "Ar9av/obsidian-wiki",
       "url": "https://github.com/Ar9av/obsidian-wiki",
@@ -6142,6 +6199,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk3NTEyNDg0",
+      "name": "ArduPilot/ardupilot",
+      "url": "https://github.com/ArduPilot/ardupilot",
+      "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+      "category": "category_24",
+      "purpose": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ArduPilot/ardupilot",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOWcA92A",
@@ -8722,6 +8798,25 @@
       "classification_source": "human:2026-11-15"
     },
     {
+      "id": "R_kgDOKAiibA",
+      "name": "biomejs/biome",
+      "url": "https://github.com/biomejs/biome",
+      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+      "category": "category_14",
+      "purpose": "A toolchain for web projects, aimed to provide functionalities to maintain them",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/biomejs/biome",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLOYCoQ",
       "name": "birobirobiro/awesome-shadcn-ui",
       "url": "https://github.com/birobirobiro/awesome-shadcn-ui",
@@ -10335,6 +10430,28 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUtja-Q",
+      "name": "cachix/casita",
+      "url": "https://github.com/cachix/casita",
+      "description": "A content-addressed object store, written in Rust.",
+      "category": "category_13",
+      "purpose": "A content-addressed object store, written in Rust",
+      "keywords": [
+        "cas",
+        "Rust"
+      ],
+      "review_required": false,
+      "evidence_quote": "> [!WARNING] > Casita is pre-release software.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/cachix/casita/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORXYBqA",
       "name": "cactus-compute/cactus",
       "url": "https://github.com/cactus-compute/cactus",
@@ -11250,6 +11367,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWUVAeA",
+      "name": "CharlieDreemur/Anyone3D",
+      "url": "https://github.com/CharlieDreemur/Anyone3D",
+      "description": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+      "category": "category_23",
+      "purpose": "A portrait to an editable 3D head in Blender",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/CharlieDreemur/Anyone3D",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOt6mSA",
       "name": "charmbracelet/crush",
       "url": "https://github.com/charmbracelet/crush",
@@ -12082,6 +12218,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOQ9FvSg",
+      "name": "CloudAI-X/threejs-skills",
+      "url": "https://github.com/CloudAI-X/threejs-skills",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "# Three.js Skills for Claude Code Skill files that give Claude Code current, verified knowledge of three.js, so the code it writes runs on the release you actually install.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/CloudAI-X/threejs-skills/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDONxkjBA",
@@ -16671,6 +16826,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxNDk3MzAwOTA=",
+      "name": "donmccurdy/glTF-Transform",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "description": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.",
+      "category": "category_23",
+      "purpose": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/donmccurdy/glTF-Transform",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk4MzIyMjQ0MQ==",
       "name": "donnemartin/system-design-primer",
       "url": "https://github.com/donnemartin/system-design-primer",
@@ -19624,6 +19798,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOJsyiaQ",
+      "name": "facebookresearch/audiocraft",
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
+      "category": "category_09",
+      "purpose": "Audiocraft is a library for audio processing and generation with deep learning",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/facebookresearch/audiocraft",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOJ7MWXQ",
       "name": "facebookresearch/co-tracker",
       "url": "https://github.com/facebookresearch/co-tracker",
@@ -21251,6 +21444,40 @@
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
       "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOGZ_ebA",
+      "name": "foxglove/mcap",
+      "url": "https://github.com/foxglove/mcap",
+      "description": "MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications.",
+      "category": "category_13",
+      "purpose": "MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications",
+      "keywords": [
+        "cpp",
+        "data",
+        "deserialization",
+        "golang",
+        "python",
+        "robotics",
+        "serialization",
+        "swift",
+        "typescript",
+        "Rust"
+      ],
+      "review_required": true,
+      "evidence_quote": "# MCAP MCAP is a logging library and file format.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/foxglove/mcap/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_13",
+        "category_15"
+      ]
     },
     {
       "id": "R_kgDOU1326A",
@@ -23876,6 +24103,25 @@
       "evidence_url": "https://github.com/gokayfem/video-to-physics",
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk3ODc0MDc0",
+      "name": "goldfire/howler.js",
+      "url": "https://github.com/goldfire/howler.js",
+      "description": "Javascript audio library for the modern web.",
+      "category": "category_09",
+      "purpose": "Javascript audio library for the modern web",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Javascript audio library for the modern web.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/goldfire/howler.js",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -32604,6 +32850,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk2MzQzMjYwNA==",
+      "name": "KhronosGroup/glTF-Validator",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "description": "Tool to validate glTF assets.",
+      "category": "category_23",
+      "purpose": "Tool to validate glTF assets",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Tool to validate glTF assets.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/KhronosGroup/glTF-Validator",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDON_bgNg",
       "name": "kijai/ComfyUI-WanVideoWrapper",
       "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
@@ -32805,6 +33070,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOMRlcpg",
+      "name": "KlingAIResearch/LivePortrait",
+      "url": "https://github.com/KlingAIResearch/LivePortrait",
+      "description": "Bring portraits to life!",
+      "category": "category_10",
+      "purpose": "Bring portraits to life!",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Bring portraits to life!",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/KlingAIResearch/LivePortrait",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxOTM4MzMzMDc=",
@@ -47156,6 +47440,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyNjM0NDI2MjI=",
+      "name": "openrewrite/rewrite",
+      "url": "https://github.com/openrewrite/rewrite",
+      "description": "Automated mass refactoring of source code.",
+      "category": "category_13",
+      "purpose": "Automated mass refactoring of source code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Automated mass refactoring of source code.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openrewrite/rewrite",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWVwNPQ",
       "name": "OpenSkyDrive/openskydrive",
       "url": "https://github.com/OpenSkyDrive/openskydrive",
@@ -52201,6 +52504,27 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkzMzEzODA3MjM=",
+      "name": "raspberrypi/pico-sdk",
+      "url": "https://github.com/raspberrypi/pico-sdk",
+      "description": "",
+      "category": "category_24",
+      "purpose": "Auto-classified as Robotics, Hardware & CAD.",
+      "keywords": [
+        "C"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Raspberry Pi Pico SDK The Raspberry Pi Pico SDK (henceforth the SDK) provides the headers, libraries and build system necessary to write programs for the RP-series microcontroller-based devices such as the Raspberry Pi Pico or Raspberry Pi Pico 2 in C, C++ or assembly language.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/raspberrypi/pico-sdk/blob/master/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWZOfdw",
       "name": "rassul-red/napkin-canvas",
       "url": "https://github.com/rassul-red/napkin-canvas",
@@ -56673,6 +56997,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyMjc4MDM4MTU=",
+      "name": "semgrep/semgrep",
+      "url": "https://github.com/semgrep/semgrep",
+      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
+      "category": "category_14",
+      "purpose": "Lightweight static analysis for many languages",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/semgrep/semgrep",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSmXeHg",
       "name": "senlindesign/taste-skill",
       "url": "https://github.com/senlindesign/taste-skill",
@@ -57595,6 +57938,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWRPkpQ",
+      "name": "shino369/live2d-from-image",
+      "url": "https://github.com/shino369/live2d-from-image",
+      "description": "An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA.",
+      "category": "category_10",
+      "purpose": "An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An Agent Skill for building Live2D avatars from illustrations with PSD2Live, layer registration, rig calibration and motion QA.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/shino369/live2d-from-image",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUeVXYw",
@@ -61140,6 +61502,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWUZOHg",
+      "name": "systoai-design/astra-animation",
+      "url": "https://github.com/systoai-design/astra-animation",
+      "description": "Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, checked renders. Made Pragma's brand film.",
+      "category": "category_10",
+      "purpose": "Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, checked renders",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, checked renders. Made Pragma's brand film.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/systoai-design/astra-animation",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOI8jj-Q",
@@ -69199,6 +69580,25 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "R_kgDOWWl8pg",
+      "name": "ycwdjb599-hub/anime-character-studio",
+      "url": "https://github.com/ycwdjb599-hub/anime-character-studio",
+      "description": "A Codex skill for building editable Blender characters from artwork and turnarounds. 从原画到可编辑的 Blender 角色，含多角度检查、转面和表情测试。",
+      "category": "category_23",
+      "purpose": "A Codex skill for building editable Blender characters from artwork and turnarounds",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A Codex skill for building editable Blender characters from artwork and turnarounds. 从原画到可编辑的 Blender 角色，含多角度检查、转面和表情测试。",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ycwdjb599-hub/anime-character-studio",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52058772158",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORha8BQ",

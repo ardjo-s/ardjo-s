@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**172 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**175 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -28,6 +28,7 @@
 - [awslabs/codekb](https://github.com/awslabs/codekb): Code understanding across every repository, for people and agents.
 - [bolshchikov/js-must-watch](https://github.com/bolshchikov/js-must-watch): Must-watch videos about javascript.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow): Paste any GitHub URL → interactive architecture map.
+- [cachix/casita](https://github.com/cachix/casita): A content-addressed object store, written in Rust.
 - [CarterT27/scion](https://github.com/CarterT27/scion): Implementation of Anthropic's version control system.
 - [casey/just](https://github.com/casey/just): 🤖 Just a command runner.
 - [chobitsX/githalo](https://github.com/chobitsX/githalo): A fast, open-source Git client built with Rust &amp; GPUI.
@@ -53,6 +54,7 @@
 - [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog): The architecture catalog for your engineering teams and AI agents.
 - [feder-cr/git-ai](https://github.com/feder-cr/git-ai): Git designed for AI agents.
 - [finiteloop/truss](https://github.com/finiteloop/truss): Truss is a programming language designed for agent-written software.
+- [foxglove/mcap](https://github.com/foxglove/mcap) · review needed · low confidence: MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): freeCodeCamp.org's open-source codebase and curriculum.
 - [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios): A terminal window manager that knows what your agents are doing.
 - [GeorgeKiritsis/Dotfiles](https://github.com/GeorgeKiritsis/Dotfiles): Personal development environment configuration settings for software development in MacOs.
@@ -119,6 +121,7 @@
 - [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid): Turn complex codebases into clear, navigable architecture diagrams with Claude Code.
 - [openai/jillclimb](https://github.com/openai/jillclimb): Experimental JavaScript engine written in 100% safe Rust without external dependencies.
 - [OpenModelica/OpenModelica](https://github.com/OpenModelica/OpenModelica): OpenModelica is an open-source Modelica-based modeling and simulation environment intended for industrial and academic usage.
+- [openrewrite/rewrite](https://github.com/openrewrite/rewrite): Automated mass refactoring of source code.
 - [ossu/computer-science](https://github.com/ossu/computer-science): 🎓 Path to a free self-taught education in Computer Science!.
 - [oven-sh/bun](https://github.com/oven-sh/bun): Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one.
 - [oxc-project/oxc](https://github.com/oxc-project/oxc): ⚓ A collection of high-performance JavaScript tools.

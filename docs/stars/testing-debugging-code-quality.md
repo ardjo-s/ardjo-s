@@ -2,7 +2,7 @@
 
 > Software testing, debugging, code review and technical quality checks.
 
-**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**56 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -18,6 +18,7 @@
 - [astral-sh/ruff](https://github.com/astral-sh/ruff): An extremely fast Python linter and code formatter, written in Rust.
 - [astral-sh/ty](https://github.com/astral-sh/ty): An extremely fast Python type checker and language server, written in Rust.
 - [Ataraxy-Labs/inspect](https://github.com/Ataraxy-Labs/inspect): Entity-level code review.
+- [biomejs/biome](https://github.com/biomejs/biome): A toolchain for web projects, aimed to provide functionalities to maintain them.
 - [brandonmcconnell/geld](https://github.com/brandonmcconnell/geld): Browser extension to hide tests when reviewing PRs on Github.
 - [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent): The open-source Playwright library for AI browser regression testing with intelligent caching, auto-healing, and multi-model verification.
 - [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop): Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns.
@@ -50,6 +51,7 @@
 - [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog): 🐶 Automated code review tool integrated with any code analysis tools regardless of programming language.
 - [RevylAI/greenlight](https://github.com/RevylAI/greenlight): Pre-submission compliance scanner for the Apple App Store and Google Play.
 - [rust-lang/rust-clippy](https://github.com/rust-lang/rust-clippy): A bunch of lints to catch common mistakes and improve your Rust code.
+- [semgrep/semgrep](https://github.com/semgrep/semgrep): Lightweight static analysis for many languages.
 - [shadcn-ui/lint](https://github.com/shadcn-ui/lint): An agent-first linter for Tailwind design systems.
 - [sidwebworks/nit](https://github.com/sidwebworks/nit): Code review for power users: go to definition and search across the repository in any pull request, from the keyboard.
 - [subsy/gardener](https://github.com/subsy/gardener): Starred repository.
