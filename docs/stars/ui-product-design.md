@@ -165,8 +165,6 @@
 - [onepixelaway/interfaces-that-think](https://github.com/onepixelaway/interfaces-that-think): UI/UX experiments for new interactions, with one folder per prototype.
 - [onlook-dev/onlook](https://github.com/onlook-dev/onlook): The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.
 - [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil): AI-native design editor.
-- [opencoredev/dithercn](https://github.com/opencoredev/dithercn): Add dithers to anything in your app.
-- [opencoredev/islandcn](https://github.com/opencoredev/islandcn): The open-source Dynamic Island for React, installed with shadcn.
 - [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign): Open-source Claude Design alternative.
 - [openui/open-ui](https://github.com/openui/open-ui): Maintain an open standard for UI and promote its adherence and adoption.
 - [organui/organui](https://github.com/organui/organui): OrganUI website, documentation, and component registry.
@@ -179,6 +177,8 @@
 - [pixel-point/toolcraft](https://github.com/pixel-point/toolcraft): Build your own design apps with AI.
 - [plannotator/effective-html](https://github.com/plannotator/effective-html): Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
+- [polishedsh/dithercn](https://github.com/polishedsh/dithercn): Add dithers to anything in your app.
+- [polishedsh/islandcn](https://github.com/polishedsh/islandcn): The open-source Dynamic Island for React, installed with shadcn.
 - [Porabuild/BloodHeroUI](https://github.com/Porabuild/BloodHeroUI): HeroUI v3 design system built on Blood (pkg/ui).
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
 - [pqoqubbw/icons](https://github.com/pqoqubbw/icons): beautifully crafted animated icons.

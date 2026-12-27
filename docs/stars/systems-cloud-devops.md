@@ -60,9 +60,9 @@
 - [omacom/try-omarchy](https://github.com/omacom/try-omarchy): Run Omarchy on MacOS without any setup.
 - [omamobile/omamobile](https://github.com/omamobile/omamobile): Omamobile: an independent community project running Omarchy on phones.
 - [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector): OpenTelemetry Collector.
-- [opencoredev/domain-sdk](https://github.com/opencoredev/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
 - [Osmantic/ODS](https://github.com/Osmantic/ODS): Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows.
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
+- [polishedsh/domain-sdk](https://github.com/polishedsh/domain-sdk): Add, verify, monitor, and remove customer domains with one TypeScript API.
 - [postalserver/postal](https://github.com/postalserver/postal): 📮 A fully featured open source mail delivery platform for incoming &amp; outgoing e-mail.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [prometheus/prometheus](https://github.com/prometheus/prometheus): The Prometheus monitoring system and time series database.
