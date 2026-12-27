@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3165,
+  "repository_count": 3166,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":164},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":67},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":90}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":90},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -3114,6 +3115,7 @@
     {"id":"R_kgDOWfOuQw","name":"yandex-research/mmview","url":"https://github.com/yandex-research/mmview","description":"Multiview ensemble for multimodal tabular data","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Multiview ensemble for multimodal tabular data","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOLcSO3A","name":"YanjieZe/3D-Diffusion-Policy","url":"https://github.com/YanjieZe/3D-Diffusion-Policy","description":"[RSS 2024] 3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"[RSS 2024] 3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOPXaO7A","name":"YanjieZe/GMR","url":"https://github.com/YanjieZe/GMR","description":"[ICRA 2026] GMR: General Motion Retargeting. Retarget human motions into diverse humanoid robots in real time on CPU. Retargeter for TWIST.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"[ICRA 2026] GMR: General Motion Retargeting","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOS6KS_w","name":"yappologistic/Unmuze","url":"https://github.com/yappologistic/Unmuze","description":"Local desktop app for saving permitted YouTube and SoundCloud media.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOU5QEyQ","name":"ybouane/flashraw","url":"https://github.com/ybouane/flashraw","description":"Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management. CLI, C, C++, Python and JavaScript bindings.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Décodeur Rust de fichiers photo RAW avec sorties navigateur, SIMD et GPU.","keywords":["image","mémoire","navigateur","GPU","camera-raw","decoder","dng","image-processing","photography","python","raw","raw-images"]},
     {"id":"R_kgDOTnic1g","name":"yc-software/qm","url":"https://github.com/yc-software/qm","description":"Multiplayer agent harness for teams","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Harness multiutilisateur pour exécuter des agents de travail dans Slack et sur le web.","keywords":["agents","ai","assistant","harness","qm"]},
     {"id":"R_kgDOWWl8pg","name":"ycwdjb599-hub/anime-character-studio","url":"https://github.com/ycwdjb599-hub/anime-character-studio","description":"A Codex skill for building editable Blender characters from artwork and turnarounds. 从原画到可编辑的 Blender 角色，含多角度检查、转面和表情测试。","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"A Codex skill for building editable Blender characters from artwork and turnarounds","classification_confidence":"high","classification_rounds":1},
