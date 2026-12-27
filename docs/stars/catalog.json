@@ -46172,6 +46172,25 @@
       }
     },
     {
+      "id": "R_kgDOK5Cfzw",
+      "name": "NVlabs/FoundationPose",
+      "url": "https://github.com/NVlabs/FoundationPose",
+      "description": "[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+      "category": "category_06",
+      "purpose": "[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVlabs/FoundationPose",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDONfnaJg",
       "name": "NVlabs/HOVER",
       "url": "https://github.com/NVlabs/HOVER",
