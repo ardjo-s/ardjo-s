@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3142,
+  "repository_count": 3143,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":164},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":67},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -2412,6 +2413,7 @@
     {"id":"R_kgDOTgDp-A","name":"rinkitadhana/openside","url":"https://github.com/rinkitadhana/openside","description":"Open-source, self-hostable recording studio for podcasts, meetings, and interviews.","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Enregistrer podcasts, réunions et captures d’écran en multi-piste, auto-hébergé.","keywords":["audio","enregistrement","livekit","meetings","podcast","recording","video"]},
     {"id":"MDEwOlJlcG9zaXRvcnkzMjQ4NDM4MQ==","name":"ripienaar/free-for-dev","url":"https://github.com/ripienaar/free-for-dev","description":"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOV8C2Qg","name":"rit3zh/expandable-bottom-tabs","url":"https://github.com/rit3zh/expandable-bottom-tabs","description":"🏓 Expandable Liquid Glass tab bar. Inspired by Yana Yank","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"🏓 Expandable Liquid Glass tab bar","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOWYs7Zg","name":"RitOnchain/llm-inference-engineering","url":"https://github.com/RitOnchain/llm-inference-engineering","description":"LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quantization, speculative decoding, CUDA kernels, MoE clusters and unit economics.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOWZ6V-A","name":"RitOnchain/opentick","url":"https://github.com/RitOnchain/opentick","description":"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle","keywords":["anthropic","rattle","self-hosted","tradingview-alternative","HTML"],"review_candidate_names":["AI Inference & Gateways","Developer Tools & Languages"],"classification_confidence":"low","classification_rounds":3},
     {"id":"MDEwOlJlcG9zaXRvcnk5NDQ3MzUxMw==","name":"ritz078/transform","url":"https://github.com/ritz078/transform","description":"A polyglot web converter.","category":"Web & Document Automation","category_id":"category_17","archived":false,"fork":false,"purpose":"A polyglot web converter","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkzNzM4NDU5NzA=","name":"rive-app/rive-react","url":"https://github.com/rive-app/rive-react","description":"React runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"React runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI","classification_confidence":"high","classification_rounds":1},
