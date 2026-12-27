@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,011 public repositories · 26 categories · 1 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,011 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -38,7 +38,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | --- | ---: | --- |
 | [🤖 AI Coding Agents](docs/stars/ai-coding-agents.md) | 127 | AI agents whose primary job is building and maintaining software. |
 | [🕸 AI Assistants, Frameworks & Orchestration](docs/stars/ai-assistants-frameworks-orchestration.md) | 160 | General-purpose AI assistants, agent frameworks and orchestration platforms. |
-| [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 202 | Reusable agent methods, instructions, skills, prompts and configuration. |
+| [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 203 | Reusable agent methods, instructions, skills, prompts and configuration. |
 | [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 135 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
 | [💭 AI Memory, Context & RAG](docs/stars/ai-memory-context-rag.md) | 72 | Memory, context management, semantic retrieval and RAG for AI systems. |
 | [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 79 | Model architectures, machine learning, datasets, fine-tuning and training. |
@@ -62,5 +62,4 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 35 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 58 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 89 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 1 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->
