@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3147,
+  "repository_count": 3148,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":164},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":67},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":89},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1985,6 +1986,7 @@
     {"id":"R_kgDOSOQ9xw","name":"Nutlope/hallmark","url":"https://github.com/Nutlope/hallmark","description":"Anti-AI-slop design skill for Claude Code, Cursor, and Codex.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Guider les agents vers des designs d’interface distinctifs.","keywords":["design","agents"]},
     {"id":"MDEwOlJlcG9zaXRvcnkxMDU0NDQzNDM=","name":"nutti/fake-bpy-module","url":"https://github.com/nutti/fake-bpy-module","description":"Fake Blender Python API module collection for the code completion.","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Fournir l'API Python Blender factice pour l'autocomplétion."},
     {"id":"R_kgDOOLhEZQ","name":"nv-tlabs/3dgrut","url":"https://github.com/nv-tlabs/3dgrut","description":"Ray tracing and hybrid rasterization of Gaussian particles","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Ray tracing and hybrid rasterization of Gaussian particles","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOO42Kkw","name":"nv-tlabs/cosmos-transfer1-diffusion-renderer","url":"https://github.com/nv-tlabs/cosmos-transfer1-diffusion-renderer","description":"Cosmos-Transfer1-DiffusionRenderer: High-quality video de-lighting and re-lighting based on Cosmos video diffusion framework ","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOOf4pHw","name":"nv-tlabs/Difix3D","url":"https://github.com/nv-tlabs/Difix3D","description":"[CVPR 2025 Oral & Best Paper Finalist] Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"[CVPR 2025 Oral & Best Paper Finalist] Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models","keywords":["3d","diffusion-models","gaussian-splatting","nerf","Python"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDORoz_YA","name":"nv-tlabs/kimodo","url":"https://github.com/nv-tlabs/kimodo","description":"Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOPstCkw","name":"nv-tlabs/lyra","url":"https://github.com/nv-tlabs/lyra","description":"Project Lyra: Open Generative 3D World Models","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Modèles génératifs Lyra de mondes et scènes 3D et 4D explorables.","keywords":["vidéo","modèles IA","3D","travail","3d","diffusion","gaussians","video","world-model"]},
