@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**163 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -150,6 +150,7 @@
 - [SmythOS/smythos-studio](https://github.com/SmythOS/smythos-studio): SmythOS Studio: Open-Source Visual AI Agent Builder and deployable runtime stack from SmythOS.
 - [stanford-iris-lab/meta-harness](https://github.com/stanford-iris-lab/meta-harness): Official code for Meta-Harness (2603.28052).
 - [steipete/oracle](https://github.com/steipete/oracle): Ask the oracle when you're stuck.
+- [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns): SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification &amp; MCP server.
 - [synergycodes/workflowbuilder](https://github.com/synergycodes/workflowbuilder): Workflow orchestration framework for your product, open source: a white-label React workflow builder, durable execution on your own Temporal, human approval steps for AI agents, and a live view of every run.
 - [tambo-ai/tambo](https://github.com/tambo-ai/tambo) · archived: [Archived] Generative UI SDK for React.
 - [TechyCSR/OpenCluely](https://github.com/TechyCSR/OpenCluely): OpenCluely V2 : Free, open-source invisible AI desktop copilot (Cluely alternative).

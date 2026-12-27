@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**127 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**128 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -45,6 +45,7 @@
 - [fabro-sh/fabro](https://github.com/fabro-sh/fabro): ⚒️ The open source dark software factory for expert engineers.
 - [filipecalegario/awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding): A curated list of vibe coding references, collaborating with AI to write code.
 - [fitchmultz/pi-cursor-sdk](https://github.com/fitchmultz/pi-cursor-sdk): Run Cursor agents from Pi—locally with access to your Pi tools, or remotely in Cursor Cloud.
+- [flatmoonsociety/team-lead](https://github.com/flatmoonsociety/team-lead): Multi-agent coding skills for T3 Code.
 - [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT): 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Emdash Classic is the open-source desktop app for running coding agents in parallel.
 - [get-bb/bb](https://github.com/get-bb/bb): The agent IDE that builds itself.

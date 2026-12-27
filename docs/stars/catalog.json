@@ -21644,6 +21644,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWimk2A",
+      "name": "flatmoonsociety/team-lead",
+      "url": "https://github.com/flatmoonsociety/team-lead",
+      "description": "Multi-agent coding skills for T3 Code. Let your lead choose models per task, coordinate parallel work and verify changes with independent reviewers.",
+      "category": "category_01",
+      "purpose": "Multi-agent coding skills for T3 Code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Multi-agent coding skills for T3 Code. Let your lead choose models per task, coordinate parallel work and verify changes with independent reviewers.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/flatmoonsociety/team-lead",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU6kX_A",
       "name": "flohoeller/affectui",
       "url": "https://github.com/flohoeller/affectui",
@@ -45748,6 +45767,37 @@
       "fork": false
     },
     {
+      "id": "R_kgDOHBrwmA",
+      "name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "category": "category_23",
+      "purpose": "A Python framework for GPU-accelerated simulation, robotics, and machine learning",
+      "keywords": [
+        "cuda",
+        "differentiable-programming",
+        "gpu",
+        "gpu-acceleration",
+        "nvidia",
+        "nvidia-warp",
+        "python"
+      ],
+      "review_required": true,
+      "evidence_quote": "# NVIDIA Warp ** Documentation ** | Changelog Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA/warp/blob/main/README.md",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52066209837",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_24",
+        "category_23"
+      ]
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyMjE3ODcyODI=",
       "name": "NVIDIAGameWorks/kaolin",
       "url": "https://github.com/NVIDIAGameWorks/kaolin",
@@ -51950,6 +52000,25 @@
       "evidence_url": "https://github.com/PopostAI/popost",
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWh-R-w",
+      "name": "Porabuild/BloodHeroUI",
+      "url": "https://github.com/Porabuild/BloodHeroUI",
+      "description": "HeroUI v3 design system built on Blood (pkg/ui)",
+      "category": "category_11",
+      "purpose": "HeroUI v3 design system built on Blood (pkg/ui)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "HeroUI v3 design system built on Blood (pkg/ui)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Porabuild/BloodHeroUI",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52066209837",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -62508,6 +62577,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOV6X7bw",
+      "name": "swarmcns/swarmcns",
+      "url": "https://github.com/swarmcns/swarmcns",
+      "description": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.",
+      "category": "category_02",
+      "purpose": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/swarmcns/swarmcns",
+      "evidence_read_at": "2026-12-27",
+      "classification_source": "jev:2026-12-27",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOPDg-Zg",
