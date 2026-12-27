@@ -14289,7 +14289,7 @@
       "id": "R_kgDOU165CQ",
       "name": "crosshatch/traits",
       "url": "https://github.com/crosshatch/traits",
-      "description": "Teach your agent to code like you",
+      "description": "Correct the pattern, not the occurrence",
       "category": "category_03",
       "purpose": "Réutiliser des préférences de style de code pour un agent existant.",
       "keywords": [],
@@ -14300,7 +14300,13 @@
       "fork": false,
       "evidence_url": "https://github.com/crosshatch/traits",
       "evidence_read_at": "2026-11-14",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Teach your agent to code like you"
+        },
+        "date": "2026-12-27"
+      }
     },
     {
       "id": "R_kgDOWXvmuA",
