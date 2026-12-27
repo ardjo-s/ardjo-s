@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**210 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**211 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -63,6 +63,7 @@
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor): Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
 - [davidondrej/skills](https://github.com/davidondrej/skills): access to david ondrej's personal agent skills.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods.
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill): 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code.
 - [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll): A Hinge writing skill for Claude Code and Codex.
 - [diet103/claude-code-infrastructure-showcase](https://github.com/diet103/claude-code-infrastructure-showcase): Examples of my Claude Code infrastructure with skill auto-activation, hooks, and agents.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail): Makes your AI agent think like the laziest senior dev in the room.

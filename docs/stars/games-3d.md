@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**302 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**303 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -274,6 +274,7 @@
 - [thecuvii/solaris](https://github.com/thecuvii/solaris): Starred repository.
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything): Film a place on your phone, get it back in Blender at real size.
 - [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D): A high performance, editable terrain system for Godot 4.
+- [trenbolone1122/the-life-of-a-bee](https://github.com/trenbolone1122/the-life-of-a-bee): A procedural honeybee short in C++ and CUDA.
 - [tum-pbs/mantaflow](https://github.com/tum-pbs/mantaflow) · fork · review needed · low confidence: mantaflow is an open-source framework targeted at fluid simulation research in Computer Graphics and Machine Learning.
 - [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint): Ucupaint is Blender addon to manage texture layers for Eevee and Cycles renderer.
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp): Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer.
