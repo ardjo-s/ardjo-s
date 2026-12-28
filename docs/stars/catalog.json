@@ -46663,6 +46663,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWkaKWg",
+      "name": "obselate/vkblood",
+      "url": "https://github.com/obselate/vkblood",
+      "description": "Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood",
+      "category": "category_23",
+      "purpose": "Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/obselate/vkblood",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOPJTUHw",
       "name": "obsidian-full-calendar-remastered/plugin-full-calendar",
       "url": "https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar",

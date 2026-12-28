@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**317 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**318 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -214,6 +214,7 @@
 - [NVIDIA/optix-dev](https://github.com/NVIDIA/optix-dev): OptiX SDK headers, everything needed to build &amp; run OptiX applications.
 - [NVIDIA/warp](https://github.com/NVIDIA/warp) · review needed · low confidence: A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
+- [obselate/vkblood](https://github.com/obselate/vkblood): Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
 - [OpenMoonRay/openmoonray](https://github.com/OpenMoonRay/openmoonray): MoonRay is an open-source, award-winning, state-of-the-art production path tracing renderer, initially developed at DreamWorks and an active member project of the Academy Software Foundation.
