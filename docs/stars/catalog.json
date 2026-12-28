@@ -34715,7 +34715,7 @@
       "id": "R_kgDOWf8aEw",
       "name": "kovalang-org/kjq",
       "url": "https://github.com/kovalang-org/kjq",
-      "description": "jq in pure Kova, 7x faster than the original, with a C ABI.",
+      "description": "jq in pure Kova, 13x faster than jq on 38 public benchmarks, with a C ABI.",
       "category": "category_13",
       "purpose": "jq in pure Kova, 7x faster than the original, with a C ABI",
       "keywords": [],
@@ -34728,7 +34728,13 @@
       "evidence_read_at": "2026-12-25",
       "classification_source": "jev:2026-12-25",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "jq in pure Kova, 7x faster than the original, with a C ABI."
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyMTc5NTcy",
