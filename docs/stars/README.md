@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**3,174 public repositories across 26 categories plus 3 unsorted.**
+**3,174 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -20,7 +20,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 ## Creative Tools & Interfaces
 
-- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 77 · Speech, dictation, transcription, audio processing and music.
+- [🎙️ Voice, Audio & Music](voice-audio-music.md) · 78 · Speech, dictation, transcription, audio processing and music.
 - [🎬 Image, Video & Presentations](image-video-presentations.md) · 320 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 241 · UI components, design systems, typography, prototyping and product design.
 - [🎮 Games & 3D](games-3d.md) · 318 · Games, rendering, geometry, avatars and interactive 3D worlds.
@@ -31,7 +31,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 180 · Languages, editors, terminals, Git tools and general developer resources.
 - [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 60 · Software testing, debugging, code review and technical quality checks.
 - [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 84 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
-- [🗄 Data, Databases & GIS](data-databases-gis.md) · 101 · Databases, data pipelines, analytics, visualization and geospatial tools.
+- [🗄 Data, Databases & GIS](data-databases-gis.md) · 103 · Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 60 · Web extraction, scraping, OCR, document conversion and automation.
 - [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 78 · Authentication, identity, secrets, privacy and security assessment.
 
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 69 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 91 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 3 · Public stars not yet classified in catalog.json.

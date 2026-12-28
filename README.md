@@ -30,7 +30,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,174 public repositories · 26 categories · 3 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,174 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -45,7 +45,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [⚡ AI Inference & Gateways](docs/stars/ai-inference-gateways.md) | 99 | Inference runtimes, model servers, API gateways and request routing. |
 | [📏 AI Evaluation & Observability](docs/stars/ai-evaluation-observability.md) | 66 | AI evaluations, traces, diagnostics, token usage, costs and quotas. |
 | [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 49 | AI application SDKs, structured outputs, examples and engineering courses. |
-| [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 77 | Speech, dictation, transcription, audio processing and music. |
+| [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 78 | Speech, dictation, transcription, audio processing and music. |
 | [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 320 | Image and video creation, capture, editing, animation and presentations. |
 | [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 241 | UI components, design systems, typography, prototyping and product design. |
 | [🎮 Games & 3D](docs/stars/games-3d.md) | 318 | Games, rendering, geometry, avatars and interactive 3D worlds. |
@@ -53,7 +53,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 180 | Languages, editors, terminals, Git tools and general developer resources. |
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 60 | Software testing, debugging, code review and technical quality checks. |
 | [🚀 Systems, Cloud & DevOps](docs/stars/systems-cloud-devops.md) | 84 | Operating systems, networking, deployment, cloud infrastructure and DevOps. |
-| [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 101 | Databases, data pipelines, analytics, visualization and geospatial tools. |
+| [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 103 | Databases, data pipelines, analytics, visualization and geospatial tools. |
 | [⚙️ Web & Document Automation](docs/stars/web-document-automation.md) | 60 | Web extraction, scraping, OCR, document conversion and automation. |
 | [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 78 | Authentication, identity, secrets, privacy and security assessment. |
 | [🗂 Knowledge & Productivity](docs/stars/knowledge-productivity.md) | 156 | Notes, writing, reading, tasks, calendars and collaboration. |
@@ -62,5 +62,4 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 35 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 69 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 91 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 3 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

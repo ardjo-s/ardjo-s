@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**103 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [artembobkin/ImmersiveMapWeb](https://github.com/artembobkin/ImmersiveMapWeb): ImmersiveMap for the browser: a map library on WebGPU with a Rust core compiled to WebAssembly.
 - [ashayas/icloud-s3](https://github.com/ashayas/icloud-s3): An S3-compatible object store backed by iCloud Shared Photo Albums.
 - [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com): ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
+- [baserow/baserow](https://github.com/baserow/baserow): Build databases, automations, apps &amp; agents with AI — no code.
 - [bddicken/rostgres](https://github.com/bddicken/rostgres): PostgreSQL 19, ported to Rust in place.
 - [BennettSchwartz/GithubCommitsLeaderboard](https://github.com/BennettSchwartz/GithubCommitsLeaderboard): A public leaderboard tracking all-time commit contributions across GitHub.
 - [cartesiancs/map3d](https://github.com/cartesiancs/map3d): 🗺️ Generate City 3D map with R3F.
@@ -32,6 +33,7 @@
 - [evidence-dev/evidence](https://github.com/evidence-dev/evidence): Business intelligence as code: build fast, interactive data visualizations in SQL and markdown.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies): Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [founderdata/founderdata](https://github.com/founderdata/founderdata): Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.
+- [frappe/insights](https://github.com/frappe/insights): Open Source Business Intelligence Tool.
 - [gboeing/osmnx](https://github.com/gboeing/osmnx): Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap.
 - [geopandas/geopandas](https://github.com/geopandas/geopandas): Python tools for geographic data.
 - [getnao/nao](https://github.com/getnao/nao): 👾 nao is the #1 open source agentic BI.

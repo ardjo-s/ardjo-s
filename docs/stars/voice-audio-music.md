@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**77 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**78 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -64,6 +64,7 @@
 - [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio): Neural building blocks for speaker diarization: speech activity detection, speaker change detection, overlapped speech detection, speaker embedding.
 - [qiao/openpiano](https://github.com/qiao/openpiano): WebGL MIDI piano player with photorealistic render, automated fingering, and MCP control.
 - [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox): SoTA open-source TTS.
+- [Rikorose/DeepFilterNet](https://github.com/Rikorose/DeepFilterNet): Noise supression using deep filtering.
 - [Robinnnnn/yt-guitar-tabs](https://github.com/Robinnnnn/yt-guitar-tabs): Synchronized guitar tablature from solo YouTube performances, with visual fingering checks and playable exports.
 - [SchroederNathan/clarity](https://github.com/SchroederNathan/clarity): A speech companion app built with Expo.
 - [snakers4/silero-vad](https://github.com/snakers4/silero-vad): Silero VAD: pre-trained enterprise-grade Voice Activity Detector.
