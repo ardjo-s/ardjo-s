@@ -36868,7 +36868,7 @@
       "id": "R_kgDOVgVHyQ",
       "name": "libracoder/kiri",
       "url": "https://github.com/libracoder/kiri",
-      "description": "A drop-in Rust container engine implementing the Docker Engine API (1.48) and, on Linux, Kubernetes CRI v1, for macOS, Windows and Linux.",
+      "description": "A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
       "category": "category_15",
       "purpose": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running",
       "keywords": [
@@ -53442,8 +53442,8 @@
     },
     {
       "id": "R_kgDOWh-R-w",
-      "name": "Porabuild/BloodHeroUI",
-      "url": "https://github.com/Porabuild/BloodHeroUI",
+      "name": "Porabuild/PoraUI",
+      "url": "https://github.com/Porabuild/PoraUI",
       "description": "HeroUI v3 design system built on Blood (pkg/ui)",
       "category": "category_11",
       "purpose": "HeroUI v3 design system built on Blood (pkg/ui)",
@@ -53457,7 +53457,14 @@
       "evidence_read_at": "2026-12-27",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52066209837",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "Porabuild/BloodHeroUI",
+          "url": "https://github.com/Porabuild/BloodHeroUI"
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOKKe4LA",
