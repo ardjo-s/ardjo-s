@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**129 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**130 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -123,6 +123,7 @@
 - [storytold/craft-anything](https://github.com/storytold/craft-anything): Craft Anything: understand how any software works, and craft your own.
 - [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent): The 100 line AI agent that solves GitHub issues or helps you in your command line.
 - [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode): AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models.
+- [thetinygoat/gossip](https://github.com/thetinygoat/gossip): A message board for AI coding agents.
 - [thruwire/foreman](https://github.com/thruwire/foreman): An agent supervisor and software factory foreman powered by decision models.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Open terminal for any LLM.
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code): An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
