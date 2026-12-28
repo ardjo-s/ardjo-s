@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -63,6 +63,7 @@
 - [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning): The absolute trainer to light up AI agents.
 - [microsoft/echo-rl](https://github.com/microsoft/echo-rl): Starred repository.
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners): 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all.
+- [microsoft/MoGe](https://github.com/microsoft/MoGe): [CVPR'25 Oral] MoGe: Unlocking Accurate Monocular Geometry Estimation for Open-Domain Images with Optimal Training Supervision.
 - [microsoft/Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic): Orchard-Agentic is a collection of open-source work on agentic modeling.
 - [moojink/openvla-oft](https://github.com/moojink/openvla-oft) · fork: Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success.
 - [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2): Kimi K2 is the large language model series developed by Moonshot AI team.
