@@ -93,7 +93,7 @@
 - [openai/symphony](https://github.com/openai/symphony): Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.
 - [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper): ClawSweeper scans all issues and PRs and suggest what we can close, and why.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands): 🙌 OpenHands: AI-Driven Development.
-- [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter): A coding agent for open models like Kimi K3.1 and GLM 5.3.
+- [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter): Free, open-source AI agent for your desktop and terminal.
 - [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): Plan, run and supervise fleets of agents from task to merged PR.
 - [overment/limen](https://github.com/overment/limen): Turn GitHub issues into reviewed PRs on your own machines with sandboxed Pi agents.
 - [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev): Paradev is an open-source Codex App and Conductor alternative.
