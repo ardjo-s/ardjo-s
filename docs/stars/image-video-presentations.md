@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**320 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**321 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -210,6 +210,7 @@
 - [ntsc-rs/ntsc-rs](https://github.com/ntsc-rs/ntsc-rs): Free, open-source VHS effect.
 - [nv-tlabs/cosmos-transfer1-diffusion-renderer](https://github.com/nv-tlabs/cosmos-transfer1-diffusion-renderer): Cosmos-Transfer1-DiffusionRenderer: High-quality video de-lighting and re-lighting based on Cosmos video diffusion framework.
 - [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization): NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerated reference architecture for building video analytics agents with real-time verified alerts, visual Q&amp;A, and automated reporting.
+- [NVIDIA/cuopt](https://github.com/NVIDIA/cuopt) · review needed · low confidence: GPU accelerated decision optimization.
 - [NVlabs/nanolize](https://github.com/NVlabs/nanolize): Start nano.
 - [NVlabs/Sana](https://github.com/NVlabs/Sana): SANA &amp; Sol: Efficient Generative Models and Full-Stack Training &amp; Inference Engines for Image, Video, World Modeling and Robotics.
 - [obsidianmd/pele](https://github.com/obsidianmd/pele): Renders Mermaid diagrams faster than you'd run from a volcano! 🌋.
