@@ -38548,7 +38548,7 @@
       "id": "R_kgDOSNbiXQ",
       "name": "maddada/Ghostex",
       "url": "https://github.com/maddada/Ghostex",
-      "description": "The Best Native Agents Workspace. Fully Rust & GPUI based. Mobile apps. 20+ agents. Native Ghostty. ",
+      "description": "The Best Native Agents Workspace. Fully Rust & GPUI based. Mobile apps. 20+ agents. Coordinators & Inbox.",
       "category": "category_01",
       "purpose": "Superviser plusieurs agents dans un espace natif avec navigateur et accès mobile.",
       "keywords": [
@@ -38572,6 +38572,12 @@
         "previous": {
           "category": "category_02"
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "The Best Native Agents Workspace. Fully Rust & GPUI based. Mobile apps. 20+ agents. Native Ghostty. "
+        },
+        "date": "2026-12-28"
       }
     },
     {
