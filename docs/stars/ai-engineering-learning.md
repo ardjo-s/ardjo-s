@@ -2,7 +2,7 @@
 
 > AI application SDKs, structured outputs, examples and engineering courses.
 
-**49 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**50 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -46,6 +46,7 @@
 - [NVIDIA-NeMo/Curator](https://github.com/NVIDIA-NeMo/Curator): Scalable data pre processing and curation toolkit for LLMs.
 - [openai/openai-cli](https://github.com/openai/openai-cli): Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows.
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook): Examples and guides for using the OpenAI API.
+- [openai/openai-guardrails-python](https://github.com/openai/openai-guardrails-python): OpenAI Guardrails - Python.
 - [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub): In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering! Learn it.
 - [rudrankriyam/Foundation-Models-Framework-Lab](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab): A practical lab for building, testing, and evaluating apps with Apple's Foundation Models framework.

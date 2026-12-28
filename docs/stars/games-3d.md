@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**327 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**329 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -83,6 +83,7 @@
 - [deqwreew-oss/haruko-waits](https://github.com/deqwreew-oss/haruko-waits): Haruko Waits (Харуко ждёт) — 3D first-person psychological anime adventure in Three.js/WebGL 2 with RU/EN localization, dual voice acting, patches &amp; creation prompt.
 - [devteamdrew/gym3d](https://github.com/devteamdrew/gym3d): A growing catalogue of gym equipment modelled in code with three.js and GLSL, 68 pieces so far: real-world sizes, moving parts, live colours.
 - [dgreenheck/ez-tree](https://github.com/dgreenheck/ez-tree): Procedural tree generator written with JavaScript and Three.js.
+- [digitalkeed/blender-agent-skills](https://github.com/digitalkeed/blender-agent-skills): Eight modular agent skills for Blender modeling, materials, lighting, composition and rendering.
 - [dimforge/rapier](https://github.com/dimforge/rapier): 2D and 3D physics engines focused on performance.
 - [directed-games/charbaby](https://github.com/directed-games/charbaby): Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal.
 - [DominikScholz/open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar): A JSON spec and renderer for interactive agent avatars.
@@ -136,6 +137,7 @@
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
 - [heroiclabs/nakama](https://github.com/heroiclabs/nakama): Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.
+- [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright): MCP server for Blender.
 - [hustvl/4DGaussians](https://github.com/hustvl/4DGaussians): [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.
 - [hustvl/GaussianDreamer](https://github.com/hustvl/GaussianDreamer): [CVPR 2024] GaussianDreamer: Fast Generation from Text to 3D Gaussians by Bridging 2D and 3D Diffusion Models.
 - [IanCadle/Gelatin](https://github.com/IanCadle/Gelatin): Zero-dependency WebGPU, WebGL 2, Software &amp; WASM 3D engine for developers and AI agents.

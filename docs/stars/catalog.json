@@ -16861,6 +16861,25 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
     },
     {
+      "id": "R_kgDOWLiQTg",
+      "name": "digitalkeed/blender-agent-skills",
+      "url": "https://github.com/digitalkeed/blender-agent-skills",
+      "description": "Eight modular agent skills for Blender modeling, materials, lighting, composition and rendering. Includes portfolio artwork, a local installer and an independent scene evaluation.",
+      "category": "category_23",
+      "purpose": "Eight modular agent skills for Blender modeling, materials, lighting, composition and rendering",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Eight modular agent skills for Blender modeling, materials, lighting, composition and rendering. Includes portfolio artwork, a local installer and an independent scene evaluation.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/digitalkeed/blender-agent-skills",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52379790464",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOOUoU1A",
       "name": "diivi/aseprite-mcp",
       "url": "https://github.com/diivi/aseprite-mcp",
@@ -18683,6 +18702,25 @@
       "evidence_url": "https://github.com/egeozin/open-scenes",
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOLRHR0g",
+      "name": "ehl-markets/R2R",
+      "url": "https://github.com/ehl-markets/R2R",
+      "description": "SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.",
+      "category": "category_05",
+      "purpose": "SoTA production-ready AI retrieval system",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ehl-markets/R2R",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52379790464",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -28439,6 +28477,25 @@
       "evidence_url": "https://github.com/HKUDS/ViMax",
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51928593543",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDORtU2fw",
+      "name": "HoldMyBeer-gg/blenderwright",
+      "url": "https://github.com/HoldMyBeer-gg/blenderwright",
+      "description": "MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local socket, raw Python off by default. Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client.",
+      "category": "category_23",
+      "purpose": "MCP server for Blender",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local socket, raw Python off by default. Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/HoldMyBeer-gg/blenderwright",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
@@ -42552,6 +42609,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOOQVw5Q",
+      "name": "mobile-next/mobile-mcp",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+      "category": "category_12",
+      "purpose": "Mobile MCP: let AI agents drive your iOS and Android apps",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mobile-next/mobile-mcp",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52379790464",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUprsQQ",
       "name": "mode-io/vllm-jev",
       "url": "https://github.com/mode-io/vllm-jev",
@@ -48603,6 +48679,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOOW1WRg",
+      "name": "openai/openai-guardrails-python",
+      "url": "https://github.com/openai/openai-guardrails-python",
+      "description": "OpenAI Guardrails - Python",
+      "category": "category_26",
+      "purpose": "OpenAI Guardrails - Python",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenAI Guardrails: Python (Preview) Add configurable safety and compliance checks to LLM applications.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/openai/openai-guardrails-python/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU9VEuQ",
       "name": "openai/openai-live-esp32",
       "url": "https://github.com/openai/openai-live-esp32",
@@ -50609,6 +50706,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDONrry3Q",
+      "name": "oxylabs/oxylabs-mcp",
+      "url": "https://github.com/oxylabs/oxylabs-mcp",
+      "description": "Official Oxylabs MCP integration",
+      "category": "category_04",
+      "purpose": "Official Oxylabs MCP integration",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Official Oxylabs MCP integration",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/oxylabs/oxylabs-mcp",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUB2spA",
