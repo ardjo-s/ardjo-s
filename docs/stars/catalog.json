@@ -6156,6 +6156,25 @@
       }
     },
     {
+      "id": "R_kgDOVhoI8g",
+      "name": "apple-aiml-research/ml-depth-pro-2",
+      "url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+      "description": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "category": "category_06",
+      "purpose": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQnQCvQ",
       "name": "apple-aiml-research/ml-sharp",
       "url": "https://github.com/apple-aiml-research/ml-sharp",
