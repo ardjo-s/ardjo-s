@@ -36868,7 +36868,7 @@
       "id": "R_kgDOVgVHyQ",
       "name": "libracoder/kiri",
       "url": "https://github.com/libracoder/kiri",
-      "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
+      "description": "A drop-in Rust container engine implementing the Docker Engine API (1.48) and, on Linux, Kubernetes CRI v1, for macOS, Windows and Linux.",
       "category": "category_15",
       "purpose": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running",
       "keywords": [
@@ -36912,7 +36912,7 @@
         "previous": {
           "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running."
         },
-        "date": "2026-12-26"
+        "date": "2026-12-28"
       }
     },
     {
