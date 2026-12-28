@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -69,7 +69,9 @@
 - [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox): agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).
 - [kunchenguid/treehouse](https://github.com/kunchenguid/treehouse): Manage worktrees without managing worktrees.
 - [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP): MCP Server for Ghidra.
+- [ldakhoa/tether](https://github.com/ldakhoa/tether): Mirror and control iOS simulators, iPhones and Android from your Mac or browser.
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser): Lightpanda: the headless browser designed for AI and automation.
+- [lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli): Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.
 - [Lxvi101/t3-grid](https://github.com/Lxvi101/t3-grid): A live canvas inside T3 Code for tracking agents across machines, checking resource usage and organizing threads, Git changes, previews and notes.
 - [Manina-AI/manina](https://github.com/Manina-AI/manina): AI phone use that just works.
 - [Microck/t3-repo-companion](https://github.com/Microck/t3-repo-companion) · review needed · low confidence: Automatically move T3 Code threads from No project into the GitHub repo you worked in.
