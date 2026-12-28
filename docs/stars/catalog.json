@@ -58516,7 +58516,7 @@
       "id": "R_kgDOSJ-EEQ",
       "name": "Ryoku-dev/ryoku",
       "url": "https://github.com/Ryoku-dev/ryoku",
-      "description": "Opinionated premium Arch workstation for powerful desktops and laptops.",
+      "description": "A complete Linux desktop with its own installer, for Arch, CachyOS, Void, Fedora and NixOS.",
       "category": "category_15",
       "purpose": "Opinionated premium Arch workstation for powerful desktops and laptops",
       "keywords": [],
@@ -58529,7 +58529,13 @@
       "evidence_read_at": "2026-11-23",
       "classification_source": "jev:2026-11-23",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Opinionated premium Arch workstation for powerful desktops and laptops."
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOWhh9Gg",
