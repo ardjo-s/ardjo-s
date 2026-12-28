@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**146 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -36,6 +36,7 @@
 - [CelestoAI/celesto](https://github.com/CelestoAI/celesto): Sandboxes for coding agents, CI runners and RL training.
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp): Chrome DevTools for coding agents.
 - [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite): The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you.
+- [cl0nazepamm/3dsmax-mcp](https://github.com/cl0nazepamm/3dsmax-mcp): 3ds Max MCP server.
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf): Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall): Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android.
 - [ComposioHQ/composio](https://github.com/ComposioHQ/composio): The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.
@@ -152,5 +153,6 @@
 - [xdevplatform/xdk-python](https://github.com/xdevplatform/xdk-python) · review needed · low confidence: Python repo for the XDK auto-generated code.
 - [xdevplatform/xmcp](https://github.com/xdevplatform/xmcp): MCP server for the X API.
 - [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp): MCP for xiaohongshu.com.
+- [yang1190/substance-designer-mcp](https://github.com/yang1190/substance-designer-mcp) · fork: The first MCP (Model Context Protocol) integration for Adobe Substance 3D Designer.
 - [Yeachan-Heo/clawhip](https://github.com/Yeachan-Heo/clawhip): claw + whip: Event-to-channel notification router — bypasses gateway sessions to avoid context pollution.
 - [zhongerxin/iPhone-use](https://github.com/zhongerxin/iPhone-use): 让 Codex 通过 USB 操作真实 iPhone：引导安装、App 自动化、实时屏幕与截图回退。.

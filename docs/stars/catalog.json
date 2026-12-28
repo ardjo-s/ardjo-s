@@ -1527,6 +1527,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOJlO1gQ",
+      "name": "AcademySoftwareFoundation/OpenPBR",
+      "url": "https://github.com/AcademySoftwareFoundation/OpenPBR",
+      "description": "Specification and reference implementation for the OpenPBR Surface shading model",
+      "category": "category_23",
+      "purpose": "Specification and reference implementation for the OpenPBR Surface shading model",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Specification and reference implementation for the OpenPBR Surface shading model",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/AcademySoftwareFoundation/OpenPBR",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk5NDAxMTYx",
       "name": "AcademySoftwareFoundation/openvdb",
       "url": "https://github.com/AcademySoftwareFoundation/openvdb",
@@ -12408,6 +12427,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDORKc1fA",
+      "name": "cl0nazepamm/3dsmax-mcp",
+      "url": "https://github.com/cl0nazepamm/3dsmax-mcp",
+      "description": "3ds Max MCP server",
+      "category": "category_04",
+      "purpose": "3ds Max MCP server",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "3ds Max MCP server",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/cl0nazepamm/3dsmax-mcp",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOL9wXZg",
@@ -46414,6 +46452,34 @@
       }
     },
     {
+      "id": "R_kgDOOWSvXA",
+      "name": "NVIDIA/cuopt",
+      "url": "https://github.com/NVIDIA/cuopt",
+      "description": "GPU accelerated decision optimization ",
+      "category": "category_10",
+      "purpose": "GPU accelerated decision optimization",
+      "keywords": [
+        "cuda",
+        "gpu",
+        "linear-programming",
+        "optimization"
+      ],
+      "review_required": true,
+      "evidence_quote": "# cuOpt - GPU-accelerated Optimization NVIDIA® cuOpt™ is a GPU-accelerated optimization engine that excels in linear programming (LP), quadratic programming (QP), and vehicle routing problems (VRP), with support for quadratically constrained quadratic programming (QCQP) (beta), second-order cone programming (SOCP) (beta), and mixed integer programming (MIP) (beta).",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/NVIDIA/cuopt/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52356197606",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_23",
+        "category_10"
+      ]
+    },
+    {
       "id": "R_kgDOJhfZ-g",
       "name": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
@@ -67368,6 +67434,25 @@
       "evidence_read_at": "2026-11-15"
     },
     {
+      "id": "R_kgDOWjSdbg",
+      "name": "typeu910722-gife/nvidia-simready-3d",
+      "url": "https://github.com/typeu910722-gife/nvidia-simready-3d",
+      "description": "Claude 技能：用中文到 NVIDIA SimReady 免費 3D 素材庫找道具、減面，做成遊戲能用的 glTF",
+      "category": "category_23",
+      "purpose": "Claude 技能：用中文到 NVIDIA SimReady 免費 3D 素材庫找道具、減面，做成遊戲能用的 glTF",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Claude 技能：用中文到 NVIDIA SimReady 免費 3D 素材庫找道具、減面，做成遊戲能用的 glTF",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/typeu910722-gife/nvidia-simready-3d",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORPBjow",
       "name": "TypeWhisper/typewhisper-mac",
       "url": "https://github.com/TypeWhisper/typewhisper-mac",
@@ -72550,6 +72635,25 @@
       "evidence_url": "https://github.com/yandex-research/mmview",
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVRKdUQ",
+      "name": "yang1190/substance-designer-mcp",
+      "url": "https://github.com/yang1190/substance-designer-mcp",
+      "description": "The first MCP (Model Context Protocol) integration for Adobe Substance 3D Designer. Control SD from Claude, Cursor, or any MCP client.",
+      "category": "category_04",
+      "purpose": "The first MCP (Model Context Protocol) integration for Adobe Substance 3D Designer",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The first MCP (Model Context Protocol) integration for Adobe Substance 3D Designer. Control SD from Claude, Cursor, or any MCP client.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": true,
+      "evidence_url": "https://github.com/yang1190/substance-designer-mcp",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**321 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**323 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,7 @@
 - [3DTopia/LGM](https://github.com/3DTopia/LGM): [ECCV 2024 Oral] LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation.
 - [3merillon/mote](https://github.com/3merillon/mote): Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.
 - [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX): MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers.
+- [AcademySoftwareFoundation/OpenPBR](https://github.com/AcademySoftwareFoundation/OpenPBR): Specification and reference implementation for the OpenPBR Surface shading model.
 - [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb): OpenVDB - Sparse volume data structure and tools.
 - [acher249/world-every-day](https://github.com/acher249/world-every-day): every day a new world will be generated.
 - [achimala/dream-loop](https://github.com/achimala/dream-loop): Agent skill for impressive 3D visuals using Blender + image gen + subagent critic.
@@ -293,6 +294,7 @@
 - [trenbolone1122/the-life-of-a-bee](https://github.com/trenbolone1122/the-life-of-a-bee): A procedural honeybee short in C++ and CUDA.
 - [tugcantopaloglu/godot-mcp](https://github.com/tugcantopaloglu/godot-mcp): MCP server for full Godot 4.x engine control: 162 tools for AI-driven game development (GDScript and C#/.NET).
 - [tum-pbs/mantaflow](https://github.com/tum-pbs/mantaflow) · fork · review needed · low confidence: mantaflow is an open-source framework targeted at fluid simulation research in Computer Graphics and Machine Learning.
+- [typeu910722-gife/nvidia-simready-3d](https://github.com/typeu910722-gife/nvidia-simready-3d): Claude 技能：用中文到 NVIDIA SimReady 免費 3D 素材庫找道具、減面，做成遊戲能用的 glTF.
 - [ucupumar/ucupaint](https://github.com/ucupumar/ucupaint): Ucupaint is Blender addon to manage texture layers for Eevee and Cycles renderer.
 - [valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp): Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer.
 - [VAST-AI-Research/MIDI-3D](https://github.com/VAST-AI-Research/MIDI-3D): [CVPR 2025] MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation.
