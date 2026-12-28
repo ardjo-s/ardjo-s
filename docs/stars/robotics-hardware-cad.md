@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -41,6 +41,7 @@
 - [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill): Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
 - [newton-physics/newton](https://github.com/newton-physics/newton): An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.
+- [nilres/OpenECraft](https://github.com/nilres/OpenECraft): Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling.
 - [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos): NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
 - [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T): NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.

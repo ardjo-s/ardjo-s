@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**103 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**105 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -78,6 +78,7 @@
 - [osmcode/pyosmium](https://github.com/osmcode/pyosmium): Python bindings for libosmium.
 - [osmlab/awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap): 😎 Curated list of awesome OpenSteetMap-projects.
 - [pathwaycom/pathway](https://github.com/pathwaycom/pathway): Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.
+- [perspective-dev/perspective](https://github.com/perspective-dev/perspective): A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [pgrundev/pgbot](https://github.com/pgrundev/pgbot): Postgres intelligence for ai agents.
 - [pgrundev/pgterm](https://github.com/pgrundev/pgterm): Modern Postgres Terminal.
 - [philrenaud/practical-data](https://github.com/philrenaud/practical-data): Chrome extension: conditional formatting for every web table, with the better direction figured out by a decision model.
@@ -93,6 +94,7 @@
 - [redis/redis](https://github.com/redis/redis): For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
 - [RexaDB/RexaDB](https://github.com/RexaDB/RexaDB): Modern database studio for teams who ship.
 - [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings.
+- [sacridini/Awesome-Geospatial](https://github.com/sacridini/Awesome-Geospatial): Long list of geospatial tools and resources.
 - [SaeedKhan36/liverow](https://github.com/SaeedKhan36/liverow): Keep every screen in sync with your database.
 - [shapely/shapely](https://github.com/shapely/shapely): Manipulation and analysis of geometric objects.
 - [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve): Fast and lightweight DB Client made in Rust and GPUI.

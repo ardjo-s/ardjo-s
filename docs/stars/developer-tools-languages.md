@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**182 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**183 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -134,6 +134,7 @@
 - [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre): pierre’s open source code.
 - [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle.
 - [pingdotgg/ts-rust](https://github.com/pingdotgg/ts-rust): An experimental Rust port of the TypeScript 7 compiler (tsc).
+- [pnpm/pnpm](https://github.com/pnpm/pnpm): Fast, disk space efficient package manager.
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Curated list of project-based tutorials.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): :books: List of awesome university courses for learning Computer Science!.
 - [pullfrog/rust-zed](https://github.com/pullfrog/rust-zed) · fork: Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.

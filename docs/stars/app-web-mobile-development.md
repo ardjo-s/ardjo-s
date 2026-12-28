@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**143 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**144 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -28,6 +28,7 @@
 - [buildzaku/zaku](https://github.com/buildzaku/zaku): Zaku is a native Rust, local-first, open-source API client engineered for speed and productivity.
 - [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti): 🎉 performant confetti animation in the browser.
 - [convex/convex-backend](https://github.com/convex/convex-backend): The open-source reactive database for app developers.
+- [crmne/zapfast](https://github.com/crmne/zapfast): ZapFast: a fast, native WhatsApp client in Rust and egui.
 - [Crowd-Volt/frostline](https://github.com/Crowd-Volt/frostline): The iOS simulator built for headless agents running on arm linux.
 - [Cuberto/mouse-follower](https://github.com/Cuberto/mouse-follower): A powerful javascript library to create amazing and smooth effects for the mouse cursor on your website.
 - [cullenwebber/wprs](https://github.com/cullenwebber/wprs): WPRS: a standalone native Rust CMS compiled into a single binary.

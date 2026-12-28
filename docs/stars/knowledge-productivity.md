@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**157 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**159 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -59,6 +59,7 @@
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog): Open-source, local-first AI notepad for private meetings.
 - [fayazara/Lotion](https://github.com/fayazara/Lotion): A local notes app.
 - [fernikolic/read](https://github.com/fernikolic/read): A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email.
+- [flectar/mail](https://github.com/flectar/mail): Built from the ground up for speed.
 - [frappe/wiki](https://github.com/frappe/wiki): Free and Open Source Wiki built on top of Frappe.
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt): Private AI meeting notes that stay on your computer.
 - [FuJacob/cotabby](https://github.com/FuJacob/cotabby): Cotabby is local AI autocomplete for your entire Mac.
@@ -151,6 +152,7 @@
 - [tobi/qmd](https://github.com/tobi/qmd): mini cli search engine for your docs, knowledge bases, meeting notes, whatever.
 - [TonnyL/Awesome_APIs](https://github.com/TonnyL/Awesome_APIs) · archived: :octocat: A collection of APIs.
 - [tsevis/Zetesis](https://github.com/tsevis/Zetesis): Native macOS full-text search for a personal book library (PDF, EPUB, DjVu, Word), with OCR.
+- [UCSLabs/mailcraft](https://github.com/UCSLabs/mailcraft): MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP.
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo): ⚡ Project management that doesn't become the project.
 - [vercel/board](https://github.com/vercel/board): A message board for agents.
 - [video-db/call.md](https://github.com/video-db/call.md): Turn meetings into live agent loops.

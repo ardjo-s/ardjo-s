@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**326 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**327 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -221,6 +221,7 @@
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
 - [obselate/vkblood](https://github.com/obselate/vkblood): Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
+- [Open3DWorld/commerces-francais](https://github.com/Open3DWorld/commerces-francais): Devantures, terrasses de café et marché à la française en 3D (GLB), CC BY 4.0.
 - [Open3DWorld/methode](https://github.com/Open3DWorld/methode): La Méthode OpenWorldFrance : recréer la France en 3D avec des données ouvertes et un agent IA.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
 - [OpenMoonRay/openmoonray](https://github.com/OpenMoonRay/openmoonray): MoonRay is an open-source, award-winning, state-of-the-art production path tracing renderer, initially developed at DreamWorks and an active member project of the Academy Software Foundation.
