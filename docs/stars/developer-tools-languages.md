@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**181 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**182 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -150,6 +150,7 @@
 - [rust-lang/rust](https://github.com/rust-lang/rust): Empowering everyone to build reliable and efficient software.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [rysana-os/ftlc](https://github.com/rysana-os/ftlc): FTLC is a C and C++ compiler.
+- [ryuzcorp/blud](https://github.com/ryuzcorp/blud): Documentation for Blood libraries and apps, as a fast static site.
 - [sahaj-b/cursor-shaders](https://github.com/sahaj-b/cursor-shaders): Custom cursor shaders for ghostty &amp; kitty terminals (trails and ripple/pulse effects).
 - [serde-rs/serde](https://github.com/serde-rs/serde): Serialization framework for Rust.
 - [servil-software-factory/git-bolt](https://github.com/servil-software-factory/git-bolt): A complement to Git's SHA-256 (not an alternative): adds canonical 256-bit BLAKE3 commit IDs, digest-bound tags, checkout verification, and Action pin locking to both SHA-1 and native SHA-256 Git repos.

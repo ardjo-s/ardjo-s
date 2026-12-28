@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**84 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**85 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -92,3 +92,4 @@
 - [vercel-labs/portless](https://github.com/vercel-labs/portless): Replace port numbers with stable, named local URLs.
 - [wieandteduard/port-menu](https://github.com/wieandteduard/port-menu): A tiny macOS menu bar app that tracks your dev servers across projects.
 - [workersio/breakscale](https://github.com/workersio/breakscale): Build a system, load it until it breaks, and watch why.
+- [ygaraty/ygaraty](https://github.com/ygaraty/ygaraty): Universal Distributed Task Computing.
