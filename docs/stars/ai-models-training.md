@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**98 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@
 - [EricGuo5513/HumanML3D](https://github.com/EricGuo5513/HumanML3D): HumanML3D: A large and diverse 3d human motion-language dataset.
 - [eslazarev/purged-cross-validation](https://github.com/eslazarev/purged-cross-validation): scikit-learn-compatible time-series cross-validation: purging, embargo, combinatorial purged CV, and deflated Sharpe ratios.
 - [facebookresearch/dinov3](https://github.com/facebookresearch/dinov3): Reference PyTorch implementation and models for DINOv3.
+- [facebookresearch/habitat-lab](https://github.com/facebookresearch/habitat-lab): A modular high-level library to train embodied AI agents across a variety of tasks and environments.
 - [facebookresearch/vggt](https://github.com/facebookresearch/vggt): [CVPR 2025 Best Paper Award] VGGT: Visual Geometry Grounded Transformer.
 - [facebookresearch/vjepa2](https://github.com/facebookresearch/vjepa2): PyTorch code and models for VJEPA2 self-supervised learning from video.
 - [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch): A straightforward method for training your LLM, from downloading data to generating text.

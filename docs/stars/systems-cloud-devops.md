@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**83 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**84 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [coollabsio/coolify](https://github.com/coollabsio/coolify): An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 - [coollabsio/owlee](https://github.com/coollabsio/owlee): The best parts of PostHog, Sentry, Better Stack, Statuspage and Datadog, grown into one self-hosted monitoring app.
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic): Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
+- [Deepam02/bloodvm](https://github.com/Deepam02/bloodvm): A Firecracker compatible microVM monitor written from scratch in Blood.
 - [devopness/devopness](https://github.com/devopness/devopness): Devopness: AI DevOps on your cloud.
 - [Dokploy/dokploy](https://github.com/Dokploy/dokploy): Open Source Alternative to Vercel, Netlify and Heroku.
 - [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Learn how to design large-scale systems.
