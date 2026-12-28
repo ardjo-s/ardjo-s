@@ -19498,6 +19498,25 @@
       ]
     },
     {
+      "id": "R_kgDOWffNyA",
+      "name": "erkamyaman/blood-native",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+      "category": "category_12",
+      "purpose": "Build native iOS and Android apps in Blood with Expo",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/erkamyaman/blood-native",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52261980592",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUYDtRA",
       "name": "erkamyaman/capacitor-foldable",
       "url": "https://github.com/erkamyaman/capacitor-foldable",
