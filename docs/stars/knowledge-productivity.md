@@ -113,7 +113,7 @@
 - [nateherkai/snagtime](https://github.com/nateherkai/snagtime): Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments.
 - [ncvgl/slawk](https://github.com/ncvgl/slawk): A 14 day experiment to clone Slack with Claude Code.
 - [nextcloud/server](https://github.com/nextcloud/server): ☁️ Nextcloud server, a safe home for all your data.
-- [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop): Blazing fast mail.
+- [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop): A calm, fast email client for macOS, Windows and Linux.
 - [normen/whatscli](https://github.com/normen/whatscli): A command line interface for WhatsApp.
 - [nyllon-software/ember](https://github.com/nyllon-software/ember): Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.
 - [obsidian-full-calendar-remastered/plugin-full-calendar](https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar): Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.

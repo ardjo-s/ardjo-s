@@ -45212,7 +45212,7 @@
       "id": "R_kgDOV1-kew",
       "name": "nimbra-mail/desktop",
       "url": "https://github.com/nimbra-mail/desktop",
-      "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+      "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
       "category": "category_19",
       "purpose": "Blazing fast mail",
       "keywords": [],
@@ -45225,7 +45225,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49052652491",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Blazing fast mail. No bloat. A native email client written in Rust."
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOS1pWhA",
