@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**323 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**326 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -131,6 +131,7 @@
 - [google/model-viewer](https://github.com/google/model-viewer): Easily display interactive 3D models on the web and in AR!.
 - [google/vrooom](https://github.com/google/vrooom): Starred repository.
 - [graphdeco-inria/gaussian-splatting](https://github.com/graphdeco-inria/gaussian-splatting): Original reference implementation of "3D Gaussian Splatting for Real-Time Radiance Field Rendering".
+- [gregzaal/Gaffer](https://github.com/gregzaal/Gaffer): A light-manager add-on for Blender.
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
@@ -181,6 +182,7 @@
 - [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames): Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad.
 - [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills): Claude Code, Codex, Antigravity agent skills for game dev in Blender.
 - [makehumancommunity/makehuman](https://github.com/makehumancommunity/makehuman): This is the main repository for the MakeHuman application as such.
+- [makehumancommunity/mpfb2](https://github.com/makehumancommunity/mpfb2): MPFB2 is a free and open source human generator for Blender.
 - [markaren/threepp](https://github.com/markaren/threepp): A cross-platform C++20 3D library with Python bindings and the high-level API of three.js.
 - [martin226/vibe-draw](https://github.com/martin226/vibe-draw): 🎨 Turn your roughest sketches into stunning 3D worlds by vibe drawing.
 - [maximeraafat/BlenderNeRF](https://github.com/maximeraafat/BlenderNeRF): Easy NeRF synthetic dataset creation within Blender.
@@ -219,6 +221,7 @@
 - [NVIDIAGameWorks/kaolin](https://github.com/NVIDIAGameWorks/kaolin): A PyTorch Library for Accelerating 3D Deep Learning Research.
 - [obselate/vkblood](https://github.com/obselate/vkblood): Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood.
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
+- [Open3DWorld/methode](https://github.com/Open3DWorld/methode): La Méthode OpenWorldFrance : recréer la France en 3D avec des données ouvertes et un agent IA.
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
 - [OpenMoonRay/openmoonray](https://github.com/OpenMoonRay/openmoonray): MoonRay is an open-source, award-winning, state-of-the-art production path tracing renderer, initially developed at DreamWorks and an active member project of the Academy Software Foundation.
 - [OpenSpace/OpenSpace](https://github.com/OpenSpace/OpenSpace): This is the official GitHub repository for OpenSpace: an open source astrovisualization project.
