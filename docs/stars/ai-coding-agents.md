@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**128 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**129 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -47,6 +47,7 @@
 - [fitchmultz/pi-cursor-sdk](https://github.com/fitchmultz/pi-cursor-sdk): Run Cursor agents from Pi—locally with access to your Pi tools, or remotely in Cursor Cloud.
 - [flatmoonsociety/team-lead](https://github.com/flatmoonsociety/team-lead): Multi-agent coding skills for T3 Code.
 - [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT): 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.
+- [galfrevn/typ0](https://github.com/galfrevn/typ0): Built to be #1.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Emdash Classic is the open-source desktop app for running coding agents in parallel.
 - [get-bb/bb](https://github.com/get-bb/bb): The agent IDE that builds itself.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo): Orchestrate multiple coding agents from desktop and mobile.
