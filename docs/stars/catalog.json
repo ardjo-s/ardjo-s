@@ -58012,6 +58012,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWk0oIQ",
+      "name": "ryuzcorp/blud",
+      "url": "https://github.com/ryuzcorp/blud",
+      "description": "Documentation for Blood libraries and apps, as a fast static site",
+      "category": "category_13",
+      "purpose": "Documentation for Blood libraries and apps, as a fast static site",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# blud Documentation for Blood libraries and apps, as a static site that is fast to make and fast to read.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ryuzcorp/blud/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOUFaneA",
       "name": "s0xDk/refactoring-ui-skill",
       "url": "https://github.com/s0xDk/refactoring-ui-skill",
@@ -72654,6 +72675,25 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/47312710082",
       "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOVWQmiw",
+      "name": "ygaraty/ygaraty",
+      "url": "https://github.com/ygaraty/ygaraty",
+      "description": "Universal Distributed Task Computing",
+      "category": "category_15",
+      "purpose": "Universal Distributed Task Computing",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Universal Distributed Task Computing",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ygaraty/ygaraty",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
       "classification_confidence": "high"
     },
     {
