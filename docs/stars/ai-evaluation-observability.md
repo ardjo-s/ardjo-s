@@ -2,7 +2,7 @@
 
 > AI evaluations, traces, diagnostics, token usage, costs and quotas.
 
-**66 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**67 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -66,6 +66,7 @@
 - [sylearn/AIUsage](https://github.com/sylearn/AIUsage): One dashboard to manage all your AI subscriptions — track quotas, costs, accounts, Claude Code proxy, and Codex proxy in one place.
 - [ThiloReintjes/tinybar](https://github.com/ThiloReintjes/tinybar): A lighter, from-scratch alternative to CodexBar.
 - [tinybirdco/llm-performance-tracker](https://github.com/tinybirdco/llm-performance-tracker): Starred repository.
+- [TJCurnutte/tokenburn](https://github.com/TJCurnutte/tokenburn): Free, open-source macOS app for live tok/s and $/hr across AI harnesses.
 - [traceloop/openllmetry](https://github.com/traceloop/openllmetry): Open-source observability for your GenAI or LLM application, based on OpenTelemetry.
 - [truera/trulens](https://github.com/truera/trulens): Evaluation and Tracking for LLM Experiments and AI Agents.
 - [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai): Inspect: A framework for large language model evaluations.

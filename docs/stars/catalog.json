@@ -8791,6 +8791,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkzNzcwNzU1NTE=",
+      "name": "bennyguo/sketch2model",
+      "url": "https://github.com/bennyguo/sketch2model",
+      "description": "PyTorch implementation of Sketch2Model: View-Aware 3D Modeling from Single Free-Hand Sketches, CVPR2021.",
+      "category": "category_23",
+      "purpose": "PyTorch implementation of Sketch2Model: View-Aware 3D Modeling from Single Free-Hand Sketches, CVPR2021",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "PyTorch implementation of Sketch2Model: View-Aware 3D Modeling from Single Free-Hand Sketches, CVPR2021.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/bennyguo/sketch2model",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORbcjwQ",
       "name": "benoror/obsidianos_work",
       "url": "https://github.com/benoror/obsidianos_work",
@@ -65955,6 +65974,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWNakCw",
+      "name": "TJCurnutte/tokenburn",
+      "url": "https://github.com/TJCurnutte/tokenburn",
+      "description": "Free, open-source macOS app for live tok/s and $/hr across AI harnesses. Track subscriptions, compare model costs, and spot project spending trends from your menu bar or Dynamic Island.",
+      "category": "category_08",
+      "purpose": "Free, open-source macOS app for live tok/s and $/hr across AI harnesses",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Free, open-source macOS app for live tok/s and $/hr across AI harnesses. Track subscriptions, compare model costs, and spot project spending trends from your menu bar or Dynamic Island.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/TJCurnutte/tokenburn",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLliK4w",
       "name": "TMElyralab/MuseTalk",
       "url": "https://github.com/TMElyralab/MuseTalk",
@@ -71469,6 +71507,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOUpx_0w",
+      "name": "xai-org/community-writer",
+      "url": "https://github.com/xai-org/community-writer",
+      "description": "Community driven AI writer for Community Notes",
+      "category": "category_19",
+      "purpose": "Community driven AI writer for Community Notes",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Community driven AI writer for Community Notes",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xai-org/community-writer",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQ9Inng",
       "name": "xai-org/x-algorithm",
       "url": "https://github.com/xai-org/x-algorithm",
@@ -71563,6 +71620,94 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOT9wkDg",
+      "name": "xdevplatform/xchat-agent-skeleton",
+      "url": "https://github.com/xdevplatform/xchat-agent-skeleton",
+      "description": "XChat Bot Skeleton with Grok & Grok Imagine",
+      "category": "category_02",
+      "purpose": "XChat Bot Skeleton with Grok & Grok Imagine",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "XChat Bot Skeleton with Grok & Grok Imagine",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xdevplatform/xchat-agent-skeleton",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOQegLNA",
+      "name": "xdevplatform/xdk-python",
+      "url": "https://github.com/xdevplatform/xdk-python",
+      "description": "Python repo for the XDK auto-generated code.",
+      "category": "category_04",
+      "purpose": "Python repo for the XDK auto-generated code",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": true,
+      "evidence_quote": "# XDK Python SDK The official Python SDK for the X API v2 ( ).",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xdevplatform/xdk-python/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52321248574",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_04",
+        "category_07"
+      ]
+    },
+    {
+      "id": "R_kgDOQegMKA",
+      "name": "xdevplatform/xdk-typescript",
+      "url": "https://github.com/xdevplatform/xdk-typescript",
+      "description": "TypeScript repo for the XDK auto-generated code.",
+      "category": "category_13",
+      "purpose": "TypeScript repo for the XDK auto-generated code",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": true,
+      "evidence_quote": "# TypeScript XDK A comprehensive TypeScript SDK for the X API (formerly Twitter API) with advanced features including smart pagination, multiple authentication methods, real-time streaming, and full type safety.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xdevplatform/xdk-typescript/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52321248574",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_13",
+        "category_04"
+      ]
+    },
+    {
+      "id": "R_kgDOQ9EQ0Q",
+      "name": "xdevplatform/xmcp",
+      "url": "https://github.com/xdevplatform/xmcp",
+      "description": "MCP server for the X API",
+      "category": "category_04",
+      "purpose": "MCP server for the X API",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "MCP server for the X API",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/xdevplatform/xmcp",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDONdpm5A",
