@@ -8522,6 +8522,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkyODEwNzM4Njg=",
+      "name": "baserow/baserow",
+      "url": "https://github.com/baserow/baserow",
+      "description": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+      "category": "category_16",
+      "purpose": "Build databases, automations, apps & agents with AI — no code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/baserow/baserow",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWQRaHg",
       "name": "BasisResearch/mosshi",
       "url": "https://github.com/BasisResearch/mosshi",
@@ -22661,6 +22680,25 @@
       "evidence_status": "read",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOHlIpBw",
+      "name": "frappe/insights",
+      "url": "https://github.com/frappe/insights",
+      "description": "Open Source Business Intelligence Tool",
+      "category": "category_16",
+      "purpose": "Open Source Business Intelligence Tool",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Open Source Business Intelligence Tool",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/frappe/insights",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyOTg4NjE5OTc=",
@@ -55930,6 +55968,25 @@
         },
         "date": "2026-12-07"
       }
+    },
+    {
+      "id": "R_kgDOGMZlTg",
+      "name": "Rikorose/DeepFilterNet",
+      "url": "https://github.com/Rikorose/DeepFilterNet",
+      "description": "Noise supression using deep filtering",
+      "category": "category_09",
+      "purpose": "Noise supression using deep filtering",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Noise supression using deep filtering",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Rikorose/DeepFilterNet",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOTgDp-A",
