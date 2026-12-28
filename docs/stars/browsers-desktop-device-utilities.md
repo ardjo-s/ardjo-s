@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -30,7 +30,6 @@
 - [cmacrae/spacebar](https://github.com/cmacrae/spacebar) · archived: Unmaintained: see kantan, its successor.
 - [codemode-studio/monodrive](https://github.com/codemode-studio/monodrive): A fast file manager built with Rust + GPUI.
 - [cyriltovena/leech](https://github.com/cyriltovena/leech): A native macOS disk explorer built with Blood and Metal.
-- [DailyXplorer/Copiste](https://github.com/DailyXplorer/Copiste) · review needed · low confidence: Base partagée de transcriptions de registres d'archives français.
 - [driceroland/Search](https://github.com/driceroland/Search): A small, fast WebKit browser for macOS, by Office Commun.
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
