@@ -17654,6 +17654,25 @@
       "classification_source": "human:2026-11-15"
     },
     {
+      "id": "R_kgDOG3RuZA",
+      "name": "dora-rs/dora",
+      "url": "https://github.com/dora-rs/dora",
+      "description": "DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications. It offers low latency, composable, and distributed dataflow capabilities. Applications are modeled as directed graphs, also referred to as pipelines.",
+      "category": "category_24",
+      "purpose": "DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications. It offers low latency, composable, and distributed dataflow capabilities. Applications are modeled as directed graphs, also referred to as pipelines.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/dora-rs/dora",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVcPf6A",
       "name": "dosu-ai/seshi",
       "url": "https://github.com/dosu-ai/seshi",

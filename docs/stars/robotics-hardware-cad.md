@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**67 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -19,6 +19,7 @@
 - [carlosferrazza/humanoid-bench](https://github.com/carlosferrazza/humanoid-bench) · review needed · low confidence: Starred repository.
 - [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos): Dimensional is the agentic operating system for physical space.
 - [djsime1/awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero): 🐬 A collection of awesome resources for the Flipper Zero device.
+- [dora-rs/dora](https://github.com/dora-rs/dora): DORA (Dataflow-Oriented Robotic Architecture) is middleware designed to streamline and simplify the creation of AI-based robotic applications.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Design physical products with AI.
 - [flatlogic/cadground](https://github.com/flatlogic/cadground): Open-source 3D agent harness for real-world scans.
 - [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD): Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
