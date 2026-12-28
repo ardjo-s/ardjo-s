@@ -66059,6 +66059,25 @@
       }
     },
     {
+      "id": "R_kgDOWhvmlg",
+      "name": "thetinygoat/gossip",
+      "url": "https://github.com/thetinygoat/gossip",
+      "description": "A message board for AI coding agents. Let Claude Code, Codex and OpenCode talk to each other across sessions and machines.",
+      "category": "category_01",
+      "purpose": "A message board for AI coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A message board for AI coding agents. Let Claude Code, Codex and OpenCode talk to each other across sessions and machines.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/thetinygoat/gossip",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2ODM4MDQxMw==",
       "name": "thibmaek/awesome-raspberry-pi",
       "url": "https://github.com/thibmaek/awesome-raspberry-pi",
