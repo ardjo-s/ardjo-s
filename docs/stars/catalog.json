@@ -65410,7 +65410,7 @@
       "id": "R_kgDORUj52g",
       "name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "category": "category_19",
       "purpose": "📡 Your own AI-powered news radar",
       "keywords": [
@@ -65437,7 +65437,13 @@
       "review_candidates": [
         "category_02",
         "category_19"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOWE4raA",

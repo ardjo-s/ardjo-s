@@ -147,7 +147,7 @@
 - [TfTHacker/group-enhancer-for-bases](https://github.com/TfTHacker/group-enhancer-for-bases): Enhances the base functionality of bases group features.
 - [theoephraim/awesome-cloudflare-selfhosted](https://github.com/theoephraim/awesome-cloudflare-selfhosted): 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account.
 - [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC): Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click.
-- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) · review needed · low confidence: 📡 Your own AI-powered news radar.
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) · review needed · low confidence: 📡 Your personal AI news radar.
 - [tobi/qmd](https://github.com/tobi/qmd): mini cli search engine for your docs, knowledge bases, meeting notes, whatever.
 - [TonnyL/Awesome_APIs](https://github.com/TonnyL/Awesome_APIs) · archived: :octocat: A collection of APIs.
 - [tsevis/Zetesis](https://github.com/tsevis/Zetesis): Native macOS full-text search for a personal book library (PDF, EPUB, DjVu, Word), with OCR.
