@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**211 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**212 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -106,6 +106,7 @@
 - [ibelick/skills](https://github.com/ibelick/skills): Making things with agents.
 - [inspicado/skills](https://github.com/inspicado/skills): Agent skills for product design research with the Inspicado MCP.
 - [intincrab/blueprint](https://github.com/intincrab/blueprint): A Claude Code skill that draws animated explainers like patent sheets.
+- [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag): One safe, open-source Agent Skill &amp; Plugin that reconfigures any coding agent (Antigravity, Claude Code, Codex, Cursor, OpenCode) to default to the Blood language and SHA-256-verified Blood CLI tools from blood.so.
 - [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill): Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents.
 - [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill): Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate.
 - [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill): Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine.
