@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**142 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**143 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice): Ely Office: offline-first desktop apps in Rust and GPUI.
 - [emdash-cms/emdash](https://github.com/emdash-cms/emdash): EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress.
 - [enaqx/awesome-react](https://github.com/enaqx/awesome-react): A collection of awesome things regarding React ecosystem.
+- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native): Build native iOS and Android apps in Blood with Expo.
 - [erkamyaman/capacitor-foldable](https://github.com/erkamyaman/capacitor-foldable): 📱 Capacitor plugin for foldable phones: 📖 fold state, posture, hinge angle, size classes, rear display and dual screen on Android, plus a polyfill for the Device Posture and Viewport Segments web APIs.
 - [every-app/every-app](https://github.com/every-app/every-app): Open source alternatives to everything.
 - [expo/exact](https://github.com/expo/exact): Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
