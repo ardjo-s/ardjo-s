@@ -64941,7 +64941,7 @@
       "id": "R_kgDOWZowmg",
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "category": "category_03",
       "purpose": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "keywords": [],
@@ -64958,7 +64958,13 @@
       "review_candidates": [
         "category_03",
         "category_02"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxNTM5MzU2Ng==",

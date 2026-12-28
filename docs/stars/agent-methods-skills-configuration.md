@@ -194,7 +194,7 @@
 - [sybil-solutions/skill-distill](https://github.com/sybil-solutions/skill-distill): Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack): The agent skills I use every day.
 - [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli): Make Every Team AI Native.
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) · review needed · low confidence: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC.
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) · review needed · low confidence: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating.
 - [thirdlayerinc/autoagent](https://github.com/thirdlayerinc/autoagent): autonomous harness engineering.
 - [tokensize/skills](https://github.com/tokensize/skills): Starred repository.
 - [tractorjuice/arc-kit](https://github.com/tractorjuice/arc-kit): Enterprise architecture governance for Claude Code and other AI coding assistants.
