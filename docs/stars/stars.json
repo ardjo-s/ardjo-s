@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3165,
+  "repository_count": 3166,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":164},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":67},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":91}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":91},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -2036,6 +2037,7 @@
     {"id":"R_kgDORfd_4g","name":"oblien/openship","url":"https://github.com/oblien/openship","description":"Self-hosted deployment platform","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"Déployer ses services avec une plateforme auto-hébergée et CI/CD intégrée.","keywords":["agents","hébergement","ai","deployments","self-hosted"]},
     {"id":"R_kgDOP_gcWw","name":"obra/superpowers","url":"https://github.com/obra/superpowers","description":"An agentic skills framework & software development methodology that works.","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Structurer le développement par agents avec une méthodologie et des skills composables.","keywords":["coder","agents","ai","brainstorming","coding","obra","sdlc","skills","superpowers","subagent-driven-development"]},
     {"id":"R_kgDOSfsihw","name":"obra/winpepper","url":"https://github.com/obra/winpepper","description":"Windows-native local dictation. Hold a hotkey, speak, release — cleaned-up words appear in the focused app. Parakeet TDT v3 ASR + LlamaSharp cleanup, all local.","category":"Voice, Audio & Music","category_id":"category_09","archived":false,"fork":false,"purpose":"Dictée privée Windows locale insérant la parole transcrite dans toute application.","keywords":["dictée","transcription","Word","local"]},
+    {"id":"R_kgDOWkaKWg","name":"obselate/vkblood","url":"https://github.com/obselate/vkblood","description":"Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator written in Blood","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOPJTUHw","name":"obsidian-full-calendar-remastered/plugin-full-calendar","url":"https://github.com/obsidian-full-calendar-remastered/plugin-full-calendar","description":"Keep events and manage your calendar alongside all your other notes in your Obsidian Vault.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Plugin FullCalendar permettant de conserver calendrier et événements dans Obsidian.","keywords":["notes","travail","calendars","obsidian-plugin","time-series"]},
     {"id":"MDEwOlJlcG9zaXRvcnkyNjIzNDI1OTQ=","name":"obsidianmd/obsidian-releases","url":"https://github.com/obsidianmd/obsidian-releases","description":"Community plugins list, theme list, and releases of Obsidian.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Distribution des versions et annuaires de plugins et thèmes Obsidian, sans code source.","keywords":["Markdown","notes","obsidian-md","obsidian","bases","jsoncanvas","markdown","md"]},
     {"id":"R_kgDOQyvZCA","name":"obsidianmd/obsidian-skills","url":"https://github.com/obsidianmd/obsidian-skills","description":"Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Skills apprenant aux agents à manipuler Obsidian et ses formats ouverts.","keywords":["Markdown","notes","agents","claude","codex","obsidian","skills","clawdbot","cli","defuddle","opencode"]},
