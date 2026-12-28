@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**68 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**69 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -38,6 +38,7 @@
 - [LeCAR-Lab/ASAP](https://github.com/LeCAR-Lab/ASAP): [RSS 2025] "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills".
 - [LeCAR-Lab/human2humanoid](https://github.com/LeCAR-Lab/human2humanoid): [IROS 2024] Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation.
 - [leggedrobotics/legged_gym](https://github.com/leggedrobotics/legged_gym): Isaac Gym Environments for Legged Robots.
+- [mani-skill/ManiSkill](https://github.com/mani-skill/ManiSkill): Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark.
 - [mathworks-robotics/awesome-matlab-robotics](https://github.com/mathworks-robotics/awesome-matlab-robotics): This is a list of awesome demos, tutorials, utilities and overall resources for the robotics community that use MATLAB and Simulink.
 - [newton-physics/newton](https://github.com/newton-physics/newton): An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.
 - [NVIDIA-Omniverse/usd-brep](https://github.com/NVIDIA-Omniverse/usd-brep): USD BRep is a standalone C++ and Python library for NURBS-based boundary representation (BRep) CAD solid modeling.
