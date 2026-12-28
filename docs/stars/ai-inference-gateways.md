@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -96,6 +96,7 @@
 - [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill): Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization.
 - [sybil-solutions/qwen38-b70](https://github.com/sybil-solutions/qwen38-b70) · archived: Starred repository.
 - [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi): 10.1 billion tokens per month.
+- [TennyZhuang/embly](https://github.com/TennyZhuang/embly) · review needed · low confidence: Embly — six tiny x86-64 programs, reproducible benchmarks and the launch artwork.
 - [trymirai/uzu](https://github.com/trymirai/uzu): A high-performance inference engine for AI models.
 - [vayungodara/cliproxy-rs](https://github.com/vayungodara/cliproxy-rs): Use DeepSeek, GLM, Kimi, OpenRouter and more in Codex CLI and Claude Code: one local endpoint, API translation, failover.
 - [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood): The most atomic way to train and inference a GPT in pure, dependency-free Blood.

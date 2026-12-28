@@ -14829,6 +14829,36 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWlFQkQ",
+      "name": "DailyXplorer/Copiste",
+      "url": "https://github.com/DailyXplorer/Copiste",
+      "description": "Base partagée de transcriptions de registres d'archives français.",
+      "category": "category_25",
+      "purpose": "Base partagée de transcriptions de registres d'archives français",
+      "keywords": [
+        "archives",
+        "etat-civil",
+        "genealogie",
+        "mcp",
+        "paleographie",
+        "Python"
+      ],
+      "review_required": true,
+      "evidence_quote": "# Copiste Copiste rassemble des transcriptions de registres d'archives français, faites par des généalogistes et partagées entre eux.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/DailyXplorer/Copiste/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52329468628",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_21",
+        "category_25"
+      ]
+    },
+    {
       "id": "R_kgDOIoQaOg",
       "name": "dair-ai/Prompt-Engineering-Guide",
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
@@ -54723,6 +54753,30 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWj-RAQ",
+      "name": "rastreus/bloodkit",
+      "url": "https://github.com/rastreus/bloodkit",
+      "description": "Direct to Metal in Blood 🩸",
+      "category": "category_23",
+      "purpose": "Direct to Metal in Blood 🩸",
+      "keywords": [
+        "blood",
+        "blood-lang",
+        "metal",
+        "Shell"
+      ],
+      "review_required": false,
+      "evidence_quote": "# BloodKit Direct to Metal in Blood 🩸 BloodKit is a native macOS demo that draws generative visuals and its entire interface with Metal.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rastreus/bloodkit/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "jev:2026-12-28",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOK2m3QQ",
       "name": "ratatui/awesome-ratatui",
       "url": "https://github.com/ratatui/awesome-ratatui",
@@ -64973,6 +65027,31 @@
       "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
       "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWkcmOw",
+      "name": "TennyZhuang/embly",
+      "url": "https://github.com/TennyZhuang/embly",
+      "description": "Embly — six tiny x86-64 programs, reproducible benchmarks and the launch artwork.",
+      "category": "category_07",
+      "purpose": "Embly — six tiny x86-64 programs, reproducible benchmarks and the launch artwork",
+      "keywords": [
+        "Rust"
+      ],
+      "review_required": true,
+      "evidence_quote": "# Embly Launch copy and alt text · Benchmark methods · First run · Repeat · Clean checkout · Earlier experiments Read the second post ## The experiment Embly is a two-post joke about launching a systems language.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/TennyZhuang/embly/blob/main/README.md",
+      "evidence_read_at": "2026-12-28",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52329468628",
+      "classification_rounds": 3,
+      "classification_confidence": "low",
+      "review_candidates": [
+        "category_23",
+        "category_07"
+      ]
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk3MjU4NjgwNQ==",
