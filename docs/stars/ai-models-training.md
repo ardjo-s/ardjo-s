@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**98 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [alansong1322/OpenVGL](https://github.com/alansong1322/OpenVGL): OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning.
 - [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) · review needed · low confidence: Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score.
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev): An open-source database of AI models.
+- [apple-aiml-research/ml-depth-pro-2](https://github.com/apple-aiml-research/ml-depth-pro-2): Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth.
 - [apple/coreai-models](https://github.com/apple/coreai-models): Model export recipes, Python primitives, and Swift runtime utilities for on-device AI.
 - [bharathgs/Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list): A comprehensive list of pytorch related content on github,such as different models,implementations,helper libraries,tutorials etc.
 - [ChristosChristofidis/awesome-deep-learning](https://github.com/ChristosChristofidis/awesome-deep-learning): A curated list of awesome Deep Learning tutorials, projects and communities.
