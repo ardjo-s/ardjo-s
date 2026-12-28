@@ -53039,7 +53039,7 @@
       "id": "R_kgDOTWRcGg",
       "name": "polishedsh/domain-sdk",
       "url": "https://github.com/polishedsh/domain-sdk",
-      "description": "Add, verify, monitor, and remove customer domains with one TypeScript API.",
+      "description": "Connect custom domains and verify DNS records.",
       "category": "category_15",
       "purpose": "SDK TypeScript gérant domaines clients, enregistrements DNS et validation d’hébergement.",
       "keywords": [
@@ -53067,9 +53067,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "opencoredev/domain-sdk",
-          "url": "https://github.com/opencoredev/domain-sdk"
+          "url": "https://github.com/opencoredev/domain-sdk",
+          "description": "Add, verify, monitor, and remove customer domains with one TypeScript API."
         },
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     },
     {
