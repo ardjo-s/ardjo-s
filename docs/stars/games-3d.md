@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**319 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**320 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -244,6 +244,7 @@
 - [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender): A 10 second 8K film of Manhattan, built entirely with code in Blender.
 - [RafaelGoulartB/Heronite](https://github.com/RafaelGoulartB/Heronite): Fast, Beautiful game launcher for Windows and Linux, built in Rust.
 - [ramenvr/autopilot](https://github.com/ramenvr/autopilot): Play any game.
+- [rastreus/bloodkit](https://github.com/rastreus/bloodkit): Direct to Metal in Blood 🩸.
 - [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation): Industry-standard navigation-mesh toolset for games.
 - [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder): Point Claude at any game.
 - [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill): Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).
