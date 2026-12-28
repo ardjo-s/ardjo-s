@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**164 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**165 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -169,6 +169,7 @@
 - [whirlchat/whirl](https://github.com/whirlchat/whirl): The AI chat app that sweats the details.
 - [windmill-labs/windmill](https://github.com/windmill-labs/windmill): Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal).
 - [xark-argo/argo](https://github.com/xark-argo/argo): ARGO is an open-source AI Agent platform that brings Local Manus to your desktop.
+- [xdevplatform/xchat-agent-skeleton](https://github.com/xdevplatform/xchat-agent-skeleton): XChat Bot Skeleton with Grok &amp; Grok Imagine.
 - [yc-software/qm](https://github.com/yc-software/qm): Multiplayer agent harness for teams.
 - [yicheng47/runner](https://github.com/yicheng47/runner): Where terminal agents work together.
 - [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw): Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀.

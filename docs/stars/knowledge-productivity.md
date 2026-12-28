@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**156 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**157 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -159,6 +159,7 @@
 - [wes/spool](https://github.com/wes/spool): A fast, keyboard-driven email client for macOS, in Rust on gpui.
 - [will-lp1/saru](https://github.com/will-lp1/saru): The Cursor for Writing.
 - [xaelophone/hermes](https://github.com/xaelophone/hermes): Markdown editor with intelligence.
+- [xai-org/community-writer](https://github.com/xai-org/community-writer): Community driven AI writer for Community Notes.
 - [xykong/flux-markdown](https://github.com/xykong/flux-markdown): Markdown Preview Enhanced for macOS QuickLook.
 - [ywEdAi/OpenLanguageKit](https://github.com/ywEdAi/OpenLanguageKit): Knowledge layer for building language-learning apps: knowledge points for English, Japanese and Chinese, pedagogical primitives, building blocks and a blueprint planner.
 - [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily): Privacy-first AI meeting note taker for Windows, macOS and Linux.

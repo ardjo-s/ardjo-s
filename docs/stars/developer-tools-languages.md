@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**180 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**181 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -180,6 +180,7 @@
 - [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler): The fastest Rust Compiler on Earth.
 - [wired-layer-co-labs/uv-blood](https://github.com/wired-layer-co-labs/uv-blood): Rewrite of uv in Blood.
 - [wlsdks/ontology-atlas](https://github.com/wlsdks/ontology-atlas): A desktop app for work you hand to AI agents.
+- [xdevplatform/xdk-typescript](https://github.com/xdevplatform/xdk-typescript) · review needed · low confidence: TypeScript repo for the XDK auto-generated code.
 - [xdevplatform/xurl](https://github.com/xdevplatform/xurl): The official CLI for the X API.
 - [xevrion/peek-a-repo](https://github.com/xevrion/peek-a-repo): Peek inside GitHub files and folders without clicking.
 - [y-s-z/Arcforge](https://github.com/y-s-z/Arcforge): Open source Architecture design IDE for building and visualizing backend logic.
