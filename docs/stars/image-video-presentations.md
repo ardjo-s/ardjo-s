@@ -26,7 +26,7 @@
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design): Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent.
 - [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion): 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
 - [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen): Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases.
-- [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle): Art and animation, written as code.
+- [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle): Art, animation, motion graphics, 3d, written as code.
 - [ali-vilab/MangaNinjia](https://github.com/ali-vilab/MangaNinjia): [CVPR 2025 Highlight] Official implementation of "MangaNinja: Line Art Colorization with Precise Reference Following".
 - [amirmushichge/video-states-website](https://github.com/amirmushichge/video-states-website): Build a cinematic click-driven video website: LTX footage, image/video prompts, coding-agent build spec, workflow and seam-safe playback guide.
 - [amr3k/tayf](https://github.com/amr3k/tayf): Desktop Lottie files viewer application.
@@ -260,7 +260,7 @@
 - [sarpstar/cinecode](https://github.com/sarpstar/cinecode): Films made with code.
 - [scenario-labs/skills](https://github.com/scenario-labs/skills): Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
 - [seezatnap/nano-banana-infinimap](https://github.com/seezatnap/nano-banana-infinimap): Starred repository.
-- [shadcn-labs/framecn](https://github.com/shadcn-labs/framecn): Beautiful video components, built on Editframe.
+- [shadcn-labs/framecn](https://github.com/shadcn-labs/framecn) · archived: Sunset.
 - [shadcn-labs/ogimagecn](https://github.com/shadcn-labs/ogimagecn): Beautiful Open Graph image components, built on Satori.
 - [shadcn-labs/snapcn](https://github.com/shadcn-labs/snapcn): A shadcn registry of Remotion components for product demo videos.
 - [shang-zhu/violin](https://github.com/shang-zhu/violin): Open-source Video Translation Skill.

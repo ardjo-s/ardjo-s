@@ -3784,7 +3784,7 @@
       "id": "R_kgDOUlXTIA",
       "name": "alexgreensh/anidoodle",
       "url": "https://github.com/alexgreensh/anidoodle",
-      "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
+      "description": "Art, animation, motion graphics, 3d, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
       "category": "category_10",
       "purpose": "Art and animation, written as code",
       "keywords": [],
@@ -3797,7 +3797,13 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render."
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk5MzU1ODI3Ng==",
@@ -59417,7 +59423,7 @@
       "id": "R_kgDOSUE1NQ",
       "name": "shadcn-labs/framecn",
       "url": "https://github.com/shadcn-labs/framecn",
-      "description": "Beautiful video components, built on Editframe. 100% Free, Zero config, one command setup.",
+      "description": "Sunset. Use snapcn, the official video creation library from Shadcn Labs.",
       "category": "category_10",
       "purpose": "Composants React et HTML de composition vidéo avec rendu MP4 Editframe.",
       "keywords": [
@@ -59432,8 +59438,15 @@
       "review_required": false,
       "evidence_quote": "- 🎬 **Editframe integration** — Build video compositions with HTML, React, and CSS",
       "evidence_status": "read",
-      "archived": false,
-      "fork": false
+      "archived": true,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "Beautiful video components, built on Editframe. 100% Free, Zero config, one command setup.",
+          "archived": false
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOUk_dcw",
