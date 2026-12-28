@@ -146,7 +146,7 @@
 - [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
-- [rtzll/sap](https://github.com/rtzll/sap): Lightweight Git worktrees for Apple Silicon Macs.
+- [rtzll/sap](https://github.com/rtzll/sap): lightweight git worktrees macOS.
 - [rust-lang/rust](https://github.com/rust-lang/rust): Empowering everyone to build reliable and efficient software.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust): A curated list of Rust code and resources.
 - [rysana-os/ftlc](https://github.com/rysana-os/ftlc): FTLC is a C and C++ compiler.

@@ -57441,7 +57441,7 @@
       "id": "R_kgDOWgccnA",
       "name": "rtzll/sap",
       "url": "https://github.com/rtzll/sap",
-      "description": "Lightweight Git worktrees for Apple Silicon Macs. Written in Blood, with copy-on-write file sharing on APFS.",
+      "description": "lightweight git worktrees macOS. written in Blood, with copy-on-write file sharing on APFS.",
       "category": "category_13",
       "purpose": "Lightweight Git worktrees for Apple Silicon Macs",
       "keywords": [],
@@ -57454,7 +57454,13 @@
       "evidence_read_at": "2026-12-25",
       "classification_source": "jev:2026-12-25",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Lightweight Git worktrees for Apple Silicon Macs. Written in Blood, with copy-on-write file sharing on APFS."
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOTZ4KAA",
