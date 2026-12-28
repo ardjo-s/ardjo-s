@@ -15847,7 +15847,7 @@
       "id": "R_kgDOWaAfsw",
       "name": "DecapodLabs/memoria",
       "url": "https://github.com/DecapodLabs/memoria",
-      "description": "memoria... memoria... memoria... (come as you are)",
+      "description": "Git-backed knowledge and persistent memory substrate for AI coding agents and engineering teams.",
       "category": "category_05",
       "purpose": "memoria",
       "keywords": [
@@ -15867,7 +15867,7 @@
         "previous": {
           "description": "memoria... memoria... memoria... (come as you are)"
         },
-        "date": "2026-12-24"
+        "date": "2026-12-28"
       }
     },
     {
