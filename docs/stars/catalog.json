@@ -11752,25 +11752,6 @@
       "fork": false
     },
     {
-      "id": "R_kgDOWbw_lQ",
-      "name": "charles-grove/53-mcp",
-      "url": "https://github.com/charles-grove/53-mcp",
-      "description": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
-      "category": "category_02",
-      "purpose": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
-      "keywords": [],
-      "review_required": false,
-      "evidence_quote": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
-      "evidence_status": "description_only",
-      "archived": false,
-      "fork": false,
-      "evidence_url": "https://github.com/charles-grove/53-mcp",
-      "evidence_read_at": "2026-12-26",
-      "classification_source": "jev:2026-12-26",
-      "classification_rounds": 1,
-      "classification_confidence": "high"
-    },
-    {
       "id": "R_kgDOVpTBCQ",
       "name": "charles-postiaux/caffeine-day",
       "url": "https://github.com/charles-postiaux/caffeine-day",
@@ -15475,6 +15456,32 @@
       "evidence_url": "https://github.com/daveebbelaar/bama",
       "evidence_read_at": "2026-11-14",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
+    },
+    {
+      "id": "R_kgDOWbw_lQ",
+      "name": "david-pigent/53-mcp",
+      "url": "https://github.com/david-pigent/53-mcp",
+      "description": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
+      "category": "category_02",
+      "purpose": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/charles-grove/53-mcp",
+      "evidence_read_at": "2026-12-26",
+      "classification_source": "jev:2026-12-26",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "charles-grove/53-mcp",
+          "url": "https://github.com/charles-grove/53-mcp"
+        },
+        "date": "2026-12-28"
+      }
     },
     {
       "id": "R_kgDOTaeOGg",

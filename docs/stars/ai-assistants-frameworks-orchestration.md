@@ -36,7 +36,6 @@
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow): An open-source long-horizon SuperAgent harness that researches, codes, and creates.
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) · archived: The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。.
-- [charles-grove/53-mcp](https://github.com/charles-grove/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio): Open-source AI workspace for multi-model chat and workflow automation.
 - [cloudflare/agents](https://github.com/cloudflare/agents): Build and deploy AI Agents on Cloudflare.
 - [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack): Deploy your own always-on AI bots to Vercel with one command.
@@ -47,6 +46,7 @@
 - [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent): Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating role-playing, autonomous AI agents.
 - [crmne/takt](https://github.com/crmne/takt): The job scheduler for your coding agents.
+- [david-pigent/53-mcp](https://github.com/david-pigent/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
 - [dctanner/jelly](https://github.com/dctanner/jelly): A local-first workspace for persistent AI agents.
 - [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo): Chat Demo.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
