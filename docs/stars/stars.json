@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3187,
+  "repository_count": 3188,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":128},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":69},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":91}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":91},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -288,6 +289,7 @@
     {"id":"R_kgDOUA9cGQ","name":"appeeky/ua-skills","url":"https://github.com/appeeky/ua-skills","description":"Agent skills for mobile app paid growth powered by real-time data with APPEEKY MCP.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Optimiser l’acquisition payante d’applications mobiles avec données publicitaires.","keywords":["agents","automatiser","données","marketing","ads","agent-skills","asa","meta-ads","tiktok-ads-automation"]},
     {"id":"MDEwOlJlcG9zaXRvcnkzNzc0OTY1NjI=","name":"AppFlowy-IO/AppFlowy","url":"https://github.com/AppFlowy-IO/AppFlowy","description":"Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Collaborer sur projets et wikis dans un espace IA contrôlant ses données.","keywords":["notes","pilotage","données","travail","content-management","content-services","wiki","project-management","team-collaboration","blog","documentation","note-taking"]},
     {"id":"MDEwOlJlcG9zaXRvcnkzNzc0OTg5Mzc=","name":"AppFlowy-IO/AppFlowy-Cloud","url":"https://github.com/AppFlowy-IO/AppFlowy-Cloud","description":"Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.","category":"Knowledge & Productivity","category_id":"category_19","archived":true,"fork":false,"purpose":"Ancien serveur AppFlowy Cloud archivé redirigeant vers la distribution commerciale actuelle.","keywords":["notes","pilotage","données","hébergement","travail"]},
+    {"id":"R_kgDOVhoI8g","name":"apple-aiml-research/ml-depth-pro-2","url":"https://github.com/apple-aiml-research/ml-depth-pro-2","description":"Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOQnQCvQ","name":"apple-aiml-research/ml-sharp","url":"https://github.com/apple-aiml-research/ml-sharp","description":"Sharp Monocular View Synthesis in Less Than a Second","category":"Games & 3D","category_id":"category_23","archived":false,"fork":false,"purpose":"Sharp Monocular View Synthesis in Less Than a Second","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOOzc9Sg","name":"apple/container","url":"https://github.com/apple/container","description":"A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"Exécuter des conteneurs Linux dans des VM légères sur Mac."},
     {"id":"R_kgDOS0Cuhg","name":"apple/coreai-models","url":"https://github.com/apple/coreai-models","description":"Model export recipes, Python primitives, and Swift runtime utilities for on-device AI","category":"AI Models & Training","category_id":"category_06","archived":false,"fork":false,"purpose":"Exporter et exécuter des modèles d'IA sur l'appareil."},
