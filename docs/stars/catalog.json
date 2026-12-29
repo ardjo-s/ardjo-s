@@ -2064,6 +2064,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWiCPpg",
+      "name": "adybag14-cyber/Crowser",
+      "url": "https://github.com/adybag14-cyber/Crowser",
+      "description": "Blood browser ported to rust",
+      "category": "category_25",
+      "purpose": "Blood browser ported to rust",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Blood browser ported to rust",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/adybag14-cyber/Crowser",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "jev:2026-12-29",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQ77-1A",
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",

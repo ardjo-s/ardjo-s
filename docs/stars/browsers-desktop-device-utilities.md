@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**92 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**93 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [a-funk/open-appleremote](https://github.com/a-funk/open-appleremote): Use the first-gen Apple Siri Remote (A1513/A1962) on Linux: unlock it, decode touch and buttons, tvOS-style gestures, a virtual keyboard.
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
+- [adybag14-cyber/Crowser](https://github.com/adybag14-cyber/Crowser): Blood browser ported to rust.
 - [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
 - [anomalyco/switchblade](https://github.com/anomalyco/switchblade): A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
