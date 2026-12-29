@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**329 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**328 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -225,7 +225,6 @@
 - [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat): A local desktop app that turns videos and images into 3D Gaussian Splats in one click.
 - [Open3DWorld/commerces-francais](https://github.com/Open3DWorld/commerces-francais): Devantures, terrasses de café et marché à la française en 3D (GLB), CC BY 4.0.
 - [Open3DWorld/methode](https://github.com/Open3DWorld/methode): La Méthode OpenWorldFrance : recréer la France en 3D avec des données ouvertes et un agent IA.
-- [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW): Custom GeForce Now Client Named OpenNOW.
 - [OpenMoonRay/openmoonray](https://github.com/OpenMoonRay/openmoonray): MoonRay is an open-source, award-winning, state-of-the-art production path tracing renderer, initially developed at DreamWorks and an active member project of the Academy Software Foundation.
 - [OpenSpace/OpenSpace](https://github.com/OpenSpace/OpenSpace): This is the official GitHub repository for OpenSpace: an open source astrovisualization project.
 - [patch-gg/anymove](https://github.com/patch-gg/anymove): Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
