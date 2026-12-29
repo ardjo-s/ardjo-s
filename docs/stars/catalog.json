@@ -24002,7 +24002,7 @@
       "id": "R_kgDOWXdozw",
       "name": "georgevibing/raysynapse",
       "url": "https://github.com/georgevibing/raysynapse",
-      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
+      "description": "A cross-platform C++ renderer for beautiful 3D games. DirectX 12, WebGPU and Vulkan.",
       "category": "category_23",
       "purpose": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders",
       "keywords": [],
@@ -24015,7 +24015,13 @@
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDOPYl4Jg",
