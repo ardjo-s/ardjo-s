@@ -35,7 +35,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,222 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,223 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -53,7 +53,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 79 | Speech, dictation, transcription, audio processing and music. |
 | [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 322 | Image and video creation, capture, editing, animation and presentations. |
 | [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 242 | UI components, design systems, typography, prototyping and product design. |
-| [🎮 Games & 3D](docs/stars/games-3d.md) | 328 | Games, rendering, geometry, avatars and interactive 3D worlds. |
+| [🎮 Games & 3D](docs/stars/games-3d.md) | 329 | Games, rendering, geometry, avatars and interactive 3D worlds. |
 | [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 145 | Web, backend, native and mobile frameworks for building applications. |
 | [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 185 | Languages, editors, terminals, Git tools and general developer resources. |
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 60 | Software testing, debugging, code review and technical quality checks. |
