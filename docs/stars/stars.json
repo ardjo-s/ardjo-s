@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3218,
+  "repository_count": 3219,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":130},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":92}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":92},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -110,6 +111,7 @@
     {"id":"R_kgDOVeWHNA","name":"AdityaUmale/rea-brand","url":"https://github.com/AdityaUmale/rea-brand","description":"Reverse-engineer anyone's personal brand: when they grew, what content wins, how they make money, and 10 plays to copy.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Reverse-engineer une marque personnelle et en extraire des plays marketing.","keywords":["agent-skills","ai-agents","claude-code","claude-code-plugin","claude-skills","content-strategy","creator-economy","growth-hacking","instagram","linkedin","marketing","personal-brand","reverse-engineering","social-media-analytics","teardown","treg"]},
     {"id":"R_kgDORr6fVw","name":"adkit/ads-skills","url":"https://github.com/adkit/ads-skills","description":"Claude skills to run ads: advertising & marketing strategy, campaign structure, targeting, creative, and budgets for Google Ads, Meta Ads, TikTok & more.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Concevoir et piloter des campagnes publicitaires Meta et Google.","keywords":["agents","pilotage","marketing","finance","advertising","agent-skills","ai-agent","claude-code","claude-code-skill","facebook-ads","google-ads","linkedin-ads"]},
     {"id":"MDEwOlJlcG9zaXRvcnk0MDE0NDY2OTE=","name":"advimman/lama","url":"https://github.com/advimman/lama","description":"🦙  LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"🦙 LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOWiCPpg","name":"adybag14-cyber/Crowser","url":"https://github.com/adybag14-cyber/Crowser","description":"Blood browser ported to rust","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOQ77-1A","name":"affaan-m/ECC","url":"https://github.com/affaan-m/ECC","description":"The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Équiper les agents de procédures de planification, tests, revue, mémoire et sécurité.","keywords":["mémoire","coder","agents","automatiser","modèles IA","sécurité","tests","science","ai-agents","anthropic","claude","claude-code","developer-tools","llm","mcp","productivity"]},
     {"id":"R_kgDOU0rHNQ","name":"AFK-surf/Comma","url":"https://github.com/AFK-surf/Comma","description":"Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Maintenir un assistant personnel proactif avec contexte continu entre appareils.","keywords":["mémoire","agents","pilotage","navigateur","local","agent","elixir-lang","golang","personal-ai"]},
     {"id":"R_kgDOV1W4xw","name":"AFK-surf/pion","url":"https://github.com/AFK-surf/pion","description":"Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language with bit-for-bit self-hosting","classification_confidence":"high","classification_rounds":1},
