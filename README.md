@@ -7,8 +7,6 @@
 
 </div>
 
-<p align="center"><strong>INPUT</strong></p>
-
 <!-- tokscale-embed-start -->
 <a href="https://tokscale.ai/u/ardjo-s">
   <picture>
@@ -33,8 +31,6 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/contributions/light.svg" />
   <img alt="GitHub contributions for @ardjo-s over the past year, in 3D" src="assets/contributions/dark.svg" width="100%" />
 </picture>
-
-<p align="center"><strong>OUTPUT</strong></p>
 
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
