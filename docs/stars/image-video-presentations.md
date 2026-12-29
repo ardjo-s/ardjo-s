@@ -218,7 +218,7 @@
 - [omacom/omasnap](https://github.com/omacom/omasnap): Native Wayland screenshot and annotation editor for Omarchy and Hyprland.
 - [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill): AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
 - [op7418/Youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill): Starred repository.
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut): The open-source CapCut alternative.
+- [OpenCut-app/editor](https://github.com/OpenCut-app/editor): The open-source CapCut alternative.
 - [opencv/opencv](https://github.com/opencv/opencv) · review needed · low confidence: Open Source Computer Vision Library.
 - [openfilm/openfilm](https://github.com/openfilm/openfilm): The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage): Create and edit videos with AI agents.

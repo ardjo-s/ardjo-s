@@ -49192,8 +49192,8 @@
     },
     {
       "id": "R_kgDOO_yqIA",
-      "name": "OpenCut-app/OpenCut",
-      "url": "https://github.com/OpenCut-app/OpenCut",
+      "name": "OpenCut-app/editor",
+      "url": "https://github.com/OpenCut-app/editor",
       "description": "The open-source CapCut alternative",
       "category": "category_10",
       "purpose": "Éditeur vidéo ouvert en réécriture avec architecture à plugins et noyau Rust.",
@@ -49219,6 +49219,13 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "name": "OpenCut-app/OpenCut",
+          "url": "https://github.com/OpenCut-app/OpenCut"
+        },
+        "date": "2026-12-29"
       }
     },
     {
