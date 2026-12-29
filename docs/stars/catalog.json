@@ -68547,7 +68547,7 @@
       "id": "R_kgDOWe4gaw",
       "name": "UrosNikolic/bloodql",
       "url": "https://github.com/UrosNikolic/bloodql",
-      "description": "The fastest open source database GUI. PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux",
+      "description": "The fastest open source database GUI. PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse, Convex, Trino and Cloudflare D1 on macOS and Linux",
       "category": "category_16",
       "purpose": "The fastest open source database GUI",
       "keywords": [],
@@ -68560,7 +68560,13 @@
       "evidence_read_at": "2026-12-25",
       "classification_source": "jev:2026-12-25",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "The fastest open source database GUI. PostgreSQL, MySQL, SQLite and ClickHouse on macOS and Linux"
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDORLCY_Q",
