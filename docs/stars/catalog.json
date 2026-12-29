@@ -32541,7 +32541,7 @@
       "id": "R_kgDOWZCSVg",
       "name": "JLSteenwyk/iris",
       "url": "https://github.com/JLSteenwyk/iris",
-      "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.",
+      "description": "Iris · The art of scientific visualization. 17 open-source skills for scientific plotting, illustration, graphical abstracts and accessible figures. Install with the Skills CLI for 77 clients including Claude Code, Codex, OpenCode, Cursor, GitHub Copilot, Gemini CLI and Windsurf.",
       "category": "category_03",
       "purpose": "Iris · The art of scientific visualization",
       "keywords": [],
@@ -32554,7 +32554,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51928593543",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDOSNQqmQ",
