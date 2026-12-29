@@ -24002,7 +24002,7 @@
       "id": "R_kgDOWXdozw",
       "name": "georgevibing/raysynapse",
       "url": "https://github.com/georgevibing/raysynapse",
-      "description": "A cross-platform C++ renderer for beautiful 3D games. DirectX 12, WebGPU and Vulkan.",
+      "description": "A cross-platform C++ renderer for 3D games. DirectX 12, WebGPU and Vulkan.",
       "category": "category_23",
       "purpose": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders",
       "keywords": [],

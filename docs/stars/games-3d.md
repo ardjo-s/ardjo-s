@@ -114,7 +114,7 @@
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
 - [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop): Open-source desktop app for AI-native game dev.
 - [GenOrca/sound-factory](https://github.com/GenOrca/sound-factory): AI-powered sound asset production tool for game development — generates SFX, ambience, and character voices through a Streamlit web interface with automated pipelines.
-- [georgevibing/raysynapse](https://github.com/georgevibing/raysynapse): A cross-platform C++ renderer for beautiful 3D games.
+- [georgevibing/raysynapse](https://github.com/georgevibing/raysynapse): A cross-platform C++ renderer for 3D games.
 - [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer): Path tracing renderer and utilities for three.js built on top of three-mesh-bvh.
 - [godotengine/godot](https://github.com/godotengine/godot): Godot Engine – Multi-platform 2D and 3D game engine.
 - [gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging): Blender rigging workflow, deformation checks and a worked orc parkour scene.
