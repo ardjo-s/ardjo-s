@@ -32,7 +32,7 @@
 - [Huckrick/SoundBot](https://github.com/Huckrick/SoundBot): ゲームオーディオ向けの無料・OSS 効果音ライブラリ。オフライン検索、波形編集、VST3、Wwise への書き戻し。 / 免费开源游戏音效库，支持离线关键词检索、波形编辑、VST3 和 Wwise 写回。 / Free, open-source SFX library for game audio with offline keyword search, waveform editing, VST3, and Wwise writeback.
 - [hummingbird-player/hummingbird](https://github.com/hummingbird-player/hummingbird): [mirror] Modern music player written in Rust using GPUI with a focus on design and performance.
 - [IndyWH/music-box-tracker](https://github.com/IndyWH/music-box-tracker): Starred repository.
-- [inikolax/remiqora](https://github.com/inikolax/remiqora): Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.
+- [inikolax/remiqora](https://github.com/inikolax/remiqora): Free, open-source AI music studio for your own computer: songs with ACE-Step, YuE2, Stable Audio 3 and ACE Music, new lines and singers, stems, notes, a sampler and a multitrack editor.
 - [InterfazeAI/insanely-fast-whisper-api](https://github.com/InterfazeAI/insanely-fast-whisper-api): An API to transcribe audio with OpenAI's Whisper Large v3!.
 - [jamiepine/voicebox](https://github.com/jamiepine/voicebox): The open-source AI voice studio.
 - [jyoutir/thinkur](https://github.com/jyoutir/thinkur): Dictation &amp; Meeting recording MacOS app.

@@ -30263,7 +30263,7 @@
       "id": "R_kgDOUeyMrQ",
       "name": "inikolax/remiqora",
       "url": "https://github.com/inikolax/remiqora",
-      "description": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training.",
+      "description": "Free, open-source AI music studio for your own computer: songs with ACE-Step, YuE2, Stable Audio 3 and ACE Music, new lines and singers, stems, notes, a sampler and a multitrack editor.",
       "category": "category_09",
       "purpose": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training",
       "keywords": [],
@@ -30276,7 +30276,13 @@
       "evidence_read_at": "2026-12-14",
       "classification_source": "jev:2026-12-14",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arranger that adds parts to your track, a multitrack DAW, MIDI transcription and LoRA training."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDOWBzhMg",
