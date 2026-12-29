@@ -1,4 +1,6 @@
 """Regression check: an upstream failure must never replace last-good cards."""
+from contextlib import redirect_stdout
+from io import StringIO
 from datetime import date, datetime, timedelta, timezone
 import re
 import importlib.util
@@ -86,6 +88,25 @@ class RefreshTest(unittest.TestCase):
                         self.assertEqual(run.call_count, 3)
                         refresh.refresh(destination, scheduled=True, force=True)
                         self.assertEqual(run.call_count, 6)
+                        # Kody inspects production logs. Capture the test marker so
+                        # fixtures cannot accidentally satisfy its evidence check.
+                        marker = 'Validated and refreshed both Tokscale cards.'
+                        for force in ('true', 'false'):
+                            out = StringIO()
+                            with patch.object(refresh.sys, 'argv', ['script', '--scheduled']), \
+                                    patch.dict(refresh.os.environ, {'FORCE_REFRESH': force}), \
+                                    redirect_stdout(out):
+                                refresh.main(destination)
+                            self.assertEqual(out.getvalue().splitlines().count(marker), 1)
+                        self.assertEqual(run.call_count, 9)
+                        dark = destination / 'dark.svg'
+                        dark.write_text(dark.read_text().replace('data-day=', 'missing=', 1))
+                        out = StringIO()
+                        with patch.object(refresh.sys, 'argv', ['script', '--scheduled']), \
+                                patch.dict(refresh.os.environ, {'FORCE_REFRESH': 'false'}), \
+                                redirect_stdout(out), self.assertRaises(ValueError):
+                            refresh.main(destination)
+                        self.assertNotIn(marker, out.getvalue())
 
 
 if __name__ == "__main__":

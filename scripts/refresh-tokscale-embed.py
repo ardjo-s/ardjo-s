@@ -142,5 +142,30 @@ def refresh(destination=ROOT / 'assets' / 'tokscale', scheduled=False, force=Fal
               f'{sum(n for _, n in days)} tokens, peak {max(n for _, n in days)}.')
 
 
+def validate_pair(destination):
+    # An already-published slot skips downloads, not the postcondition check.
+    signatures = []
+    for theme in THEMES:
+        data, labels = validate_svg(destination / f'{theme}.svg')
+        root = ET.fromstring(data)
+        chart = root.find(f"{SVG}g[@data-scale='linear']")
+        if chart is None or not root.get('data-refresh-slot'):
+            raise ValueError('Missing linear Tokscale grid or refresh slot')
+        days = chart.findall(f'{SVG}g[@data-day]')
+        if not 365 <= len(days) <= 367 or len({d.get('data-day') for d in days}) != len(days):
+            raise ValueError('Incomplete daily grid')
+        geometry = [(d.get('data-day'), d.get('transform'), [p.get('d') for p in d]) for d in days]
+        signatures.append((root.get('data-refresh-slot'), labels, geometry))
+    if signatures[0] != signatures[1]:
+        raise ValueError('Published Tokscale cards disagree')
+
+
+def main(destination=ROOT / 'assets' / 'tokscale'):
+    refresh(destination, scheduled='--scheduled' in sys.argv, force=os.environ.get('FORCE_REFRESH') == 'true')
+    validate_pair(destination)
+    # Stable log contract consumed by the Kody collector. Never emit from fixtures.
+    print('Validated and refreshed both Tokscale cards.')
+
+
 if __name__ == '__main__':
-    refresh(scheduled='--scheduled' in sys.argv, force=os.environ.get('FORCE_REFRESH') == 'true')
+    main()
