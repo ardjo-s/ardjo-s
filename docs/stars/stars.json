@@ -12,7 +12,7 @@
     {"id":"category_07","name":"AI Inference & Gateways","slug":"ai-inference-gateways","count":100},
     {"id":"category_08","name":"AI Evaluation & Observability","slug":"ai-evaluation-observability","count":67},
     {"id":"category_26","name":"AI Engineering & Learning","slug":"ai-engineering-learning","count":50},
-    {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":78},
+    {"id":"category_09","name":"Voice, Audio & Music","slug":"voice-audio-music","count":79},
     {"id":"category_10","name":"Image, Video & Presentations","slug":"image-video-presentations","count":321},
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":241},
     {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":329},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":91},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":91}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -2243,7 +2242,7 @@
     {"id":"R_kgDORNbv1Q","name":"pbakaus/agent-reviews","url":"https://github.com/pbakaus/agent-reviews","description":"Token efficient, automated Github review workflows and bug fixing.","category":"Testing, Debugging & Code Quality","category_id":"category_14","archived":false,"fork":false,"purpose":"CLI pour lister et traiter les commentaires de revue GitHub avec des agents.","keywords":["agents","automatiser","tests","Git"]},
     {"id":"R_kgDOQWgufQ","name":"pbakaus/impeccable","url":"https://github.com/pbakaus/impeccable","description":"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Commandes de conception pour polir, critiquer et auditer les interfaces produites par agents.","keywords":["design","coder","agents","tests","CAO","agent-skills","ai","anti-slop","slop"]},
     {"id":"R_kgDORmdS6Q","name":"pbakaus/radiant","url":"https://github.com/pbakaus/radiant","description":"A curated collection of generative shader art","category":"Image, Video & Presentations","category_id":"category_10","archived":false,"fork":false,"purpose":"Réutiliser des œuvres génératives en shaders HTML autonomes."},
-    {"id":"MDEwOlJlcG9zaXRvcnkxODIzMDY5OTE=","name":"pear-devs/pear-desktop","url":"https://github.com/pear-devs/pear-desktop","description":"Pear 🍐 is extension for music player","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"MDEwOlJlcG9zaXRvcnkxODIzMDY5OTE=","name":"pear-devs/pear-desktop","url":"https://github.com/pear-devs/pear-desktop","description":"Pear 🍐 is extension for music player","category":"Voice, Audio & Music","category_id":"category_09","archived":false,"fork":false,"purpose":"Pear 🍐 is extension for music player","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnk0ODc2OTI0MQ==","name":"penpot/penpot","url":"https://github.com/penpot/penpot","description":"Penpot: The open-source design platform for Product teams that need scalable collaboration.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Penpot: The open-source design platform for Product teams that need scalable collaboration","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDORMjIrQ","name":"PeonPing/peon-ping","url":"https://github.com/PeonPing/peon-ping","description":"Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent. Stop babysitting your terminal. Employ a Peon today.","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Notifications vocales et visuelles lorsque les agents de code nécessitent une intervention.","keywords":["voix","agents","ai","ai-engineering","antigravity","claude-code","codex","cursor","opencode","terminal"]},
     {"id":"R_kgDOKPZDJQ","name":"perixtar/Tech-OA-Interview-Questions","url":"https://github.com/perixtar/Tech-OA-Interview-Questions","description":"Daily updated list of Tech Company OAs and Interview Problems. Save your time from finding them all over the internet.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Daily updated list of Tech Company OAs and Interview Problems","keywords":["amazon","amazon-interview","amazon-interview-practice","amazon-interview-preparation","fulltime","internship","interview-preparation","interview-questions","online-assessments","university","Python"],"classification_confidence":"high","classification_rounds":3},
