@@ -1,4 +1,6 @@
 """Regression check: an upstream failure must never replace last-good cards."""
+from datetime import date, datetime, timedelta, timezone
+import re
 import importlib.util
 from pathlib import Path
 import subprocess
@@ -11,12 +13,41 @@ spec = importlib.util.spec_from_file_location(
 )
 refresh = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(refresh)
-SVG = b'<svg xmlns="http://www.w3.org/2000/svg"><text>@ardjo-s</text><!--' + b'x' * 1000 + b'--></svg>'
+SVG = (b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 482"><text>@ardjo-s</text><!--'
+       + b'x'*1000 + b'--><g data-contribution-grid="3d"></g><line x1="1"/></svg>')
+
+
+def calendar():
+    today = datetime.now(timezone.utc).date()
+    days = [today-timedelta(days=i) for i in reversed(range(366))]
+    return ''.join(f'<button aria-label="{d:%b} {d.day}, {d.year}: {i:,} tokens" '
+                   f'data-contribution-date="{d}"></button>' for i, d in enumerate(days)).encode()
 
 
 class RefreshTest(unittest.TestCase):
+    def test_windows(self):
+        def slot(hour):
+            return refresh.window(datetime(2026, 12, 29, hour, tzinfo=timezone.utc))
+        self.assertEqual(slot(0), '2026-12-28-1')
+        self.assertEqual(slot(5), slot(0))
+        self.assertEqual(slot(6), slot(17))
+        self.assertNotEqual(slot(6), slot(5))
+        self.assertNotEqual(slot(17), slot(18))
+        self.assertEqual(slot(18), slot(23))
+
+    def test_one_scale_even_for_early_peak(self):
+        days = [(date(2026, 1, i+1), n) for i, n in enumerate((200, 100, 1, 0))]
+        for mode in refresh.THEMES:
+            svg = refresh.grid(days, mode)
+            heights = [float(x) for x in re.findall(r'L0 4.73v([.0-9]+)', svg)]
+            self.assertEqual(len(heights), 3)
+            self.assertAlmostEqual(heights[0], heights[1]*2)
+            self.assertAlmostEqual(heights[0], heights[2]*200)
+            self.assertLessEqual(heights[0], 104+4*4.95-78)
+
     def test_publish_only_after_both_cards_validate(self):
-        for failure in ("network", "html", "empty", None):
+        html = calendar()
+        for failure in ("network", "html", "empty", "partial", "metadata", None):
             with self.subTest(failure=failure), tempfile.TemporaryDirectory() as directory:
                 destination = Path(directory)
                 for theme in refresh.THEMES:
@@ -27,21 +58,34 @@ class RefreshTest(unittest.TestCase):
                     if dark and failure == "network":
                         raise subprocess.CalledProcessError(22, args)
                     data = SVG
+                    if args[-1] == refresh.PROFILE:
+                        data = html[:500] if failure == 'partial' else html
+                    if dark and failure == 'metadata':
+                        data = SVG.replace(b'</svg>', b'<text>stale</text></svg>')
                     if dark and failure == "html":
                         data = b"<html>Service unavailable</html>"
                     if dark and failure == "empty":
                         data = b'<svg xmlns="http://www.w3.org/2000/svg"/>'
                     Path(args[args.index("--output") + 1]).write_bytes(data)
 
-                with patch.object(refresh.subprocess, "run", side_effect=download):
+                with patch.object(refresh.subprocess, "run", side_effect=download) as run:
                     if failure:
                         with self.assertRaises((ValueError, subprocess.CalledProcessError)):
                             refresh.refresh(destination)
+                        for theme in refresh.THEMES:
+                            self.assertEqual((destination / f'{theme}.svg').read_bytes(), b'previous')
                     else:
-                        refresh.refresh(destination)
-                for theme in refresh.THEMES:
-                    self.assertEqual((destination / f"{theme}.svg").read_bytes(),
-                                     b"previous" if failure else SVG)
+                        refresh.refresh(destination, scheduled=True)
+                        self.assertEqual(run.call_count, 3)
+                        cards = [(destination / f'{theme}.svg').read_text() for theme in refresh.THEMES]
+                        self.assertNotEqual(*cards)
+                        for card in cards:
+                            self.assertIn('data-scale="linear"', card)
+                            self.assertEqual(card.count('data-day='), 366)
+                        refresh.refresh(destination, scheduled=True)
+                        self.assertEqual(run.call_count, 3)
+                        refresh.refresh(destination, scheduled=True, force=True)
+                        self.assertEqual(run.call_count, 6)
 
 
 if __name__ == "__main__":

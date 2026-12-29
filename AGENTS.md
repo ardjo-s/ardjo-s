@@ -17,7 +17,7 @@ GitHub profile README for [ardjo-s](https://github.com/ardjo-s). This repository
 | `scripts/classify-github-stars.py` | Assign unsorted live stars to existing catalog categories. |
 | `scripts/README-stars.md` | Human maintainer notes for stars. |
 | `assets/tokscale/` | Generated Tokscale SVGs. Do not hand-edit. |
-| `scripts/refresh-tokscale-embed.py` | Downloads and validates those SVGs. |
+| `scripts/refresh-tokscale-embed.py` | Renders and validates both linear SVGs. |
 | `scripts/README-tokscale.md` | Tokscale maintainer notes. |
 | `llms.txt` | Index of files agents should read first. |
 
@@ -61,7 +61,7 @@ If PR creation uses `GITHUB_TOKEN`, the repository must allow GitHub Actions to 
 
 ## Tokscale
 
-Do not edit `assets/tokscale/light.svg` or `assets/tokscale/dark.svg`. Do not change Tokscale workflow secrets, the embed markers in `README.md`, or branch protection. Local submit and hourly image refresh are documented in `scripts/README-tokscale.md`.
+Do not edit `assets/tokscale/light.svg` or `assets/tokscale/dark.svg`. Do not change Tokscale workflow secrets, the embed markers in `README.md`, or branch protection. Local submit and twice-daily image refresh are documented in `scripts/README-tokscale.md`.
 
 ```sh
 python3 -m unittest discover -s scripts -p 'test_tokscale_embed.py'

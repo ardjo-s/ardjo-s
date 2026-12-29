@@ -2,9 +2,15 @@ name: Refresh Tokscale profile images
 
 on:
   schedule:
-    # Avoid the busy top of the hour. GitHub schedules can still be delayed.
-    - cron: "23 * * * *"
+    # Fallback for the collector's dispatch after each 06:00 / 18:00 UTC boundary.
+    - cron: "23 6,18 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: Refresh even if this half-day is already published
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -24,8 +30,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Download and validate both cards
-        run: python3 scripts/refresh-tokscale-embed.py
+      - name: Test linear rendering and failure handling
+        run: python3 -m unittest discover -s scripts -p 'test_tokscale_embed.py'
+
+      - name: Render and validate both cards
+        env:
+          FORCE_REFRESH: ${{ inputs.force || false }}
+        run: python3 scripts/refresh-tokscale-embed.py --scheduled
 
       - name: Publish changed images
         if: github.ref == 'refs/heads/main'
