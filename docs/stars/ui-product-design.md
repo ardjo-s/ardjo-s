@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**241 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**242 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -55,6 +55,7 @@
 - [CopilotKit/shadify](https://github.com/CopilotKit/shadify): Stream AI generated Shadcn components, not just text.
 - [cradiy/rovar](https://github.com/cradiy/rovar): A desktop design editor built with Rust.
 - [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS): A simple but powerful tweening / animation library for Javascript.
+- [crystal-inc/crystal](https://github.com/crystal-inc/crystal): Open-source agentic design editor.
 - [cvdlab/react-planner](https://github.com/cvdlab/react-planner): :pencil2: A React Component for plans design.
 - [damien-schneider/retouche](https://github.com/damien-schneider/retouche): Starred repository.
 - [danielwh2/cuelume](https://github.com/danielwh2/cuelume): Cuelume is a curated sound palette, not an audio engine.
