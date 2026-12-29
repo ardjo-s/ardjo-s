@@ -27,6 +27,11 @@
 </a>
 <!-- tokscale-embed-end -->
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/contributions/light.svg" />
+  <img alt="GitHub contributions for @ardjo-s over the past year, in 3D" src="assets/contributions/dark.svg" width="100%" />
+</picture>
+
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
