@@ -40266,6 +40266,25 @@
       "classification_source": "human:2026-11-15"
     },
     {
+      "id": "R_kgDOWg52SA",
+      "name": "MengTo/fil",
+      "url": "https://github.com/MengTo/fil",
+      "description": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design",
+      "category": "category_10",
+      "purpose": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/MengTo/fil",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52539339534",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORHhxQA",
       "name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
