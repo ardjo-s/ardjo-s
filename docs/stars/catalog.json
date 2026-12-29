@@ -51581,6 +51581,25 @@
       "fork": false
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkxODIzMDY5OTE=",
+      "name": "pear-devs/pear-desktop",
+      "url": "https://github.com/pear-devs/pear-desktop",
+      "description": "Pear 🍐 is extension for music player",
+      "category": "category_09",
+      "purpose": "Pear 🍐 is extension for music player",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Pear 🍐 is extension for music player",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/pear-devs/pear-desktop",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "jev:2026-12-29",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk0ODc2OTI0MQ==",
       "name": "penpot/penpot",
       "url": "https://github.com/penpot/penpot",
