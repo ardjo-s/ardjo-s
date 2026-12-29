@@ -53444,7 +53444,7 @@
       "id": "R_kgDOWh-R-w",
       "name": "Porabuild/PoraUI",
       "url": "https://github.com/Porabuild/PoraUI",
-      "description": "HeroUI v3 design system built on Blood (pkg/ui)",
+      "description": "Pora.UI — open-source native UI component system for Blood, Rune, and GPUI",
       "category": "category_11",
       "purpose": "HeroUI v3 design system built on Blood (pkg/ui)",
       "keywords": [],
@@ -53461,9 +53461,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "Porabuild/BloodHeroUI",
-          "url": "https://github.com/Porabuild/BloodHeroUI"
+          "url": "https://github.com/Porabuild/BloodHeroUI",
+          "description": "HeroUI v3 design system built on Blood (pkg/ui)"
         },
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       }
     },
     {

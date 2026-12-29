@@ -179,7 +179,7 @@
 - [pmndrs/leva](https://github.com/pmndrs/leva): 🌋 React-first components GUI.
 - [polishedsh/dithercn](https://github.com/polishedsh/dithercn): Add dithers to anything in your app.
 - [polishedsh/islandcn](https://github.com/polishedsh/islandcn): The open-source Dynamic Island for React, installed with shadcn.
-- [Porabuild/PoraUI](https://github.com/Porabuild/PoraUI): HeroUI v3 design system built on Blood (pkg/ui).
+- [Porabuild/PoraUI](https://github.com/Porabuild/PoraUI): Pora.UI — open-source native UI component system for Blood, Rune, and GPUI.
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
 - [pqoqubbw/icons](https://github.com/pqoqubbw/icons): beautifully crafted animated icons.
 - [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop): A Claude skill that stops AI-generated design from looking like AI-generated design.
