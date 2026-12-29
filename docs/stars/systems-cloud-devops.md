@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**85 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**86 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -73,6 +73,7 @@
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev): A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak): Self-hosted, open-source Sentry alternative in Rust.
 - [Ryoku-dev/ryoku](https://github.com/Ryoku-dev/ryoku): A complete Linux desktop with its own installer, for Arch, CachyOS, Void, Fedora and NixOS.
+- [ryuzcorp/blade](https://github.com/ryuzcorp/blade): Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood.
 - [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
