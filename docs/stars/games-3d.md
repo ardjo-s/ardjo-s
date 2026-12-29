@@ -112,7 +112,7 @@
 - [Frizti/Fritchii](https://github.com/Frizti/Fritchii) · fork: Frontier GREEN HAT BOY ADVENTURE specialized Lichii fork, i'm the goat.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills): Game dev agent skills for Claude Code, Codex, Cursor and more.
 - [GAP-LAB-CUHK-SZ/gaustudio](https://github.com/GAP-LAB-CUHK-SZ/gaustudio): A Modular Framework for 3D Gaussian Splatting and Beyond.
-- [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop): Open-source desktop app for AI-native game dev.
+- [genex-games/genex-desktop](https://github.com/genex-games/genex-desktop): Open-source AI app to build and play games.
 - [GenOrca/sound-factory](https://github.com/GenOrca/sound-factory): AI-powered sound asset production tool for game development — generates SFX, ambience, and character voices through a Streamlit web interface with automated pipelines.
 - [georgevibing/raysynapse](https://github.com/georgevibing/raysynapse): A cross-platform C++ renderer for 3D games.
 - [gkjohnson/three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer): Path tracing renderer and utilities for three.js built on top of three-mesh-bvh.

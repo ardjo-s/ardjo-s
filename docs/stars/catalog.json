@@ -23838,7 +23838,7 @@
       "id": "R_kgDOU5KrOg",
       "name": "genex-games/genex-desktop",
       "url": "https://github.com/genex-games/genex-desktop",
-      "description": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.",
+      "description": "Open-source AI app to build and play games. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models.",
       "category": "category_23",
       "purpose": "Open-source desktop app for AI-native game dev",
       "keywords": [],
@@ -23851,7 +23851,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51943294294",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDORFbZWA",
