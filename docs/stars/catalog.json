@@ -23140,8 +23140,8 @@
     },
     {
       "id": "R_kgDOVKH7sw",
-      "name": "FrigadeHQ/hob",
-      "url": "https://github.com/FrigadeHQ/hob",
+      "name": "FrigadeHQ/wainscot",
+      "url": "https://github.com/FrigadeHQ/wainscot",
       "description": "An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.",
       "category": "category_02",
       "purpose": "Utiliser un assistant IA local pour les documents et tâches courantes.",
@@ -23159,7 +23159,14 @@
       "evidence_url": "https://github.com/FrigadeHQ/hob/blob/main/README.md",
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "b6d33827a9597e5c6320d5792d85098b2b9bcd083e1624f7c32ae4ffd15c2e8a",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684",
+      "metadata_refresh": {
+        "previous": {
+          "name": "FrigadeHQ/hob",
+          "url": "https://github.com/FrigadeHQ/hob"
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDOVp0Log",

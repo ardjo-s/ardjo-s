@@ -64,7 +64,7 @@
 - [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.
 - [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) · archived: Build AI Agents, Visually.
 - [fonoster/answr](https://github.com/fonoster/answr): Ahead-of-Time compiler and runtime for Voice AI agents.
-- [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob): An easier way to use AI on your own computer.
+- [FrigadeHQ/wainscot](https://github.com/FrigadeHQ/wainscot): An easier way to use AI on your own computer.
 - [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything): RSI-Anything: Unlocking Recursive Self-Improvement with World Models.
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli): An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [google-research/harness2](https://github.com/google-research/harness2): Starred repository.
