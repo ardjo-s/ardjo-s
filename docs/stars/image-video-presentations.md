@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**321 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**322 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -179,6 +179,7 @@
 - [mankidev/codixel](https://github.com/mankidev/codixel): Pixel art skill for Claude Code: how to make good pixel, animated game sprite out, effects etc.
 - [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax): Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer &amp; 5 camera presets.
 - [mattdesl/gifenc](https://github.com/mattdesl/gifenc): fast GIF encoding.
+- [MengTo/fil](https://github.com/MengTo/fil): A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys.
 - [michaelshimeles/rec-rs](https://github.com/michaelshimeles/rec-rs): Fast macOS screen and camera recorder in Rust, an OBS alternative reverse engineered (clean-room) from OBS Studio.
 - [mickadesign/metadata-gen](https://github.com/mickadesign/metadata-gen): Zero-install CLI to generate OG metadata images and favicon sets from your project's existing assets and config.
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut): The swiss army knife of lossless video/audio editing.
