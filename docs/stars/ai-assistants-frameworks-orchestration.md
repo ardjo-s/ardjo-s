@@ -46,7 +46,7 @@
 - [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent): Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating role-playing, autonomous AI agents.
 - [crmne/takt](https://github.com/crmne/takt): The job scheduler for your coding agents.
-- [david-pigent/53-mcp](https://github.com/david-pigent/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
+- [cypherstead/53-mcp](https://github.com/cypherstead/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
 - [dctanner/jelly](https://github.com/dctanner/jelly): A local-first workspace for persistent AI agents.
 - [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo): Chat Demo.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
