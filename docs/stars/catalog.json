@@ -58717,7 +58717,7 @@
       "id": "R_kgDOWh4zuw",
       "name": "saboorsarem/Blood-Office",
       "url": "https://github.com/saboorsarem/Blood-Office",
-      "description": "Native desktop office suite — Writer, Calc, and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown, and native JSON on a GPU-accelerated UI.",
+      "description": "Native desktop office suite — Writer, Calc and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown and native JSON on a GPU-accelerated UI. Windows, Linux and macOS.",
       "category": "category_19",
       "purpose": "Native desktop office suite — Writer, Calc, and Slides — written in the Blood programming language",
       "keywords": [],
@@ -58730,7 +58730,13 @@
       "evidence_read_at": "2026-12-27",
       "classification_source": "jev:2026-12-27",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Native desktop office suite — Writer, Calc, and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown, and native JSON on a GPU-accelerated UI."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk1ODIyNTc5NA==",
