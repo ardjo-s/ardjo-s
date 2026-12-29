@@ -10827,6 +10827,25 @@
       }
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnk1MzYzMTk0NQ==",
+      "name": "BurntSushi/ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "category": "category_13",
+      "purpose": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/BurntSushi/ripgrep",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "jev:2026-12-29",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTCbVpA",
       "name": "busabase/busabase",
       "url": "https://github.com/busabase/busabase",
@@ -14514,6 +14533,34 @@
       "evidence_read_at": "2026-12-19",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50418788775",
       "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOShczyg",
+      "name": "crystal-inc/crystal",
+      "url": "https://github.com/crystal-inc/crystal",
+      "description": "Open-source agentic design editor. Design with Claude Code, Codex, 35+ agents and MCP",
+      "category": "category_11",
+      "purpose": "Open-source agentic design editor",
+      "keywords": [
+        "design",
+        "design-editor",
+        "design-tool",
+        "design-tools",
+        "designer",
+        "figma-alternative",
+        "paper-alternative",
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "## Meet Crystal As code gets faster to write, designers can try more ideas before committing to one.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/crystal-inc/crystal/blob/main/README.md",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/52556059259",
+      "classification_rounds": 2,
       "classification_confidence": "high"
     },
     {
@@ -37440,6 +37487,25 @@
       "evidence_url": "https://github.com/LiveContainer/LiveContainer",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk4MTE3MTY0",
+      "name": "livegrep/livegrep",
+      "url": "https://github.com/livegrep/livegrep",
+      "description": "Interactively grep source code. Source for http://livegrep.com/",
+      "category": "category_13",
+      "purpose": "Interactively grep source code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Interactively grep source code. Source for http://livegrep.com/",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/livegrep/livegrep",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "jev:2026-12-29",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOKiqzdw",

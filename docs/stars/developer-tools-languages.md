@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**183 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**185 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [awslabs/codekb](https://github.com/awslabs/codekb): Code understanding across every repository, for people and agents.
 - [bolshchikov/js-must-watch](https://github.com/bolshchikov/js-must-watch): Must-watch videos about javascript.
 - [braedonsaunders/codeflow](https://github.com/braedonsaunders/codeflow): Paste any GitHub URL → interactive architecture map.
+- [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep): ripgrep recursively searches directories for a regex pattern while respecting your gitignore.
 - [cachix/casita](https://github.com/cachix/casita): A content-addressed object store, written in Rust.
 - [CarterT27/scion](https://github.com/CarterT27/scion): Implementation of Anthropic's version control system.
 - [casey/just](https://github.com/casey/just): 🤖 Just a command runner.
@@ -96,6 +97,7 @@
 - [leostera/cargo-gc](https://github.com/leostera/cargo-gc): Autocompactable ./target dir for cargo projects.
 - [lewagon/setup](https://github.com/lewagon/setup): Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp.
 - [linuz90/gists.sh](https://github.com/linuz90/gists.sh): Starred repository.
+- [livegrep/livegrep](https://github.com/livegrep/livegrep): Interactively grep source code.
 - [lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming): :gem: A curated list of awesome Competitive Programming, Algorithm and Data Structure resources.
 - [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen): A from-scratch JavaScript engine in Rust — std only, zero deps, three tiers incl.
 - [markets/awesome-ruby](https://github.com/markets/awesome-ruby): 💎 A collection of awesome Ruby libraries, tools, frameworks and software.
