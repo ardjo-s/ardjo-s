@@ -260,7 +260,7 @@
 - [roboflow/supervision](https://github.com/roboflow/supervision): We write your reusable computer vision tools.
 - [rough-stuff/rough](https://github.com/rough-stuff/rough): Create graphics with a hand-drawn, sketchy, appearance.
 - [sarpstar/cinecode](https://github.com/sarpstar/cinecode): Films made with code.
-- [scenario-labs/skills](https://github.com/scenario-labs/skills): Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+- [scenario-labs/skills](https://github.com/scenario-labs/skills): Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent.
 - [seezatnap/nano-banana-infinimap](https://github.com/seezatnap/nano-banana-infinimap): Starred repository.
 - [shadcn-labs/framecn](https://github.com/shadcn-labs/framecn) · archived: Sunset.
 - [shadcn-labs/ogimagecn](https://github.com/shadcn-labs/ogimagecn): Beautiful Open Graph image components, built on Satori.

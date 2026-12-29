@@ -59574,7 +59574,7 @@
       "id": "R_kgDOT2LqbA",
       "name": "scenario-labs/skills",
       "url": "https://github.com/scenario-labs/skills",
-      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "description": "Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.",
       "category": "category_10",
       "purpose": "Guider les agents pour produire images, vidéos, audio et 3D avec Scenario.",
       "keywords": [
@@ -59613,6 +59613,12 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
+        },
+        "date": "2026-12-29"
       }
     },
     {
