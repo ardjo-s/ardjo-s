@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3216,
+  "repository_count": 3217,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":130},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":35},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":92}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":92},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1769,6 +1770,7 @@
     {"id":"R_kgDOJxtHSw","name":"mem0ai/mem0","url":"https://github.com/mem0ai/mem0","description":"The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Extraire et rechercher une mémoire persistante pour les assistants IA.","keywords":["mémoire","retrouver des informations","agents","modèles IA","hébergement","ai","chatgpt","llm","python","rag","long-term-memory","memory","memory-management"]},
     {"id":"R_kgDOR5_Rkg","name":"MemPalace/mempalace","url":"https://github.com/MemPalace/mempalace","description":"The best-benchmarked open-source AI memory system. And it's free.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Mémoire IA locale conservant les échanges verbatim avec backend interchangeable.","keywords":["mémoire","automatiser","modèles IA","ai","chromadb","llm","mcp","memory","python"]},
     {"id":"R_kgDOOxgJ5g","name":"memvid/memvid","url":"https://github.com/memvid/memvid","description":"Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.","category":"AI Memory, Context & RAG","category_id":"category_05","archived":false,"fork":false,"purpose":"Fournir une couche mémoire pour agents IA."},
+    {"id":"R_kgDOWg52SA","name":"MengTo/fil","url":"https://github.com/MengTo/fil","description":"A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDORHhxQA","name":"MengTo/Skills","url":"https://github.com/MengTo/Skills","description":"Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Guider la création d’interfaces riches et de systèmes frontend avec des agents.","keywords":["design","coder","agents"]},
     {"id":"R_kgDOT_mgZg","name":"MengTo/threeui","url":"https://github.com/MengTo/threeui","description":"Open-source ThreeUI Community catalog with live interactive components and complete Community source.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Catalogue communautaire d’interfaces et composants interactifs ThreeUI avec code et variantes.","keywords":["design","react","shaders","threejs","ui-components","webgl"]},
     {"id":"R_kgDORJMtrw","name":"mergisi/awesome-openclaw-agents","url":"https://github.com/mergisi/awesome-openclaw-agents","description":"197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Modèles SOUL.md prêts à copier pour créer des agents OpenClaw spécialisés.","keywords":["copier","Markdown","agents","automatiser","modèles IA","ai-agents","anthropic","automation","awesome","claude","openclaw","productivity","docker"]},
