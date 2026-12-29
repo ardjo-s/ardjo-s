@@ -1,13 +1,27 @@
 #!/usr/bin/env python3
 """Reconcile public native GitHub lists with the reviewed catalog via gh."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+import gzip
+import http.client
 import importlib.util
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
+import threading
+import time
+
+API_HOST = 'api.github.com'
+INVENTORY_WORKERS = 6
+STAR_PAGE_WORKERS = 8
+LAST_PAGE_LINK = re.compile(r'<[^>]*[?&]page=(\d+)[^>]*>;\s*rel="last"')
+_HTTP_LOCAL = threading.local()
+_GH_TOKEN_LOCK = threading.Lock()
+_GH_CLI_TOKEN: str | None = None
 
 # One-time adoption keeps existing list IDs and their private memberships.
 LEGACY_SLUGS = {
@@ -35,20 +49,172 @@ LEGACY_SLUGS = {
 }
 
 
-def graphql(query, variables=None, *, token=None):
-    if token is None and query.lstrip().startswith('mutation'):
+_HTTP_CONNS_LOCK = threading.Lock()
+_HTTP_CONNS: list[http.client.HTTPSConnection] = []
+
+
+def _gh_auth_token():
+    global _GH_CLI_TOKEN
+    with _GH_TOKEN_LOCK:
+        if _GH_CLI_TOKEN is None:
+            result = subprocess.run(
+                ['gh', 'auth', 'token'],
+                text=True, capture_output=True, check=True, timeout=30,
+            )
+            token = result.stdout.strip()
+            if not token:
+                raise RuntimeError('Empty token from gh auth token')
+            _GH_CLI_TOKEN = token
+        return _GH_CLI_TOKEN
+
+
+def _resolve_token(token=None, *, for_mutation=False):
+    if token is None and for_mutation:
         token = os.environ.get('GH_LISTS_TOKEN')
-    environment = {**os.environ, 'GH_TOKEN': token} if token else None
-    result = subprocess.run(
-        ['gh', 'api', 'graphql', '--input', '-'],
-        input=json.dumps({'query': query, 'variables': variables or {}}),
-        text=True, capture_output=True, timeout=180, env=environment,
+    if token:
+        return token
+    env_token = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
+    if env_token:
+        return env_token
+    return _gh_auth_token()
+
+
+def _get_https_connection(bucket):
+    conns = getattr(_HTTP_LOCAL, 'conns', None)
+    if conns is None:
+        conns = {}
+        _HTTP_LOCAL.conns = conns
+    conn = conns.get(bucket)
+    if conn is None:
+        conn = http.client.HTTPSConnection(API_HOST, timeout=180)
+        conns[bucket] = conn
+        with _HTTP_CONNS_LOCK:
+            _HTTP_CONNS.append(conn)
+    return conn
+
+
+def _reset_https_connection(bucket):
+    conns = getattr(_HTTP_LOCAL, 'conns', None)
+    if not conns:
+        return
+    conn = conns.pop(bucket, None)
+    if conn is not None:
+        try:
+            conn.close()
+        except OSError:
+            pass
+
+
+def _close_http_connections():
+    with _HTTP_CONNS_LOCK:
+        conns = list(_HTTP_CONNS)
+        _HTTP_CONNS.clear()
+    for conn in conns:
+        try:
+            conn.close()
+        except OSError:
+            pass
+    conns_map = getattr(_HTTP_LOCAL, 'conns', None)
+    if isinstance(conns_map, dict):
+        conns_map.clear()
+
+
+def _https_json(method, path, *, token, headers=None, body=None, retryable=True):
+    request_headers = {
+        'Accept': 'application/vnd.github+json',
+        'Accept-Encoding': 'gzip',
+        'Authorization': f'Bearer {token}',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'User-Agent': 'ardjo-s-native-star-lists',
+    }
+    if headers:
+        request_headers.update(headers)
+    if not retryable:
+        conn = http.client.HTTPSConnection(API_HOST, timeout=180)
+        try:
+            conn.request(method, path, body=body, headers=request_headers)
+            response = conn.getresponse()
+            raw = response.read()
+            resp_headers = {k.lower(): v for k, v in response.getheaders()}
+            status = response.status
+        except (http.client.HTTPException, OSError, TimeoutError) as error:
+            raise RuntimeError(f'GitHub API transport error on {path}') from error
+        finally:
+            try:
+                conn.close()
+            except OSError:
+                pass
+        if status < 200 or status >= 300:
+            raise RuntimeError(f'GitHub API HTTP {status} on {path}')
+        if resp_headers.get('content-encoding') == 'gzip':
+            raw = gzip.decompress(raw)
+        if not raw.strip():
+            raise RuntimeError(f'Empty GitHub API response on {path}')
+        return json.loads(raw.decode('utf-8')), resp_headers
+
+    bucket = (False, hash(token))
+    attempts = 3
+    for attempt in range(attempts):
+        try:
+            conn = _get_https_connection(bucket)
+            conn.request(method, path, body=body, headers=request_headers)
+            response = conn.getresponse()
+            raw = response.read()
+            resp_headers = {k.lower(): v for k, v in response.getheaders()}
+            status = response.status
+        except (http.client.HTTPException, OSError, TimeoutError) as error:
+            _reset_https_connection(bucket)
+            if attempt < attempts - 1:
+                time.sleep(2 ** attempt if attempt else 0.1)
+                continue
+            raise RuntimeError(f'GitHub API transport error on {path}') from error
+        if status in {502, 503, 504} and attempt < attempts - 1:
+            time.sleep(2 ** attempt)
+            continue
+        if status < 200 or status >= 300:
+            raise RuntimeError(f'GitHub API HTTP {status} on {path}')
+        if resp_headers.get('content-encoding') == 'gzip':
+            raw = gzip.decompress(raw)
+        if not raw.strip():
+            _reset_https_connection(bucket)
+            if attempt < attempts - 1:
+                time.sleep(2 ** attempt if attempt else 0.2)
+                continue
+            raise RuntimeError(f'Empty GitHub API response on {path}')
+        return json.loads(raw.decode('utf-8')), resp_headers
+    raise RuntimeError(f'GitHub API request failed on {path}')
+
+
+def graphql(query, variables=None, *, token=None):
+    is_mutation = query.lstrip().startswith('mutation')
+    resolved = _resolve_token(token, for_mutation=is_mutation)
+    payload, _headers = _https_json(
+        'POST',
+        '/graphql',
+        token=resolved,
+        headers={'Content-Type': 'application/json'},
+        body=json.dumps({'query': query, 'variables': variables or {}}).encode('utf-8'),
+        retryable=not is_mutation,
     )
-    payload = json.loads(result.stdout) if result.stdout.strip() else {}
     if payload.get('errors'):
         raise ValueError('; '.join(error['message'] for error in payload['errors']))
-    result.check_returncode()
     return payload['data']
+
+
+def _fetch_list_items(item):
+    items, cursor = [], None
+    while True:
+        connection = graphql('''query($id:ID!,$cursor:String){node(id:$id){... on UserList{
+          items(first:100,after:$cursor){pageInfo{hasNextPage endCursor}
+            nodes{... on Repository{id isPrivate}}}
+        }}}''', {'id': item['id'], 'cursor': cursor})['node']['items']
+        if any(not repo.get('id') for repo in connection['nodes']):
+            raise ValueError('Incomplete native list inventory; refusing to alter memberships')
+        items.extend(connection['nodes'])
+        if not connection['pageInfo']['hasNextPage']:
+            break
+        cursor = connection['pageInfo']['endCursor']
+    item['items'] = items
 
 
 def inventory(account, *, exclude_items_for=()):
@@ -64,32 +230,85 @@ def inventory(account, *, exclude_items_for=()):
         if not connection['pageInfo']['hasNextPage']:
             break
         cursor = connection['pageInfo']['endCursor']
+    pending = []
     for item in lists:
-        item['items'], cursor = [], None
-        if item['id'] in exclude_items_for:
-            continue
-        while True:
-            connection = graphql('''query($id:ID!,$cursor:String){node(id:$id){... on UserList{
-              items(first:100,after:$cursor){pageInfo{hasNextPage endCursor}
-                nodes{... on Repository{id isPrivate}}}
-            }}}''', {'id': item['id'], 'cursor': cursor})['node']['items']
-            if any(not repo.get('id') for repo in connection['nodes']):
-                raise ValueError('Incomplete native list inventory; refusing to alter memberships')
-            item['items'].extend(connection['nodes'])
-            if not connection['pageInfo']['hasNextPage']:
-                break
-            cursor = connection['pageInfo']['endCursor']
+        item['items'] = []
+        if item['id'] not in exclude_items_for:
+            pending.append(item)
+    if len(pending) > 1:
+        with ThreadPoolExecutor(max_workers=min(INVENTORY_WORKERS, len(pending))) as pool:
+            list(pool.map(_fetch_list_items, pending))
+    elif len(pending) == 1:
+        _fetch_list_items(pending[0])
     return lists
 
 
-def live_public_stars():
-    result = subprocess.run(
-        ['gh', 'api', '--paginate', '--slurp', '-H', 'Accept: application/vnd.github.star+json',
-         'user/starred?per_page=100'],
-        text=True, capture_output=True, check=True,
+def _parse_last_page(link_header):
+    match = LAST_PAGE_LINK.search(link_header or '')
+    return int(match.group(1)) if match else None
+
+
+def _paginate_live_public_stars(token):
+    headers = {'Accept': 'application/vnd.github.star+json'}
+    first_page, first_headers = _https_json(
+        'GET', '/user/starred?per_page=100&page=1', token=token, headers=headers, retryable=True,
     )
-    return {star['repo']['node_id']: datetime.fromisoformat(star['starred_at'].replace('Z', '+00:00'))
-            for page in json.loads(result.stdout) for star in page if not star['repo']['private']}
+    if not first_page:
+        return {}, False
+    pages = {1: first_page}
+    last_page = _parse_last_page(first_headers.get('link', ''))
+    if last_page and last_page > 1:
+        def fetch_page(page_num):
+            rows, _hdrs = _https_json(
+                'GET', f'/user/starred?per_page=100&page={page_num}',
+                token=token, headers=headers, retryable=True,
+            )
+            return page_num, rows
+
+        with ThreadPoolExecutor(max_workers=min(STAR_PAGE_WORKERS, last_page - 1)) as pool:
+            for page_num, rows in pool.map(fetch_page, range(2, last_page + 1)):
+                pages[page_num] = rows
+        next_page = last_page + 1
+        while len(pages.get(next_page - 1) or []) == 100:
+            rows, _hdrs = _https_json(
+                'GET', f'/user/starred?per_page=100&page={next_page}',
+                token=token, headers=headers, retryable=True,
+            )
+            if not rows:
+                break
+            pages[next_page] = rows
+            next_page += 1
+    elif len(first_page) == 100:
+        page_num = 2
+        while True:
+            rows, _hdrs = _https_json(
+                'GET', f'/user/starred?per_page=100&page={page_num}',
+                token=token, headers=headers, retryable=True,
+            )
+            if not rows:
+                break
+            pages[page_num] = rows
+            page_num += 1
+    result = {}
+    saw_duplicate = False
+    for page_num in sorted(pages):
+        for star in pages[page_num]:
+            if star['repo']['private']:
+                continue
+            node_id = star['repo']['node_id']
+            if node_id in result:
+                saw_duplicate = True
+                continue
+            result[node_id] = datetime.fromisoformat(star['starred_at'].replace('Z', '+00:00'))
+    return result, saw_duplicate
+
+
+def live_public_stars():
+    token = _resolve_token()
+    stars, saw_duplicate = _paginate_live_public_stars(token)
+    if saw_duplicate:
+        stars, _ = _paginate_live_public_stars(token)
+    return stars
 
 
 def assignments(catalog, live):
@@ -203,39 +422,49 @@ def main():
     return synchronize(catalog, args.apply, args.adopt_legacy, args.defer_recent)
 
 
+def _fetch_state(account):
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        lists_future = pool.submit(inventory, account)
+        stars_future = pool.submit(live_public_stars)
+        return lists_future.result(), stars_future.result()
+
+
 def synchronize(catalog, apply, adopt_legacy=False, defer_recent=False):
     known = {repo['id'] for repo in catalog['repositories']}
-    for attempt in range(2):
-        lists = inventory(catalog['account'])
-        stars = live_public_stars()
-        live = set(stars)
-        missing = live - known
-        now = datetime.now(timezone.utc)
-        if apply and defer_recent and missing and all(
-                now - timedelta(minutes=45) < stars[key] <= now for key in missing):
-            print(f'::warning::{len(missing)} recent public stars await classification. '
-                  'Native list sync deferred to the next export cycle.', flush=True)
-            return 0
-        result = reconcile(catalog, live, lists, apply, adopt_legacy)
-        print(json.dumps(result, sort_keys=True), flush=True)
-        if apply:
-            after = inventory(catalog['account'])
-            verified = set(live_public_stars())
-            if not verified:
-                raise ValueError('Empty public star inventory during verification')
-            if verified != live:
-                if attempt:
-                    raise ValueError('Stars changed during both synchronization attempts')
-                print('Stars changed during synchronization. Recalculating from fresh inventories.', flush=True)
-                continue
-            result = reconcile(catalog, live, after)
+    try:
+        for attempt in range(2):
+            lists, stars = _fetch_state(catalog['account'])
+            live = set(stars)
+            missing = live - known
+            now = datetime.now(timezone.utc)
+            if apply and defer_recent and missing and all(
+                    now - timedelta(minutes=45) < stars[key] <= now for key in missing):
+                print(f'::warning::{len(missing)} recent public stars await classification. '
+                      'Native list sync deferred to the next export cycle.', flush=True)
+                return 0
+            result = reconcile(catalog, live, lists, apply, adopt_legacy)
             print(json.dumps(result, sort_keys=True), flush=True)
-        return int(bool(result['list_edits'] or result['membership_updates']))
+            if apply:
+                after, verified_stars = _fetch_state(catalog['account'])
+                verified = set(verified_stars)
+                if not verified:
+                    raise ValueError('Empty public star inventory during verification')
+                if verified != live:
+                    if attempt:
+                        raise ValueError('Stars changed during both synchronization attempts')
+                    print('Stars changed during synchronization. Recalculating from fresh inventories.', flush=True)
+                    continue
+                result = reconcile(catalog, live, after)
+                print(json.dumps(result, sort_keys=True), flush=True)
+            return int(bool(result['list_edits'] or result['membership_updates']))
+    finally:
+        _close_http_connections()
 
 
 if __name__ == '__main__':
     try:
         sys.exit(main())
-    except (ValueError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
-        print(str(error) if isinstance(error, ValueError) else 'gh API request failed; rerun the check before retrying', file=sys.stderr)
+    except (ValueError, RuntimeError, subprocess.CalledProcessError, subprocess.TimeoutExpired,
+            http.client.HTTPException, OSError, TimeoutError) as error:
+        print(str(error) if isinstance(error, ValueError) else 'GitHub API request failed; rerun the check before retrying', file=sys.stderr)
         sys.exit(1)

@@ -25,15 +25,17 @@ class NativeListsTest(unittest.TestCase):
                       'items': [{'id': 'live', 'isPrivate': False}]}
 
     def test_separate_write_credential_is_never_used_for_inventory_reads(self):
-        response = subprocess.CompletedProcess(['gh'], 0, stdout='{"data": {}}', stderr='')
         with patch.dict(os.environ, {'GH_TOKEN': 'read-test', 'GH_LISTS_TOKEN': 'write-test'}):
-            with patch.object(native.subprocess, 'run', return_value=response) as run:
+            with patch.object(native, '_https_json', return_value=({'data': {}}, {})) as req:
                 native.graphql('query { viewer { login } }')
-                self.assertIsNone(run.call_args.kwargs['env'])
+                self.assertEqual(req.call_args.kwargs['token'], 'read-test')
+                self.assertTrue(req.call_args.kwargs['retryable'])
                 native.graphql('mutation { operation }')
-                self.assertEqual(run.call_args.kwargs['env']['GH_TOKEN'], 'write-test')
+                self.assertEqual(req.call_args.kwargs['token'], 'write-test')
+                self.assertFalse(req.call_args.kwargs['retryable'])
                 native.graphql('query { viewer { login } }', token='write-test')
-                self.assertEqual(run.call_args.kwargs['env']['GH_TOKEN'], 'write-test')
+                self.assertEqual(req.call_args.kwargs['token'], 'write-test')
+                self.assertTrue(req.call_args.kwargs['retryable'])
 
     def test_move_public_members_preserves_private_items_and_other_lists(self):
         desired = native.assignments(self.catalog, {'live'})
@@ -56,12 +58,91 @@ class NativeListsTest(unittest.TestCase):
             api.assert_not_called()
 
     def test_timestamped_pages_exclude_private_stars(self):
-        response = subprocess.CompletedProcess(['gh'], 0, stdout=(
-            '[[{"starred_at":"2026-12-15T10:00:00Z","repo":{"private":false,"node_id":"live"}}],'
-            '[{"repo":{"private":true,"node_id":"private"}}]]'))
-        with patch.object(native.subprocess, 'run', return_value=response) as run:
+        def fake_https(method, path, *, token, headers=None, body=None, retryable=True):
+            self.assertEqual(method, 'GET')
+            self.assertEqual(headers['Accept'], 'application/vnd.github.star+json')
+            self.assertEqual(token, 'read-test')
+            if path.endswith('&page=1'):
+                return (
+                    [{'starred_at': '2026-12-15T10:00:00Z', 'repo': {'private': False, 'node_id': 'live'}}],
+                    {'link': '<https://api.github.com/user/starred?per_page=100&page=2>; rel="last"'},
+                )
+            return ([{'starred_at': '2026-12-15T09:00:00Z', 'repo': {'private': True, 'node_id': 'private'}}], {})
+
+        with patch.dict(os.environ, {'GH_TOKEN': 'read-test', 'GH_LISTS_TOKEN': 'write-test'}), \
+                patch.object(native, '_https_json', side_effect=fake_https) as req:
             self.assertEqual(native.live_public_stars(), {'live': datetime(2026, 12, 15, 10, tzinfo=timezone.utc)})
-            self.assertIn('Accept: application/vnd.github.star+json', run.call_args.args[0])
+            self.assertEqual(req.call_count, 2)
+
+    def test_timestamped_pages_refetch_once_on_pagination_shift_duplicate(self):
+        attempts = {'count': 0}
+
+        def fake_https(method, path, *, token, headers=None, body=None, retryable=True):
+            if path.endswith('&page=1'):
+                attempts['count'] += 1
+                return (
+                    [{'starred_at': '2026-12-15T10:00:00Z', 'repo': {'private': False, 'node_id': 'live'}}],
+                    {'link': '<https://api.github.com/user/starred?per_page=100&page=2>; rel="last"'},
+                )
+            if attempts['count'] == 1:
+                return ([{'starred_at': '2026-12-15T10:00:00Z', 'repo': {'private': False, 'node_id': 'live'}}], {})
+            return ([{'starred_at': '2026-12-15T09:00:00Z', 'repo': {'private': False, 'node_id': 'second'}}], {})
+
+        with patch.dict(os.environ, {'GH_TOKEN': 'read-test'}), \
+                patch.object(native, '_https_json', side_effect=fake_https) as req:
+            self.assertEqual(native.live_public_stars(), {
+                'live': datetime(2026, 12, 15, 10, tzinfo=timezone.utc),
+                'second': datetime(2026, 12, 15, 9, tzinfo=timezone.utc),
+            })
+            self.assertEqual(req.call_count, 4)
+
+    def test_inventory_fetches_multiple_lists_in_parallel_and_rejects_incomplete_nodes(self):
+        def fake_graphql(query, variables=None, *, token=None):
+            if 'viewer' in query:
+                return {'viewer': {'login': 'owner', 'lists': {
+                    'pageInfo': {'hasNextPage': False, 'endCursor': None},
+                    'nodes': [
+                        {'id': 'l1', 'name': 'L1', 'slug': 'l1', 'description': '', 'isPrivate': False},
+                        {'id': 'l2', 'name': 'L2', 'slug': 'l2', 'description': '', 'isPrivate': False},
+                    ],
+                }}}
+            list_id = variables['id']
+            cursor = variables['cursor']
+            if list_id == 'l1' and cursor is None:
+                return {'node': {'items': {
+                    'pageInfo': {'hasNextPage': True, 'endCursor': 'c1'},
+                    'nodes': [{'id': 'r1', 'isPrivate': False}],
+                }}}
+            if list_id == 'l1' and cursor == 'c1':
+                return {'node': {'items': {
+                    'pageInfo': {'hasNextPage': False, 'endCursor': None},
+                    'nodes': [{'id': 'r2', 'isPrivate': False}],
+                }}}
+            return {'node': {'items': {
+                'pageInfo': {'hasNextPage': False, 'endCursor': None},
+                'nodes': [{'id': 'r3', 'isPrivate': True}],
+            }}}
+
+        with patch.object(native, 'graphql', side_effect=fake_graphql):
+            lists = native.inventory('owner')
+        by_id = {item['id']: item['items'] for item in lists}
+        self.assertEqual(by_id['l1'], [{'id': 'r1', 'isPrivate': False}, {'id': 'r2', 'isPrivate': False}])
+        self.assertEqual(by_id['l2'], [{'id': 'r3', 'isPrivate': True}])
+
+        def incomplete_graphql(query, variables=None, *, token=None):
+            if 'viewer' in query:
+                return {'viewer': {'login': 'owner', 'lists': {
+                    'pageInfo': {'hasNextPage': False, 'endCursor': None},
+                    'nodes': [{'id': 'l1', 'name': 'L1', 'slug': 'l1', 'description': '', 'isPrivate': False}],
+                }}}
+            return {'node': {'items': {
+                'pageInfo': {'hasNextPage': False, 'endCursor': None},
+                'nodes': [{'isPrivate': False}],
+            }}}
+
+        with patch.object(native, 'graphql', side_effect=incomplete_graphql):
+            with self.assertRaisesRegex(ValueError, 'Incomplete native list inventory'):
+                native.inventory('owner')
 
     def test_only_recent_unknown_stars_can_wait_for_next_export(self):
         now = datetime.now(timezone.utc)
