@@ -12177,7 +12177,7 @@
       "id": "R_kgDOWh28gw",
       "name": "ChloeVPin/Bloodcast",
       "url": "https://github.com/ChloeVPin/Bloodcast",
-      "description": "A small macOS launcher written in Blood, with native Liquid Glass.",
+      "description": "A small launcher for macOS and Linux, written in Blood, with native Liquid Glass.",
       "category": "category_25",
       "purpose": "A small macOS launcher written in Blood, with native Liquid Glass",
       "keywords": [],
@@ -12190,7 +12190,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A small macOS launcher written in Blood, with native Liquid Glass."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDOV3fxAQ",
