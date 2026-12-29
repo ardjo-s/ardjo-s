@@ -18,7 +18,7 @@
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
 - [anomalyco/switchblade](https://github.com/anomalyco/switchblade): A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
-- [ardia-browser/ardia](https://github.com/ardia-browser/ardia): Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents.
+- [ardia-browser/ardia](https://github.com/ardia-browser/ardia): Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents.
 - [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client): Unofficial Firefox VPN client for Android, Windows, macOS, and Linux.
 - [asadm/mechpad](https://github.com/asadm/mechpad): Simulate mechanical keyboard sounds through your MacBook's Force Touch trackpad (no speakers).
 - [aspauldingcode/macwmfx](https://github.com/aspauldingcode/macwmfx): mac window manager effects.
