@@ -2922,7 +2922,7 @@
       "id": "R_kgDOUsdd3A",
       "name": "aicodedecode/awesome-muse-skills",
       "url": "https://github.com/aicodedecode/awesome-muse-skills",
-      "description": "3,485 agent skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+      "description": "3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
       "category": "category_03",
       "purpose": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use",
       "keywords": [],
@@ -2940,7 +2940,7 @@
         "previous": {
           "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents. "
         },
-        "date": "2026-12-27"
+        "date": "2026-12-29"
       }
     },
     {
@@ -5123,7 +5123,7 @@
       "id": "R_kgDOWlhilQ",
       "name": "anomalyco/switchblade",
       "url": "https://github.com/anomalyco/switchblade",
-      "description": "A native keyboard launcher for macOS and Linux, written in Blood.",
+      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
       "category": "category_25",
       "purpose": "A native keyboard launcher for macOS and Linux, written in Blood",
       "keywords": [],
@@ -5136,7 +5136,13 @@
       "evidence_read_at": "2026-12-29",
       "classification_source": "jev:2026-12-29",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A native keyboard launcher for macOS and Linux, written in Blood."
+        },
+        "date": "2026-12-29"
+      }
     },
     {
       "id": "R_kgDOWOhqmg",
