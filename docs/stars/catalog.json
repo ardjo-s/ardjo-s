@@ -58653,6 +58653,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWeoH8Q",
+      "name": "ryuzcorp/blade",
+      "url": "https://github.com/ryuzcorp/blade",
+      "description": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
+      "category": "category_15",
+      "purpose": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ryuzcorp/blade",
+      "evidence_read_at": "2026-12-29",
+      "classification_source": "jev:2026-12-29",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWk0oIQ",
       "name": "ryuzcorp/blud",
       "url": "https://github.com/ryuzcorp/blud",
