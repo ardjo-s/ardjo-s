@@ -61148,7 +61148,7 @@
       "id": "R_kgDOVOrBtQ",
       "name": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "category": "category_23",
       "purpose": "Render Anything Engine: tell your AI what to make",
       "keywords": [],
@@ -61161,7 +61161,13 @@
       "evidence_read_at": "2026-11-16",
       "classification_source": "jev:2026-11-16",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
+        },
+        "date": "2026-12-30"
+      }
     },
     {
       "id": "R_kgDOTNfrEQ",
