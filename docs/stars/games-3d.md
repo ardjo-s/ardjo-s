@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**332 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**333 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -146,6 +146,7 @@
 - [IanCadle/gelatin-ultra-water-native](https://github.com/IanCadle/gelatin-ultra-water-native): Interactive WebGPU island built with Gelatin (@gelatin/engine) — 71-viewpoint flight, tidal cave, waterfalls, coral reef, drivable jet ski &amp; spatial audio.
 - [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs): Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model.
 - [img2threejs/plugin-interior](https://github.com/img2threejs/plugin-interior): Production interior authoring and interactive Three.js delivery plugin for img2.
+- [Inception3D/GenFusion360](https://github.com/Inception3D/GenFusion360): Imagine a World with an Evolving Panoramic Memory.
 - [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
 - [intel/tsnc](https://github.com/intel/tsnc): Intel(R) Texture Set Neural Compression SDK.
 - [Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills): Agent skills for making games people click on, built on Intelfy's free game data API.
