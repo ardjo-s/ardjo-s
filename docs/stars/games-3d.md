@@ -2,13 +2,15 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**330 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**332 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio): An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.
+- [1337hero/character-foundry](https://github.com/1337hero/character-foundry): Experimental 3D character pipeline with Blender Cycles portraits and a real-time Bevy viewer featuring Vera.
+- [1337hero/splat-foundry](https://github.com/1337hero/splat-foundry): Turn a photo and a rough splat into a relightable 3D character, then a real-time Gaussian splat.
 - [3DTopia/LGM](https://github.com/3DTopia/LGM): [ECCV 2024 Oral] LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation.
 - [3merillon/mote](https://github.com/3merillon/mote): Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.
 - [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX): MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers.
