@@ -106,7 +106,7 @@
 - [mattt/plonge](https://github.com/mattt/plonge): Clean up after mise en place: find and safely delete developer caches.
 - [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk): Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows.
 - [messense/cargo-portable](https://github.com/messense/cargo-portable): Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.
-- [metalsharp/mast](https://github.com/metalsharp/mast) · review needed · low confidence: Windows Programs on Apple Silicon, Faster Than Wine.
+- [metalsharp/mast](https://github.com/metalsharp/mast) · review needed · low confidence: Windows Programs on Apple Silicon, Without Wine.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): A comprehensive list of books on Software Architecture.
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript): TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
 - [microsoft/vscode](https://github.com/microsoft/vscode): Visual Studio Code.

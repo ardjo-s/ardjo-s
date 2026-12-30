@@ -40911,7 +40911,7 @@
       "id": "R_kgDOWa2VfA",
       "name": "metalsharp/mast",
       "url": "https://github.com/metalsharp/mast",
-      "description": "Windows Programs on Apple Silicon, Faster Than Wine. On MacOS 15+",
+      "description": "Windows Programs on Apple Silicon, Without Wine. On MacOS 15+",
       "category": "category_13",
       "purpose": "Windows Programs on Apple Silicon, Faster Than Wine",
       "keywords": [
@@ -40930,7 +40930,13 @@
       "review_candidates": [
         "category_23",
         "category_13"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "Windows Programs on Apple Silicon, Faster Than Wine. On MacOS 15+"
+        },
+        "date": "2026-12-30"
+      }
     },
     {
       "id": "R_kgDORs3cyg",
