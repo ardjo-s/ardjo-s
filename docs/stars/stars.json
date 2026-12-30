@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3233,
+  "repository_count": 3234,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":130},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":36},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":96}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":96},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -1486,6 +1487,7 @@
     {"id":"R_kgDOQtyyfg","name":"kalil0321/reverse-api-engineer","url":"https://github.com/kalil0321/reverse-api-engineer","description":"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Reverse engineer any website into a typed API client","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOQvLmpA","name":"kaltwrk/motion-core","url":"https://github.com/kaltwrk/motion-core","description":"Curated Motion Core Svelte components","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Collection Svelte de composants animés pour interfaces web expressives.","keywords":["vidéo","design","animation","svelte","sveltekit","gsap","rust","threejs","webgl"]},
     {"id":"R_kgDOIE6Jew","name":"Kanaries/graphic-walker","url":"https://github.com/Kanaries/graphic-walker","description":"An open source alternative to Tableau. Embeddable visual analytic","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Explorer visuellement des données par glisser-déposer ou langage naturel.","keywords":["pilotage","données","analyse","tableau","vega-lite","visualization","bi","data-visualization","pivot-table","react","data"]},
+    {"id":"R_kgDOWjZ0EQ","name":"kantiai/kanti-tts","url":"https://github.com/kantiai/kanti-tts","description":"English text to speech in 254 KB, engine included. Plain C99.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOSJfm3A","name":"kanwas-ai/kanwas","url":"https://github.com/kanwas-ai/kanwas","description":"Kanwas — Shared context board for teams and agents","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Espace collaboratif où équipes et agents partagent documents, preuves et décisions.","keywords":["mémoire","agents","travail","canvas","context-management","collaboration"]},
     {"id":"R_kgDOUo21Zg","name":"kaolti/phantomat","url":"https://github.com/kaolti/phantomat","description":"Phantomat: a zoomable, infinite-canvas window manager for Hyprland","category":"Browsers, Desktop & Device Utilities","category_id":"category_25","archived":false,"fork":false,"purpose":"Organiser les fenêtres Hyprland sur un canevas infini zoomable.","keywords":["local","hyprland","hyprland-plugin","infinite-canvas","omarchy","wayland"]},
     {"id":"R_kgDORgYjFg","name":"kapishdima/fonttrio","url":"https://github.com/kapishdima/fonttrio","description":"Curated font pairing registry for shadcn. Three fonts. One command. Install perfectly configured typography (heading + body + mono) with shadcn add","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Registre de combinaisons typographiques prêtes à installer pour shadcn/ui.","keywords":["design","copier"]},
