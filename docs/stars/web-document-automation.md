@@ -24,7 +24,7 @@
 - [datalab-to/surya](https://github.com/datalab-to/surya): OCR, layout analysis, reading order, table recognition in 90+ languages.
 - [docling-project/docling](https://github.com/docling-project/docling): Get your documents ready for gen AI.
 - [docnano-ai/docnano](https://github.com/docnano-ai/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano.
-- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 672 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more.
+- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 655 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
 - [firecrawl/firecrawl-blood](https://github.com/firecrawl/firecrawl-blood): Firecrawl Local, rebuilt in Blood.
