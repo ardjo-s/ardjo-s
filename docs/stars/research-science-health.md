@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**35 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,7 @@
 - [scipy/scipy](https://github.com/scipy/scipy): SciPy library main repository.
 - [Stellarium/stellarium](https://github.com/Stellarium/stellarium): Stellarium is a free GPL software which renders realistic skies in real time with OpenGL.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
+- [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables): Self-hosted platform to unify wearable health data through one AI-ready API.
 - [tinyhumansai/problems-of-life](https://github.com/tinyhumansai/problems-of-life): Solve any problem in life.
 - [Yeachan-Heo/My-Jogyo](https://github.com/Yeachan-Heo/My-Jogyo): Your one-click scientific research lab for Opencode - with seamless .ipynb and REPL integration.
 - [zlab-princeton-internal/writing-guide](https://github.com/zlab-princeton-internal/writing-guide): Paper writing guide for Zhuang Liu Lab @ Princeton University.
