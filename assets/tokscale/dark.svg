@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg data-refresh-slot="2026-12-29-1" data-template="3d" width="680" height="482" viewBox="0 0 680 482" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tokscale 3D contribution graph for @ardjo-s">
+<svg data-refresh-slot="2026-12-30-0" data-template="3d" width="680" height="482" viewBox="0 0 680 482" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tokscale 3D contribution graph for @ardjo-s">
   <title>All-time rank</title>
   <title>@ardjo-s Tokscale 3D contribution graph</title>
   <style>.d0-t{fill:#191F2B}.d0-l{fill:rgb(21,26,36)}.d0-r{fill:rgb(18,22,30)}.d1-t{fill:#4069b2}.d1-l{fill:rgb(54,88,149)}.d1-r{fill:rgb(45,74,125)}.d2-t{fill:#1f6feb}.d2-l{fill:rgb(26,93,197)}.d2-r{fill:rgb(22,78,165)}.d3-t{fill:#388bfd}.d3-l{fill:rgb(47,116,212)}.d3-r{fill:rgb(39,97,177)}.d4-t{fill:#79b8ff}.d4-l{fill:rgb(101,154,213)}.d4-r{fill:rgb(85,129,179)}</style>
   <rect width="680" height="482" rx="12" fill="#131822"/>
   <text x="24" y="29" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="300">@ardjo-s</text>
   <text x="656" y="29" fill="#A8B3C5" font-size="11" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="260">tokscale.ai/u/ardjo-s</text>
-  <text x="24" y="49" fill="#A8B3C5" font-size="10" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Updated Dec 29, 2026 (UTC)</text>
-  <text x="656" y="49" fill="#A8B3C5" font-size="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="260">Jan 7 → Dec 29, 2026</text>
+  <text x="24" y="49" fill="#A8B3C5" font-size="10" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Updated Dec 30, 2026 (UTC)</text>
+  <text x="656" y="49" fill="#A8B3C5" font-size="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="260">Jan 7 → Dec 30, 2026</text>
   <line x1="24" y1="62.5" x2="656" y2="62.5" stroke="#FFFFFF" stroke-opacity="0.09"/>
   <g data-contribution-grid="3d" data-scale="linear" stroke-linejoin="round">
-<g data-day="2025-12-29" transform="translate(87 108.950000000)">
-<path fill="#252f40" d="M0 -4.73L9.55 0 0 4.73 -9.55 0Z"/></g>
 <g data-day="2025-12-30" transform="translate(77 113.900000000)">
 <path fill="#252f40" d="M0 -4.73L9.55 0 0 4.73 -9.55 0Z"/></g>
 <g data-day="2025-12-31" transform="translate(67 118.850000000)">
@@ -1340,12 +1338,16 @@
 <path fill="#3b79b3" d="M-9.55 0L0 4.73v21.07927916l-9.55 -4.73Z"/>
 <path fill="#29547c" d="M0 4.73L9.55 0v21.07927916l-9.55 4.73Z"/>
 <path fill="#4c9be5" d="M0 -4.73L9.55 0 0 4.73 -9.55 0Z"/></g>
-<g data-day="2026-12-29" transform="translate(597 254.501682641)">
-<path fill="#599cc0" d="M-9.55 0L0 4.73v116.798317359l-9.55 -4.73Z"/>
-<path fill="#3d6c85" d="M0 4.73L9.55 0v116.798317359l-9.55 4.73Z"/>
-<path fill="#72c8f7" d="M0 -4.73L9.55 0 0 4.73 -9.55 0Z"/></g>
+<g data-day="2026-12-29" transform="translate(597 233.006896272)">
+<path fill="#5da2c2" d="M-9.55 0L0 4.73v138.293103728l-9.55 -4.73Z"/>
+<path fill="#417087" d="M0 4.73L9.55 0v138.293103728l-9.55 4.73Z"/>
+<path fill="#78cff9" d="M0 -4.73L9.55 0 0 4.73 -9.55 0Z"/></g>
+<g data-day="2026-12-30" transform="translate(587 370.941108449)">
+<path fill="#306cae" d="M-9.55 0L0 4.73v5.308891551l-9.55 -4.73Z"/>
+<path fill="#224b78" d="M0 4.73L9.55 0v5.308891551l-9.55 4.73Z"/>
+<path fill="#3e8bdf" d="M0 -4.73L9.55 0 0 4.73 -9.55 0Z"/></g>
 </g>
   <line x1="24" y1="410.5" x2="656" y2="410.5" stroke="#FFFFFF" stroke-opacity="0.09"/>
-  <g font-variant-numeric="tabular-nums"><text x="24" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Tokens</text><text x="24" y="459" fill="#57A5FF" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="142">74.9B</text><line x1="182" y1="425" x2="182" y2="467" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="198" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Cost</text><text x="198" y="459" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="126">$50.5K</text><line x1="340" y1="425" x2="340" y2="467" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="356" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Rank</text><text x="356" y="459" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="126">#565</text><line x1="498" y1="425" x2="498" y2="467" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="514" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Active days</text><text x="514" y="459" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="126">301</text></g>
+  <g font-variant-numeric="tabular-nums"><text x="24" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Tokens</text><text x="24" y="459" fill="#57A5FF" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="142">75.2B</text><line x1="182" y1="425" x2="182" y2="467" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="198" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Cost</text><text x="198" y="459" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="126">$50.7K</text><line x1="340" y1="425" x2="340" y2="467" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="356" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Rank</text><text x="356" y="459" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="126">#568</text><line x1="498" y1="425" x2="498" y2="467" stroke="#FFFFFF" stroke-opacity="0.09"/><text x="514" y="434" fill="#A8B3C5" font-size="10" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">Active days</text><text x="514" y="459" fill="#F4F7FB" font-size="16" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="126">302</text></g>
   <rect x="0.5" y="0.5" width="679" height="481" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
 </svg>
