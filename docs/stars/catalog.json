@@ -28497,7 +28497,7 @@
       "id": "R_kgDOQHxY5Q",
       "name": "HKUDS/AI-Trader",
       "url": "https://github.com/HKUDS/AI-Trader",
-      "description": "\"AI-Trader: 100% Fully-Automated Agent-Native Trading\"  ",
+      "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
       "category": "category_21",
       "purpose": "Faire interagir des agents IA dans une plateforme de trading.",
       "keywords": [
@@ -28508,7 +28508,13 @@
       "evidence_quote": "is an **Agent-Native Trading Platform**",
       "evidence_status": "readme_read_excerpt",
       "archived": false,
-      "fork": false
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "description": "\"AI-Trader: 100% Fully-Automated Agent-Native Trading\"  "
+        },
+        "date": "2026-12-30"
+      }
     },
     {
       "id": "R_kgDOTKZqmw",

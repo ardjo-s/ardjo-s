@@ -24,7 +24,7 @@
 - [frappe/erpnext](https://github.com/frappe/erpnext): Free and Open Source Enterprise Resource Planning (ERP).
 - [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade): Free, open source crypto trading bot.
 - [gokapso/whatsapp-spend-tracker](https://github.com/gokapso/whatsapp-spend-tracker): An agent that helps you manage daily expenses through whatsapp with Kapso and Chat SDK.
-- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): "AI-Trader: 100% Fully-Automated Agent-Native Trading".
+- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): AI-Trader: From Trading Agents to Financial Intelligence.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading): "Vibe-Trading: Your Personal Trading Agent".
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): A source-available invoice, quote, project and time-tracking app built with Laravel.
 - [kimai/kimai](https://github.com/kimai/kimai): Kimai is the #1 open-source time-tracking application.
