@@ -158,7 +158,7 @@
 - [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman): The fastest, cheapest, most efficient open-source agent harness.
 - [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev): Trigger.dev – build and deploy durable AI agents and workflows.
 - [unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent): Async-first agent harness.
-- [usezoes/zoes](https://github.com/usezoes/zoes): A native, open-source ADE for Claude Code, Codex, Cursor, OpenCode and more.
+- [usezoes/zoes](https://github.com/usezoes/zoes): Orchestrate Claude Code, Codex, Cursor, OpenCode and more in one native, open-source ADE.
 - [vellum-ai/vellum-assistant](https://github.com/vellum-ai/vellum-assistant): An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 - [vercel-labs/steve](https://github.com/vercel-labs/steve): Self-hosted eve poc.
 - [vercel/chatbot](https://github.com/vercel/chatbot): A full-featured, hackable Next.js AI chatbot built by Vercel.
