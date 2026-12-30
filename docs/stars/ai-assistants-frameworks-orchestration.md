@@ -119,7 +119,6 @@
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
 - [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): The all-in-one AI agent.
 - [OpenSkyDrive/openskydrive](https://github.com/OpenSkyDrive/openskydrive): The fastest, lightest open-source version of SkyDive: a Rust assistant that shares your Mac / Any model and All OSs, taking action in under a second from listening.
-- [openwaka/openwaka](https://github.com/openwaka/openwaka): Open Source AI employee: Not a chatbot.
 - [openwizdev/OpenWiz](https://github.com/openwizdev/OpenWiz): OpenWiz: the open source kernel for agent factories.
 - [oritera/Cairn](https://github.com/oritera/Cairn): Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing.
 - [osailabs/ReiShI](https://github.com/osailabs/ReiShI): Autonomous Recursive Self-Improvement (RSI) &amp; LLM pretraining research harness with 60 MCP agent controls, Parquet/DuckDB telemetry, and Archive-as-Baseline scaling.
@@ -142,6 +141,7 @@
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat): Your agent team, in one group chat.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo): 🌊 The original agent harness.
 - [sarthakguptadev/AppuBot](https://github.com/sarthakguptadev/AppuBot): AppuBot: open source Grok Bot alternative.
+- [setall-ai/openwaka](https://github.com/setall-ai/openwaka): Open Source AI employee: Not a chatbot.
 - [shannhk/hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room): Control Room-first template for managing Hermes agents from one VPS agent to specialist teams and orchestrated workflows.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1.
 - [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd): A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run.
