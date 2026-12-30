@@ -35,7 +35,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,235 public repositories · 26 categories · 1 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,235 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -59,7 +59,7 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 60 | Software testing, debugging, code review and technical quality checks. |
 | [🚀 Systems, Cloud & DevOps](docs/stars/systems-cloud-devops.md) | 86 | Operating systems, networking, deployment, cloud infrastructure and DevOps. |
 | [🗄 Data, Databases & GIS](docs/stars/data-databases-gis.md) | 105 | Databases, data pipelines, analytics, visualization and geospatial tools. |
-| [⚙️ Web & Document Automation](docs/stars/web-document-automation.md) | 60 | Web extraction, scraping, OCR, document conversion and automation. |
+| [⚙️ Web & Document Automation](docs/stars/web-document-automation.md) | 61 | Web extraction, scraping, OCR, document conversion and automation. |
 | [🔐 Security, Privacy & Identity](docs/stars/security-privacy-identity.md) | 78 | Authentication, identity, secrets, privacy and security assessment. |
 | [🗂 Knowledge & Productivity](docs/stars/knowledge-productivity.md) | 160 | Notes, writing, reading, tasks, calendars and collaboration. |
 | [📈 Marketing, Sales & Careers](docs/stars/marketing-sales-careers.md) | 73 | Marketing, SEO, sales, customer relationships, recruiting and careers. |
@@ -67,5 +67,4 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 36 | Research, source discovery, science, health and fitness. |
 | [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 70 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 96 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 1 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->

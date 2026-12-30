@@ -2,7 +2,7 @@
 
 > Web extraction, scraping, OCR, document conversion and automation.
 
-**60 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**61 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
+- [firecrawl/firecrawl-blood](https://github.com/firecrawl/firecrawl-blood): Firecrawl Local, rebuilt in Blood.
 - [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector): Fast Rust library for PDF inspection, classification, and text extraction.
 - [getmaxun/maxun](https://github.com/getmaxun/maxun): Turn any website into a structured API.
 - [gocolly/colly](https://github.com/gocolly/colly): Elegant Scraper and Crawler Framework for Golang.
