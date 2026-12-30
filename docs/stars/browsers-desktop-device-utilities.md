@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**93 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**95 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -44,6 +44,7 @@
 - [govijr/fix-storage](https://github.com/govijr/fix-storage): A CLI to fix your mac's &amp; linux machine's storage problems, just run fix-storage.
 - [govijr/terminal-mac](https://github.com/govijr/terminal-mac): Entire MacOS running in your terminal.
 - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet): Comfortably monitor your network traffic 🕵️‍♂️.
+- [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk): Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.
 - [heyderekj/binky](https://github.com/heyderekj/binky): Binky sorts your files.
 - [heyglide/glide](https://github.com/heyglide/glide): A fast, native macOS screen assistant that clicks, draws on your screen, and explains in 3D—in under two seconds.
 - [homieyangg/muse-auto-approve](https://github.com/homieyangg/muse-auto-approve): Chrome extension that clicks Allow on muse.ai approval cards for you.
@@ -87,6 +88,7 @@
 - [shobhit99/SuperIsland](https://github.com/shobhit99/SuperIsland): Dynamic Island for MacOS — with Extensions.
 - [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm): Doriterm: your devices, one terminal.
 - [syncthing/syncthing](https://github.com/syncthing/syncthing): Open Source Continuous File Synchronization.
+- [t8y2/motty](https://github.com/t8y2/motty): SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview.
 - [tahayvr/omarchist](https://github.com/tahayvr/omarchist): A GUI app for Omarchy Linux.
 - [termux/termux-x11](https://github.com/termux/termux-x11): Termux X-server add-on.
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.

@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**159 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**160 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -52,6 +52,7 @@
 - [elie222/inbox-zero](https://github.com/elie222/inbox-zero): The world's best AI personal assistant for email.
 - [emanuele-em/kanzo](https://github.com/emanuele-em/kanzo): Self-hosted, sharable kanban for humans and agents.
 - [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird): Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan.
+- [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin): 书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS.
 - [every-app/open-mail](https://github.com/every-app/open-mail): A team inbox with an AI agent that reads, drafts and sends email on your domain.
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master): An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
