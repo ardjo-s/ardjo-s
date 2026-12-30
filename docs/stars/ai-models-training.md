@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -70,6 +70,7 @@
 - [MoonshotAI/Kimi-VL](https://github.com/MoonshotAI/Kimi-VL): Kimi-VL: Mixture-of-Experts Vision-Language Model for Multimodal Reasoning, Long-Context Understanding, and Strong Agent Capabilities.
 - [MoonshotAI/MoonEP](https://github.com/MoonshotAI/MoonEP): MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts.
 - [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya): Non-autoregressive System 1 decision engine.
+- [naver/dust3r](https://github.com/naver/dust3r): DUSt3R: Geometric 3D Vision Made Easy.
 - [nik-55/world-models](https://github.com/nik-55/world-models): A curated list of research and projects on world models.
 - [nv-tlabs/kimodo](https://github.com/nv-tlabs/kimodo): Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
 - [NVIDIA-NeMo/ProRL-Agent-Server](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server): Agentic RL on Any Harness at Scale.

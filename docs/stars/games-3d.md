@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**335 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**336 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -194,6 +194,7 @@
 - [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app): Import a 3D Model and automatically assign and export animations.
 - [MeshInspector/MeshLib](https://github.com/MeshInspector/MeshLib): 3D geometry processing SDK: fast mesh boolean, mesh repair, decimation, remeshing, offset, point cloud triangulation and ICP registration.
 - [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead): Talking Head (3D): A JavaScript class for real-time lip-sync using full-body 3D avatars.
+- [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS): Official repo for paper "Structured 3D Latents for Scalable and Versatile 3D Generation" (CVPR'25 Spotlight).
 - [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2): Native and Compact Structured Latents for 3D Generation.
 - [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and interactive Three.js demos.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio): LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
