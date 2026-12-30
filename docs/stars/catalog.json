@@ -5023,6 +5023,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWEuKYw",
+      "name": "anomalyco/darkline",
+      "url": "https://github.com/anomalyco/darkline",
+      "description": "Darkline: a free, native PDF reader and editor",
+      "category": "category_25",
+      "purpose": "Darkline: a free, native PDF reader and editor",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Darkline: a free, native PDF reader and editor",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anomalyco/darkline",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOTcCg9w",
       "name": "anomalyco/hex",
       "url": "https://github.com/anomalyco/hex",

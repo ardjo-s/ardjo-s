@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**95 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,7 @@
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
 - [adybag14-cyber/Crowser](https://github.com/adybag14-cyber/Crowser): Blood browser ported to rust.
 - [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
+- [anomalyco/darkline](https://github.com/anomalyco/darkline): Darkline: a free, native PDF reader and editor.
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
 - [anomalyco/switchblade](https://github.com/anomalyco/switchblade): A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi): ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++.
