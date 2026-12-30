@@ -17327,6 +17327,25 @@
       "classification_source": "human:2026-11-15"
     },
     {
+      "id": "R_kgDOVoDmlA",
+      "name": "dkaraush/tinyasr",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "category": "category_09",
+      "purpose": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (W",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/dkaraush/tinyasr",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnkyOTg4NzQ5OQ==",
       "name": "dkhamsing/open-source-ios-apps",
       "url": "https://github.com/dkhamsing/open-source-ios-apps",
@@ -53975,6 +53994,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOTomnWA",
+      "name": "poteto/verification-skill-example",
+      "url": "https://github.com/poteto/verification-skill-example",
+      "description": "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)",
+      "category": "category_03",
+      "purpose": "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/poteto/verification-skill-example",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDONIvyBg",

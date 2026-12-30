@@ -2,7 +2,7 @@
 
 > Reusable agent methods, instructions, skills, prompts and configuration.
 
-**212 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**213 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -163,6 +163,7 @@
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors.
 - [posts-design/skills](https://github.com/posts-design/skills): Claude skills for social media post design and product launch videos: make posts, link previews and mockups, film your website on a laptop, or turn your own video into editable code.
 - [poteto/how](https://github.com/poteto/how): skill for explaining architecture.
+- [poteto/verification-skill-example](https://github.com/poteto/verification-skill-example): Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs).
 - [r0b0tlab/hermes-buzz-shared-profile](https://github.com/r0b0tlab/hermes-buzz-shared-profile): macOS Hermes skill for sharing one canonical writable profile across Buzz and ACP surfaces.
 - [Railly/agentfiles](https://github.com/Railly/agentfiles): Browse, create, and edit AI agent files across Claude Code, Cursor, Codex, and 12 coding tools — from Obsidian.
 - [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills): A collection of agent skills for building interfaces with coding agents.
