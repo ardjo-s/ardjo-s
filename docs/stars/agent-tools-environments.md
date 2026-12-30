@@ -74,7 +74,7 @@
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser): Lightpanda: the headless browser designed for AI and automation.
 - [lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli): Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.
 - [Lxvi101/t3-grid](https://github.com/Lxvi101/t3-grid): A live canvas inside T3 Code for tracking agents across machines, checking resource usage and organizing threads, Git changes, previews and notes.
-- [Manina-AI/manina](https://github.com/Manina-AI/manina): AI phone use that just works.
+- [Manina-AI/manina](https://github.com/Manina-AI/manina): Let Claude Code, Codex or any AI agent control a real iPhone or Android phone.
 - [Microck/t3-repo-companion](https://github.com/Microck/t3-repo-companion) · review needed · low confidence: Automatically move T3 Code threads from No project into the GitHub repo you worked in.
 - [microsoft/CUAWright](https://github.com/microsoft/CUAWright): A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks.
 - [microsoft/fara](https://github.com/microsoft/fara): Fara1.5 – A family of frontier computer use agent models.

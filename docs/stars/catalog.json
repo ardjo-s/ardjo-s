@@ -39349,7 +39349,7 @@
       "id": "R_kgDOWAXD-A",
       "name": "Manina-AI/manina",
       "url": "https://github.com/Manina-AI/manina",
-      "description": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents.",
+      "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak, no board: Manina CLI on Windows or macOS with its own phone-use model (Manina-4B-Lite).",
       "category": "category_04",
       "purpose": "AI phone use that just works",
       "keywords": [],
@@ -39362,7 +39362,13 @@
       "evidence_read_at": "2026-12-16",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49805557380",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "AI phone use that just works. Control real iPhones and Android phones with Manina's own phone-use model (Manina-4B-Lite) — one phone or many, for you or your AI agents."
+        },
+        "date": "2026-12-30"
+      }
     },
     {
       "id": "R_kgDOVeYmjw",
