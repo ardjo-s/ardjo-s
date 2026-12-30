@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**79 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**80 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,6 +20,7 @@
 - [chr15m/jsfxr](https://github.com/chr15m/jsfxr) · fork: JavaScript sound effects generator.
 - [cjpais/Handy](https://github.com/cjpais/Handy): A free, open source, and extensible speech-to-text application that works completely offline.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr): Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).
 - [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft): Audiocraft is a library for audio processing and generation with deep learning.
 - [fikrikarim/volocal](https://github.com/fikrikarim/volocal): Fully local voice AI for iOS.
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech): SOTA Open Source TTS.
