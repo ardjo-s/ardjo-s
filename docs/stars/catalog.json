@@ -41891,6 +41891,25 @@
       }
     },
     {
+      "id": "R_kgDONXllkg",
+      "name": "microsoft/TRELLIS",
+      "url": "https://github.com/microsoft/TRELLIS",
+      "description": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight).",
+      "category": "category_23",
+      "purpose": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight)",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight).",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/microsoft/TRELLIS",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOQdV8Sw",
       "name": "microsoft/TRELLIS.2",
       "url": "https://github.com/microsoft/TRELLIS.2",
@@ -45157,6 +45176,27 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOLVz3qA",
+      "name": "naver/dust3r",
+      "url": "https://github.com/naver/dust3r",
+      "description": "DUSt3R: Geometric 3D Vision Made Easy",
+      "category": "category_06",
+      "purpose": "DUSt3R: Geometric 3D Vision Made Easy",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Official implementation of [Project page ], [DUSt3R arxiv ] > Make sure to also check our other works: > Grounding Image Matching in 3D with MASt3R : DUSt3R with a local feature head, metric pointmaps, and a more scalable global alignment!",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/naver/dust3r/blob/main/README.md",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORamFTQ",
