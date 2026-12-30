@@ -11923,7 +11923,7 @@
       "id": "R_kgDOUs70sA",
       "name": "charlie947/motion-graphics-skills",
       "url": "https://github.com/charlie947/motion-graphics-skills",
-      "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+      "description": "15 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
       "category": "category_10",
       "purpose": "13 Claude Code skills for launch-grade motion graphics",
       "keywords": [],
@@ -11936,7 +11936,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/51928593543",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator."
+        },
+        "date": "2026-12-30"
+      }
     },
     {
       "id": "R_kgDOSJlr4g",

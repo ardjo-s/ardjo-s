@@ -60,7 +60,7 @@
 - [carbongotfound/altitude](https://github.com/carbongotfound/altitude): Open-source, local-first computer-use assistant for macOS.
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design): Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi.
 - [cclank/lanshu-create-ai-presenter-video](https://github.com/cclank/lanshu-create-ai-presenter-video): Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.
-- [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills): 13 Claude Code skills for launch-grade motion graphics.
+- [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills): 15 Claude Code skills for launch-grade motion graphics.
 - [chawlaaditya/NanoBananaASO](https://github.com/chawlaaditya/NanoBananaASO): Nano Banana App Store Screenshot Skill.
 - [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers): My Python scripts to make high-quality figures for publications in top AI conferences and journals.
 - [ChetasLua/moss-keeper](https://github.com/ChetasLua/moss-keeper): The Moss Keeper — a one-file HTML anime short made with Fable 5.5.
