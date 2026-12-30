@@ -22146,6 +22146,25 @@
       }
     },
     {
+      "id": "R_kgDOWlRrBQ",
+      "name": "firecrawl/firecrawl-blood",
+      "url": "https://github.com/firecrawl/firecrawl-blood",
+      "description": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
+      "category": "category_17",
+      "purpose": "Firecrawl Local, rebuilt in Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/firecrawl/firecrawl-blood",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORKWUAw",
       "name": "firecrawl/pdf-inspector",
       "url": "https://github.com/firecrawl/pdf-inspector",
