@@ -30336,6 +30336,27 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWnSYrQ",
+      "name": "Inception3D/GenFusion360",
+      "url": "https://github.com/Inception3D/GenFusion360",
+      "description": "Imagine a World with an Evolving Panoramic Memory",
+      "category": "category_23",
+      "purpose": "Imagine a World with an Evolving Panoramic Memory",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Imagine a World with an Evolving Panoramic Memory Sibo Wu 1 , Binbin Huang 2 , Shenhan Qian 3 , Huachen Gao 1 , Anpei Chen 1 1 Westlake University · 2 The University of Hong Kong · 3 Technical University of Munich **GenFusion360** turns a few photos into an explorable 3D Gaussian scene.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Inception3D/GenFusion360/blob/main/README.md",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVQNsMQ",
       "name": "indexable-inc/blaze",
       "url": "https://github.com/indexable-inc/blaze",
