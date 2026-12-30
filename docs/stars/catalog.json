@@ -19468,7 +19468,7 @@
       "id": "R_kgDOOmy-aA",
       "name": "enescingoz/awesome-n8n-templates",
       "url": "https://github.com/enescingoz/awesome-n8n-templates",
-      "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
+      "description": "672 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more. Browse 17 categories, compare triggers and download JSON files to import into n8n.",
       "category": "category_17",
       "purpose": "Réutiliser des workflows n8n pour messagerie, services web et automatisations.",
       "keywords": [
@@ -19502,6 +19502,12 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection."
+        },
+        "date": "2026-12-30"
       }
     },
     {
@@ -60228,7 +60234,7 @@
       "id": "R_kgDOMLdodQ",
       "name": "screenpipe/screenpipe",
       "url": "https://github.com/screenpipe/screenpipe",
-      "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
+      "description": "YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
       "category": "category_17",
       "purpose": "Enregistrer le travail informatique pour retrouver le contexte et identifier des automatisations.",
       "keywords": [
@@ -60271,7 +60277,7 @@
         "previous": {
           "description": "YC (S26) | Open Computer History | Continuously record your company computer work, map your workflows, help you find work worth automating, and power your agents' context"
         },
-        "date": "2026-12-04"
+        "date": "2026-12-30"
       }
     },
     {

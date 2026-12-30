@@ -24,7 +24,7 @@
 - [datalab-to/surya](https://github.com/datalab-to/surya): OCR, layout analysis, reading order, table recognition in 90+ languages.
 - [docling-project/docling](https://github.com/docling-project/docling): Get your documents ready for gen AI.
 - [docnano-ai/docnano](https://github.com/docnano-ai/docnano): A fast, lightweight, and completely local document parsing application built with LiteParse and OCRia-nano.
-- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more.
+- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates): 672 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Firecrawl is the knowledge infrastructure to make your agents smarter.
 - [firecrawl/firecrawl-blood](https://github.com/firecrawl/firecrawl-blood): Firecrawl Local, rebuilt in Blood.
@@ -55,7 +55,7 @@
 - [riyagoelrs/tiktok-scraper](https://github.com/riyagoelrs/tiktok-scraper): Starred repository.
 - [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai): Python scraper based on AI.
 - [scrapy/scrapy](https://github.com/scrapy/scrapy): Scrapy, a fast high-level web crawling &amp; scraping framework for Python.
-- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp): SerpApi MCP Server for Google and other search engine results.
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn): Beautiful pdf components, built on Takumi and Forme.
 - [shift-labs-ai/markit](https://github.com/shift-labs-ai/markit): 🖍️ Convert anything to markdown.
