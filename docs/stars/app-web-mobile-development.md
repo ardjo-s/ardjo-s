@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**145 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**146 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -67,6 +67,7 @@
 - [InsForge/InsForge](https://github.com/InsForge/InsForge): The all-in-one, open-source backend platform for agentic coding.
 - [instantdb/instant](https://github.com/instantdb/instant): Instant is the best backend for AI-coded apps.
 - [ion-design/ditto.site](https://github.com/ion-design/ditto.site): Starred repository.
+- [jasonkneen/chadcn](https://github.com/jasonkneen/chadcn): Native and web UI in C++ with Qt 6 and WebAssembly.
 - [jasonzh0/blocked-by-theo](https://github.com/jasonzh0/blocked-by-theo): Read-only X block check, live wall and personalized share cards built with Cloudflare Workers and D1.
 - [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty): The fastest TypeScript animation engine on the web.
 - [jonobr1/two.js](https://github.com/jonobr1/two.js): A renderer agnostic two-dimensional drawing api for the web.
