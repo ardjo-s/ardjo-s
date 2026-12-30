@@ -35032,7 +35032,7 @@
       "id": "R_kgDORq1joQ",
       "name": "kody-hq/kody",
       "url": "https://github.com/kody-hq/kody",
-      "description": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody.",
+      "description": "Development moved to Kody. Send changes to https://kody.codes/@kody-ops/kody and use Ship. GitHub is for npm and the MCP Registry.",
       "category": "category_04",
       "purpose": "Cloud portable de mémoire, secrets, code et automatisations des agents via MCP.",
       "keywords": [
@@ -35063,6 +35063,12 @@
         "previous": {
           "category": "category_05"
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody."
+        },
+        "date": "2026-12-30"
       }
     },
     {
