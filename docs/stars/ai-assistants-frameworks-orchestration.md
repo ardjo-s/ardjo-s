@@ -141,7 +141,7 @@
 - [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat): Your agent team, in one group chat.
 - [ruvnet/ruflo](https://github.com/ruvnet/ruflo): 🌊 The original agent harness.
 - [sarthakguptadev/AppuBot](https://github.com/sarthakguptadev/AppuBot): AppuBot: open source Grok Bot alternative.
-- [setall-ai/openwaka](https://github.com/setall-ai/openwaka): Open Source AI employee: Not a chatbot.
+- [setall-ai/setall](https://github.com/setall-ai/setall): Open Source AI employee: Not a chatbot.
 - [shannhk/hermes-agent-control-room](https://github.com/shannhk/hermes-agent-control-room): Control Room-first template for managing Hermes agents from one VPS agent to specialist teams and orchestrated workflows.
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1.
 - [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd): A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run.
