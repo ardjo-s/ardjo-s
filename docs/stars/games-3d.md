@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**333 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**335 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -204,6 +204,7 @@
 - [mrdoob/three.js](https://github.com/mrdoob/three.js): JavaScript 3D Library.
 - [MrNeRF/awesome-3D-gaussian-splatting](https://github.com/MrNeRF/awesome-3D-gaussian-splatting): Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months.
 - [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio): Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
+- [mubarakmarafa/vessel](https://github.com/mubarakmarafa/vessel): A node-based geometry pipeline for abstract motion graphics.
 - [Mugen87/yuka](https://github.com/Mugen87/yuka): JavaScript library for developing Game AI.
 - [muratozturkdev/homescape](https://github.com/muratozturkdev/homescape): Your Home Assistant home as a live, interactive 3D dollhouse.
 - [muskie82/MonoGS](https://github.com/muskie82/MonoGS): [CVPR'24 Highlight &amp; Best Demo Award] Gaussian Splatting SLAM.
@@ -297,6 +298,7 @@
 - [Tencent-Hunyuan/HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0): HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds.
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
 - [thecuvii/solaris](https://github.com/thecuvii/solaris): Starred repository.
+- [TheOrcDev/orc-blood](https://github.com/TheOrcDev/orc-blood): An open-source 3D game engine for coding agents.
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything): Film a place on your phone, get it back in Blender at real size.
 - [TokisanGames/Sky3D](https://github.com/TokisanGames/Sky3D): Atmospheric Day/Night Cycle for Godot 4.
 - [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D): A high performance, editable terrain system for Godot 4.

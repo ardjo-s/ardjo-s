@@ -22624,6 +22624,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWn2YOw",
+      "name": "forgoneops/blood-craft-anything",
+      "url": "https://github.com/forgoneops/blood-craft-anything",
+      "description": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning & standalone Blood app synthesis. 104 CLI + MCP 2024-11-05 tools in one 4.5 MB binary.",
+      "category": "category_18",
+      "purpose": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning & standalone Blood app synthesis",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning & standalone Blood app synthesis. 104 CLI + MCP 2024-11-05 tools in one 4.5 MB binary.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/forgoneops/blood-craft-anything",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOHdHRYA",
       "name": "formbricks/formbricks",
       "url": "https://github.com/formbricks/formbricks",
@@ -32079,6 +32098,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWoN7rg",
+      "name": "jasonkneen/chadcn",
+      "url": "https://github.com/jasonkneen/chadcn",
+      "description": "Native and web UI in C++ with Qt 6 and WebAssembly",
+      "category": "category_12",
+      "purpose": "Native and web UI in C++ with Qt 6 and WebAssembly",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Native and web UI in C++ with Qt 6 and WebAssembly",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jasonkneen/chadcn",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUK9ZuQ",
@@ -43976,6 +44014,25 @@
           "category": "category_03"
         }
       }
+    },
+    {
+      "id": "R_kgDOWmv6HA",
+      "name": "mubarakmarafa/vessel",
+      "url": "https://github.com/mubarakmarafa/vessel",
+      "description": "A node-based geometry pipeline for abstract motion graphics. Geometry Nodes fields + instancing, live patching, compositing, MCP for agents. Written in Blood, native Mac-first.",
+      "category": "category_23",
+      "purpose": "A node-based geometry pipeline for abstract motion graphics",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A node-based geometry pipeline for abstract motion graphics. Geometry Nodes fields + instancing, live patching, compositing, MCP for agents. Written in Blood, native Mac-first.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/mubarakmarafa/vessel",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOJLVrdQ",
@@ -66410,6 +66467,25 @@
       "evidence_url": "https://github.com/theoephraim/sshush",
       "evidence_read_at": "2026-12-19",
       "classification_source": "jev:2026-12-19",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
+      "id": "R_kgDOWi_-Zw",
+      "name": "TheOrcDev/orc-blood",
+      "url": "https://github.com/TheOrcDev/orc-blood",
+      "description": "An open-source 3D game engine for coding agents. Say what you want to play, and your agent builds it. Early version.",
+      "category": "category_23",
+      "purpose": "An open-source 3D game engine for coding agents",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An open-source 3D game engine for coding agents. Say what you want to play, and your agent builds it. Early version.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/TheOrcDev/orc-blood",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },
