@@ -65998,6 +65998,25 @@
       }
     },
     {
+      "id": "R_kgDOQMPGcg",
+      "name": "the-momentum/open-wearables",
+      "url": "https://github.com/the-momentum/open-wearables",
+      "description": "Self-hosted platform to unify wearable health data through one AI-ready API.",
+      "category": "category_22",
+      "purpose": "Self-hosted platform to unify wearable health data through one AI-ready API",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Self-hosted platform to unify wearable health data through one AI-ready API.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/the-momentum/open-wearables",
+      "evidence_read_at": "2026-12-30",
+      "classification_source": "jev:2026-12-30",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWZowmg",
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
