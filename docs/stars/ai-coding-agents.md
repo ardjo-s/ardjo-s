@@ -2,7 +2,7 @@
 
 > AI agents whose primary job is building and maintaining software.
 
-**131 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**132 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -99,6 +99,7 @@
 - [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): Plan, run and supervise fleets of agents from task to merged PR.
 - [overment/limen](https://github.com/overment/limen): Turn GitHub issues into reviewed PRs on your own machines with sandboxed Pi agents.
 - [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev): Paradev is an open-source Codex App and Conductor alternative.
+- [parthchilwerwar/Scarlet](https://github.com/parthchilwerwar/Scarlet): Starred repository.
 - [ParthJadhav/codex-controller](https://github.com/ParthJadhav/codex-controller): Use a DualSense as a physical control surface for Codex on macOS.
 - [PeonPing/peon-ping](https://github.com/PeonPing/peon-ping): Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): The best way to control Claude Code, Codex and more from any computer or phone.

@@ -51945,6 +51945,27 @@
       }
     },
     {
+      "id": "R_kgDOWmUeYg",
+      "name": "parthchilwerwar/Scarlet",
+      "url": "https://github.com/parthchilwerwar/Scarlet",
+      "description": "",
+      "category": "category_01",
+      "purpose": "Auto-classified as AI Coding Agents.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "Scarlet The small, fast code editor with a team of AI agents inside, where you have the last word.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/parthchilwerwar/Scarlet/blob/main/README.md",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORg1tPA",
       "name": "ParthJadhav/app-store-screenshots",
       "url": "https://github.com/ParthJadhav/app-store-screenshots",
@@ -58186,6 +58207,27 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWorq_A",
+      "name": "rohanarun/OpenSceneAnything",
+      "url": "https://github.com/rohanarun/OpenSceneAnything",
+      "description": "",
+      "category": "category_23",
+      "purpose": "Auto-classified as Games & 3D.",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# OpenSceneAnything An open, **unofficial** implementation of the method in SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video .",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/rohanarun/OpenSceneAnything/blob/main/README.md",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOV9g3_g",
