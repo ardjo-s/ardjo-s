@@ -73,7 +73,7 @@
 - [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills): Starred repository.
 - [cnr-isti-vclab/meshlab](https://github.com/cnr-isti-vclab/meshlab): The open source mesh processing system.
 - [cnr-isti-vclab/PyMeshLab](https://github.com/cnr-isti-vclab/PyMeshLab): The open source mesh processing python library.
-- [codepawl/crucible](https://github.com/codepawl/crucible): An open optimized 3D engine you run in your own pages.
+- [codepawl/crucible](https://github.com/codepawl/crucible) · archived: An open optimized 3D engine you run in your own pages.
 - [CoderGamester/mcp-unity](https://github.com/CoderGamester/mcp-unity): Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf and other IDEs.
 - [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp): MCP server for interfacing with Godot game engine.
 - [colmap/colmap](https://github.com/colmap/colmap): COLMAP - Structure-from-Motion and Multi-View Stereo.

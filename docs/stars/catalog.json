@@ -13522,7 +13522,7 @@
       "review_required": false,
       "evidence_quote": "3D engine that AI agents drive",
       "evidence_status": "description_only",
-      "archived": false,
+      "archived": true,
       "fork": false,
       "evidence_url": "https://github.com/codepawl/crucible",
       "evidence_read_at": "2026-12-04",
@@ -13531,9 +13531,10 @@
       "classification_confidence": "high",
       "metadata_refresh": {
         "previous": {
-          "description": "3D engine that AI agents drive"
+          "description": "3D engine that AI agents drive",
+          "archived": false
         },
-        "date": "2026-12-25"
+        "date": "2026-12-31"
       }
     },
     {
