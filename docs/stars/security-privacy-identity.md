@@ -76,7 +76,7 @@
 - [RedHatProductSecurity/prodsec-skills](https://github.com/RedHatProductSecurity/prodsec-skills): Security skills for AI coding assistants and agentic systems.
 - [ryanfren/AgentCloak](https://github.com/ryanfren/AgentCloak): Secure email proxy for AI agents — content filtering, PII redaction, and prompt injection detection over MCP.
 - [sai2fast/zword](https://github.com/sai2fast/zword): The reverse engineering engine built for AI agents.
-- [soxoj/maigret](https://github.com/soxoj/maigret): 🕵️‍♂️ Collect a dossier on a person by username from 6K websites.
+- [soxoj/maigret](https://github.com/soxoj/maigret): 🕵️‍♂️ Collect a dossier on a person by username from 30K websites.
 - [spring-projects/spring-security](https://github.com/spring-projects/spring-security): Spring Security.
 - [starc007/dotsafe](https://github.com/starc007/dotsafe): Local-first, zero-knowledge secret manager for developers.
 - [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.

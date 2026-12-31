@@ -16395,9 +16395,9 @@
     },
     {
       "id": "R_kgDOVs5fvQ",
-      "name": "DeepanshuMishraa/dither-kit-rs",
-      "url": "https://github.com/DeepanshuMishraa/dither-kit-rs",
-      "description": "Ordered-dither charts, buttons, gradients and backgrounds for GPUI Kit and Ratatui.",
+      "name": "DeepanshuMishraa/ditherworks",
+      "url": "https://github.com/DeepanshuMishraa/ditherworks",
+      "description": "Ordered-dither charts, controls and animated surfaces for desktop and terminal apps.",
       "category": "category_11",
       "purpose": "Ordered-dither charts, buttons, gradients and backgrounds for GPUI Kit and Ratatui",
       "keywords": [],
@@ -16410,7 +16410,15 @@
       "evidence_read_at": "2026-11-16",
       "classification_source": "jev:2026-11-16",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "DeepanshuMishraa/dither-kit-rs",
+          "url": "https://github.com/DeepanshuMishraa/dither-kit-rs",
+          "description": "Ordered-dither charts, buttons, gradients and backgrounds for GPUI Kit and Ratatui."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOUrnNpw",
@@ -63290,7 +63298,7 @@
       "id": "MDEwOlJlcG9zaXRvcnkyNzUzODY5MTA=",
       "name": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "category": "category_18",
       "purpose": "Recherche les comptes associés à un pseudonyme et assemble un dossier OSINT.",
       "keywords": [
@@ -63322,6 +63330,12 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites"
+        },
+        "date": "2026-12-31"
       }
     },
     {
