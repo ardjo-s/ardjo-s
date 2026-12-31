@@ -187,7 +187,7 @@
 - [vincentkoc/agentrinse](https://github.com/vincentkoc/agentrinse): Safe, local-first cleanup planning for agentic development.
 - [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?".
 - [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite): ⚡️ A curated list of awesome things related to Vite.js.
-- [waynesutton/blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo): Unofficial, experimental community quickstart, docs, and live demo for connecting the Blood programming language (anomalyco/blood) to Convex.
+- [waynesutton/blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo): Blood community index of apps, tools and resources built with Anomaly's Blood language and convex quickstart.
 - [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler): The fastest Rust Compiler on Earth.
 - [wired-layer-co-labs/uv-blood](https://github.com/wired-layer-co-labs/uv-blood): Rewrite of uv in Blood.
 - [wlsdks/ontology-atlas](https://github.com/wlsdks/ontology-atlas): A desktop app for work you hand to AI agents.

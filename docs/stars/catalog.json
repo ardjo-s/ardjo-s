@@ -71943,7 +71943,7 @@
       "id": "R_kgDOWh2gCA",
       "name": "waynesutton/blood-convex-quickstart-demo",
       "url": "https://github.com/waynesutton/blood-convex-quickstart-demo",
-      "description": "Unofficial, experimental community quickstart, docs, and live demo for connecting the Blood programming language (anomalyco/blood) to Convex. ",
+      "description": " Blood community index of apps, tools and resources built with Anomaly's Blood language and convex quickstart",
       "category": "category_13",
       "purpose": "Unofficial, experimental community quickstart, docs, and live demo for connecting the Blood programming language (anomalyco/blood) to Convex",
       "keywords": [],
@@ -71956,7 +71956,13 @@
       "evidence_read_at": "2026-12-31",
       "classification_source": "jev:2026-12-31",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Unofficial, experimental community quickstart, docs, and live demo for connecting the Blood programming language (anomalyco/blood) to Convex. "
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOPRMXrw",
