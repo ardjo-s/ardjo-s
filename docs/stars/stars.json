@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3265,
+  "repository_count": 3266,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":132},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":37},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":99}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":99},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -919,6 +920,7 @@
     {"id":"R_kgDOVXvjDw","name":"every-app/open-crm","url":"https://github.com/every-app/open-crm","description":"Companies, contacts and deals, kept up to date by a research agent. An EveryApp app.","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Maintenir contacts et entreprises à jour depuis emails et réunions avec un agent.","keywords":["agents","science","travail"]},
     {"id":"R_kgDOVXvk8w","name":"every-app/open-mail","url":"https://github.com/every-app/open-mail","description":"A team inbox with an AI agent that reads, drafts and sends email on your domain. An EveryApp app.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Recevoir les emails d’équipe sur son domaine et faire préparer les réponses par IA.","keywords":["agents","travail"]},
     {"id":"R_kgDORanENg","name":"every-app/open-seo","url":"https://github.com/every-app/open-seo","description":"Open source alternative to Semrush and Ahrefs","category":"Marketing, Sales & Careers","category_id":"category_20","archived":false,"fork":false,"purpose":"Outil SEO ouvert alternatif à Semrush et Ahrefs.","keywords":["retrouver des informations","agents","automatiser","analyse","marketing","science","backlink-analysis","keyword-research","mcp","seo","seo-tools","site-audit","google-search-console-mcp","seo-agent"]},
+    {"id":"R_kgDOWlUVeg","name":"every-app/openhawk","url":"https://github.com/every-app/openhawk","description":"The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOP_gZVQ","name":"EveryInc/compound-engineering-plugin","url":"https://github.com/EveryInc/compound-engineering-plugin","description":"Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Skills d’ingénierie organisant exploration, planification, réalisation, revue et capitalisation.","keywords":["tests","compound","engineering"]},
     {"id":"R_kgDORjr6RA","name":"EveryInc/proof-sdk","url":"https://github.com/EveryInc/proof-sdk","description":"Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Construire des documents collaboratifs avec provenance et accès HTTP pour agents.","keywords":["agents","modèles IA"]},
     {"id":"R_kgDOSJtOOQ","name":"EveryInc/riffrec","url":"https://github.com/EveryInc/riffrec","description":"Capture golden product feedback sessions with screen, voice, DOM, network, and console context for AI agents.","category":"Testing, Debugging & Code Quality","category_id":"category_14","archived":false,"fork":false,"purpose":"Capture des sessions de retour produit avec écran, voix, clics, réseau et console.","keywords":["voix","mémoire","agents","sessions"]},
