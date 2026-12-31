@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [driceroland/Search](https://github.com/driceroland/Search): A small, fast WebKit browser for macOS, by Office Commun.
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
+- [fayazara/bloodstream](https://github.com/fayazara/bloodstream): See and control your Mac from any browser on your home network.
 - [feigeCode/navop](https://github.com/feigeCode/navop): Native desktop workspace for databases, servers, and AI — built with Rust and GPUI.
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
 - [fursonek/smooth](https://github.com/fursonek/smooth): A bar, home panel, Start and window switcher for Windows 11, written in Rust.

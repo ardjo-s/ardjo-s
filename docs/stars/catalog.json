@@ -21782,6 +21782,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWoIgsA",
+      "name": "fayazara/bloodstream",
+      "url": "https://github.com/fayazara/bloodstream",
+      "description": "See and control your Mac from any browser on your home network. Written in Blood.",
+      "category": "category_25",
+      "purpose": "See and control your Mac from any browser on your home network",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "See and control your Mac from any browser on your home network. Written in Blood.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/fayazara/bloodstream",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU1g4Hg",
       "name": "fayazara/coworkers",
       "url": "https://github.com/fayazara/coworkers",
