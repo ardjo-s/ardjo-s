@@ -2,13 +2,14 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**102 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [AbdelStark/awesome-jepa](https://github.com/AbdelStark/awesome-jepa): Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning.
+- [abundant-ai/frontier-rsi](https://github.com/abundant-ai/frontier-rsi): FrontierRSI: open-ended AI research tasks (8 of 27).
 - [aimclub/FEDOT](https://github.com/aimclub/FEDOT): Automated modeling and machine learning framework FEDOT.
 - [alansong1322/OpenVGL](https://github.com/alansong1322/OpenVGL): OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning.
 - [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) · review needed · low confidence: Open-source implementation of AlphaEvolve: an evolutionary coding agent that uses LLMs to discover and optimize algorithms for any problem you can score.

@@ -1485,6 +1485,27 @@
       }
     },
     {
+      "id": "R_kgDOVy4oEw",
+      "name": "abundant-ai/frontier-rsi",
+      "url": "https://github.com/abundant-ai/frontier-rsi",
+      "description": "FrontierRSI: open-ended AI research tasks (8 of 27)",
+      "category": "category_06",
+      "purpose": "FrontierRSI: open-ended AI research tasks (8 of 27)",
+      "keywords": [
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# FrontierRSI tasks FrontierRSI is a recursive self-improvement benchmark by Abundant: can an AI agent do the research and engineering needed to improve AI itself?",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/abundant-ai/frontier-rsi/blob/main/README.md",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOU9OKFg",
       "name": "academa-labs/manimgx",
       "url": "https://github.com/academa-labs/manimgx",
