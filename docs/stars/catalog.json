@@ -48387,7 +48387,7 @@
       "id": "R_kgDOWoe5sw",
       "name": "ogentoai/bloodstat",
       "url": "https://github.com/ogentoai/bloodstat",
-      "description": "The PostHog alternative that is one 3 MB program. Keep your PostHog SDK, change 2 lines. Written in Blood.",
+      "description": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.",
       "category": "category_16",
       "purpose": "The PostHog alternative that is one 3 MB program",
       "keywords": [
@@ -48411,7 +48411,13 @@
       "evidence_read_at": "2026-12-31",
       "classification_source": "jev:2026-12-31",
       "classification_rounds": 2,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "The PostHog alternative that is one 3 MB program. Keep your PostHog SDK, change 2 lines. Written in Blood."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOLJbk5A",
