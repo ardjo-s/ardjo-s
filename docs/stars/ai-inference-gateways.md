@@ -11,7 +11,7 @@
 - [0xSero/deepseek-v4-flash-0731-spark-sparkinfer](https://github.com/0xSero/deepseek-v4-flash-0731-spark-sparkinfer): Pinned one-DGX-Spark Docker recipe for DeepSeek V4 Flash with EXL3, SparkInfer, and 262K NVFP4 MLA KV cache.
 - [0xSero/reap-expert-swap](https://github.com/0xSero/reap-expert-swap): How much experts do we need to serve a model?.
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash): ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play.
-- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Next Generation Agentic Proxy for AI Agents and MCP servers.
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers.
 - [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo): A Datacenter Scale Distributed Inference Serving Framework.
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm): Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) · review needed · low confidence: Hundreds of models &amp; providers.
