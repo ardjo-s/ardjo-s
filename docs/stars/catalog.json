@@ -22586,7 +22586,7 @@
       "id": "R_kgDOWgnyfA",
       "name": "fonoster/answr",
       "url": "https://github.com/fonoster/answr",
-      "description": "Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.",
+      "description": "Ahead-of-Time compiler and runtime for voice and chat agents. Answr does the work before the conversation begins.",
       "category": "category_02",
       "purpose": "Ahead-of-Time compiler and runtime for Voice AI agents",
       "keywords": [],
@@ -22599,7 +22599,13 @@
       "evidence_read_at": "2026-12-25",
       "classification_source": "jev:2026-12-25",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxMjAxNDk5NzQ=",
