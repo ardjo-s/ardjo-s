@@ -27361,6 +27361,37 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWnoidQ",
+      "name": "grotadmorv/bloodana",
+      "url": "https://github.com/grotadmorv/bloodana",
+      "description": "Grafana, rebuilt in Blood. Dashboards, PromQL and alerts in one 11 MB program: 500 people on a 1 GB server, where Grafana runs out of memory.",
+      "category": "category_15",
+      "purpose": "Grafana, rebuilt in Blood",
+      "keywords": [
+        "alerting",
+        "blood",
+        "blood-lang",
+        "dashboard",
+        "grafana",
+        "metrics",
+        "monitoring",
+        "observability",
+        "prometheus",
+        "self-hosted",
+        "Python"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Bloodana **Grafana, rebuilt in Blood .** Query, chart and alert on your metrics from one 11 MB program.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/grotadmorv/bloodana/blob/main/README.md",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORj5hbw",
       "name": "gsd-build/gsd-2",
       "url": "https://github.com/gsd-build/gsd-2",
@@ -63792,6 +63823,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWoF77w",
+      "name": "Sstobo/bloodlathe",
+      "url": "https://github.com/Sstobo/bloodlathe",
+      "description": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
+      "category": "category_23",
+      "purpose": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Sstobo/bloodlathe",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/53052406871",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOJygEMA",

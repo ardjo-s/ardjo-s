@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**339 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**340 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -289,6 +289,7 @@
 - [splinetool/react-spline](https://github.com/splinetool/react-spline): React component for Spline scenes.
 - [sprmn24/hermes-game-forge](https://github.com/sprmn24/hermes-game-forge): Starred repository.
 - [sshkeda/minecraft-server-on-orange-cloud](https://github.com/sshkeda/minecraft-server-on-orange-cloud): Run a Minecraft Java server entirely on Cloudflare.
+- [Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe): A Blood language pipeline that converts images to 3d models with skeletons and procedural animation.
 - [Stability-AI/stable-fast-3d](https://github.com/Stability-AI/stable-fast-3d): SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement.
 - [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste): Gives your coding agent taste for 3D worlds.
 - [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games): Rated, auto-refreshed list of decompiled, recompiled &amp; reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.

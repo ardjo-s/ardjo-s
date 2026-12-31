@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**86 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**87 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -40,6 +40,7 @@
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli): A CLI for interacting with Google Colab runtimes.
 - [grafana/grafana](https://github.com/grafana/grafana): The open and composable observability and data visualization platform.
 - [grisetio/t3os-anywhere](https://github.com/grisetio/t3os-anywhere): Remote SSH installer for t3os with VPS networking, native snapshots, and automated verification.
+- [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana): Grafana, rebuilt in Blood.
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
