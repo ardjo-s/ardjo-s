@@ -2204,7 +2204,7 @@
       "id": "R_kgDOWfdyHg",
       "name": "afterlight-engineering/open-maker",
       "url": "https://github.com/afterlight-engineering/open-maker",
-      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "description": "Free, open-source AI text-to-CAD for 3D printing. Design in your browser or on Mac, Windows and Linux. Slice multiple print beds with OrcaSlicer or Bambu Studio on desktop. Use Open Maker AI or bring Claude Code, Codex or Cursor. An alternative to Claude’s 3D Builds. Made by Afterlight Engineering.",
       "category": "category_24",
       "purpose": "If you can describe it, you can make it",
       "keywords": [],
@@ -2217,7 +2217,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOOmBWgw",

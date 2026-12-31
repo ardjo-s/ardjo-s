@@ -8,7 +8,7 @@
 
 ## Stars
 
-- [afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker): If you can describe it, you can make it.
+- [afterlight-engineering/open-maker](https://github.com/afterlight-engineering/open-maker): Free, open-source AI text-to-CAD for 3D printing.
 - [ai-hpc/ai-hardware-engineer-roadmap](https://github.com/ai-hpc/ai-hardware-engineer-roadmap): Master AI inference, AI agent harness systems, and hardware engineering — then design a physical AI chip.
 - [allenai/molmoact2](https://github.com/allenai/molmoact2): Official Repository for MolmoAct2.
 - [amazon-far/holosoma](https://github.com/amazon-far/holosoma): Starred repository.
