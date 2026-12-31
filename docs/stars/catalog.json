@@ -32094,6 +32094,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWoPnoQ",
+      "name": "jasonkneen/3cpp",
+      "url": "https://github.com/jasonkneen/3cpp",
+      "description": "Replace the Three.js runtime for supported JavaScript scenes with C++ rendering via WebAssembly, WebGL 2, WebGPU and native Metal.",
+      "category": "category_23",
+      "purpose": "Replace the Three.js runtime for supported JavaScript scenes with C++ rendering via WebAssembly, WebGL 2, WebGPU and native Metal",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Replace the Three.js runtime for supported JavaScript scenes with C++ rendering via WebAssembly, WebGL 2, WebGPU and native Metal.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/jasonkneen/3cpp",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSIstbw",
       "name": "jasonkneen/agent-simulator",
       "url": "https://github.com/jasonkneen/agent-simulator",
@@ -67387,6 +67406,25 @@
       "evidence_status": "readme_read_excerpt",
       "archived": false,
       "fork": false
+    },
+    {
+      "id": "R_kgDOWm_Ahw",
+      "name": "tobi/try-blood",
+      "url": "https://github.com/tobi/try-blood",
+      "description": "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.",
+      "category": "category_25",
+      "purpose": "An inline fuzzy picker for ephemeral workspaces, written in Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/tobi/try-blood",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOUO7fOw",

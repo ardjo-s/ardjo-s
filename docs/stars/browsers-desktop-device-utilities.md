@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**96 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -95,6 +95,7 @@
 - [ThariqS/ai-newtab](https://github.com/ThariqS/ai-newtab): Claude generates a daily new tab page based on your browser history.
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw): The open source menu bar manager.
 - [tobi/disktree](https://github.com/tobi/disktree): A treemap for finding and removing what fills your disk, for Omarchy.
+- [tobi/try-blood](https://github.com/tobi/try-blood): An inline fuzzy picker for ephemeral workspaces, written in Blood.
 - [ViceVerse-cz/Serein](https://github.com/ViceVerse-cz/Serein): Tiny, Performant &amp; 100% Native client for Discord made in Rust.
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils): Free and open-source macOS menu bar toolkit.
 - [weihyo/ropy](https://github.com/weihyo/ropy): Cross-platform, lightweight clipboard manager written in Rust and GPUI.
