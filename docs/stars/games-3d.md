@@ -60,7 +60,7 @@
 - [Bochyn/LiDAR-to-CAD](https://github.com/Bochyn/LiDAR-to-CAD): An AI agent skill for interior LiDAR scans.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5): Tool for automatic PS5 executables porting to Linux and Windows.
 - [BradyAJohnston/MolecularNodes](https://github.com/BradyAJohnston/MolecularNodes): Toolbox for molecular animations in Blender, powered by Geometry Nodes.
-- [bulletphysics/bullet3](https://github.com/bulletphysics/bullet3): Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
+- [bulletphysics/bullet4](https://github.com/bulletphysics/bullet4): Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3): Depth Anything 3.
 - [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot): A curated list of free/libre plugins, scripts and add-ons for Godot.
 - [call-me-sensei-app/angelo](https://github.com/call-me-sensei-app/angelo): Angelo by Call Me Sensei: AI-assisted 3D creation, built on Blender.
@@ -97,7 +97,7 @@
 - [EddizEge/nobody](https://github.com/EddizEge/nobody): A man who does not exist, drawn live in your browser.
 - [effekseer/Effekseer](https://github.com/effekseer/Effekseer): Starred repository.
 - [egeozin/open-scenes](https://github.com/egeozin/open-scenes): One image.
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills): Professional Blender 5.3 skills for AI agents.
 - [Enderfga/PixRenderer](https://github.com/Enderfga/PixRenderer): VAE-free streaming generative reference rendering.
 - [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin): Starred repository.
 - [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh): Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests.

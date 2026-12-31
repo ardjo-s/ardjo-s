@@ -10924,8 +10924,8 @@
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxNjA1NTk4",
-      "name": "bulletphysics/bullet3",
-      "url": "https://github.com/bulletphysics/bullet3",
+      "name": "bulletphysics/bullet4",
+      "url": "https://github.com/bulletphysics/bullet4",
       "description": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
       "category": "category_23",
       "purpose": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc",
@@ -10939,7 +10939,14 @@
       "evidence_read_at": "2026-12-24",
       "classification_source": "jev:2026-12-24",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "bulletphysics/bullet3",
+          "url": "https://github.com/bulletphysics/bullet3"
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOVp-M8A",
@@ -19055,7 +19062,7 @@
       "id": "R_kgDOVJ8ICw",
       "name": "EL4CTEO/blender-skills",
       "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "description": "Professional Blender 5.3 skills for AI agents",
       "category": "category_23",
       "purpose": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA",
       "keywords": [],
@@ -19068,13 +19075,19 @@
       "evidence_read_at": "2026-11-18",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/44222592453",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOV2sUSw",
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
       "category": "category_14",
       "purpose": "Don't rewrite it in Rust",
       "keywords": [],
@@ -19104,7 +19117,7 @@
         "previous": {
           "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
         },
-        "date": "2026-12-19"
+        "date": "2026-12-31"
       }
     },
     {
