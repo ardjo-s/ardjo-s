@@ -26,7 +26,7 @@
 - [doop-design/design-evals](https://github.com/doop-design/design-evals): Evals for visual design quality: web UI and marketing assets.
 - [dosu-ai/seshi](https://github.com/dosu-ai/seshi): Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions.
 - [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness): A framework for few-shot evaluation of language models.
-- [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Understand Your Agents.
+- [ellis-x/TraceVista](https://github.com/ellis-x/TraceVista): Hierarchical Cognitive Compression for Agent Trajectories.
 - [Entelligence-AI/agentplay](https://github.com/Entelligence-AI/agentplay): Replay your coding agent sessions as a map and a timeline.
 - [evidentlyai/evidently](https://github.com/evidentlyai/evidently): Evidently is ​​an open-source ML and LLM observability framework.
 - [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io): Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.

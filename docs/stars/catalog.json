@@ -19279,7 +19279,7 @@
       "id": "R_kgDOU3GlmA",
       "name": "ellis-x/TraceVista",
       "url": "https://github.com/ellis-x/TraceVista",
-      "description": "Understand Your Agents. Turn agent logs into interactive maps and stories. Explore decisions, replay the work, and get answers linked to the original evidence. For coding, research, and creative workflows.",
+      "description": "Hierarchical Cognitive Compression for Agent Trajectories. Turn long agent logs into interactive maps and stories. Zoom in on key decisions, replay the work, and get answers linked to the original evidence. For coding, research, and creative workflows.",
       "category": "category_08",
       "purpose": "Explorer les trajectoires d’agents avec cartes interactives et preuves d’origine.",
       "keywords": [
@@ -19304,9 +19304,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "Superone77/TraceVista",
-          "url": "https://github.com/Superone77/TraceVista"
+          "url": "https://github.com/Superone77/TraceVista",
+          "description": "Understand Your Agents. Turn agent logs into interactive maps and stories. Explore decisions, replay the work, and get answers linked to the original evidence. For coding, research, and creative workflows."
         },
-        "date": "2026-12-04"
+        "date": "2026-12-31"
       }
     },
     {
