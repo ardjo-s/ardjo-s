@@ -4,7 +4,7 @@
   "repository_count": 3261,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":131},
-    {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
+    {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":166},
     {"id":"category_03","name":"Agent Methods, Skills & Configuration","slug":"agent-methods-skills-configuration","count":213},
     {"id":"category_04","name":"Agent Tools & Environments","slug":"agent-tools-environments","count":149},
     {"id":"category_05","name":"AI Memory, Context & RAG","slug":"ai-memory-context-rag","count":77},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":36},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":99},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":99}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -406,7 +405,7 @@
     {"id":"MDEwOlJlcG9zaXRvcnkyODEwNzM4Njg=","name":"baserow/baserow","url":"https://github.com/baserow/baserow","description":"Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"Build databases, automations, apps & agents with AI — no code","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOWQRaHg","name":"BasisResearch/mosshi","url":"https://github.com/BasisResearch/mosshi","description":"An ssh replacement optimised for agents. mosshi mosshi, anyone there?","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"An ssh replacement optimised for agents","keywords":["Lean"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOQHh8ng","name":"bastani-inc/atomic","url":"https://github.com/bastani-inc/atomic","description":"The verifiable coding agent runtime. Define your coding agent's process in natural language with stages, checks, and approval gates instead of hoping it follows your instructions. Primitives for verifiable software factories.","category":"AI Coding Agents","category_id":"category_01","archived":false,"fork":false,"purpose":"Runtime d’agent réalisant recherche, implémentation et vérification de travaux longs.","keywords":["retrouver des informations","coder","agents","inférence","science"]},
-    {"id":"R_kgDOR3Graw","name":"bayesimpact/bayes-platform","url":"https://github.com/bayesimpact/bayes-platform","description":"","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOR3Graw","name":"bayesimpact/bayes-platform","url":"https://github.com/bayesimpact/bayes-platform","description":"","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Auto-classified as AI Assistants, Frameworks & Orchestration.","keywords":["TypeScript"],"classification_confidence":"high","classification_rounds":2},
     {"id":"R_kgDOWCElXQ","name":"bddicken/rostgres","url":"https://github.com/bddicken/rostgres","description":"PostgreSQL 19, ported to Rust in place","category":"Data, Databases & GIS","category_id":"category_16","archived":false,"fork":false,"purpose":"PostgreSQL 19, ported to Rust in place","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOSSIbRw","name":"beenuar/AiSOC","url":"https://github.com/beenuar/AiSOC","description":"Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.","category":"Security, Privacy & Identity","category_id":"category_18","archived":false,"fork":false,"purpose":"Trier et investiguer des alertes de sécurité avec des agents et une traçabilité des décisions.","keywords":["sécurité","security","SOC","alertes"]},
     {"id":"R_kgDOTDrvdg","name":"benchflow-ai/awesome-evals","url":"https://github.com/benchflow-ai/awesome-evals","description":"A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.","category":"AI Evaluation & Observability","category_id":"category_08","archived":false,"fork":false,"purpose":"A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks","classification_confidence":"high","classification_rounds":1},
