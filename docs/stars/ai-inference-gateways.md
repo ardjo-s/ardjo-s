@@ -73,7 +73,7 @@
 - [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap): Reliable model swapping for any local AI server.
 - [MrMarciaOng/composer-api](https://github.com/MrMarciaOng/composer-api): Starred repository.
 - [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router): One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
-- [mw00/MayaEngine](https://github.com/mw00/MayaEngine): Run 26B-748B open MoE models locally across VRAM, RAM &amp; NVMe on NVIDIA, AMD &amp; Intel Arc (from 8 GB VRAM).
+- [mw00/MayaEngine](https://github.com/mw00/MayaEngine): An inference engine that runs large language models locally on the hardware you already own.
 - [navaneethkrishnansuresh/Inference-Engineering](https://github.com/navaneethkrishnansuresh/Inference-Engineering): Starred repository.
 - [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm): MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.
 - [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard): Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.
