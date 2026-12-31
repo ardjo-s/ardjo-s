@@ -8773,8 +8773,14 @@
       "review_required": false,
       "evidence_quote": "Atomic prioritizes quality over quick responses. Complex runs can take hours, days, or weeks because Atomic researches, implements, and verifies the work that quick coding-agent passes tend to leave to you.",
       "evidence_status": "read",
-      "archived": false,
-      "fork": false
+      "archived": true,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "archived": false
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOR3Graw",
