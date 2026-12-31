@@ -37528,7 +37528,7 @@
       "id": "R_kgDOVgVHyQ",
       "name": "libracoder/kiri",
       "url": "https://github.com/libracoder/kiri",
-      "description": "A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
+      "description": "A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
       "category": "category_15",
       "purpose": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running",
       "keywords": [
@@ -37572,7 +37572,7 @@
         "previous": {
           "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running."
         },
-        "date": "2026-12-29"
+        "date": "2026-12-31"
       }
     },
     {
