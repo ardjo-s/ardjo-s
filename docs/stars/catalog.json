@@ -5971,6 +5971,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWpCBEg",
+      "name": "anton-shuravin/anticancer-molecules-72",
+      "url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+      "description": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint.",
+      "category": "category_22",
+      "purpose": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewe",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVza32Q",
       "name": "antopilo/Loom",
       "url": "https://github.com/antopilo/Loom",

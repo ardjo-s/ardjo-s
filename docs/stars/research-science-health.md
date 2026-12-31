@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**36 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**37 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -13,6 +13,7 @@
 - [adidshaft/atria](https://github.com/adidshaft/atria): Open-source, local-first iOS companion for compatible WHOOP straps.
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw): Fully autonomous &amp; self-evolving research from idea to paper.
 - [alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch): Turn your coding agents into research agents.
+- [anton-shuravin/anticancer-molecules-72](https://github.com/anton-shuravin/anticancer-molecules-72): 72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM &amp; preprint.
 - [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity): Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization.
 - [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr): Self-hosted workout tracker that's fun to come back to.
 - [celltype/celltype-agent](https://github.com/celltype/celltype-agent): Starred repository.
