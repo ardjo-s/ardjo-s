@@ -35,14 +35,14 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,261 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,260 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
 | Category | Repos | Focus |
 | --- | ---: | --- |
 | [🤖 AI Coding Agents](docs/stars/ai-coding-agents.md) | 131 | AI agents whose primary job is building and maintaining software. |
-| [🕸 AI Assistants, Frameworks & Orchestration](docs/stars/ai-assistants-frameworks-orchestration.md) | 166 | General-purpose AI assistants, agent frameworks and orchestration platforms. |
+| [🕸 AI Assistants, Frameworks & Orchestration](docs/stars/ai-assistants-frameworks-orchestration.md) | 165 | General-purpose AI assistants, agent frameworks and orchestration platforms. |
 | [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 213 | Reusable agent methods, instructions, skills, prompts and configuration. |
 | [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 149 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
 | [💭 AI Memory, Context & RAG](docs/stars/ai-memory-context-rag.md) | 77 | Memory, context management, semantic retrieval and RAG for AI systems. |
