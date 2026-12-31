@@ -48346,6 +48346,36 @@
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/43613859551"
     },
     {
+      "id": "R_kgDOWoe5sw",
+      "name": "ogentoai/bloodstat",
+      "url": "https://github.com/ogentoai/bloodstat",
+      "description": "The PostHog alternative that is one 3 MB program. Keep your PostHog SDK, change 2 lines. Written in Blood.",
+      "category": "category_16",
+      "purpose": "The PostHog alternative that is one 3 MB program",
+      "keywords": [
+        "analytics",
+        "blood-lang",
+        "error-tracking",
+        "feature-flags",
+        "posthog",
+        "product-analytics",
+        "self-hosted",
+        "session-replay",
+        "surveys",
+        "JavaScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Bloodstat > The PostHog alternative that is one 3 MB program.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ogentoai/bloodstat/blob/main/README.md",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOLJbk5A",
       "name": "ogkalu2/comic-translate",
       "url": "https://github.com/ogkalu2/comic-translate",
