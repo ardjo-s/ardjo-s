@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**337 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**338 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -218,6 +218,7 @@
 - [nianticlabs/spz](https://github.com/nianticlabs/spz): File format for 3D Gaussian splats.
 - [niconielsen32/open-reality-view](https://github.com/niconielsen32/open-reality-view): Research replica of a surround-camera 'reality view': a causal, streaming 3D world rendered from a free virtual camera.
 - [nigelhartman/worldlabs_unity](https://github.com/nigelhartman/worldlabs_unity): A Unity package for generating and rendering 3D Gaussian Splatting scenes using the WorldLabs API.
+- [nodetool-ai/bloodrush](https://github.com/nodetool-ai/bloodrush): Deterministic game engine in pure Blood, with live reload, replay comparison and procedural art.
 - [nutti/fake-bpy-module](https://github.com/nutti/fake-bpy-module): Fake Blender Python API module collection for the code completion.
 - [nv-tlabs/3dgrut](https://github.com/nv-tlabs/3dgrut): Ray tracing and hybrid rasterization of Gaussian particles.
 - [nv-tlabs/Difix3D](https://github.com/nv-tlabs/Difix3D): [CVPR 2025 Oral &amp; Best Paper Finalist] Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models.

@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**242 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**243 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -131,6 +131,7 @@
 - [keenthemes/reui](https://github.com/keenthemes/reui): Design-forward shadcn kit for interfaces that stand out.
 - [kepano/obsidian-minimal-settings](https://github.com/kepano/obsidian-minimal-settings): Settings plugin to control colors and fonts in Minimal Theme.
 - [Kevin-Liu-01/Katagami](https://github.com/Kevin-Liu-01/Katagami): Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages.
+- [kiranvm143/platelix](https://github.com/kiranvm143/platelix): The Blood UI framework agents get right the first time.
 - [krutikkkkkkkkk/creative-ui](https://github.com/krutikkkkkkkkk/creative-ui): React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/&lt;name&gt;.
 - [legions-developer/evilcharts](https://github.com/legions-developer/evilcharts): EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.

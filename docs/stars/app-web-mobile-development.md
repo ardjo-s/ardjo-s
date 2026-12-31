@@ -2,13 +2,14 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**146 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**147 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [47ng/nuqs](https://github.com/47ng/nuqs): Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.
+- [agnogad/bloodify](https://github.com/agnogad/bloodify): Pure native Android music streaming app written in Blood + Plasma (1.05 MB ARM64 APK, zero JS/Expo).
 - [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify): Fast paragraph justification for the web.
 - [anolilab/lunora](https://github.com/anolilab/lunora): Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) · archived: OpenCode (Rune) desktop client and embeddable Rune session crates.

@@ -2,7 +2,7 @@
 
 > Memory, context management, semantic retrieval and RAG for AI systems.
 
-**76 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**77 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -56,6 +56,7 @@
 - [memvid/memvid](https://github.com/memvid/memvid): Memory layer for AI Agents.
 - [mex-memory/mex](https://github.com/mex-memory/mex): Team memory for engineers and their AI agents.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode): Free, local plugin that keeps tool output out of your coding agent's context window.
+- [monabji/blood-transfusion](https://github.com/monabji/blood-transfusion): Blood Transfusion is a fast, local proxy that trims redundant context to help cut token usage and API costs.
 - [nduckmink/arkon](https://github.com/nduckmink/arkon): Arkon: Enterprise AI Knowledge Hub &amp; MCP Server.
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology): Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data.
 - [NVIDIA/NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever): NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice.
