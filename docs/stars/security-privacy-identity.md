@@ -31,7 +31,7 @@
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [ente/ente](https://github.com/ente/ente): 💚 End-to-end encrypted cloud for everything.
 - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything): Find the holes before someone else does.
-- [forgoneops/blood-craft-anything](https://github.com/forgoneops/blood-craft-anything): 100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning &amp; standalone Blood app synthesis.
+- [forgoneops/blood-craft-anything](https://github.com/forgoneops/blood-craft-anything): BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows).
 - [frida/frida](https://github.com/frida/frida): Main repo for hosting release binaries.
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks): Find secrets with Gitleaks 🔑.
 - [gojue/ecapture](https://github.com/gojue/ecapture): Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation.

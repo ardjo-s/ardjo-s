@@ -22770,7 +22770,7 @@
       "id": "R_kgDOWn2YOw",
       "name": "forgoneops/blood-craft-anything",
       "url": "https://github.com/forgoneops/blood-craft-anything",
-      "description": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning & standalone Blood app synthesis. 104 CLI + MCP 2024-11-05 tools in one 4.5 MB binary.",
+      "description": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
       "category": "category_18",
       "purpose": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning & standalone Blood app synthesis",
       "keywords": [],
@@ -22783,7 +22783,13 @@
       "evidence_read_at": "2026-12-30",
       "classification_source": "jev:2026-12-30",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chromium), Anti-Slop UI critic, BLA counter-poisoning & standalone Blood app synthesis. 104 CLI + MCP 2024-11-05 tools in one 4.5 MB binary."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOWjVcOQ",
