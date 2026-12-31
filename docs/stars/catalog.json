@@ -8765,6 +8765,27 @@
       "fork": false
     },
     {
+      "id": "R_kgDOR3Graw",
+      "name": "bayesimpact/bayes-platform",
+      "url": "https://github.com/bayesimpact/bayes-platform",
+      "description": "",
+      "category": "category_02",
+      "purpose": "Auto-classified as AI Assistants, Frameworks & Orchestration.",
+      "keywords": [
+        "TypeScript"
+      ],
+      "review_required": false,
+      "evidence_quote": "# Bayes Platform **The open-source AI agent platform for public services.** Bayes Platform lets a public or social organisation build, evaluate and run AI agents that follow its own protocols, methods and boundaries rather than the model's defaults.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/bayesimpact/bayes-platform/blob/main/README.md",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWCElXQ",
       "name": "bddicken/rostgres",
       "url": "https://github.com/bddicken/rostgres",

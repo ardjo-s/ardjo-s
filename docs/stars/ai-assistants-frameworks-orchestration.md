@@ -2,7 +2,7 @@
 
 > General-purpose AI assistants, agent frameworks and orchestration platforms.
 
-**165 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**166 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -29,6 +29,7 @@
 - [av/harbor](https://github.com/av/harbor): Stop configuring your AI stack.
 - [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io): 💬 Typebot is a powerful chatbot builder that you can self-host.
 - [BasedHardware/omi](https://github.com/BasedHardware/omi): AI that sees your screen, listens to your conversations and tells you what to do.
+- [bayesimpact/bayes-platform](https://github.com/bayesimpact/bayes-platform): Starred repository.
 - [botseverywhere-ai/BotsEverywhere](https://github.com/botseverywhere-ai/BotsEverywhere): The open source team management tool for bots.
 - [browserbase/bell-stack](https://github.com/browserbase/bell-stack): BELL: the open source personal assistant powered by Browserbase, Stripe, Vercel, and Linq.
 - [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native): Apps that adapt to every person.
