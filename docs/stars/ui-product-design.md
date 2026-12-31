@@ -63,7 +63,7 @@
 - [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui): A library of creative canvas components.
 - [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits): The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences.
 - [ddoemonn/interior](https://github.com/ddoemonn/interior): micro-interactions for react, built for the half-second after a click.
-- [DeepanshuMishraa/ditherworks](https://github.com/DeepanshuMishraa/ditherworks): Ordered-dither charts, controls and animated surfaces for desktop and terminal apps.
+- [DeepanshuMishraa/ditherworks](https://github.com/DeepanshuMishraa/ditherworks): Ordered-dither charts, controls and animated backgrounds for Blood and Rust.
 - [DeepanshuMishraa/sheet](https://github.com/DeepanshuMishraa/sheet): A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.
 - [DioxusLabs/dioxus-components](https://github.com/DioxusLabs/dioxus-components): Accessible, unstyled, foundational components for Dioxus.
 - [dip/cmdk](https://github.com/dip/cmdk): Fast, unstyled command menu React component.
