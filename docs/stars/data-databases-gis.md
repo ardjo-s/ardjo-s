@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**105 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**106 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -21,6 +21,7 @@
 - [CesiumGS/cesium](https://github.com/CesiumGS/cesium): An open-source JavaScript library for world-class 3D globes and maps :earth_americas:.
 - [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse): ClickHouse® is a real-time analytics database management system.
 - [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB): Development at the speed of light.
+- [com-vitthalmirji/blood-spark](https://github.com/com-vitthalmirji/blood-spark): Use Apache Spark from Blood through Spark Connect.
 - [d3/d3](https://github.com/d3/d3): Bring data to life with SVG, Canvas and HTML.
 - [dagster-io/dagster](https://github.com/dagster-io/dagster): An orchestration platform for the development, production, and observation of data assets.
 - [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook): This is a repo with links to everything you'd ever want to learn about data engineering.

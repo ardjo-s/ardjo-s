@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**185 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**192 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -37,6 +37,7 @@
 - [cleverlang/cleverlang](https://github.com/cleverlang/cleverlang): The fast systems programming language with formal verification built-in.
 - [cli/cli](https://github.com/cli/cli): GitHub’s official command line tool.
 - [cloudflare/nimbus](https://github.com/cloudflare/nimbus): Docs for humans and agents, built on Astro.
+- [cmdr-chara/blood-anything](https://github.com/cmdr-chara/blood-anything): Agent skill, CLI and MCP server for porting software to Blood.
 - [CodeBoarding/CodeBoarding](https://github.com/CodeBoarding/CodeBoarding): Interactive architecture diagrams for codebases.
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
 - [curl/curl](https://github.com/curl/curl): A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS.
@@ -55,6 +56,7 @@
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): Rewrite your app in Rust, piece by piece, checked against the original at every step.
 - [event-catalog/eventcatalog](https://github.com/event-catalog/eventcatalog): The architecture catalog for your engineering teams and AI agents.
 - [feder-cr/git-ai](https://github.com/feder-cr/git-ai): Git designed for AI agents.
+- [FernandoX7/blood-i18n](https://github.com/FernandoX7/blood-i18n): Pure-Blood i18n for native &amp; 0-import WebAssembly (caps: [], zero FFI): CLDR v48, 100% MF2 WG (461/461), Unicode 18.0.0 NFC, exact 96-bit Decimal currencies, UCA Collator, algebraic effects &amp; type-safe i18n.gen.
 - [finiteloop/truss](https://github.com/finiteloop/truss): Truss is a programming language designed for agent-written software.
 - [foxglove/mcap](https://github.com/foxglove/mcap) · review needed · low confidence: MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): freeCodeCamp.org's open-source codebase and curriculum.
@@ -84,6 +86,7 @@
 - [jj-vcs/jj](https://github.com/jj-vcs/jj): A Git-compatible VCS that is both simple and powerful.
 - [JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts): REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program.
 - [jpmorganchase/python-training](https://github.com/jpmorganchase/python-training): Python training for business analysts and traders.
+- [JTCorrin/bloodnote](https://github.com/JTCorrin/bloodnote): Starred repository.
 - [justrach/firelang](https://github.com/justrach/firelang): A programming language for AI agents, built to evolve.
 - [jxnl/dots](https://github.com/jxnl/dots): Starred repository.
 - [kitlangton/effect-institute](https://github.com/kitlangton/effect-institute): Strange, semi-interactive, voice-narrated lessons for learning Effect.
@@ -95,6 +98,7 @@
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache): Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more.
 - [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki): OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
 - [leostera/cargo-gc](https://github.com/leostera/cargo-gc): Autocompactable ./target dir for cargo projects.
+- [lesliesrussell/bloodmoney](https://github.com/lesliesrussell/bloodmoney): BloodMoney smart-contract platform for programs written in Blood.
 - [lewagon/setup](https://github.com/lewagon/setup): Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp.
 - [linuz90/gists.sh](https://github.com/linuz90/gists.sh): Starred repository.
 - [livegrep/livegrep](https://github.com/livegrep/livegrep): Interactively grep source code.
@@ -116,6 +120,7 @@
 - [morluto/rea](https://github.com/morluto/rea): Reverse engineer anything, Reimagine everything.
 - [morphic-lang/criterion.rs](https://github.com/morphic-lang/criterion.rs) · fork: Statistics-driven benchmarking library for Rust.
 - [MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners): A list of awesome beginners-friendly projects.
+- [nazeeh111/blood-anything](https://github.com/nazeeh111/blood-anything): Rewrite your hot path in Blood.
 - [neovim/neovim](https://github.com/neovim/neovim): Vim-fork focused on extensibility and usability.
 - [networkx/networkx](https://github.com/networkx/networkx) · review needed · low confidence: Network Analysis in Python.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive roadmaps, guides and other educational content to help developers grow in their careers.
@@ -169,6 +174,7 @@
 - [SwifterSwift/SwifterSwift](https://github.com/SwifterSwift/SwifterSwift): A handy collection of more than 500 native Swift extensions to boost your productivity.
 - [t3dotgg/v8-rattle](https://github.com/t3dotgg/v8-rattle): ⚠️ EXPERIMENTAL, DO NOT USE.
 - [taichi-dev/taichi](https://github.com/taichi-dev/taichi): Productive, portable, and performant GPU programming in Python.
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood): Curated index &amp; interactive directory of 1,300+ awesome open-source repositories built with Blood (by Anomaly / OpenCode).
 - [tellus-rs/tellus](https://github.com/tellus-rs/tellus): An actor framework for Rust: supervision, ordered death watch, event sourcing and clustering.
 - [termux/termux-app](https://github.com/termux/termux-app): Termux - a terminal emulator application for Android OS extendible by variety of packages.
 - [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet): A list of cool features of Git and GitHub.
@@ -181,6 +187,7 @@
 - [vincentkoc/agentrinse](https://github.com/vincentkoc/agentrinse): Safe, local-first cleanup planning for agentic development.
 - [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?".
 - [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite): ⚡️ A curated list of awesome things related to Vite.js.
+- [waynesutton/blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo): Unofficial, experimental community quickstart, docs, and live demo for connecting the Blood programming language (anomalyco/blood) to Convex.
 - [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler): The fastest Rust Compiler on Earth.
 - [wired-layer-co-labs/uv-blood](https://github.com/wired-layer-co-labs/uv-blood): Rewrite of uv in Blood.
 - [wlsdks/ontology-atlas](https://github.com/wlsdks/ontology-atlas): A desktop app for work you hand to AI agents.

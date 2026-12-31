@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**97 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**99 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast): A native macOS launcher built for productivity.
 - [acsandmann/rift](https://github.com/acsandmann/rift): a tiling window manager for macos.
 - [adybag14-cyber/Crowser](https://github.com/adybag14-cyber/Crowser): Blood browser ported to rust.
+- [ahmed-dev25/bloodrewind](https://github.com/ahmed-dev25/bloodrewind): Search anything you saw on your screen - offline screen memory for Windows: local Windows OCR + SQLite FTS5, one 1.8 MB exe written in pure Blood.
 - [Alexays/Waybar](https://github.com/Alexays/Waybar): Highly customizable Wayland bar for Sway and Wlroots based compositors.
 - [anomalyco/darkline](https://github.com/anomalyco/darkline): Darkline: a free, native PDF reader and editor.
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman): A macOS tiling window manager with stable logical windows.
@@ -64,6 +65,7 @@
 - [kitze/unclutter](https://github.com/kitze/unclutter): WXT browser extension: Jev-powered page clutter removal with reusable template rules.
 - [kristoferlund/windowz](https://github.com/kristoferlund/windowz): Zero to desktop.
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird): Truly independent web browser.
+- [lesliesrussell/b4b](https://github.com/lesliesrussell/b4b): Terminal fuzzy finder written in Blood.
 - [levelsio/superlevels](https://github.com/levelsio/superlevels): A super Chrome extension I made that's safer than installing external malware/spyware-filled extensions that form a massive security risk, this one is open source and you can read and check the source code (with AI) before you install it, and customize it to your liking!.
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote): The fastest remote desktop.
 - [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer): Run iOS apps without actually installing them!.

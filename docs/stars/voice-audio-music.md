@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**81 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,6 +26,7 @@
 - [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech): SOTA Open Source TTS.
 - [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio): Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization.
 - [fonoster/fonoster](https://github.com/fonoster/fonoster): The AI that answers the phone.
+- [forktheseguys/blood-stt](https://github.com/forktheseguys/blood-stt): Five speech-to-text engines, written in Blood.
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp): Port of OpenAI's Whisper model in C/C++.
 - [goldfire/howler.js](https://github.com/goldfire/howler.js): Javascript audio library for the modern web.
 - [grapedjuice/aeri](https://github.com/grapedjuice/aeri): Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust.
