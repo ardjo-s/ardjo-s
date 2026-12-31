@@ -49626,8 +49626,14 @@
       "review_required": false,
       "evidence_quote": "Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere.",
       "evidence_status": "readme_read_excerpt",
-      "archived": false,
-      "fork": false
+      "archived": true,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "archived": false
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDORZ29ew",

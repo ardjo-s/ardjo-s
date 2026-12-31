@@ -157,7 +157,7 @@
 - [OnlyTerp/hermes-optimization-guide](https://github.com/OnlyTerp/hermes-optimization-guide): Hermes Agent setup, migration, LightRAG, Telegram, and skill creation guide.
 - [openai/plugins](https://github.com/openai/plugins): OpenAI Plugins.
 - [openai/role-specific-plugins](https://github.com/openai/role-specific-plugins): Role-specific Codex plugin templates.
-- [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex.
+- [openai/skills](https://github.com/openai/skills) · archived: Skills Catalog for Codex.
 - [openclaw/clawhub](https://github.com/openclaw/clawhub): Skill + Plugin Registry for OpenClaw.
 - [oso95/scroll-world](https://github.com/oso95/scroll-world): A skill that turn any brand into a scrollable 3D world landing page.
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors.
