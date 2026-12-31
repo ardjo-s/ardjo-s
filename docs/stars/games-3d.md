@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**338 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**339 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -268,6 +268,7 @@
 - [rive-app/rive-react](https://github.com/rive-app/rive-react): React runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map): [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction.
 - [RodZill4/material-maker](https://github.com/RodZill4/material-maker): A procedural textures authoring and 3D model painting tool based on the Godot game engine.
+- [rohanarun/OpenSceneAnything](https://github.com/rohanarun/OpenSceneAnything): Starred repository.
 - [rommapp/romm](https://github.com/rommapp/romm): A beautiful, powerful, self-hosted ROM manager and player.
 - [rtmandreyev/construct](https://github.com/rtmandreyev/construct): Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.
 - [rwwo8/OdysseyRecomp](https://github.com/rwwo8/OdysseyRecomp): A native PC port of Super Mario Odyssey 1.0.0 by static recompilation.
