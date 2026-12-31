@@ -197,7 +197,7 @@
 - [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead): Talking Head (3D): A JavaScript class for real-time lip-sync using full-body 3D avatars.
 - [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS): Official repo for paper "Structured 3D Latents for Scalable and Versatile 3D Generation" (CVPR'25 Spotlight).
 - [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2): Native and Compact Structured Latents for 3D Generation.
-- [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and explore MIT-licensed Three.js demos with GLB and glTF assets.
+- [mintdotgg/mint-playground](https://github.com/mintdotgg/mint-playground): Play 3D browser games and explore MIT-licensed Three.js demos.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio): LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.
 - [mitsuba-renderer/mitsuba3](https://github.com/mitsuba-renderer/mitsuba3): Mitsuba 3: A Retargetable Forward and Inverse Renderer.
 - [Mixar-AI/mixar-app](https://github.com/Mixar-AI/mixar-app): AI-powered 3D suite built on Blender, with an integrated agent, moodboard, generation tools and layer-based painting.

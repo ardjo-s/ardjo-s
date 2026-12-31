@@ -42795,7 +42795,7 @@
       "id": "R_kgDOTZYeaA",
       "name": "mintdotgg/mint-playground",
       "url": "https://github.com/mintdotgg/mint-playground",
-      "description": "Play 3D browser games and explore MIT-licensed Three.js demos with GLB and glTF assets. With Mint MCP, try “Find a free CC0 treasure chest for this game and show me the GLB preview.”",
+      "description": "Play 3D browser games and explore MIT-licensed Three.js demos. The README’s GitHub model snapshot includes withdrawn files. For current GLBs use https://mint.gg/free-3d-models/catalog.json or ask Mint MCP “Find a free CC0 treasure chest under 2,000 triangles and show me the GLB preview.”",
       "category": "category_23",
       "purpose": "Exemples d’expériences Three.js construites avec les outils Mint.",
       "keywords": [
