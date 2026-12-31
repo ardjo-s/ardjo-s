@@ -37264,7 +37264,7 @@
       "id": "R_kgDOKe01qA",
       "name": "letta-ai/letta",
       "url": "https://github.com/letta-ai/letta",
-      "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+      "description": "Build stateful agents: AI that can learn and self-improve over time.",
       "category": "category_05",
       "purpose": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time",
       "keywords": [],
@@ -37277,7 +37277,13 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time."
+        },
+        "date": "2026-12-31"
+      }
     },
     {
       "id": "R_kgDOSKghCQ",

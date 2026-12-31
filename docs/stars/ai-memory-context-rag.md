@@ -50,7 +50,7 @@
 - [Lap-Platform/LAP](https://github.com/Lap-Platform/LAP): Your agents are guessing at APIs.
 - [Lesur-ai/hivemind](https://github.com/Lesur-ai/hivemind): The open memory layer for collective agent awareness — a vendor-neutral MCP service for shared AI-agent memory.
 - [letta-ai/claude-subconscious](https://github.com/letta-ai/claude-subconscious): Give Claude Code a subconscious.
-- [letta-ai/letta](https://github.com/letta-ai/letta): Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
+- [letta-ai/letta](https://github.com/letta-ai/letta): Build stateful agents: AI that can learn and self-improve over time.
 - [mem0ai/mem0](https://github.com/mem0ai/mem0): The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps.
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace): The best-benchmarked open-source AI memory system.
 - [memvid/memvid](https://github.com/memvid/memvid): Memory layer for AI Agents.
