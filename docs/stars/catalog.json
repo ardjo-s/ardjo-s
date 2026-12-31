@@ -20676,6 +20676,25 @@
       "fork": false
     },
     {
+      "id": "R_kgDOWlUVeg",
+      "name": "every-app/openhawk",
+      "url": "https://github.com/every-app/openhawk",
+      "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+      "category": "category_16",
+      "purpose": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/every-app/openhawk",
+      "evidence_read_at": "2026-12-31",
+      "classification_source": "jev:2026-12-31",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOP_gZVQ",
       "name": "EveryInc/compound-engineering-plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
