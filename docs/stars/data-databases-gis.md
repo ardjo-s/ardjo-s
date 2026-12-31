@@ -2,7 +2,7 @@
 
 > Databases, data pipelines, analytics, visualization and geospatial tools.
 
-**107 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**108 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -31,6 +31,7 @@
 - [duckdb/duckdb](https://github.com/duckdb/duckdb): DuckDB is a high-performance analytical database system.
 - [etcd-io/etcd](https://github.com/etcd-io/etcd): Distributed reliable key-value store for the most critical data of a distributed system.
 - [every-app/open-analytics](https://github.com/every-app/open-analytics): Web analytics for your sites.
+- [every-app/openhawk](https://github.com/every-app/openhawk): The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
 - [evidence-dev/evidence](https://github.com/evidence-dev/evidence): Business intelligence as code: build fast, interactive data visualizations in SQL and markdown.
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies): Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [founderdata/founderdata](https://github.com/founderdata/founderdata): Self-hosted web and iOS analytics that ties each payment to the visit that brought the buyer.
