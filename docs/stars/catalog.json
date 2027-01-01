@@ -68005,7 +68005,7 @@
       "id": "R_kgDOWiKu_g",
       "name": "ThreeNativeHQ/threeblood",
       "url": "https://github.com/ThreeNativeHQ/threeblood",
-      "description": "Three.js API in Blood for browser Wasm and WebGPU",
+      "description": "The Three.js API as fast native code. One Blood source runs in the browser on WebGPU and natively on Linux, Windows, macOS and Android.",
       "category": "category_23",
       "purpose": "Three.js API in Blood for browser Wasm and WebGPU",
       "keywords": [],
@@ -68018,7 +68018,13 @@
       "evidence_read_at": "2027-01-01",
       "classification_source": "jev:2027-01-01",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Three.js API in Blood for browser Wasm and WebGPU"
+        },
+        "date": "2027-01-01"
+      }
     },
     {
       "id": "R_kgDOUernUQ",
