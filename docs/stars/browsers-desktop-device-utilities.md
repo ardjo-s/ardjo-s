@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**102 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -39,6 +39,7 @@
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
 - [fayazara/bloodstream](https://github.com/fayazara/bloodstream): See and control your Mac from any browser on your home network.
 - [feigeCode/navop](https://github.com/feigeCode/navop): Native desktop workspace for databases, servers, and AI — built with Rust and GPUI.
+- [Fluxdeskk/FluxDesk](https://github.com/Fluxdeskk/FluxDesk): Free, open-source remote desktop for Windows, macOS and Linux.
 - [Forward-Future/device-monitor](https://github.com/Forward-Future/device-monitor): Monitor CPU, GPU, memory and temperatures across all your devices (Windows/macOS app + LAN hub).
 - [fursonek/smooth](https://github.com/fursonek/smooth): A bar, home panel, Start and window switcher for Windows 11, written in Rust.
 - [gaauwe/fast-forward](https://github.com/gaauwe/fast-forward): A window switcher for macOS built in Rust using the gpui framework.
@@ -84,6 +85,7 @@
 - [RenanGreca/Switch-Screenshots](https://github.com/RenanGreca/Switch-Screenshots): Script to organize Nintendo Switch screenshots by game title instead of date.
 - [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): Homegrown, sovereign AI for the UK.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk): An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+- [s-kris/transfuse](https://github.com/s-kris/transfuse): A 1.9 MB API client for Mac, Windows and Linux.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
 - [sandbox-technologies/radius](https://github.com/sandbox-technologies/radius): The super-app for work.
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
