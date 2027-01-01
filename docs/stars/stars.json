@@ -17,7 +17,7 @@
     {"id":"category_11","name":"UI & Product Design","slug":"ui-product-design","count":244},
     {"id":"category_23","name":"Games & 3D","slug":"games-3d","count":345},
     {"id":"category_12","name":"App, Web & Mobile Development","slug":"app-web-mobile-development","count":149},
-    {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":194},
+    {"id":"category_13","name":"Developer Tools & Languages","slug":"developer-tools-languages","count":195},
     {"id":"category_14","name":"Testing, Debugging & Code Quality","slug":"testing-debugging-code-quality","count":60},
     {"id":"category_15","name":"Systems, Cloud & DevOps","slug":"systems-cloud-devops","count":88},
     {"id":"category_16","name":"Data, Databases & GIS","slug":"data-databases-gis","count":108},
@@ -28,8 +28,7 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":38},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":102},
-    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":102}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -3079,7 +3078,7 @@
     {"id":"R_kgDOQ5_BBQ","name":"vercel-labs/skills","url":"https://github.com/vercel-labs/skills","description":"The open agent skills tool - npx skills","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Découvrir et installer des skills réutilisables pour agents.","keywords":["agents"]},
     {"id":"R_kgDOTDdGog","name":"vercel-labs/steve","url":"https://github.com/vercel-labs/steve","description":"Self-hosted eve poc","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Agent de données cinéma démontrant l’hébergement autonome du runtime Eve avec PostgreSQL.","keywords":["agents","données","inférence","hébergement"]},
     {"id":"R_kgDOVYQpxw","name":"vercel-labs/ui","url":"https://github.com/vercel-labs/ui","description":"A library of behaviors for agents to build and drive the next generation of user interfaces.","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Réutiliser comportements d’accessibilité et d’interaction pour UIs générées par agents.","keywords":["accessibility","agent","agents","aria","behaviors","component","component-library","headless","mcp","react","solid","svelte","vue","web-components","webmcp"]},
-    {"id":"R_kgDOSejWrA","name":"vercel-labs/zerolang","url":"https://github.com/vercel-labs/zerolang","description":"The toolchain for agent-written machine code","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
+    {"id":"R_kgDOSejWrA","name":"vercel-labs/zerolang","url":"https://github.com/vercel-labs/zerolang","description":"The toolchain for agent-written machine code","category":"Developer Tools & Languages","category_id":"category_13","archived":false,"fork":false,"purpose":"The toolchain for agent-written machine code","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOJmmzGQ","name":"vercel/ai","url":"https://github.com/vercel/ai","description":"The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ","category":"AI Engineering & Learning","category_id":"category_26","archived":false,"fork":false,"purpose":"Toolkit TypeScript multifornisseur pour développer applications et agents IA.","keywords":["design","agents","modèles IA","artificial-intelligence","javascript","language-model","llm","openai","react","svelte","typescript"]},
     {"id":"R_kgDOU3fysw","name":"vercel/board","url":"https://github.com/vercel/board","description":"A message board for agents. Channels, threads, and tasks for your team and its coding agents.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"A message board for agents","classification_confidence":"high","classification_rounds":1},
     {"id":"R_kgDOJlIj0Q","name":"vercel/chatbot","url":"https://github.com/vercel/chatbot","description":"A full-featured, hackable Next.js AI chatbot built by Vercel","category":"AI Assistants, Frameworks & Orchestration","category_id":"category_02","archived":false,"fork":false,"purpose":"Démarrer une application chatbot Next.js avec le SDK IA Vercel.","keywords":["design","copier","ai","nextjs","shadcn-ui","vercel","chatgpt","react","redis"]},
