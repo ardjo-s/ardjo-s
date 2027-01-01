@@ -27944,6 +27944,32 @@
       "fork": false
     },
     {
+      "id": "R_kgDOVg_3lg",
+      "name": "hamurdev/hamur",
+      "url": "https://github.com/hamurdev/hamur",
+      "description": "Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML.",
+      "category": "category_11",
+      "purpose": "Headless UI components and a full-stack web framework for Bun",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/productdevbook/hamur",
+      "evidence_read_at": "2026-12-16",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49817618457",
+      "classification_rounds": 1,
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "name": "productdevbook/hamur",
+          "url": "https://github.com/productdevbook/hamur"
+        },
+        "date": "2027-01-01"
+      }
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk0MTIxNTgzNQ==",
       "name": "HandBrake/HandBrake",
       "url": "https://github.com/HandBrake/HandBrake",
@@ -55467,25 +55493,6 @@
       "evidence_url": "https://github.com/processing/p5.js",
       "evidence_read_at": "2026-12-20",
       "classification_source": "jev:2026-12-20",
-      "classification_rounds": 1,
-      "classification_confidence": "high"
-    },
-    {
-      "id": "R_kgDOVg_3lg",
-      "name": "productdevbook/hamur",
-      "url": "https://github.com/productdevbook/hamur",
-      "description": "Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML.",
-      "category": "category_11",
-      "purpose": "Headless UI components and a full-stack web framework for Bun",
-      "keywords": [],
-      "review_required": false,
-      "evidence_quote": "Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML.",
-      "evidence_status": "description_only",
-      "archived": false,
-      "fork": false,
-      "evidence_url": "https://github.com/productdevbook/hamur",
-      "evidence_read_at": "2026-12-16",
-      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/49817618457",
       "classification_rounds": 1,
       "classification_confidence": "high"
     },

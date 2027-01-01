@@ -97,6 +97,7 @@
 - [GOURAVSINGH19/kinetik-free](https://github.com/GOURAVSINGH19/kinetik-free): Free, open source React components with smooth micro-interactions, built with Tailwind CSS and Motion.
 - [greensock/GSAP](https://github.com/greensock/GSAP): GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch.
 - [guillermolg00/morphicons](https://github.com/guillermolg00/morphicons): Any icon morphs into any other — universal morphing for stroke-based icons with spring physics.
+- [hamurdev/hamur](https://github.com/hamurdev/hamur): Headless UI components and a full-stack web framework for Bun.
 - [harshjdhv/componentry](https://github.com/harshjdhv/componentry): Animated, production-ready UI components.
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui): 🚀 Beautiful, fast and modern React UI library.
 - [heyadam/tango](https://github.com/heyadam/tango): A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer.
@@ -186,7 +187,6 @@
 - [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents.
 - [pqoqubbw/icons](https://github.com/pqoqubbw/icons): beautifully crafted animated icons.
 - [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop): A Claude skill that stops AI-generated design from looking like AI-generated design.
-- [productdevbook/hamur](https://github.com/productdevbook/hamur): Headless UI components and a full-stack web framework for Bun.
 - [rami-maalouf/exact-draw](https://github.com/rami-maalouf/exact-draw): A local Excalidraw desktop editor built with Exact.
 - [raphaelsalaja/userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki): A Living Manual for Better Interfaces.
 - [raphaelsalaja/web-kits](https://github.com/raphaelsalaja/web-kits): Interface kits for the web.
