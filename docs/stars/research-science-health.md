@@ -2,7 +2,7 @@
 
 > Research, source discovery, science, health and fitness.
 
-**37 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**38 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -39,6 +39,7 @@
 - [samanvaya5/subtext](https://github.com/samanvaya5/subtext): Turn YouTube talks into intelligence.
 - [SciML/DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl): Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components.
 - [scipy/scipy](https://github.com/scipy/scipy): SciPy library main repository.
+- [sofa-framework/sofa](https://github.com/sofa-framework/sofa): Real-time multi-physics simulation with an emphasis on medical simulation.
 - [Stellarium/stellarium](https://github.com/Stellarium/stellarium): Stellarium is a free GPL software which renders realistic skies in real time with OpenGL.
 - [synthetic-sciences/openscience](https://github.com/synthetic-sciences/openscience): The open-source AI workbench for scientific research.
 - [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables): Self-hosted platform to unify wearable health data through one AI-ready API.

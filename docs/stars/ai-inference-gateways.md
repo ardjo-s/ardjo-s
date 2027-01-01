@@ -2,7 +2,7 @@
 
 > Inference runtimes, model servers, API gateways and request routing.
 
-**100 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**101 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -19,6 +19,7 @@
 - [antirez/ds4](https://github.com/antirez/ds4): DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm.
 - [Antseed/antseed](https://github.com/Antseed/antseed): Antseed is the open intelligence network.
 - [ArtificialAnalysis/Tokedex](https://github.com/ArtificialAnalysis/Tokedex): Open-source LLM gateway and router.
+- [ashhart/TensorFold](https://github.com/ashhart/TensorFold): LLM Inference Engine for Metal, CUDA and Vulkan.
 - [Avarok-Cybersecurity/atlas](https://github.com/Avarok-Cybersecurity/atlas): Pure Rust Inference Engine.
 - [BenedictKing/ccx](https://github.com/BenedictKing/ccx): Claude / Codex / Gemini API Proxy - CCX.
 - [bentoml/BentoML](https://github.com/bentoml/BentoML): The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!.
