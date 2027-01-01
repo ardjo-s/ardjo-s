@@ -19310,7 +19310,7 @@
       "id": "R_kgDOV2sUSw",
       "name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+      "description": "Find slow code, see the evidence, and check whether your fix worked. For developers and AI coding agents.",
       "category": "category_14",
       "purpose": "Don't rewrite it in Rust",
       "keywords": [],
@@ -19340,7 +19340,7 @@
         "previous": {
           "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same."
         },
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     },
     {
@@ -60098,7 +60098,7 @@
       "id": "R_kgDOWmLyeQ",
       "name": "s-kris/transfuse",
       "url": "https://github.com/s-kris/transfuse",
-      "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "description": "A 2.33 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
       "category": "category_25",
       "purpose": "A 1.9 MB API client for Mac, Windows and Linux",
       "keywords": [],
@@ -60111,7 +60111,13 @@
       "evidence_read_at": "2027-01-01",
       "classification_source": "jev:2027-01-01",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood."
+        },
+        "date": "2027-01-01"
+      }
     },
     {
       "id": "R_kgDOUFaneA",

@@ -85,7 +85,7 @@
 - [RenanGreca/Switch-Screenshots](https://github.com/RenanGreca/Switch-Screenshots): Script to organize Nintendo Switch screenshots by game title instead of date.
 - [richiemcilroy/chippytea](https://github.com/richiemcilroy/chippytea): Homegrown, sovereign AI for the UK.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk): An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
-- [s-kris/transfuse](https://github.com/s-kris/transfuse): A 1.9 MB API client for Mac, Windows and Linux.
+- [s-kris/transfuse](https://github.com/s-kris/transfuse): A 2.33 MB API client for Mac, Windows and Linux.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill): Any window from your Mac, live on your iPhone or iPad.
 - [sandbox-technologies/radius](https://github.com/sandbox-technologies/radius): The super-app for work.
 - [saragordic/rooms](https://github.com/saragordic/rooms): Switch between projects on your Mac.
