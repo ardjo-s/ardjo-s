@@ -301,7 +301,7 @@
       "id": "R_kgDOSK6S5Q",
       "name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "category": "category_10",
       "purpose": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser",
       "keywords": [
