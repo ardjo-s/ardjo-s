@@ -50319,7 +50319,7 @@
       "id": "R_kgDORP62CA",
       "name": "opencrabs/opencrabs",
       "url": "https://github.com/opencrabs/opencrabs",
-      "description": "The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to your favorite channels. Zero Telemetry.",
+      "description": "Free, open-source (MIT) Rust AI agent & harness with TUI, CLI, daemon, and native desktop GUI. Built-in keyless free AI tokens, BYOK, local LLMs, zero telemetry.",
       "category": "category_02",
       "purpose": "The all-in-one AI agent",
       "keywords": [],
@@ -50332,7 +50332,13 @@
       "evidence_read_at": "2026-12-13",
       "classification_source": "jev:2026-12-13",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to your favorite channels. Zero Telemetry."
+        },
+        "date": "2027-01-01"
+      }
     },
     {
       "id": "R_kgDOO_yqIA",
