@@ -18,7 +18,7 @@
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve): A research prototype for zero-knowledge proofs of AI inference.
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy): Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more.
 - [Azure/PyRIT](https://github.com/Azure/PyRIT) · archived: The Python Risk Identification Tool for generative AI (PyRIT) is an open source framework built to empower security professionals and engineers to proactively identify risks in generative AI systems.
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 - [baronunread/blood-oath](https://github.com/baronunread/blood-oath): Accounts and sign-in for Blood apps.
 - [bartan34/yardmaster](https://github.com/bartan34/yardmaster): Mission control for the AI coding agents on your machine: live sessions and ports, token usage and plan limits, disk cleanup, agent config, and leaked secrets.
 - [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step.

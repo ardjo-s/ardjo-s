@@ -8491,7 +8491,7 @@
       "id": "R_kgDOVBmRqg",
       "name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "category": "category_18",
       "purpose": "ARTEX: AI autonomous penetration testing system",
       "keywords": [],
@@ -8504,7 +8504,13 @@
       "evidence_read_at": "2026-12-26",
       "classification_source": "jev:2026-12-26",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+        },
+        "date": "2027-01-01"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxMTAwNzMxMw==",
