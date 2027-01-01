@@ -82,7 +82,7 @@
 - [osmlab/awesome-openstreetmap](https://github.com/osmlab/awesome-openstreetmap): 😎 Curated list of awesome OpenSteetMap-projects.
 - [pathwaycom/pathway](https://github.com/pathwaycom/pathway): Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective): A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
-- [pgrundev/pgbot](https://github.com/pgrundev/pgbot): Postgres intelligence for ai agents.
+- [pgrundev/pgbot](https://github.com/pgrundev/pgbot): PostgreSQL intelligence for AI agents — automated database diagnostics, performance monitoring, query optimization, index and actionable insights for healthier, faster and more reliable databases.
 - [pgrundev/pgterm](https://github.com/pgrundev/pgterm): Modern Postgres Terminal.
 - [philrenaud/practical-data](https://github.com/philrenaud/practical-data): Chrome extension: conditional formatting for every web table, with the better direction figured out by a decision model.
 - [plausible/analytics](https://github.com/plausible/analytics): Open source, privacy-first web analytics.

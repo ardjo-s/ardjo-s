@@ -52947,7 +52947,7 @@
       "id": "R_kgDOT1wtdg",
       "name": "pgrundev/pgbot",
       "url": "https://github.com/pgrundev/pgbot",
-      "description": "Postgres intelligence for ai agents",
+      "description": "PostgreSQL intelligence for AI agents — automated database diagnostics, performance monitoring, query optimization, index and actionable insights for healthier, faster and more reliable databases",
       "category": "category_16",
       "purpose": "Diagnostiquer la santé de PostgreSQL en lecture seule avec historique des changements.",
       "keywords": [
@@ -52978,6 +52978,12 @@
         "previous": {
           "review_required": true
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Postgres intelligence for ai agents"
+        },
+        "date": "2027-01-01"
       }
     },
     {
