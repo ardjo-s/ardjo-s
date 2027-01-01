@@ -5092,6 +5092,25 @@
       }
     },
     {
+      "id": "R_kgDOWps2Jw",
+      "name": "anomalyco/blood-sound",
+      "url": "https://github.com/anomalyco/blood-sound",
+      "description": "A code-first sound studio written in Blood",
+      "category": "category_09",
+      "purpose": "A code-first sound studio written in Blood",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A code-first sound studio written in Blood",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/anomalyco/blood-sound",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWh0u4Q",
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
@@ -7425,6 +7444,25 @@
       "evidence_read_at": "2026-11-05",
       "evidence_sha256": "a252925e57d09e68c3cbdf1c4609b95cfc63d81f93aad4679d6c07c308674ca6",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/41886430684"
+    },
+    {
+      "id": "R_kgDOS_q8NQ",
+      "name": "ashhart/TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "category": "category_07",
+      "purpose": "LLM Inference Engine for Metal, CUDA and Vulkan",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/ashhart/TensorFold",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/53081068165",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOU-0uRA",
@@ -31254,6 +31292,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "MDEwOlJlcG9zaXRvcnkzNTEwMjcwNw==",
+      "name": "InteractiveComputerGraphics/PositionBasedDynamics",
+      "url": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics",
+      "description": "PositionBasedDynamics is a library for the physically-based simulation of rigid bodies, deformable solids and fluids.",
+      "category": "category_23",
+      "purpose": "PositionBasedDynamics is a library for the physically-based simulation of rigid bodies, deformable solids and fluids",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "PositionBasedDynamics is a library for the physically-based simulation of rigid bodies, deformable solids and fluids.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/InteractiveComputerGraphics/PositionBasedDynamics",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk3NDA1ODk5NQ==",
       "name": "InteractiveComputerGraphics/SPlisHSPlasH",
       "url": "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
@@ -51416,6 +51473,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWY6hHQ",
+      "name": "OskarGroth/ZeroKit",
+      "url": "https://github.com/OskarGroth/ZeroKit",
+      "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "category": "category_12",
+      "purpose": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/OskarGroth/ZeroKit",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDORMI4oA",
       "name": "Osmantic/ODS",
       "url": "https://github.com/Osmantic/ODS",
@@ -63347,6 +63423,36 @@
         },
         "date": "2026-12-04"
       }
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk2MDA4OTQ3OA==",
+      "name": "sofa-framework/sofa",
+      "url": "https://github.com/sofa-framework/sofa",
+      "description": "Real-time multi-physics simulation with an emphasis on medical simulation.",
+      "category": "category_22",
+      "purpose": "Real-time multi-physics simulation with an emphasis on medical simulation",
+      "keywords": [
+        "cpp",
+        "engine",
+        "framework",
+        "medical",
+        "physics",
+        "real-time",
+        "research",
+        "simulation",
+        "sofa-framework",
+        "C++"
+      ],
+      "review_required": false,
+      "evidence_quote": "## What is SOFA SOFA is an open source framework targeted at interactive physics simulation based on the Finite Element Method (FEM), with an emphasis on medical simulation and robotics.",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/sofa-framework/sofa/blob/master/README.md",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 2,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDORW6-hw",

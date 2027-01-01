@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**341 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**342 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -150,6 +150,7 @@
 - [insait-institute/GaussianDiT](https://github.com/insait-institute/GaussianDiT): Use DiT to generated 3DGS indoor scenes.
 - [intel/tsnc](https://github.com/intel/tsnc): Intel(R) Texture Set Neural Compression SDK.
 - [Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills): Agent skills for making games people click on, built on Intelfy's free game data API.
+- [InteractiveComputerGraphics/PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics): PositionBasedDynamics is a library for the physically-based simulation of rigid bodies, deformable solids and fluids.
 - [InteractiveComputerGraphics/SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH): SPlisHSPlasH is an open-source library for the physically-based simulation of fluids.
 - [irori-app/irori](https://github.com/irori-app/irori): Every game you own, around one fire.
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.

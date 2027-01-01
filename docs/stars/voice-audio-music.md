@@ -2,7 +2,7 @@
 
 > Speech, dictation, transcription, audio processing and music.
 
-**82 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**83 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -10,6 +10,7 @@
 
 - [128-Computer/studio](https://github.com/128-Computer/studio): The 128.computer studio: write music as Strudel code with your agent.
 - [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5): The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.
+- [anomalyco/blood-sound](https://github.com/anomalyco/blood-sound): A code-first sound studio written in Blood.
 - [anomalyco/hex](https://github.com/anomalyco/hex): Local voice dictation for mac, windows and linux.
 - [asteroid-team/asteroid](https://github.com/asteroid-team/asteroid): The PyTorch-based audio source separation toolkit for researchers.
 - [AustinAWay/Darian-Voice](https://github.com/AustinAWay/Darian-Voice): Darian is a family of ultra-lightweight, offline text-to-speech models built for edge devices.

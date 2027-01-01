@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -104,6 +104,7 @@
 - [nerfies/nerfies.github.io](https://github.com/nerfies/nerfies.github.io): Starred repository.
 - [ooolzhas/annotatekit](https://github.com/ooolzhas/annotatekit): Visual feedback for iOS apps for coding agents (SwiftUI, UIKit, React Native, Expo).
 - [OpenSwiftUIProject/OpenSwiftUI](https://github.com/OpenSwiftUIProject/OpenSwiftUI): Open source implementation of Apple's SwiftUI.
+- [OskarGroth/ZeroKit](https://github.com/OskarGroth/ZeroKit): An exploration of direct-to-Metal UI for Apple platforms in the agentic era.
 - [oxidezap/whatsapp-rust](https://github.com/oxidezap/whatsapp-rust): Whatsapp client written purely in Rust.
 - [pablogdcr/react-native-data-detector](https://github.com/pablogdcr/react-native-data-detector): Cross-platform text data detection for React Native.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers.
