@@ -43177,7 +43177,7 @@
       "id": "R_kgDOTZYeaA",
       "name": "mintdotgg/mint-playground",
       "url": "https://github.com/mintdotgg/mint-playground",
-      "description": "Play 3D browser games and explore MIT-licensed Three.js demos. The README’s GitHub model snapshot includes withdrawn files. For current GLBs use https://mint.gg/free-3d-models/catalog.json or ask Mint MCP “Find a free CC0 treasure chest under 2,000 triangles and show me the GLB preview.”",
+      "description": "Play 3D browser games and explore MIT-licensed Three.js demos. The README’s GitHub model snapshot includes withdrawn files. Current GLBs at https://mint.gg/free-3d-models/catalog.json · Try Mint MCP without a Mint account. “Preview low-poly-humanoid-robot and space-racer-craft. Do both free GLBs fit in 75 KiB total? Link both.”",
       "category": "category_23",
       "purpose": "Exemples d’expériences Three.js construites avec les outils Mint.",
       "keywords": [
@@ -43192,7 +43192,7 @@
         "previous": {
           "description": "Open-source Three.js experiences built with Mint MCP and Mint Three.js Skills"
         },
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     },
     {
