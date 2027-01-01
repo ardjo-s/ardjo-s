@@ -301,7 +301,7 @@
       "id": "R_kgDOSK6S5Q",
       "name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
       "category": "category_10",
       "purpose": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser",
       "keywords": [
@@ -329,7 +329,13 @@
       "review_candidates": [
         "category_10",
         "category_03"
-      ]
+      ],
+      "metadata_refresh": {
+        "previous": {
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        },
+        "date": "2027-01-01"
+      }
     },
     {
       "id": "R_kgDOPKaX0g",
@@ -48401,7 +48407,7 @@
       "id": "R_kgDOVGem1A",
       "name": "nyllon-software/ember",
       "url": "https://github.com/nyllon-software/ember",
-      "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.",
+      "description": "Open Source Slack and Campfire inspired chat with click deploy to Cloudflare or Vercel.",
       "category": "category_19",
       "purpose": "Déployer un chat d’équipe auto-hébergé sur Cloudflare.",
       "keywords": [],
@@ -48416,9 +48422,10 @@
       "metadata_refresh": {
         "previous": {
           "name": "NYLLON-SOFTWARE/ember-cloudflare",
-          "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare"
+          "url": "https://github.com/NYLLON-SOFTWARE/ember-cloudflare",
+          "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare."
         },
-        "date": "2026-12-14"
+        "date": "2027-01-01"
       }
     },
     {
@@ -69217,7 +69224,7 @@
       "id": "R_kgDOSDCHbQ",
       "name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
       "category": "category_13",
       "purpose": "Génère des diagrammes et pages explicatives HTML interactives depuis une idée ou un dépôt.",
       "keywords": [
@@ -69255,7 +69262,7 @@
         "previous": {
           "description": "Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more."
         },
-        "date": "2026-12-04"
+        "date": "2027-01-01"
       }
     },
     {
