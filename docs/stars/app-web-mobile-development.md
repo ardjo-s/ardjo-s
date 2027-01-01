@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**147 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**148 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -27,6 +27,7 @@
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun): Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.
 - [Budibase/budibase](https://github.com/Budibase/budibase): AI agents, automations and apps that run your operations.
 - [buildzaku/zaku](https://github.com/buildzaku/zaku): Zaku is a native Rust, local-first, open-source API client engineered for speed and productivity.
+- [Cafekery/Coffee](https://github.com/Cafekery/Coffee): A Rust UI framework for macOS and iOS.
 - [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti): 🎉 performant confetti animation in the browser.
 - [convex/convex-backend](https://github.com/convex/convex-backend): The open-source reactive database for app developers.
 - [crmne/zapfast](https://github.com/crmne/zapfast): ZapFast: a fast, native WhatsApp client in Rust and egui.

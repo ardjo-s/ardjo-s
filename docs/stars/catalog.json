@@ -11331,6 +11331,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOWohrYQ",
+      "name": "Cafekery/Coffee",
+      "url": "https://github.com/Cafekery/Coffee",
+      "description": "A Rust UI framework for macOS and iOS",
+      "category": "category_12",
+      "purpose": "A Rust UI framework for macOS and iOS",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A Rust UI framework for macOS and iOS",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Cafekery/Coffee",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOSAxgfA",
       "name": "cajaun/laminar",
       "url": "https://github.com/cajaun/laminar",
