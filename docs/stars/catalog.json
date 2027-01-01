@@ -16536,6 +16536,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOViSSUg",
+      "name": "DEEIX-AI/Winc",
+      "url": "https://github.com/DEEIX-AI/Winc",
+      "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+      "category": "category_13",
+      "purpose": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/DEEIX-AI/Winc",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVo8OEA",
       "name": "deenukhan/animation-styles",
       "url": "https://github.com/deenukhan/animation-styles",
@@ -21722,6 +21741,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWnX3eQ",
+      "name": "farming-labs/blood-js",
+      "url": "https://github.com/farming-labs/blood-js",
+      "description": "Compile Blood functions into native Node.js addons with TypeScript declarations.",
+      "category": "category_13",
+      "purpose": "Compile Blood functions into native Node.js addons with TypeScript declarations",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Compile Blood functions into native Node.js addons with TypeScript declarations.",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/farming-labs/blood-js",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOR7wBPw",
@@ -28109,6 +28147,25 @@
           "review_required": true
         }
       }
+    },
+    {
+      "id": "R_kgDOWiA5oQ",
+      "name": "harryzhangzhx/FlashSfM",
+      "url": "https://github.com/harryzhangzhx/FlashSfM",
+      "description": "Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second",
+      "category": "category_23",
+      "purpose": "Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/harryzhangzhx/FlashSfM",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
     },
     {
       "id": "R_kgDOQuXhsw",
