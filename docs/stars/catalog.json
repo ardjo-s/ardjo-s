@@ -9437,6 +9437,25 @@
       }
     },
     {
+      "id": "R_kgDON715gg",
+      "name": "Bigfoot71/r3d",
+      "url": "https://github.com/Bigfoot71/r3d",
+      "description": "3D Extension Library for raylib",
+      "category": "category_23",
+      "purpose": "3D Extension Library for raylib",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "3D Extension Library for raylib",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/Bigfoot71/r3d",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOVCMIkQ",
       "name": "BigoudOps/Libre-financement",
       "url": "https://github.com/BigoudOps/Libre-financement",

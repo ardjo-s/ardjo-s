@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**342 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**343 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -51,6 +51,7 @@
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js): Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 - [bennyguo/sketch2model](https://github.com/bennyguo/sketch2model): PyTorch implementation of Sketch2Model: View-Aware 3D Modeling from Single Free-Hand Sketches, CVPR2021.
 - [bevyengine/bevy](https://github.com/bevyengine/bevy): A refreshingly simple data-driven game engine built in Rust.
+- [Bigfoot71/r3d](https://github.com/Bigfoot71/r3d): 3D Extension Library for raylib.
 - [bitwes/Gut](https://github.com/bitwes/Gut): Godot Unit Test.
 - [blender/blender](https://github.com/blender/blender): Official mirror of Blender.
 - [blender/cycles](https://github.com/blender/cycles): The Cycles Render Engine - official mirror.
