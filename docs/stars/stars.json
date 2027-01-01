@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "account": "ardjo-s",
-  "repository_count": 3269,
+  "repository_count": 3270,
   "categories": [
     {"id":"category_01","name":"AI Coding Agents","slug":"ai-coding-agents","count":132},
     {"id":"category_02","name":"AI Assistants, Frameworks & Orchestration","slug":"ai-assistants-frameworks-orchestration","count":165},
@@ -28,7 +28,8 @@
     {"id":"category_21","name":"Finance, Legal & Business Operations","slug":"finance-legal-business-operations","count":53},
     {"id":"category_22","name":"Research, Science & Health","slug":"research-science-health","count":37},
     {"id":"category_24","name":"Robotics, Hardware & CAD","slug":"robotics-hardware-cad","count":70},
-    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":100}
+    {"id":"category_25","name":"Browsers, Desktop & Device Utilities","slug":"browsers-desktop-device-utilities","count":100},
+    {"id":"unsorted","name":"Unsorted / to classify","slug":"unsorted","count":1}
   ],
   "repositories": [
     {"id":"R_kgDOVVH5lw","name":"0kzh/glisse","url":"https://github.com/0kzh/glisse","description":"iOS 26 Liquid Glass for the web","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"iOS 26 Liquid Glass for the web","keywords":["TypeScript"]},
@@ -515,6 +516,7 @@
     {"id":"R_kgDORXYBqA","name":"cactus-compute/cactus","url":"https://github.com/cactus-compute/cactus","description":"Sub-50mb agentic, voice and vision intelligence for consumer devices.","category":"AI Inference & Gateways","category_id":"category_07","archived":false,"fork":false,"purpose":"Petit modèle d’automatisation pour appareils embarqués privilégiant outils, parole et sorties structurées.","keywords":["transcription","conversion","automatiser","modèles IA","local","robotique","cactus","llm","on-device-ai","edge-ai","foundation-model","function-calling","tinyml","tool-calling"]},
     {"id":"MDEwOlJlcG9zaXRvcnkyOTIwNzYyMQ==","name":"caddyserver/caddy","url":"https://github.com/caddyserver/caddy","description":"Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS","category":"Systems, Cloud & DevOps","category_id":"category_15","archived":false,"fork":false,"purpose":"Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS","classification_confidence":"high","classification_rounds":1},
     {"id":"MDEwOlJlcG9zaXRvcnkxNTUwOTk0MDA=","name":"CadQuery/cadquery","url":"https://github.com/CadQuery/cadquery","description":"A python parametric CAD scripting framework based on OCCT","category":"Robotics, Hardware & CAD","category_id":"category_24","archived":false,"fork":false,"purpose":"A python parametric CAD scripting framework based on OCCT","classification_confidence":"high","classification_rounds":1},
+    {"id":"R_kgDOWohrYQ","name":"Cafekery/Coffee","url":"https://github.com/Cafekery/Coffee","description":"A Rust UI framework for macOS and iOS","category":"Unsorted / to classify","category_id":"unsorted","archived":false,"fork":false},
     {"id":"R_kgDOSAxgfA","name":"cajaun/laminar","url":"https://github.com/cajaun/laminar","description":"Animates changing text and numbers in React Native while preserving the identity of characters that stay on screen","category":"UI & Product Design","category_id":"category_11","archived":false,"fork":false,"purpose":"Animer les changements de texte et nombres dans React Native.","keywords":["sécurité"]},
     {"id":"MDEwOlJlcG9zaXRvcnkzNTAzNjAxODQ=","name":"calcom/cal.diy","url":"https://github.com/calcom/cal.diy","description":"Scheduling infrastructure for absolutely everyone.","category":"Knowledge & Productivity","category_id":"category_19","archived":false,"fork":false,"purpose":"Édition communautaire de planification Cal.com destinée à l’auto-hébergement personnel.","keywords":["hébergement","open-source","typescript","nextjs","next-auth","postgresql","prisma","t3-stack","tailwindcss"]},
     {"id":"R_kgDOVXPK6g","name":"caldoai/skills","url":"https://github.com/caldoai/skills","description":"Caldo's skills","category":"Agent Methods, Skills & Configuration","category_id":"category_03","archived":false,"fork":false,"purpose":"Installer des skills Caldo pour agents codeurs."},
