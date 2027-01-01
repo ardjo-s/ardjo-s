@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**346 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**347 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -159,6 +159,7 @@
 - [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat): physics engine for javascript, built for games, simulations, and creative websites.
 - [isl-org/Open3D](https://github.com/isl-org/Open3D): Open3D: A Modern Library for 3D Data Processing.
 - [ivanfioravanti/open-water-webgpu](https://github.com/ivanfioravanti/open-water-webgpu): A real-time WebGPU film following a humpback from open water to a coral reef.
+- [jakiestfu/run-blood](https://github.com/jakiestfu/run-blood): The easiest way to run Blood in the browser.
 - [jasonkneen/3cpp](https://github.com/jasonkneen/3cpp): Replace the Three.js runtime for supported JavaScript scenes with C++ rendering via WebAssembly, WebGL 2, WebGPU and native Metal.
 - [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio): Spiffy Asset Studio (formerly Game Asset Studio): free, open-source local AI 2D game art.
 - [JDhruv14/glyphform](https://github.com/JDhruv14/glyphform): Turn a photo into a living 3D figure drawn entirely in coloured ASCII letters (TypeScript, three.js, WebGL).
