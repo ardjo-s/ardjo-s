@@ -71151,6 +71151,25 @@
       }
     },
     {
+      "id": "R_kgDOSejWrA",
+      "name": "vercel-labs/zerolang",
+      "url": "https://github.com/vercel-labs/zerolang",
+      "description": "The toolchain for agent-written machine code",
+      "category": "category_13",
+      "purpose": "The toolchain for agent-written machine code",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "The toolchain for agent-written machine code",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/vercel-labs/zerolang",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOJmmzGQ",
       "name": "vercel/ai",
       "url": "https://github.com/vercel/ai",

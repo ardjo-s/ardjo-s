@@ -2,7 +2,7 @@
 
 > Languages, editors, terminals, Git tools and general developer resources.
 
-**194 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**195 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -186,6 +186,7 @@
 - [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs.
 - [vercel-labs/issue-graph](https://github.com/vercel-labs/issue-graph): Find related issues, competing changes, and unresolved follow-ups before you start work.
 - [vercel-labs/opensrc](https://github.com/vercel-labs/opensrc): Fetch source code for npm packages to give AI coding agents deeper context.
+- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang): The toolchain for agent-written machine code.
 - [vincentkoc/agentrinse](https://github.com/vincentkoc/agentrinse): Safe, local-first cleanup planning for agentic development.
 - [vinta/awesome-python](https://github.com/vinta/awesome-python): The definitive list that answers "I want to do X in Python, which tool should I use?".
 - [vitejs/awesome-vite](https://github.com/vitejs/awesome-vite): ⚡️ A curated list of awesome things related to Vite.js.
