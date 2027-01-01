@@ -1841,6 +1841,25 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOHQQ1Pw",
+      "name": "actualbudget/actual",
+      "url": "https://github.com/actualbudget/actual",
+      "description": "A local-first personal finance app",
+      "category": "category_21",
+      "purpose": "A local-first personal finance app",
+      "keywords": [],
+      "review_required": false,
+      "evidence_quote": "A local-first personal finance app",
+      "evidence_status": "description_only",
+      "archived": false,
+      "fork": false,
+      "evidence_url": "https://github.com/actualbudget/actual",
+      "evidence_read_at": "2027-01-01",
+      "classification_source": "jev:2027-01-01",
+      "classification_rounds": 1,
+      "classification_confidence": "high"
+    },
+    {
       "id": "R_kgDOWfhUyw",
       "name": "adaptyteam/paywall-expert",
       "url": "https://github.com/adaptyteam/paywall-expert",
