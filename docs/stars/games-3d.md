@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**343 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**344 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -20,6 +20,7 @@
 - [achimala/dream-loop](https://github.com/achimala/dream-loop): Agent skill for impressive 3D visuals using Blender + image gen + subagent critic.
 - [achrefelouafi/Facade-crafter-threejs](https://github.com/achrefelouafi/Facade-crafter-threejs): Starred repository.
 - [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender): Community plugin to control Blender 3D with any LLM of your choice.
+- [ai-forever/Kandinsky3D](https://github.com/ai-forever/Kandinsky3D): Image-to-3D Generation with PBR Materials.
 - [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments): A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art.
 - [Ajian-Motion/ajian-motion](https://github.com/Ajian-Motion/ajian-motion): Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.
 - [al1brn/geonodes](https://github.com/al1brn/geonodes): Create Blender geometry nodes with python script.

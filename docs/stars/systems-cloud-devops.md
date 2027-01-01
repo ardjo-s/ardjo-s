@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**87 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**88 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -78,6 +78,7 @@
 - [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground): A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): A curated list of awesome actions to use on GitHub.
 - [serveroshq/panel](https://github.com/serveroshq/panel): The open source ServerOS panel: one place to run the Linux servers you already own.
+- [Shelter41/bloodboxer](https://github.com/Shelter41/bloodboxer): An experimental x86-64 Linux microVM monitor written in Blood.
 - [SigNoz/signoz](https://github.com/SigNoz/signoz): SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents.
 - [sisyphuslabs/dori-releases](https://github.com/sisyphuslabs/dori-releases): dori.bot desktop releases and signed update feeds (published by dori-web's release-desktop.yml; no code here).
 - [stateright/stateright](https://github.com/stateright/stateright): A model checker for implementing distributed systems.
