@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**323 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**324 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -131,6 +131,7 @@
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit): Clone any viral video with AI agents.
 - [hzwer/ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE): ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation.
 - [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE): More practical frame interpolation approach.
+- [iamNCJ/MatDuet](https://github.com/iamNCJ/MatDuet): Official Code Release for [ICLR 2027] MatDuet: Agentic Procedural Material Extraction from Generative Video Models.
 - [ideogram-oss/ideogram4](https://github.com/ideogram-oss/ideogram4): Ideogram 4: Open image model at the forefront of design.
 - [iina/iina](https://github.com/iina/iina): The modern video player for macOS.
 - [ilkerzg/retake](https://github.com/ilkerzg/retake): Reconstruct a video in 3D, preview new camera paths in Blender and evaluate generated shots.
