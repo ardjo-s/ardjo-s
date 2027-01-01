@@ -2,13 +2,14 @@
 
 > Finance, payments, legal work and business operations.
 
-**53 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**54 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
 ## Stars
 
 - [aarora4/Awesome-Prediction-Market-Tools](https://github.com/aarora4/Awesome-Prediction-Market-Tools): A curated list of Prediction Market Tools - AI Agents, Analytics, APIs, Dashboards, Copy Trading, Alerting, Tracking and More!!.
+- [actualbudget/actual](https://github.com/actualbudget/actual): A local-first personal finance app.
 - [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
 - [akaunting/akaunting](https://github.com/akaunting/akaunting): Online Accounting Software.
 - [anthropics/financial-services](https://github.com/anthropics/financial-services): Starred repository.
