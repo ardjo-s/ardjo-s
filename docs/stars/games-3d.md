@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**344 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**345 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -139,6 +139,7 @@
 - [gregzaal/Gaffer](https://github.com/gregzaal/Gaffer): A light-manager add-on for Blender.
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation): Open source c++ skeletal animation library and toolset.
 - [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio): Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.
+- [harryzhangzhx/FlashSfM](https://github.com/harryzhangzhx/FlashSfM): Structure from motion in CUDA: photos to camera poses in a fraction of a second, and to trained 3D Gaussians in about one second.
 - [hbb1/2d-gaussian-splatting](https://github.com/hbb1/2d-gaussian-splatting): [SIGGRAPH'24] 2D Gaussian Splatting for Geometrically Accurate Radiance Fields.
 - [heroiclabs/nakama](https://github.com/heroiclabs/nakama): Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.
 - [HoldMyBeer-gg/blenderwright](https://github.com/HoldMyBeer-gg/blenderwright): MCP server for Blender.
