@@ -2,7 +2,7 @@
 
 <!-- generated: sol-star-catalog -->
 
-**3,286 public repositories across 26 categories plus 4 unsorted.**
+**3,286 public repositories across 26 categories.**
 
 For agents: search [stars.json](stars.json) (purpose, keywords, category per repo) or run `python3 scripts/search-stars.py "<query>"`. Evidence lives in [catalog.json](catalog.json); fields in [schema.md](schema.md).
 
@@ -11,7 +11,7 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 - [🤖 AI Coding Agents](ai-coding-agents.md) · 132 · AI agents whose primary job is building and maintaining software.
 - [🕸 AI Assistants, Frameworks & Orchestration](ai-assistants-frameworks-orchestration.md) · 165 · General-purpose AI assistants, agent frameworks and orchestration platforms.
 - [🧰 Agent Methods, Skills & Configuration](agent-methods-skills-configuration.md) · 213 · Reusable agent methods, instructions, skills, prompts and configuration.
-- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 149 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
+- [🔌 Agent Tools & Environments](agent-tools-environments.md) · 150 · Agent tools, MCP interfaces, sandboxes and computer-use environments.
 - [💭 AI Memory, Context & RAG](ai-memory-context-rag.md) · 77 · Memory, context management, semantic retrieval and RAG for AI systems.
 - [🧠 AI Models & Training](ai-models-training.md) · 102 · Model architectures, machine learning, datasets, fine-tuning and training.
 - [⚡ AI Inference & Gateways](ai-inference-gateways.md) · 101 · Inference runtimes, model servers, API gateways and request routing.
@@ -21,16 +21,16 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 ## Creative Tools & Interfaces
 
 - [🎙️ Voice, Audio & Music](voice-audio-music.md) · 83 · Speech, dictation, transcription, audio processing and music.
-- [🎬 Image, Video & Presentations](image-video-presentations.md) · 322 · Image and video creation, capture, editing, animation and presentations.
+- [🎬 Image, Video & Presentations](image-video-presentations.md) · 323 · Image and video creation, capture, editing, animation and presentations.
 - [🎨 UI & Product Design](ui-product-design.md) · 244 · UI components, design systems, typography, prototyping and product design.
-- [🎮 Games & 3D](games-3d.md) · 343 · Games, rendering, geometry, avatars and interactive 3D worlds.
+- [🎮 Games & 3D](games-3d.md) · 344 · Games, rendering, geometry, avatars and interactive 3D worlds.
 
 ## Development, Infrastructure & Data
 
 - [🧱 App, Web & Mobile Development](app-web-mobile-development.md) · 149 · Web, backend, native and mobile frameworks for building applications.
 - [⌨️ Developer Tools & Languages](developer-tools-languages.md) · 192 · Languages, editors, terminals, Git tools and general developer resources.
 - [✅ Testing, Debugging & Code Quality](testing-debugging-code-quality.md) · 60 · Software testing, debugging, code review and technical quality checks.
-- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 87 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
+- [🚀 Systems, Cloud & DevOps](systems-cloud-devops.md) · 88 · Operating systems, networking, deployment, cloud infrastructure and DevOps.
 - [🗄 Data, Databases & GIS](data-databases-gis.md) · 108 · Databases, data pipelines, analytics, visualization and geospatial tools.
 - [⚙️ Web & Document Automation](web-document-automation.md) · 61 · Web extraction, scraping, OCR, document conversion and automation.
 - [🔐 Security, Privacy & Identity](security-privacy-identity.md) · 79 · Authentication, identity, secrets, privacy and security assessment.
@@ -46,7 +46,3 @@ For agents: search [stars.json](stars.json) (purpose, keywords, category per rep
 
 - [🦾 Robotics, Hardware & CAD](robotics-hardware-cad.md) · 70 · Robotics, electronics, embedded systems, CAD and physical fabrication.
 - [💻 Browsers, Desktop & Device Utilities](browsers-desktop-device-utilities.md) · 102 · Browsers, desktop utilities, file transfers and device tools.
-
-## Unsorted
-
-- [❔ Unsorted / to classify](unsorted.md) · 4 · Public stars not yet classified in catalog.json.

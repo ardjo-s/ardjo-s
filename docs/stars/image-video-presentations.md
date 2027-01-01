@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**322 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**323 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -258,6 +258,7 @@
 - [robbyant-research/AniDoc](https://github.com/robbyant-research/AniDoc): [CVPR'25] Official Implementations for Paper - AniDoc: Animation Creation Made Easier.
 - [robinebers/noisy-video-generator](https://github.com/robinebers/noisy-video-generator) · archived: GPU-accelerated procedural video generator.
 - [roboflow/supervision](https://github.com/roboflow/supervision): We write your reusable computer vision tools.
+- [rolldot/rolldot](https://github.com/rolldot/rolldot): Remotion component library and free video templates for product demos, launch films and release videos in React.
 - [rough-stuff/rough](https://github.com/rough-stuff/rough): Create graphics with a hand-drawn, sketchy, appearance.
 - [sarpstar/cinecode](https://github.com/sarpstar/cinecode): Films made with code.
 - [scenario-labs/skills](https://github.com/scenario-labs/skills): Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent.

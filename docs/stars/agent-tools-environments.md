@@ -2,7 +2,7 @@
 
 > Agent tools, MCP interfaces, sandboxes and computer-use environments.
 
-**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**150 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -95,6 +95,7 @@
 - [niw/MobileAutomation](https://github.com/niw/MobileAutomation): An experimental project to run agent automation on iOS devices.
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference.
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA): NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+- [ogentoai/bloodhut](https://github.com/ogentoai/bloodhut): Sandboxes for agents that start as a simulated shell and become real Linux when they have to.
 - [openai/codex-universal](https://github.com/openai/codex-universal): Base docker image used in Codex environments.
 - [openai/mcp-extensions](https://github.com/openai/mcp-extensions): Build plugins that feel like native, first-class features of ChatGPT.
 - [openai/mcpfs](https://github.com/openai/mcpfs): MCP Filesystem Tools.
