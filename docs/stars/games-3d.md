@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**340 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**341 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -238,6 +238,7 @@
 - [patch-gg/anymove](https://github.com/patch-gg/anymove): Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.
 - [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia): LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility.
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles): Explore 630 animation styles and 15 longer films.
+- [petergpt/london-fox](https://github.com/petergpt/london-fox): A London red fox in 39 C++ iterations, with fitted motion and an offline WebGPU viewer.
 - [pissang/mutracer](https://github.com/pissang/mutracer): WebGPU physically based path tracer.
 - [PixarAnimationStudios/OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv): An Open-Source subdivision surface library.
 - [PixarAnimationStudios/OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD): Universal Scene Description.

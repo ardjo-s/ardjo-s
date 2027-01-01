@@ -2,7 +2,7 @@
 
 > UI components, design systems, typography, prototyping and product design.
 
-**243 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**244 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -25,6 +25,7 @@
 - [aniftyco/awesome-tailwindcss](https://github.com/aniftyco/awesome-tailwindcss): 😎 Awesome things related to Tailwind CSS.
 - [anishfn/shapeshift](https://github.com/anishfn/shapeshift): An input that becomes what you mean: one text box that morphs into the right UI as you type.
 - [AnmolSaini16/mapcn](https://github.com/AnmolSaini16/mapcn): Beautiful map components.
+- [anomalyco/bleed](https://github.com/anomalyco/bleed): A design tool in your browser.
 - [arla6ka/design.how](https://github.com/arla6ka/design.how): Design systems, skills and visuals for coding agents.
 - [armondschneider/interactionkit](https://github.com/armondschneider/interactionkit): A collection of UI interactions that make web feel more interactive.
 - [arturbien/balloons-js](https://github.com/arturbien/balloons-js): 🎈 Animated balloons effect for your website.

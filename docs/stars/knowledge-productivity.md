@@ -2,7 +2,7 @@
 
 > Notes, writing, reading, tasks, calendars and collaboration.
 
-**160 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**162 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -43,6 +43,7 @@
 - [daedlock/hyperbox](https://github.com/daedlock/hyperbox): Hyper fast email client for the modern human, written in Rust.
 - [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams): A fast, native Microsoft Teams chat client.
 - [davidmyersdev/octo](https://github.com/davidmyersdev/octo): A local-first knowledge management app.
+- [DeepanshuMishraa/bloodmail](https://github.com/DeepanshuMishraa/bloodmail): A local-first native desktop mail and calendar client for Gmail, Outlook, Fastmail, and custom IMAP/SMTP/DAV, written in Blood.
 - [Devlaner/devlane](https://github.com/Devlaner/devlane): Open-source Jira, Linear, Monday, ClickUp and Plane alternative.
 - [DivePADI/InboxZeroTokens](https://github.com/DivePADI/InboxZeroTokens): Your AI agents stop paying to check empty inboxes.
 - [dream-num/univer](https://github.com/dream-num/univer): Build your own AI office with Univer Office SDK.
@@ -57,6 +58,7 @@
 - [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk): Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge.
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master): An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
 - [farhansrambiyan/openhoy](https://github.com/farhansrambiyan/openhoy): A menu bar messenger for macOS, powered by your own iMessage.
+- [fastestdevalive/qotion](https://github.com/fastestdevalive/qotion): Self-hosted, open-source Notion alternative with databases, live co-editing and a built-in MCP server for AI agents.
 - [fastrepl/anarlog](https://github.com/fastrepl/anarlog): Open-source, local-first AI notepad for private meetings.
 - [fayazara/Lotion](https://github.com/fayazara/Lotion): A local notes app.
 - [fernikolic/read](https://github.com/fernikolic/read): A self-hosted Readwise: Kindle, Apple Books and web highlights in one private library, with a daily review email.
