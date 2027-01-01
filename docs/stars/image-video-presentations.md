@@ -99,7 +99,7 @@
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg): Mirror of https://git.ffmpeg.org/ffmpeg.git.
 - [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli): gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.
 - [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo): Make videos on the computer you already own.
-- [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager): Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.
+- [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager): Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.
 - [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet): Scarlet is an AI video editor for macOS and Windows.
 - [full-aigc-plugins/artcraft-plugin](https://github.com/full-aigc-plugins/artcraft-plugin): Orchestrate VectorCraft, PhotoCraft, EffectCraft, and FilmCraft projects from one brief.
 - [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF): Edit PDF files with Nano Banana.
