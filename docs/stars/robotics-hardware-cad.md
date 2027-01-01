@@ -2,7 +2,7 @@
 
 > Robotics, electronics, embedded systems, CAD and physical fabrication.
 
-**70 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**71 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -14,6 +14,7 @@
 - [amazon-far/holosoma](https://github.com/amazon-far/holosoma): Starred repository.
 - [ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot): ArduPlane, ArduCopter, ArduRover, ArduSub source.
 - [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics): Python sample codes and textbook for robotics algorithms.
+- [BackplaneWorks/Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD): Board and schematic ECAD engine written in Blood with a native Rust GPUI editor, compatible with KiCad files.
 - [BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit): Starred repository.
 - [CadQuery/cadquery](https://github.com/CadQuery/cadquery): A python parametric CAD scripting framework based on OCCT.
 - [carlosferrazza/humanoid-bench](https://github.com/carlosferrazza/humanoid-bench) · review needed · low confidence: Starred repository.

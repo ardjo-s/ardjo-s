@@ -2,7 +2,7 @@
 
 > Model architectures, machine learning, datasets, fine-tuning and training.
 
-**102 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**103 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -42,6 +42,7 @@
 - [GuyTevet/motion-diffusion-model](https://github.com/GuyTevet/motion-diffusion-model): The official PyTorch implementation of the paper "Human Motion Diffusion Model".
 - [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory): Unified Efficient Fine-Tuning of 100+ LLMs &amp; VLMs (ACL 2024).
 - [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot): AgentPilot: Make Your Agents Move Better and Faster.
+- [hmason/pretraining-handbook](https://github.com/hmason/pretraining-handbook): Training an LLM from scratch: a pre-training handbook.
 - [huggingface/gym-hil](https://github.com/huggingface/gym-hil): Human in the loop Reinforcement Learning suite.
 - [huggingface/trl](https://github.com/huggingface/trl): Train transformer language models with reinforcement learning.
 - [Inception3D/AMoMo](https://github.com/Inception3D/AMoMo): AMoMo: The Future as a Query for World Motion Models.

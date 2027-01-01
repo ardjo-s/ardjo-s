@@ -35,7 +35,7 @@
 <!-- starred-repos-start -->
 ## ⭐ Starred Repos
 
-3,294 public repositories · 26 categories · 3 unsorted · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
+3,294 public repositories · 26 categories · [All stars](https://github.com/ardjo-s?tab=stars) · [Catalog](docs/stars/README.md) · [llms.txt](llms.txt)
 
 For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 scripts/search-stars.py "<query>"`.
 
@@ -46,14 +46,14 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [🧰 Agent Methods, Skills & Configuration](docs/stars/agent-methods-skills-configuration.md) | 213 | Reusable agent methods, instructions, skills, prompts and configuration. |
 | [🔌 Agent Tools & Environments](docs/stars/agent-tools-environments.md) | 150 | Agent tools, MCP interfaces, sandboxes and computer-use environments. |
 | [💭 AI Memory, Context & RAG](docs/stars/ai-memory-context-rag.md) | 77 | Memory, context management, semantic retrieval and RAG for AI systems. |
-| [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 102 | Model architectures, machine learning, datasets, fine-tuning and training. |
+| [🧠 AI Models & Training](docs/stars/ai-models-training.md) | 103 | Model architectures, machine learning, datasets, fine-tuning and training. |
 | [⚡ AI Inference & Gateways](docs/stars/ai-inference-gateways.md) | 101 | Inference runtimes, model servers, API gateways and request routing. |
 | [📏 AI Evaluation & Observability](docs/stars/ai-evaluation-observability.md) | 67 | AI evaluations, traces, diagnostics, token usage, costs and quotas. |
 | [📚 AI Engineering & Learning](docs/stars/ai-engineering-learning.md) | 50 | AI application SDKs, structured outputs, examples and engineering courses. |
 | [🎙️ Voice, Audio & Music](docs/stars/voice-audio-music.md) | 83 | Speech, dictation, transcription, audio processing and music. |
 | [🎬 Image, Video & Presentations](docs/stars/image-video-presentations.md) | 324 | Image and video creation, capture, editing, animation and presentations. |
 | [🎨 UI & Product Design](docs/stars/ui-product-design.md) | 244 | UI components, design systems, typography, prototyping and product design. |
-| [🎮 Games & 3D](docs/stars/games-3d.md) | 345 | Games, rendering, geometry, avatars and interactive 3D worlds. |
+| [🎮 Games & 3D](docs/stars/games-3d.md) | 346 | Games, rendering, geometry, avatars and interactive 3D worlds. |
 | [🧱 App, Web & Mobile Development](docs/stars/app-web-mobile-development.md) | 149 | Web, backend, native and mobile frameworks for building applications. |
 | [⌨️ Developer Tools & Languages](docs/stars/developer-tools-languages.md) | 195 | Languages, editors, terminals, Git tools and general developer resources. |
 | [✅ Testing, Debugging & Code Quality](docs/stars/testing-debugging-code-quality.md) | 60 | Software testing, debugging, code review and technical quality checks. |
@@ -65,7 +65,6 @@ For agents: read [docs/stars/stars.json](docs/stars/stars.json) or run `python3 
 | [📈 Marketing, Sales & Careers](docs/stars/marketing-sales-careers.md) | 73 | Marketing, SEO, sales, customer relationships, recruiting and careers. |
 | [💼 Finance, Legal & Business Operations](docs/stars/finance-legal-business-operations.md) | 53 | Finance, payments, legal work and business operations. |
 | [🔬 Research, Science & Health](docs/stars/research-science-health.md) | 38 | Research, source discovery, science, health and fitness. |
-| [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 70 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
+| [🦾 Robotics, Hardware & CAD](docs/stars/robotics-hardware-cad.md) | 71 | Robotics, electronics, embedded systems, CAD and physical fabrication. |
 | [💻 Browsers, Desktop & Device Utilities](docs/stars/browsers-desktop-device-utilities.md) | 102 | Browsers, desktop utilities, file transfers and device tools. |
-| [❔ Unsorted / to classify](docs/stars/unsorted.md) | 3 | Public stars not yet classified in catalog.json. |
 <!-- starred-repos-end -->
