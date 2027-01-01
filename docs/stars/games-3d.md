@@ -2,7 +2,7 @@
 
 > Games, rendering, geometry, avatars and interactive 3D worlds.
 
-**345 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**346 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -309,6 +309,7 @@
 - [Tencent-Hunyuan/HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay): HY-World 1.5: A Systematic Framework for Interactive World Modeling with Real-Time Latency and Geometric Consistency.
 - [thecuvii/solaris](https://github.com/thecuvii/solaris): Starred repository.
 - [TheOrcDev/orc-blood](https://github.com/TheOrcDev/orc-blood): An open-source 3D game engine for coding agents.
+- [ThreeNativeHQ/threeblood](https://github.com/ThreeNativeHQ/threeblood): Three.js API in Blood for browser Wasm and WebGPU.
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything): Film a place on your phone, get it back in Blender at real size.
 - [TokisanGames/Sky3D](https://github.com/TokisanGames/Sky3D): Atmospheric Day/Night Cycle for Godot 4.
 - [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D): A high performance, editable terrain system for Godot 4.
