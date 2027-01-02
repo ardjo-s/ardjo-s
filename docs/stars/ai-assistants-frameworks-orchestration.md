@@ -46,7 +46,6 @@
 - [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent): Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating role-playing, autonomous AI agents.
 - [crmne/takt](https://github.com/crmne/takt): The job scheduler for your coding agents.
-- [cypherstead/53-mcp](https://github.com/cypherstead/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
 - [dctanner/jelly](https://github.com/dctanner/jelly): A local-first workspace for persistent AI agents.
 - [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo): Chat Demo.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
@@ -132,6 +131,7 @@
 - [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness): An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.
 - [poteto/noodle](https://github.com/poteto/noodle): Orchestrate agents using skills.
 - [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai): How Python does AI.
+- [pyxum-labs/53-mcp](https://github.com/pyxum-labs/53-mcp): Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant).
 - [rchasman/blood-fall](https://github.com/rchasman/blood-fall): #1 Realtime-Bench 1.5 (66.7% Pass@1).
 - [RealtimeAgents/awesome-skydive-agents](https://github.com/RealtimeAgents/awesome-skydive-agents): A curated list of open-source Skydive agents.
 - [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core): Your Personal AI OS.
