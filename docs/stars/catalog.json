@@ -14899,7 +14899,7 @@
       "id": "R_kgDOU165CQ",
       "name": "crosshatch/traits",
       "url": "https://github.com/crosshatch/traits",
-      "description": "Correct the pattern, not the occurrence",
+      "description": "Define the pattern, not the instance",
       "category": "category_03",
       "purpose": "Réutiliser des préférences de style de code pour un agent existant.",
       "keywords": [],
@@ -14915,7 +14915,7 @@
         "previous": {
           "description": "Teach your agent to code like you"
         },
-        "date": "2026-12-27"
+        "date": "2027-01-02"
       }
     },
     {
@@ -62420,7 +62420,7 @@
       "id": "R_kgDOWn4rCQ",
       "name": "Shelter41/bloodboxer",
       "url": "https://github.com/Shelter41/bloodboxer",
-      "description": "An experimental x86-64 Linux microVM monitor written in Blood. Boots Linux directly on KVM with virtio-block and virtio-vsock.",
+      "description": "MicroVMs for AI agent sandboxes, written in Blood. Live memory resize, hibernation and snapshots on KVM. Experimental.",
       "category": "category_15",
       "purpose": "An experimental x86-64 Linux microVM monitor written in Blood",
       "keywords": [],
@@ -62433,7 +62433,13 @@
       "evidence_read_at": "2027-01-01",
       "classification_source": "jev:2027-01-01",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "An experimental x86-64 Linux microVM monitor written in Blood. Boots Linux directly on KVM with virtio-block and virtio-vsock."
+        },
+        "date": "2027-01-02"
+      }
     },
     {
       "id": "R_kgDOTEKikQ",

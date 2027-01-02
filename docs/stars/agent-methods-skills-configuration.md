@@ -53,7 +53,7 @@
 - [codejunkie99/agentic-stack](https://github.com/codejunkie99/agentic-stack): One brain, many harnesses.
 - [codepawl/creator-generalist](https://github.com/codepawl/creator-generalist): AI agent skills to be professional at 2D and 3D.
 - [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills): A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
-- [crosshatch/traits](https://github.com/crosshatch/traits): Correct the pattern, not the occurrence.
+- [crosshatch/traits](https://github.com/crosshatch/traits): Define the pattern, not the instance.
 - [cursor/cookbook](https://github.com/cursor/cookbook): Starred repository.
 - [cursor/plugins](https://github.com/cursor/plugins): Cursor plugin specification and official plugins.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
