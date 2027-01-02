@@ -36306,7 +36306,7 @@
       "id": "R_kgDOVhMpig",
       "name": "kubai087/kubai-icons",
       "url": "https://github.com/kubai087/kubai-icons",
-      "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
+      "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 6,000+ open-source icons for React, Vue, Svelte, Solid, SwiftUI, Flutter, Go, Rust and SVG, plus 500 isometric icons free to use in products.",
       "category": "category_03",
       "purpose": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents",
       "keywords": [],
@@ -36319,7 +36319,13 @@
       "evidence_read_at": "2026-12-20",
       "classification_source": "https://github.com/ardjo-s/ardjo-s/actions/runs/50678306091",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them."
+        },
+        "date": "2027-01-02"
+      }
     },
     {
       "id": "R_kgDOPcbYcQ",
@@ -72069,7 +72075,7 @@
       "id": "R_kgDOV1LJHw",
       "name": "vkpdeveloper/vmbridge",
       "url": "https://github.com/vkpdeveloper/vmbridge",
-      "description": "Run T3 Code agents on cloud VMs. One VM per project, asleep when idle, awake on your next message. Self-hosted.",
+      "description": "Run T3 Code, Claude Code, Codex, OpenCode, Pi, Grok Build, Droid & Capy on cloud VMs across 18 providers (Instabox, Boat/boat.dev, House/house.dev, Agent37, Daytona, E2B, Railway, AWS spot, Vast.ai). Idle VMs sleep and wake on your next message.",
       "category": "category_04",
       "purpose": "Run T3 Code agents on cloud VMs",
       "keywords": [],
@@ -72082,7 +72088,13 @@
       "evidence_read_at": "2026-12-04",
       "classification_source": "jev:2026-12-04",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Run T3 Code agents on cloud VMs. One VM per project, asleep when idle, awake on your next message. Self-hosted."
+        },
+        "date": "2027-01-02"
+      }
     },
     {
       "id": "R_kgDOKy-1vQ",

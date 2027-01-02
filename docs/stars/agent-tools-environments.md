@@ -147,7 +147,7 @@
 - [vectora-foundry/native-devtools-mcp](https://github.com/vectora-foundry/native-devtools-mcp): MCP server for computer use &amp; browser automation  - screenshot, OCR, click, type, find_text, Chrome/Electron CDP, template matching.
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser): Browser automation CLI for AI agents.
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop): Computer use CLI for AI agents.
-- [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge): Run T3 Code agents on cloud VMs.
+- [vkpdeveloper/vmbridge](https://github.com/vkpdeveloper/vmbridge): Run T3 Code, Claude Code, Codex, OpenCode, Pi, Grok Build, Droid &amp; Capy on cloud VMs across 18 providers (Instabox, Boat/boat.dev, House/house.dev, Agent37, Daytona, E2B, Railway, AWS spot, Vast.ai).
 - [wangrongding/SuperHive](https://github.com/wangrongding/SuperHive): An open-source shared workspace for humans and AI coding agents.
 - [webmachinelearning/webmcp](https://github.com/webmachinelearning/webmcp): 🤖 WebMCP.
 - [withoneai/cli](https://github.com/withoneai/cli): Every app, from the terminal.
