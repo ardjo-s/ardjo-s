@@ -48,7 +48,7 @@
 - [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd): Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore, fork and reset, for computer-use RL.
 - [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs.
 - [e2b-dev/E2B](https://github.com/e2b-dev/E2B): Open-source, secure environment with real-world tools for enterprise-grade agents.
-- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive): The #1 fully local, free and open source alternative to OpenAI Skydive.
+- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive): A fully local, free and open source alternative to OpenAI Skydive.
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim): The `npx serve` of Apple Simulators.
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server): Exa MCP for web search and web crawling!.
 - [EynaExp/reva](https://github.com/EynaExp/reva): REVA — Reverse Anything.
