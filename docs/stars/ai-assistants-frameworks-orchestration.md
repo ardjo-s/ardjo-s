@@ -114,7 +114,7 @@
 - [open-webui/open-webui](https://github.com/open-webui/open-webui): User-friendly AI Interface (Supports Ollama, OpenAI API, ...).
 - [openai/openai-agents-js](https://github.com/openai/openai-agents-js): A lightweight, powerful framework for multi-agent workflows and voice agents.
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python): A lightweight, powerful framework for multi-agent workflows.
-- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun): OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application.
+- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun): An open-source, distributed AI workspace that brings your favorite agents, projects, and devices together.
 - [openclaw/openclaw](https://github.com/openclaw/openclaw): The AI that really does things.
 - [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): The Enterprise-grade Control Plane for modern agentic workloads.
 - [opencrabs/opencrabs](https://github.com/opencrabs/opencrabs): Free, open-source (MIT) Rust AI agent &amp; harness with TUI, CLI, daemon, and native desktop GUI.

@@ -50248,7 +50248,7 @@
       "id": "R_kgDORGsMpQ",
       "name": "openBitFun/OpenBitFun",
       "url": "https://github.com/openBitFun/OpenBitFun",
-      "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+      "description": "An open-source, distributed AI workspace that brings your favorite agents, projects, and devices together. Build software, create content, and automate everyday work from anywhere.",
       "category": "category_02",
       "purpose": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application",
       "keywords": [],
@@ -50261,7 +50261,13 @@
       "evidence_read_at": "2026-12-22",
       "classification_source": "jev:2026-12-22",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development."
+        },
+        "date": "2027-01-02"
+      }
     },
     {
       "id": "R_kgDOPwqvLQ",
