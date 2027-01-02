@@ -153,7 +153,7 @@
 - [rattle-foundation/rattle](https://github.com/rattle-foundation/rattle): The Rattle programming language (rattle-lang), continued by the Rattle Foundation: Rust-like, with a compiler and a proof assistant (AnTT) that check that your code keeps its promises.
 - [remorses/holocron](https://github.com/remorses/holocron): Open source drop-in replacement for Mintlify as a Vite plugin.
 - [renovatebot/renovate](https://github.com/renovatebot/renovate): Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io.
-- [reylosql/reylo](https://github.com/reylosql/reylo): Import .sql files into TypeScript with full type inference and zero codegen.
+- [reylosql/reylo](https://github.com/reylosql/reylo): SQL type inference engine for type-safe querying in TypeScript and Rust.
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) · review needed · low confidence: Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.
 - [rokartur/rscode](https://github.com/rokartur/rscode): Visual Studio Code, rebuilt in Rust.
 - [rtzll/sap](https://github.com/rtzll/sap): lightweight git worktrees macOS.

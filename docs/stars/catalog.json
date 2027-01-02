@@ -57962,7 +57962,7 @@
       "id": "R_kgDOVRjs8w",
       "name": "reylosql/reylo",
       "url": "https://github.com/reylosql/reylo",
-      "description": "Import .sql files into TypeScript with full type inference and zero codegen.",
+      "description": "SQL type inference engine for type-safe querying in TypeScript and Rust",
       "category": "category_13",
       "purpose": "Import .sql files into TypeScript with full type inference and zero codegen",
       "keywords": [],
@@ -57987,6 +57987,12 @@
         "previous": {
           "category": "category_07"
         }
+      },
+      "metadata_refresh": {
+        "previous": {
+          "description": "Import .sql files into TypeScript with full type inference and zero codegen."
+        },
+        "date": "2027-01-02"
       }
     },
     {
