@@ -2,7 +2,7 @@
 
 > Browsers, desktop utilities, file transfers and device tools.
 
-**102 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**105 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -34,6 +34,7 @@
 - [cmacrae/spacebar](https://github.com/cmacrae/spacebar) · archived: Unmaintained: see kantan, its successor.
 - [codemode-studio/monodrive](https://github.com/codemode-studio/monodrive): A fast file manager built with Rust + GPUI.
 - [cyriltovena/leech](https://github.com/cyriltovena/leech): A native macOS disk explorer built with Blood and Metal.
+- [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk): Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.
 - [driceroland/Search](https://github.com/driceroland/Search): A small, fast WebKit browser for macOS, by Office Commun.
 - [driceroland/Search-iOS](https://github.com/driceroland/Search-iOS): A small, fast, quiet web browser for the iPhone, by Office Commun.
 - [fathyb/carbonyl](https://github.com/fathyb/carbonyl): Chromium running inside your terminal.
@@ -106,7 +107,9 @@
 - [weihyo/ropy](https://github.com/weihyo/ropy): Cross-platform, lightweight clipboard manager written in Rust and GPUI.
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex): 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip): HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only.
+- [YAN-XBT/bloodtrail](https://github.com/YAN-XBT/bloodtrail): A CCleaner alternative that also shows what your apps do behind your back: memory, CPU, servers, microphone, junk and startup.
 - [yappologistic/Unmuze](https://github.com/yappologistic/Unmuze): Local desktop app for saving permitted YouTube and SoundCloud media.
 - [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab): Yab, yet another browser: a fast native macOS browser with an iPhone and Android companion.
 - [zacharytgray/HyprMac](https://github.com/zacharytgray/HyprMac): Hyprland-style tiling window manager for macOS: automatic dwindle (BSP) layout, 10 workspaces, keyboard-first, SIP stays on.
+- [zerb-ash/Bloody](https://github.com/zerb-ash/Bloody): File manager and notepad for Windows, written in Blood.
 - [Zesty0wl/mac-performance-monitor](https://github.com/Zesty0wl/mac-performance-monitor): A diagnostic performance logging utility for macOS: logs CPU, memory, GPU, network, and battery from the menu bar to help detect and diagnose performance issues.

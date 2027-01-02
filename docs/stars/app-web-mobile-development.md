@@ -2,7 +2,7 @@
 
 > Web, backend, native and mobile frameworks for building applications.
 
-**149 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**151 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -12,6 +12,8 @@
 - [agnogad/bloodify](https://github.com/agnogad/bloodify): Pure native Android music streaming app written in Blood + Plasma (1.05 MB ARM64 APK, zero JS/Expo).
 - [aidenybai/fast-justify](https://github.com/aidenybai/fast-justify): Fast paragraph justification for the web.
 - [anolilab/lunora](https://github.com/anolilab/lunora): Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects.
+- [anomalyco/blood-web](https://github.com/anomalyco/blood-web): Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA).
+- [anomalyco/crypt](https://github.com/anomalyco/crypt): A local-first mail client: a server on each of your machines, any app as a window onto it.
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) · archived: OpenCode (Rune) desktop client and embeddable Rune session crates.
 - [anomalyco/rune](https://github.com/anomalyco/rune): Rune: Native UI framework.
 - [anshpay/simbox](https://github.com/anshpay/simbox): Open-source execution fabric for mobile &amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.

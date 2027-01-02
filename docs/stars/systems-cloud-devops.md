@@ -2,7 +2,7 @@
 
 > Operating systems, networking, deployment, cloud infrastructure and DevOps.
 
-**88 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**91 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -15,6 +15,8 @@
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy): Infrastructure as Effects.
 - [alchemy-run/alchemy-async](https://github.com/alchemy-run/alchemy-async): Infrastructure as TypeScript.
 - [alchemy-run/distilled](https://github.com/alchemy-run/distilled): Effect-native SDKs for cloud providers.
+- [anomalyco/bpack](https://github.com/anomalyco/bpack): Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.
+- [anomalyco/thermite](https://github.com/anomalyco/thermite): Infrastructure as code for agents.
 - [anthropics/oncall-kit](https://github.com/anthropics/oncall-kit): Starter kit for a Claude-assisted on-call: mines your incident history into triage playbooks, sets up through human-approved gates, and runs read-only in your Slack channel — humans deploy every fix.
 - [apple/container](https://github.com/apple/container): A tool for creating and running Linux containers using lightweight virtual machines on a Mac.
 - [argoproj/argo-cd](https://github.com/argoproj/argo-cd): Declarative Continuous Deployment for Kubernetes.
@@ -44,6 +46,7 @@
 - [hetznercloud/cli](https://github.com/hetznercloud/cli): A command-line interface for Hetzner Cloud.
 - [interfaces-inc/OpenPhone](https://github.com/interfaces-inc/OpenPhone): AI-first open source operating system for various devices, based on the Android.
 - [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design): Learn how to design systems at scale and prepare for system design interviews.
+- [KartikLabhshetwar/hemo](https://github.com/KartikLabhshetwar/hemo): Expose localhost to the internet.
 - [kestra-io/kestra](https://github.com/kestra-io/kestra): Orchestrate everything, everywhere.
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes): Production-Grade Container Scheduling and Management.
 - [libracoder/kiri](https://github.com/libracoder/kiri): A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
