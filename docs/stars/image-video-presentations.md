@@ -2,7 +2,7 @@
 
 > Image and video creation, capture, editing, animation and presentations.
 
-**324 repositories.** [All categories](README.md) · [stars.json](stars.json)
+**326 repositories.** [All categories](README.md) · [stars.json](stars.json)
 
 <!-- generated: sol-star-catalog -->
 
@@ -26,6 +26,7 @@
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design): Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &amp; any agent.
 - [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion): 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
 - [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen): Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases.
+- [alecharmon/smear](https://github.com/alecharmon/smear): Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.
 - [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle): Art, animation, motion graphics, 3d, written as code.
 - [ali-vilab/MangaNinjia](https://github.com/ali-vilab/MangaNinjia): [CVPR 2025 Highlight] Official implementation of "MangaNinja: Line Art Colorization with Precise Reference Following".
 - [amirmushichge/video-states-website](https://github.com/amirmushichge/video-states-website): Build a cinematic click-driven video website: LTX footage, image/video prompts, coding-agent build spec, workflow and seam-safe playback guide.
@@ -292,6 +293,7 @@
 - [tianlaiyinge/cinematic-video-master](https://github.com/tianlaiyinge/cinematic-video-master): 电影级 AI 视频创作 Skill | Ultra-realistic portraits, cinematic landscapes and professional camera storytelling for Muse AI.
 - [timsoret/deckard-ffmpeg](https://github.com/timsoret/deckard-ffmpeg): Performance-optimized, strictly LGPL-2.1+ fork of FFmpeg built for instant cold open, fast 4K AV1 scrubbing, and 8K ProRes playback.
 - [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk): MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting.
+- [tuancookiez-hub/bloodscreen](https://github.com/tuancookiez-hub/bloodscreen): Screen recorder and demo editor for Windows 11, written in Blood.
 - [UfukNode/Noustiny](https://github.com/UfukNode/Noustiny): An agent native video creation pipeline that runs on top of Hermes Agent.
 - [uniqaiapp/video-director](https://github.com/uniqaiapp/video-director): Free AI video prompt builder for Kling 3.0, Veo 3, Wan, Seedance and Runway: one-line idea to timed storyboard to model-ready prompt.
 - [upscayl/upscayl](https://github.com/upscayl/upscayl): 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
