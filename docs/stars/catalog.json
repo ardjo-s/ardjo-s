@@ -55323,7 +55323,7 @@
       "id": "R_kgDOQsTUXQ",
       "name": "pranshuparmar/witr",
       "url": "https://github.com/pranshuparmar/witr",
-      "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
+      "description": "Why is this running? And why isn't that? Trace any process, port, container, or file back to what started it, or how it ended - CLI + TUI.",
       "category": "category_15",
       "purpose": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI",
       "keywords": [],
@@ -55336,7 +55336,13 @@
       "evidence_read_at": "2026-11-23",
       "classification_source": "jev:2026-11-23",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. "
+        },
+        "date": "2027-01-02"
+      }
     },
     {
       "id": "R_kgDORHJ3gQ",

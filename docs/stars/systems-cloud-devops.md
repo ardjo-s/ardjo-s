@@ -66,7 +66,7 @@
 - [paukraft/t3boat](https://github.com/paukraft/t3boat): Auto-sleeping T3 Code remote machines on your Boat subscription.
 - [polishedsh/domain-sdk](https://github.com/polishedsh/domain-sdk): Connect custom domains and verify DNS records.
 - [postalserver/postal](https://github.com/postalserver/postal): 📮 A fully featured open source mail delivery platform for incoming &amp; outgoing e-mail.
-- [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
+- [pranshuparmar/witr](https://github.com/pranshuparmar/witr): Why is this running? And why isn't that? Trace any process, port, container, or file back to what started it, or how it ended - CLI + TUI.
 - [prometheus/prometheus](https://github.com/prometheus/prometheus): The Prometheus monitoring system and time series database.
 - [relayrunner/relayrunner](https://github.com/relayrunner/relayrunner): Unified CI routing for GitHub Action runners.
 - [replit/datacat](https://github.com/replit/datacat): Self-hosted observability: metrics, logs, traces, dashboards and alerts.
