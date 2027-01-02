@@ -103,6 +103,7 @@
 - [heyadam/tango](https://github.com/heyadam/tango): A native macOS app for designing interactive interfaces: every view is a patch, with a live Viewer.
 - [heydamir/unslop](https://github.com/heydamir/unslop): A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
 - [heyfabrika/styleui](https://github.com/heyfabrika/styleui): Starred repository.
+- [heykrutik/creative-ui](https://github.com/heykrutik/creative-ui): React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/&lt;name&gt;.
 - [hunvreus/basecoat](https://github.com/hunvreus/basecoat): A components library built with Tailwind CSS that works with any web stack.
 - [IanLunn/Hover](https://github.com/IanLunn/Hover): A collection of CSS3 powered hover effects to be applied to links, buttons, logos, SVG, featured images and so on.
 - [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives): UI kit to make beautiful, animated interfaces, faster.
@@ -134,7 +135,6 @@
 - [kepano/obsidian-minimal-settings](https://github.com/kepano/obsidian-minimal-settings): Settings plugin to control colors and fonts in Minimal Theme.
 - [Kevin-Liu-01/Katagami](https://github.com/Kevin-Liu-01/Katagami): Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages.
 - [kiranvm143/platelix](https://github.com/kiranvm143/platelix): The Blood UI framework agents get right the first time.
-- [krutikkkkkkkkk/creative-ui](https://github.com/krutikkkkkkkkk/creative-ui): React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/&lt;name&gt;.
 - [legions-developer/evilcharts](https://github.com/legions-developer/evilcharts): EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages.
 - [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui): Spot buried actions and hard-to-scan tables in AI-generated UI.

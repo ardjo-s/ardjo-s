@@ -3094,7 +3094,7 @@
       "id": "R_kgDOUsdd3A",
       "name": "aicodedecode/awesome-muse-skills",
       "url": "https://github.com/aicodedecode/awesome-muse-skills",
-      "description": "3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+      "description": "3,485 agent awesome skills for Muse & other AI agents — 960 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
       "category": "category_03",
       "purpose": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use",
       "keywords": [],
@@ -3112,7 +3112,7 @@
         "previous": {
           "description": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant by Abhit Tomar— curated, safety-reviewed, and free to use. You can use for any agents. "
         },
-        "date": "2026-12-29"
+        "date": "2027-01-02"
       }
     },
     {
@@ -28978,6 +28978,39 @@
       "classification_confidence": "high"
     },
     {
+      "id": "R_kgDOPsc5Ug",
+      "name": "heykrutik/creative-ui",
+      "url": "https://github.com/heykrutik/creative-ui",
+      "description": "React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/<name>",
+      "category": "category_11",
+      "purpose": "Installer des composants React créatifs et skills de design via un registre shadcn.",
+      "keywords": [
+        "image",
+        "design",
+        "copier",
+        "claude-code",
+        "claude-skills",
+        "image-effects",
+        "nextjs",
+        "react",
+        "shadcn",
+        "shadcn-registry",
+        "shadcn-ui"
+      ],
+      "review_required": false,
+      "evidence_quote": "My shadcn registry \"creative-ui\", served at https://ui.krutikraut.com. Built from the official\n[shadcn registry template](https://github.com/shadcn-ui/registry-template) (Next.js 15 + Tailwind v4).",
+      "evidence_status": "readme_read_excerpt",
+      "archived": false,
+      "fork": false,
+      "metadata_refresh": {
+        "previous": {
+          "name": "krutikkkkkkkkk/creative-ui",
+          "url": "https://github.com/krutikkkkkkkkk/creative-ui"
+        },
+        "date": "2027-01-02"
+      }
+    },
+    {
       "id": "MDEwOlJlcG9zaXRvcnk2NzA0MzcxNA==",
       "name": "heynickc/awesome-ddd",
       "url": "https://github.com/heynickc/awesome-ddd",
@@ -36223,32 +36256,6 @@
       "evidence_url": "https://github.com/Kristories/awesome-guidelines",
       "evidence_read_at": "2026-11-15",
       "classification_source": "human:2026-11-15"
-    },
-    {
-      "id": "R_kgDOPsc5Ug",
-      "name": "krutikkkkkkkkk/creative-ui",
-      "url": "https://github.com/krutikkkkkkkkk/creative-ui",
-      "description": "React components and Claude skills with a designer's eye, installable with the shadcn CLI: npx shadcn add @creative-ui/<name>",
-      "category": "category_11",
-      "purpose": "Installer des composants React créatifs et skills de design via un registre shadcn.",
-      "keywords": [
-        "image",
-        "design",
-        "copier",
-        "claude-code",
-        "claude-skills",
-        "image-effects",
-        "nextjs",
-        "react",
-        "shadcn",
-        "shadcn-registry",
-        "shadcn-ui"
-      ],
-      "review_required": false,
-      "evidence_quote": "My shadcn registry \"creative-ui\", served at https://ui.krutikraut.com. Built from the official\n[shadcn registry template](https://github.com/shadcn-ui/registry-template) (Next.js 15 + Tailwind v4).",
-      "evidence_status": "readme_read_excerpt",
-      "archived": false,
-      "fork": false
     },
     {
       "id": "R_kgDOS-s7zQ",
