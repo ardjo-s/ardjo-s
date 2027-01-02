@@ -13399,7 +13399,7 @@
       "id": "R_kgDOWeJRJA",
       "name": "cmdr-chara/blood-anything",
       "url": "https://github.com/cmdr-chara/blood-anything",
-      "description": "Agent skill, CLI and MCP server for porting software to Blood. Translate Rust functions, generate FFI bindings, compare behavior and benchmark native builds.",
+      "description": "Blood Anything (Tetanus) by cmdr-chara. A Rust to Blood translator with a CLI, agent skill and MCP server. All 6,692 functions translated and checked across 10 Rust libraries with MIR fallback.",
       "category": "category_13",
       "purpose": "Agent skill, CLI and MCP server for porting software to Blood",
       "keywords": [],
@@ -13412,7 +13412,13 @@
       "evidence_read_at": "2026-12-31",
       "classification_source": "jev:2026-12-31",
       "classification_rounds": 1,
-      "classification_confidence": "high"
+      "classification_confidence": "high",
+      "metadata_refresh": {
+        "previous": {
+          "description": "Agent skill, CLI and MCP server for porting software to Blood. Translate Rust functions, generate FFI bindings, compare behavior and benchmark native builds."
+        },
+        "date": "2027-01-02"
+      }
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk3MzAyNzMwNA==",

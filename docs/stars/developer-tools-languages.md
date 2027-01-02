@@ -37,7 +37,7 @@
 - [cleverlang/cleverlang](https://github.com/cleverlang/cleverlang): The fast systems programming language with formal verification built-in.
 - [cli/cli](https://github.com/cli/cli): GitHub’s official command line tool.
 - [cloudflare/nimbus](https://github.com/cloudflare/nimbus): Docs for humans and agents, built on Astro.
-- [cmdr-chara/blood-anything](https://github.com/cmdr-chara/blood-anything): Agent skill, CLI and MCP server for porting software to Blood.
+- [cmdr-chara/blood-anything](https://github.com/cmdr-chara/blood-anything): Blood Anything (Tetanus) by cmdr-chara.
 - [CodeBoarding/CodeBoarding](https://github.com/CodeBoarding/CodeBoarding): Interactive architecture diagrams for codebases.
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Master programming by recreating your favorite technologies from scratch.
 - [curl/curl](https://github.com/curl/curl): A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS.
